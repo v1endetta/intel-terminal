@@ -68,9 +68,9 @@
   },
   {
    "source": "公視",
-   "title": "謝龍介質疑烏山頭光電板設置 陳亭妃要求水質檢測公開透明",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8wOS0xeDBxc3doSnVTR2JYb3d4bmlCTFB1eXdrVC03WjY4WHB3NEJsNFQ0UFhiTmdoVkp1Uk1NRnFQWVRmT1lzN2xvRFVhSEk?oc=5",
-   "at": "2026-11-25T13:32:37Z"
+   "title": "南韓發現俄軍機入侵防空識別區 擬召見武官表達抗議",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5LYWNUcjNtdWJQQWxRWDZkUFNTb0VKeGtHcFZRdGZYMmtTNnJNUjdMbGZrbFpDVm4zT3NRYXc3eEdxU3hKbGZaMW1rdjE5ZUk?oc=5",
+   "at": "2026-11-24T03:27:00Z"
   }
  ],
  "intl": [
@@ -283,11 +283,11 @@
     }
    ],
    "daily7": [
-    5,
-    31,
-    24,
-    21,
-    21,
+    6,
+    32,
+    23,
+    20,
+    18,
     15,
     2
    ],
@@ -437,10 +437,10 @@
    ],
    "daily7": [
     3,
-    10,
-    29,
-    58,
-    41,
+    9,
+    33,
+    61,
+    42,
     25,
     1
    ],
@@ -491,7 +491,7 @@
     9,
     2,
     3,
-    8,
+    7,
     8,
     1
    ],
@@ -538,13 +538,13 @@
     }
    ],
    "daily7": [
+    10,
     14,
-    15,
-    15,
-    28,
-    58,
+    14,
+    35,
+    52,
     79,
-    14
+    18
    ],
    "days7": [
     "2026-11-23",
@@ -642,9 +642,9 @@
    "daily7": [
     22,
     10,
-    13,
+    12,
     22,
-    26,
+    27,
     26,
     3
    ],
@@ -742,8 +742,8 @@
   "hot": [
    {
     "term": "OpenAI",
-    "n": 5,
-    "src": 4,
+    "n": 6,
+    "src": 5,
     "sources": [
      "BBC",
      "Mashable",
@@ -844,20 +844,6 @@
     "hot": false
    },
    {
-    "term": "Claude",
-    "n": 2,
-    "src": 2,
-    "sources": [
-     "HN",
-     "TechCrunch"
-    ],
-    "sample": {
-     "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-     "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
-    },
-    "hot": false
-   },
-   {
     "term": "Gaza",
     "n": 2,
     "src": 2,
@@ -884,9 +870,25 @@
      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBEZEotQWN3STA4TW1ad2tqck1HRHo2OTVuYkk3dGd1eE0xNzc4SWdFdlJCb082a0hDTEJxZ2xTdnFmUUJjMEoxT3ZoNEN2Tl9S0gFWQVVfeXFMTnVlM1ZVN3ppNmxWazIwQlJsWk9ZbXVEVmpkZHFSUURuRXRZdkRPMURuNExDTGFUSjhGbXAzUUhqNU5TX3ctTzYwYlVnY0d4eF9LRllUSGc?oc=5"
     },
     "hot": false
+   },
+   {
+    "term": "九合一",
+    "n": 2,
+    "src": 2,
+    "sources": [
+     "PTT",
+     "中央社"
+    ],
+    "sample": {
+     "title": "九合一新版圖　藍11綠10無黨1、花蓮雲林將驗票",
+     "url": "https://www.cna.com.tw/news/aipl/202611290011.aspx"
+    },
+    "hot": false
    }
   ]
  },
- "errs": [],
- "updatedAt": "2026-11-28T21:27:35Z"
+ "errs": [
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
+ ],
+ "updatedAt": "2026-11-28T21:46:01Z"
 }
