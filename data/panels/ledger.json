@@ -33,7 +33,7 @@
   "cards_hot": {
    "cat": "品類起落",
    "desc": "上個月最熱的刷卡類別，下個月仍比整體熱",
-   "open": 0,
+   "open": 1,
    "done": 2,
    "hits": 1,
    "brier": 0.312,
@@ -63,7 +63,7 @@
   "veg_revert": {
    "cat": "生活成本",
    "desc": "兩週內漲超過 20% 的菜，再兩週會回落",
-   "open": 0,
+   "open": 4,
    "done": 12,
    "hits": 5,
    "brier": 0.293,
@@ -74,9 +74,9 @@
    "cat": "事件機率",
    "desc": "預測市場看好的候選人當選",
    "open": 5,
-   "done": 0,
-   "hits": 0,
-   "brier": null,
+   "done": 2,
+   "hits": 2,
+   "brier": 0.035,
    "bt_n": 0,
    "bt_rate": null
   },
@@ -193,6 +193,16 @@
  },
  "open": [
   {
+   "id": "2026-11-29-cards_hot-73",
+   "made": "2026-11-29",
+   "rule": "cards_hot",
+   "subject": "行",
+   "text": "刷卡「行」到 2026/10 仍比整體熱",
+   "prob": 0.76,
+   "due": "2026-10",
+   "status": "open"
+  },
+  {
    "id": "2026-10-11-lead_up-17",
    "made": "2026-10-11",
    "rule": "lead_up",
@@ -251,28 +261,28 @@
    "slug": "taichung-mayor-election-winner-20260813125857400"
   },
   {
-   "id": "2026-10-11-elect_fav-23",
-   "made": "2026-10-11",
-   "rule": "elect_fav",
-   "subject": "高雄",
-   "text": "高雄市長：賴瑞隆 當選",
-   "prob": 0.75,
-   "due": "2026-11-29",
-   "status": "open",
-   "en": "Lai Jui-lung",
-   "slug": "kaohsiung-mayor-election-winner-20260813125857600"
-  },
-  {
-   "id": "2026-11-01-elect_fav-61",
-   "made": "2026-11-01",
+   "id": "2026-11-29-elect_fav-78",
+   "made": "2026-11-29",
    "rule": "elect_fav",
    "subject": "台南",
    "text": "台南市長：陳亭妃 當選",
-   "prob": 0.91,
+   "prob": 1.0,
    "due": "2026-11-29",
    "status": "open",
    "en": "Chen Ting-fei",
    "slug": "tainan-mayor-election-winner-20260813125857500"
+  },
+  {
+   "id": "2026-11-29-elect_fav-79",
+   "made": "2026-11-29",
+   "rule": "elect_fav",
+   "subject": "高雄",
+   "text": "高雄市長：賴瑞隆 當選",
+   "prob": 1.0,
+   "due": "2026-11-29",
+   "status": "open",
+   "en": "Lai Jui-lung",
+   "slug": "kaohsiung-mayor-election-winner-20260813125857600"
   },
   {
    "id": "2026-10-11-wiki_up-0",
@@ -478,6 +488,50 @@
    "rev": "r2"
   },
   {
+   "id": "2026-11-29-veg_revert-74",
+   "made": "2026-11-29",
+   "rule": "veg_revert",
+   "subject": "白蘿蔔",
+   "text": "白蘿蔔（18.9 元）兩週後會比現在便宜",
+   "prob": 0.49,
+   "due": "2026-12-11",
+   "status": "open",
+   "base": 18.9
+  },
+  {
+   "id": "2026-11-29-veg_revert-75",
+   "made": "2026-11-29",
+   "rule": "veg_revert",
+   "subject": "空心菜",
+   "text": "空心菜（77.6 元）兩週後會比現在便宜",
+   "prob": 0.49,
+   "due": "2026-12-11",
+   "status": "open",
+   "base": 77.6
+  },
+  {
+   "id": "2026-11-29-veg_revert-76",
+   "made": "2026-11-29",
+   "rule": "veg_revert",
+   "subject": "大白菜",
+   "text": "大白菜（27.6 元）兩週後會比現在便宜",
+   "prob": 0.49,
+   "due": "2026-12-11",
+   "status": "open",
+   "base": 27.6
+  },
+  {
+   "id": "2026-11-29-veg_revert-77",
+   "made": "2026-11-29",
+   "rule": "veg_revert",
+   "subject": "絲瓜",
+   "text": "絲瓜（58.2 元）兩週後會比現在便宜",
+   "prob": 0.49,
+   "due": "2026-12-11",
+   "status": "open",
+   "base": 58.2
+  },
+  {
    "id": "2026-10-17-thesis-45",
    "made": "2026-10-17",
    "rule": "thesis",
@@ -593,72 +647,37 @@
    "prob": 0.54,
    "due": "2027-03",
    "status": "open"
-  },
-  {
-   "id": "2026-10-17-thesis-48",
-   "made": "2026-10-17",
-   "rule": "thesis",
-   "subject": "t7",
-   "text": "【房市量縮價撐】2027 年 3 月台北房價指數半年跌幅不超過 3%",
-   "prob": 0.7,
-   "due": "2027-03-01",
-   "status": "open",
-   "metric": "tpe6",
-   "op": ">",
-   "target": -3,
-   "rev": "r2"
-  },
-  {
-   "id": "2026-10-17-thesis-53",
-   "made": "2026-10-17",
-   "rule": "thesis",
-   "subject": "g2",
-   "text": "【中國內需弱】2027 年 3 月台灣對中港非機電出口近 3 月年增仍低於 5%",
-   "prob": 0.6,
-   "due": "2027-03-01",
-   "status": "open",
-   "metric": "cn_nonee",
-   "op": "<",
-   "target": 5,
-   "rev": "r2"
-  },
-  {
-   "id": "2026-10-17-thesis-38",
-   "made": "2026-10-17",
-   "rule": "thesis",
-   "subject": "t1",
-   "text": "【AI 資本支出到 2027 上半年不收手】雲端五大 2027 年第 1 季資本支出年增仍高於 20%",
-   "prob": 0.65,
-   "due": "2027-03-31",
-   "status": "open",
-   "metric": "ai_capex_yoy",
-   "op": ">",
-   "target": 20,
-   "rev": "r2"
-  },
-  {
-   "id": "2026-11-08-wiki_abroad-64",
-   "made": "2026-11-08",
-   "rule": "wiki_abroad",
-   "subject": "古著",
-   "text": "「古著」國外先熱，台灣到 2027/04 也會轉熱",
-   "prob": 0.54,
-   "due": "2027-04",
-   "status": "open"
-  },
-  {
-   "id": "2026-10-11-chain_gap-25",
-   "made": "2026-10-11",
-   "rule": "chain_gap",
-   "subject": "毛孩",
-   "text": "「毛孩」相關新店到 2027/04 年增高於現在（-11%），供給會跟上",
-   "prob": 0.5,
-   "due": "2027-04-11",
-   "status": "open",
-   "base": -11
   }
  ],
  "recent": [
+  {
+   "id": "2026-10-11-elect_fav-23",
+   "made": "2026-10-11",
+   "rule": "elect_fav",
+   "subject": "高雄",
+   "text": "高雄市長：賴瑞隆 當選",
+   "prob": 0.75,
+   "due": "2026-11-29",
+   "status": "hit",
+   "en": "Lai Jui-lung",
+   "slug": "kaohsiung-mayor-election-winner-20260813125857600",
+   "actual": "當選：Lai Jui-lung",
+   "resolved": "2026-11-29"
+  },
+  {
+   "id": "2026-11-01-elect_fav-61",
+   "made": "2026-11-01",
+   "rule": "elect_fav",
+   "subject": "台南",
+   "text": "台南市長：陳亭妃 當選",
+   "prob": 0.91,
+   "due": "2026-11-29",
+   "status": "hit",
+   "en": "Chen Ting-fei",
+   "slug": "tainan-mayor-election-winner-20260813125857500",
+   "actual": "當選：Chen Ting-fei",
+   "resolved": "2026-11-29"
+  },
   {
    "id": "2026-11-01-cards_hot-58",
    "made": "2026-11-01",
@@ -787,37 +806,12 @@
    "base": 38.0,
    "actual": "38.0 → 50.4 元/公斤",
    "resolved": "2026-11-04"
-  },
-  {
-   "id": "2026-10-11-cards_hot-16",
-   "made": "2026-10-11",
-   "rule": "cards_hot",
-   "subject": "行",
-   "text": "刷卡「行」到 2026/08 仍比整體熱",
-   "prob": 0.75,
-   "due": "2026-08",
-   "status": "hit",
-   "actual": "比整體 +0.2",
-   "resolved": "2026-10-30"
-  },
-  {
-   "id": "2026-10-16-veg_revert-35",
-   "made": "2026-10-16",
-   "rule": "veg_revert",
-   "subject": "番茄",
-   "text": "番茄（159.7 元）兩週後會比現在便宜",
-   "prob": 0.6,
-   "due": "2026-10-30",
-   "status": "hit",
-   "base": 159.7,
-   "actual": "159.7 → 95.6 元/公斤",
-   "resolved": "2026-10-30"
   }
  ],
- "n_open": 59,
- "n_done": 14,
- "n_hit": 6,
- "gen_at": "2026-11-22",
+ "n_open": 64,
+ "n_done": 16,
+ "n_hit": 8,
+ "gen_at": "2026-11-29",
  "bt_at": "2026-11-23",
- "updatedAt": "2026-11-28T15:41:43Z"
+ "updatedAt": "2026-11-28T16:01:42Z"
 }
