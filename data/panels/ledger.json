@@ -73,10 +73,10 @@
   "elect_fav": {
    "cat": "事件機率",
    "desc": "預測市場看好的候選人當選",
-   "open": 3,
-   "done": 4,
-   "hits": 4,
-   "brier": 0.018,
+   "open": 0,
+   "done": 7,
+   "hits": 6,
+   "brier": 0.117,
    "bt_n": 0,
    "bt_rate": null
   },
@@ -223,42 +223,6 @@
    "due": "2026-11",
    "status": "open",
    "base": 106.4711496
-  },
-  {
-   "id": "2026-10-11-elect_fav-20",
-   "made": "2026-10-11",
-   "rule": "elect_fav",
-   "subject": "台北",
-   "text": "台北市長：蔣萬安 當選",
-   "prob": 0.68,
-   "due": "2026-11-29",
-   "status": "open",
-   "en": "Chiang Wan-an",
-   "slug": "taipei-mayor-election-winner-20260813125857100"
-  },
-  {
-   "id": "2026-10-11-elect_fav-21",
-   "made": "2026-10-11",
-   "rule": "elect_fav",
-   "subject": "新北",
-   "text": "新北市長：李四川 當選",
-   "prob": 0.54,
-   "due": "2026-11-29",
-   "status": "open",
-   "en": "Lee Shu-chuan",
-   "slug": "new-taipei-mayor-election-winner-20260813125857200"
-  },
-  {
-   "id": "2026-10-11-elect_fav-22",
-   "made": "2026-10-11",
-   "rule": "elect_fav",
-   "subject": "台中",
-   "text": "台中市長：江啟臣 當選",
-   "prob": 0.66,
-   "due": "2026-11-29",
-   "status": "open",
-   "en": "Johnny Chiang",
-   "slug": "taichung-mayor-election-winner-20260813125857400"
   },
   {
    "id": "2026-10-11-wiki_up-0",
@@ -651,9 +615,86 @@
    "op": "<",
    "target": 5,
    "rev": "r2"
+  },
+  {
+   "id": "2026-10-17-thesis-38",
+   "made": "2026-10-17",
+   "rule": "thesis",
+   "subject": "t1",
+   "text": "【AI 資本支出到 2027 上半年不收手】雲端五大 2027 年第 1 季資本支出年增仍高於 20%",
+   "prob": 0.65,
+   "due": "2027-03-31",
+   "status": "open",
+   "metric": "ai_capex_yoy",
+   "op": ">",
+   "target": 20,
+   "rev": "r2"
+  },
+  {
+   "id": "2026-11-08-wiki_abroad-64",
+   "made": "2026-11-08",
+   "rule": "wiki_abroad",
+   "subject": "古著",
+   "text": "「古著」國外先熱，台灣到 2027/04 也會轉熱",
+   "prob": 0.54,
+   "due": "2027-04",
+   "status": "open"
+  },
+  {
+   "id": "2026-10-11-chain_gap-25",
+   "made": "2026-10-11",
+   "rule": "chain_gap",
+   "subject": "毛孩",
+   "text": "「毛孩」相關新店到 2027/04 年增高於現在（-11%），供給會跟上",
+   "prob": 0.5,
+   "due": "2027-04-11",
+   "status": "open",
+   "base": -11
   }
  ],
  "recent": [
+  {
+   "id": "2026-10-11-elect_fav-20",
+   "made": "2026-10-11",
+   "rule": "elect_fav",
+   "subject": "台北",
+   "text": "台北市長：蔣萬安 當選",
+   "prob": 0.68,
+   "due": "2026-11-29",
+   "status": "hit",
+   "en": "Chiang Wan-an",
+   "slug": "taipei-mayor-election-winner-20260813125857100",
+   "actual": "當選：Chiang Wan-an",
+   "resolved": "2026-11-29"
+  },
+  {
+   "id": "2026-10-11-elect_fav-21",
+   "made": "2026-10-11",
+   "rule": "elect_fav",
+   "subject": "新北",
+   "text": "新北市長：李四川 當選",
+   "prob": 0.54,
+   "due": "2026-11-29",
+   "status": "hit",
+   "en": "Lee Shu-chuan",
+   "slug": "new-taipei-mayor-election-winner-20260813125857200",
+   "actual": "當選：Lee Shu-chuan",
+   "resolved": "2026-11-29"
+  },
+  {
+   "id": "2026-10-11-elect_fav-22",
+   "made": "2026-10-11",
+   "rule": "elect_fav",
+   "subject": "台中",
+   "text": "台中市長：江啟臣 當選",
+   "prob": 0.66,
+   "due": "2026-11-29",
+   "status": "miss",
+   "en": "Johnny Chiang",
+   "slug": "taichung-mayor-election-winner-20260813125857400",
+   "actual": "當選：Ho Hsin-chun",
+   "resolved": "2026-11-29"
+  },
   {
    "id": "2026-10-11-elect_fav-23",
    "made": "2026-10-11",
@@ -773,51 +814,12 @@
    "base": 41.1,
    "actual": "41.1 → 47.4 元/公斤",
    "resolved": "2026-11-20"
-  },
-  {
-   "id": "2026-11-08-veg_revert-66",
-   "made": "2026-11-08",
-   "rule": "veg_revert",
-   "subject": "絲瓜",
-   "text": "絲瓜（60.9 元）兩週後會比現在便宜",
-   "prob": 0.54,
-   "due": "2026-11-20",
-   "status": "hit",
-   "base": 60.9,
-   "actual": "60.9 → 41.7 元/公斤",
-   "resolved": "2026-11-20"
-  },
-  {
-   "id": "2026-11-01-veg_revert-59",
-   "made": "2026-11-01",
-   "rule": "veg_revert",
-   "subject": "青江菜",
-   "text": "青江菜（34.8 元）兩週後會比現在便宜",
-   "prob": 0.59,
-   "due": "2026-11-13",
-   "status": "miss",
-   "base": 34.8,
-   "actual": "34.8 → 48.5 元/公斤",
-   "resolved": "2026-11-13"
-  },
-  {
-   "id": "2026-11-01-veg_revert-60",
-   "made": "2026-11-01",
-   "rule": "veg_revert",
-   "subject": "茄子",
-   "text": "茄子（44.2 元）兩週後會比現在便宜",
-   "prob": 0.59,
-   "due": "2026-11-13",
-   "status": "miss",
-   "base": 44.2,
-   "actual": "44.2 → 47.9 元/公斤",
-   "resolved": "2026-11-13"
   }
  ],
- "n_open": 62,
- "n_done": 18,
- "n_hit": 10,
+ "n_open": 59,
+ "n_done": 21,
+ "n_hit": 12,
  "gen_at": "2026-11-29",
  "bt_at": "2026-11-23",
- "updatedAt": "2026-11-28T16:49:34Z"
+ "updatedAt": "2026-11-28T17:32:05Z"
 }
