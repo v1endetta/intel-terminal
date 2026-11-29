@@ -44,7 +44,73 @@
    ]
   }
  },
- "fbx": [],
+ "fbx": [
+  {
+   "code": "FBX",
+   "name": "全球綜合",
+   "chg": -2.64
+  },
+  {
+   "code": "FBX01",
+   "name": "中國→美西",
+   "chg": -6.55
+  },
+  {
+   "code": "FBX02",
+   "name": "美西→中國",
+   "chg": -3.29
+  },
+  {
+   "code": "FBX03",
+   "name": "中國→美東",
+   "chg": -8.12
+  },
+  {
+   "code": "FBX04",
+   "name": "美東→中國",
+   "chg": -4.79
+  },
+  {
+   "code": "FBX11",
+   "name": "中國→北歐",
+   "chg": 4.39
+  },
+  {
+   "code": "FBX12",
+   "name": "北歐→中國",
+   "chg": -0.44
+  },
+  {
+   "code": "FBX13",
+   "name": "中國→地中海",
+   "chg": 7.57
+  },
+  {
+   "code": "FBX14",
+   "name": "地中海→中國",
+   "chg": 8.82
+  },
+  {
+   "code": "FBX21",
+   "name": "美東→北歐",
+   "chg": 2.04
+  },
+  {
+   "code": "FBX22",
+   "name": "北歐→美東",
+   "chg": -0.65
+  },
+  {
+   "code": "FBX24",
+   "name": "北歐→南美東",
+   "chg": 2.36
+  },
+  {
+   "code": "FBX26",
+   "name": "北歐→南美西",
+   "chg": -0.51
+  }
+ ],
  "storms": [],
  "ports": [
   {
@@ -310,6 +376,14 @@
  "news": [
   {
    "source": "FreightWaves",
+   "title": "Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground",
+   "url": "https://www.freightwaves.com/news/borderlands-mexico-tariffs-squeeze-north-american-automakers-as-chinese-rivals-gain-ground",
+   "at": "2026-11-29T20:00:00+08:00",
+   "hot": true,
+   "zh": "墨西哥邊境：關稅擠壓北美車廠，中國競爭者急起直追"
+  },
+  {
+   "source": "FreightWaves",
    "title": "Been a long time: Expeditors meets analysts, discloses revenue shares",
    "url": "https://www.freightwaves.com/news/been-a-long-time-expeditors-meets-analysts-discloses-revenue-shares",
    "at": "2026-11-28T04:38:15+08:00",
@@ -491,20 +565,12 @@
    "at": "2026-11-25T22:26:51+08:00",
    "hot": false,
    "zh": "Descartes表示新平台可在30秒內完成90%的貨運詢價"
-  },
-  {
-   "source": "FreightWaves",
-   "title": "S&P upgrades CPKC to A- on diversified growth, Mexico-US corridor",
-   "url": "https://www.freightwaves.com/news/sp-upgrades-cpkc-to-a-on-diversified-growth-mexico-us-corridor",
-   "at": "2026-11-25T22:01:48+08:00",
-   "hot": true,
-   "zh": "標普基於多元化成長與墨美走廊，將CPKC評等調升至A-"
   }
  ],
  "threat": [],
  "errs": [
-  "FBX：頁面格式變了，沒抓到數字"
+  "GDACS: ReadTimeout: HTTPSConnectionPool(host='www.gdacs.org', port=443): Read timed out. (read timeout=40)"
  ],
  "src": "Drewry World Container Index（分航線）、Freightos FBX（只顯示變動，不顯示報價）、GDACS 全球熱帶氣旋（歐盟 JRC）、FreightWaves／Supply Chain Dive／The Loadstar",
- "updatedAt": "2026-11-29T10:59:55Z"
+ "updatedAt": "2026-11-29T12:05:19Z"
 }
