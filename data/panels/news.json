@@ -75,6 +75,12 @@
  ],
  "intl": [
   {
+   "source": "BBC",
+   "title": "Israeli leadership rivals seek to 'bridge substantial differences' in talks",
+   "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-11-29T12:51:56Z"
+  },
+  {
    "source": "Guardian",
    "title": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
    "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
@@ -108,12 +114,6 @@
    "url": "https://www.theguardian.com/world/2026/nov/29/kremlin-using-sport-legitimise-aggression-estonia-pm-pushes-for-eu-ban-russian-athletes",
    "at": "2026-11-29T10:00:06Z",
    "sec": "World news"
-  },
-  {
-   "source": "BBC",
-   "title": "Israeli leadership rivals hold talks to break election deadlock",
-   "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-11-29T09:15:55Z"
   },
   {
    "source": "BBC",
@@ -292,10 +292,10 @@
    ],
    "daily7": [
     6,
-    30,
+    24,
+    18,
     19,
     21,
-    19,
     14,
     4
    ],
@@ -334,18 +334,18 @@
      "kw": "開源模型 OR Ollama OR 本地部署"
     },
     {
-     "source": "LINE TODAY",
-     "title": "討論牆 | 全球最大開源模型Kimi K3發布 2.8兆參數挑戰AI巔峰",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Xc0RXTDBZYzNRZ2VsdlFLak9XYWJIM1lVTE92S29LVlR5QzFFcnRPS2JmVFo2NDBWUmdzWXVYeHVhb2Ixeks4Yy1IYXZIX1J4aUx2T2tSMWI0VnVjMnVlOTlpZzA?oc=5",
-     "at": "2026-11-26T14:46:51Z",
+     "source": "TradingView",
+     "title": "《焦點》Anthropic跌破發行價，中國開源模型崛起加劇AI競爭壓力",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE00MzRGdk1Kd2VLWmRnWWZDRTdqWlktTC1LY1lRSHRkN1c1NUNnc2FHUmlQcjJWbHM0MlBQdVNJcmZsZGRHSS0xVGhLYThidGNCZzZwSm9qSURKbU9Md2ljdkdWRlJrbVNOeEo4clNyU3hSRUt0bDlF?oc=5",
+     "at": "2026-11-24T21:20:35Z",
      "kw": "開源模型 OR Ollama OR 本地部署"
     }
    ],
    "daily7": [
-    5,
-    8,
-    5,
     1,
+    6,
+    3,
+    0,
     0,
     1,
     0
@@ -396,7 +396,7 @@
     2,
     9,
     17,
-    23,
+    22,
     14,
     19,
     10
@@ -651,10 +651,10 @@
     7,
     5,
     6,
-    15,
-    22,
-    25,
-    30
+    16,
+    24,
+    24,
+    33
    ],
    "days7": [
     "2026-11-23",
@@ -669,7 +669,7 @@
  ],
  "signals": {
   "gdelt": {
-   "vol": 2.108,
+   "vol": 2.097,
    "vol_ratio": 1.01,
    "tone": 0.95,
    "tone_at": "2026-11-29T09:39:15Z",
@@ -687,9 +687,9 @@
     3.688,
     2.251,
     1.979,
-    2.108
+    2.097
    ],
-   "at": "2026-11-29T11:44:36Z"
+   "at": "2026-11-29T13:07:40Z"
   },
   "wiki": {
    "zh": [
@@ -821,7 +821,7 @@
     "hot": false
    },
    {
-    "term": "銀行倒閉",
+    "term": "行倒閉案",
     "n": 2,
     "src": 2,
     "sources": [
@@ -863,7 +863,7 @@
     "hot": false
    },
    {
-    "term": "市議員",
+    "term": "票結果",
     "n": 2,
     "src": 2,
     "sources": [
@@ -892,8 +892,6 @@
    }
   ]
  },
- "errs": [
-  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
- ],
- "updatedAt": "2026-11-29T12:48:56Z"
+ "errs": [],
+ "updatedAt": "2026-11-29T13:07:40Z"
 }
