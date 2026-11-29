@@ -1,63 +1,13 @@
 {
  "forums": [
   {
-   "source": "OpenAI 論壇",
-   "vendor": "openai",
-   "title": "Significant ChatGPT Quality Regression Across GPT-6 and GPT-6.2 Since November 23",
-   "url": "https://community.openai.com/t/significant-chatgpt-quality-regression-across-gpt-6-and-gpt-6-2-since-november-23/1422193",
-   "replies": 9,
-   "likes": 19,
-   "views": 132,
-   "at": "2026-11-28T15:03:50Z"
-  },
-  {
-   "source": "OpenAI 論壇",
-   "vendor": "openai",
-   "title": "Please keep GPT-5.6 Sol available, at least as a legacy model",
-   "url": "https://community.openai.com/t/please-keep-gpt-5-6-sol-available-at-least-as-a-legacy-model/1422215",
-   "replies": 0,
-   "likes": 5,
-   "views": 24,
-   "at": "2026-11-28T15:26:10Z"
-  },
-  {
-   "source": "OpenAI 論壇",
-   "vendor": "openai",
-   "title": "Don't take 5.6sol away. Please keep 5.6sol",
-   "url": "https://community.openai.com/t/dont-take-5-6sol-away-please-keep-5-6sol/1422233",
-   "replies": 0,
-   "likes": 4,
-   "views": 22,
-   "at": "2026-11-28T16:21:53Z"
-  },
-  {
-   "source": "OpenAI 論壇",
-   "vendor": "openai",
-   "title": "OpenAI's Direction Is Eroding the Value of ChatGPT",
-   "url": "https://community.openai.com/t/openais-direction-is-eroding-the-value-of-chatgpt/1422269",
-   "replies": 2,
-   "likes": 6,
-   "views": 55,
-   "at": "2026-11-28T18:02:15Z"
-  },
-  {
-   "source": "OpenAI 論壇",
-   "vendor": "openai",
-   "title": "OpenAI Support Cannot Explain Why Harmless Image Requests Are Being Refused",
-   "url": "https://community.openai.com/t/openai-support-cannot-explain-why-harmless-image-requests-are-being-refused/1422143",
-   "replies": 4,
-   "likes": 11,
-   "views": 71,
-   "at": "2026-11-28T12:33:58Z"
-  },
-  {
    "source": "Google AI 論壇",
    "vendor": "google",
    "title": "Request to Expand Google AI and Developer Product Availability to Afghanistan",
    "url": "https://discuss.ai.google.dev/t/request-to-expand-google-ai-and-developer-product-availability-to-afghanistan/206592",
-   "replies": 7,
-   "likes": 22,
-   "views": 156,
+   "replies": 8,
+   "likes": 25,
+   "views": 163,
    "at": "2026-11-28T14:08:43Z"
   },
   {
@@ -67,7 +17,7 @@
    "url": "https://discuss.ai.google.dev/t/removing-gemini-4-argon-is-premature-please-bring-it-back-or-keep-google-ai-studio-as-its-permanent-home/206493",
    "replies": 1,
    "likes": 6,
-   "views": 63,
+   "views": 66,
    "at": "2026-11-28T08:38:58Z"
   },
   {
@@ -77,18 +27,8 @@
    "url": "https://discuss.ai.google.dev/t/faster-quota-burn-after-recent-2-36-update/206624",
    "replies": 0,
    "likes": 3,
-   "views": 32,
+   "views": 33,
    "at": "2026-11-28T15:48:13Z"
-  },
-  {
-   "source": "Google AI 論壇",
-   "vendor": "google",
-   "title": "[BUG] Token Caching for Hydrogen/Neon",
-   "url": "https://discuss.ai.google.dev/t/bug-token-caching-for-hydrogen-neon/206523",
-   "replies": 3,
-   "likes": 1,
-   "views": 50,
-   "at": "2026-11-28T10:43:05Z"
   },
   {
    "source": "Google AI 論壇",
@@ -97,8 +37,18 @@
    "url": "https://discuss.ai.google.dev/t/account-stuck-in-ai-studio-verification-loop-we-couldnt-verify-your-account-manual-reset-needed/206584",
    "replies": 0,
    "likes": 2,
-   "views": 26,
+   "views": 27,
    "at": "2026-11-28T13:42:00Z"
+  },
+  {
+   "source": "Google AI 論壇",
+   "vendor": "google",
+   "title": "Request for Manual Review: Stuck in account verification loop (\"We couldn't verify your ac",
+   "url": "https://discuss.ai.google.dev/t/request-for-manual-review-stuck-in-account-verification-loop-we-couldnt-verify-your-account-with-this-device/206561",
+   "replies": 0,
+   "likes": 2,
+   "views": 24,
+   "at": "2026-11-28T12:35:56Z"
   }
  ],
  "changelogs": [
@@ -295,11 +245,13 @@
    "at": "2026-11-20T22:32:56Z"
   }
  ],
- "errs": [],
+ "errs": [
+  "OpenAI 論壇: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ ],
  "diag": [
-  "Gemini changelog md: got html 141989b",
+  "Gemini changelog md: got html 141986b",
   "DeepSeek updates md: 21527b 0 entries head='# Change Log\\n\\n***\\n\\n## Date: 2026-11-13\\n\\n### Releasing the fu'",
   "xAI release notes md: 20190b 0 entries head='#### Release Notes\\n\\n# Release Notes\\n\\n## November\\n\\n### grok-b'"
  ],
- "updatedAt": "2026-11-29T06:33:21Z"
+ "updatedAt": "2026-11-29T07:37:29Z"
 }
