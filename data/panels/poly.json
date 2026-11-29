@@ -6,7 +6,7 @@
     {
      "title": "Fed Decision in December?",
      "slug": "fed-decision-in-december-20260729232808632",
-     "vol24h": 1422241,
+     "vol24h": 1495059,
      "end": "2026-12-10",
      "multi": true,
      "outs": [
@@ -19,13 +19,13 @@
       {
        "name": "No change",
        "yes": 3.7,
-       "d1": -0.1,
+       "d1": -0.3,
        "zh": "維持不變"
       },
       {
        "name": "50+ bps increase",
        "yes": 1.8,
-       "d1": -0.1,
+       "d1": null,
        "zh": "升息 50 個基點以上"
       }
      ],
@@ -34,7 +34,7 @@
     {
      "title": "Fed Decision in January?",
      "slug": "fed-decision-in-january-20260729233815502",
-     "vol24h": 38627,
+     "vol24h": 38665,
      "end": "2027-01-28",
      "multi": true,
      "outs": [
@@ -62,14 +62,14 @@
     {
      "title": "Another Fed rate hike in 2026?",
      "slug": "another-fed-rate-hike-in-2026",
-     "vol24h": 14373,
+     "vol24h": 12554,
      "end": "2026-12-10",
      "multi": false,
      "outs": [
       {
        "name": "Yes",
-       "yes": 95.6,
-       "d1": null
+       "yes": 95.5,
+       "d1": -0.1
       }
      ],
      "zh": "2026 年聯準會還會再升息嗎？"
@@ -82,26 +82,26 @@
     {
      "title": "Which AI companies get a credit downgrade before 2028?",
      "slug": "which-ai-companies-get-a-credit-downgrade-before-2028",
-     "vol24h": 41596,
+     "vol24h": 39325,
      "end": "2028-01-01",
      "multi": true,
      "outs": [
       {
+       "name": "NVIDIA",
+       "yes": 56.5,
+       "d1": 21.0,
+       "zh": "輝達"
+      },
+      {
        "name": "Oracle",
-       "yes": 57.0,
+       "yes": 56.5,
        "d1": 2.0,
        "zh": "甲骨文"
       },
       {
-       "name": "NVIDIA",
-       "yes": 56.5,
-       "d1": 22.0,
-       "zh": "輝達"
-      },
-      {
        "name": "Meta",
        "yes": 50.5,
-       "d1": -18.0,
+       "d1": -17.5,
        "zh": "Meta"
       }
      ],
@@ -110,7 +110,7 @@
     {
      "title": "Strait of Hormuz traffic returns to normal by December 31?",
      "slug": "strait-of-hormuz-traffic-returns-to-normal-by-december-31",
-     "vol24h": 32781,
+     "vol24h": 33137,
      "end": "2027-01-01",
      "multi": true,
      "outs": [
@@ -126,7 +126,7 @@
     {
      "title": "How high will inflation get in 2026?",
      "slug": "how-high-will-inflation-get-in-2026",
-     "vol24h": 6713,
+     "vol24h": 6915,
      "end": "2027-02-01",
      "multi": true,
      "outs": [
@@ -152,29 +152,29 @@
      "zh": "2026年通膨率會升多高？"
     },
     {
-     "title": "What will gas hit by end of November?",
-     "slug": "will-gas-hit-by-end-of-november-2026",
-     "vol24h": 3247,
-     "end": "2026-11-30",
+     "title": "November Inflation China - Monthly",
+     "slug": "november-inflation-china-monthly-20261209",
+     "vol24h": 2562,
+     "end": "2026-12-09",
      "multi": true,
      "outs": [
       {
-       "name": "↑ $3.55",
-       "yes": 46.1,
-       "d1": null
+       "name": "≤0.0%",
+       "yes": 85.5,
+       "d1": -2.0
       },
       {
-       "name": "↓ $3.50",
-       "yes": 20.2,
-       "d1": 7.5
+       "name": "0.1%",
+       "yes": 8.0,
+       "d1": -4.5
       },
       {
-       "name": "↑ $3.60",
-       "yes": 4.5,
-       "d1": -4.2
+       "name": "≥0.4%",
+       "yes": 3.4,
+       "d1": 3.0
       }
      ],
-     "zh": "11月底前油價會達到多少？"
+     "zh": "中國11月通膨率 - 月增率"
     }
    ]
   },
@@ -182,9 +182,37 @@
    "topic": "台海／中國",
    "events": [
     {
+     "title": "Next General Secretary of the Chinese Communist Party?",
+     "slug": "next-general-secretary-of-the-chinese-communist-party",
+     "vol24h": 48438,
+     "end": "2028-01-01",
+     "multi": true,
+     "outs": [
+      {
+       "name": "Xi Jinping",
+       "yes": 94.0,
+       "d1": 1.1,
+       "zh": "習近平"
+      },
+      {
+       "name": "Li Qiang",
+       "yes": 5.3,
+       "d1": 4.6,
+       "zh": "李強"
+      },
+      {
+       "name": "Ding Xuexiang",
+       "yes": 1.6,
+       "d1": -0.7,
+       "zh": "丁薛祥"
+      }
+     ],
+     "zh": "下一任中國共產黨中央委員會總書記是誰？"
+    },
+    {
      "title": "Will China invade Taiwan by end of 2026?",
      "slug": "will-china-invade-taiwan-before-2027",
-     "vol24h": 46861,
+     "vol24h": 46182,
      "end": "2027-01-01",
      "multi": false,
      "outs": [
@@ -197,56 +225,28 @@
      "zh": "中國會在 2026 年底前侵略台灣嗎？"
     },
     {
-     "title": "Next General Secretary of the Chinese Communist Party?",
-     "slug": "next-general-secretary-of-the-chinese-communist-party",
-     "vol24h": 42079,
-     "end": "2028-01-01",
-     "multi": true,
-     "outs": [
-      {
-       "name": "Xi Jinping",
-       "yes": 93.6,
-       "d1": 0.6,
-       "zh": "習近平"
-      },
-      {
-       "name": "Li Qiang",
-       "yes": 5.5,
-       "d1": 4.8,
-       "zh": "李強"
-      },
-      {
-       "name": "Ding Xuexiang",
-       "yes": 1.5,
-       "d1": -0.9,
-       "zh": "丁薛祥"
-      }
-     ],
-     "zh": "下一任中國共產黨中央委員會總書記是誰？"
-    },
-    {
      "title": "Best Chinese AI Company end of November?",
      "slug": "best-chinese-ai-company-end-of-november",
-     "vol24h": 12486,
+     "vol24h": 12974,
      "end": "2026-12-01",
      "multi": true,
      "outs": [
       {
        "name": "Xiaomi",
-       "yes": 91.8,
-       "d1": 11.5,
+       "yes": 91.1,
+       "d1": 8.9,
        "zh": "小米"
       },
       {
        "name": "Alibaba",
-       "yes": 6.5,
-       "d1": -9.0,
+       "yes": 5.5,
+       "d1": -10.0,
        "zh": "阿里巴巴"
       },
       {
        "name": "Tencent",
        "yes": 1.1,
-       "d1": -0.2,
+       "d1": -0.1,
        "zh": "騰訊"
       }
      ],
@@ -260,20 +260,20 @@
     {
      "title": "2026 Taiwanese Local Elections: Party Winner",
      "slug": "2026-taiwanese-local-elections-party-winner",
-     "vol24h": 434790,
+     "vol24h": 433577,
      "end": "2026-11-29",
      "multi": true,
      "outs": [
       {
        "name": "Kuomintang (KMT)",
-       "yes": 98.5,
-       "d1": 17.0,
+       "yes": 98.6,
+       "d1": 16.6,
        "zh": "中國國民黨（國民黨）"
       },
       {
        "name": "Democratic Progressive Party (DPP)",
-       "yes": 1.3,
-       "d1": -17.4,
+       "yes": 1.4,
+       "d1": -16.1,
        "zh": "民主進步黨（民進黨）"
       }
      ],
@@ -282,14 +282,14 @@
     {
      "title": "2026 Taipei Mayoral Election: Margin of Victory",
      "slug": "2026-taipei-mayoral-election-margin-of-victory-20261103233704870",
-     "vol24h": 351580,
+     "vol24h": 353162,
      "end": "2026-11-29",
      "multi": true,
      "outs": [
       {
        "name": "Chiang Wan-an 8-12%",
        "yes": 99.1,
-       "d1": 88.6,
+       "d1": 88.1,
        "zh": "蔣萬安 8-12%"
       }
      ],
@@ -298,7 +298,7 @@
     {
      "title": "Yunlin County Magistrate Election Winner",
      "slug": "yunlin-county-magistrate-election-winner-20260813135716800",
-     "vol24h": 94621,
+     "vol24h": 94616,
      "end": "2026-11-29",
      "multi": true,
      "outs": [
@@ -310,8 +310,8 @@
       },
       {
        "name": "Chang Chia-chun",
-       "yes": 4.2,
-       "d1": -81.8,
+       "yes": 4.4,
+       "d1": -81.1,
        "zh": "張嘉郡"
       }
      ],
@@ -325,20 +325,20 @@
     {
      "title": "Prime Minister of Israel after the next election?",
      "slug": "who-will-be-the-next-prime-minister-of-israel-after-the-next-election",
-     "vol24h": 591342,
+     "vol24h": 592638,
      "end": "2026-10-28",
      "multi": true,
      "outs": [
       {
        "name": "Gadi Eizenkot",
-       "yes": 88.9,
-       "d1": 8.1,
+       "yes": 89.3,
+       "d1": 8.4,
        "zh": "加迪·艾森科特"
       },
       {
        "name": "Benjamin Netanyahu",
-       "yes": 8.3,
-       "d1": -6.0,
+       "yes": 7.8,
+       "d1": -6.5,
        "zh": "班傑明·納坦雅胡"
       },
       {
@@ -353,7 +353,7 @@
     {
      "title": "Trump out as President before 2027?",
      "slug": "trump-out-as-president-before-2027",
-     "vol24h": 275507,
+     "vol24h": 275517,
      "end": "2027-01-01",
      "multi": false,
      "outs": [
@@ -368,20 +368,20 @@
     {
      "title": "Israel x Iran ceasefire continues through...?",
      "slug": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
-     "vol24h": 269650,
+     "vol24h": 270402,
      "end": "2026-12-31",
      "multi": true,
      "outs": [
       {
        "name": "November 30",
        "yes": 98.6,
-       "d1": 2.2,
+       "d1": 2.0,
        "zh": "11月30日"
       },
       {
        "name": "December 15",
-       "yes": 88.0,
-       "d1": 3.5,
+       "yes": 88.5,
+       "d1": 3.0,
        "zh": "12月15日"
       },
       {
@@ -396,7 +396,7 @@
     {
      "title": "Will the U.S. invade Iran before 2027?",
      "slug": "will-the-us-invade-iran-before-2027",
-     "vol24h": 109118,
+     "vol24h": 109229,
      "end": "2027-01-01",
      "multi": false,
      "outs": [
@@ -411,14 +411,14 @@
     {
      "title": "Netanyahu out by...?",
      "slug": "netanyahu-out-before-2027",
-     "vol24h": 41331,
+     "vol24h": 42306,
      "end": "2027-01-01",
      "multi": true,
      "outs": [
       {
        "name": "June 30, 2027",
-       "yes": 89.5,
-       "d1": 4.0,
+       "yes": 92.5,
+       "d1": 7.0,
        "zh": "2027 年 6 月 30 日"
       },
       {
@@ -439,7 +439,7 @@
     {
      "title": "Russia military action against EU country by...?",
      "slug": "russia-military-action-against-eu-country-byptptpt",
-     "vol24h": 72708,
+     "vol24h": 72727,
      "end": "2028-01-01",
      "multi": true,
      "outs": [
@@ -451,7 +451,7 @@
       },
       {
        "name": "December 31, 2026",
-       "yes": 27.8,
+       "yes": 27.7,
        "d1": 7.8,
        "zh": "2026年12月31日"
       }
@@ -461,7 +461,7 @@
     {
      "title": "Zelenskyy out as Ukraine president by end of 2026?",
      "slug": "zelenskyy-out-as-ukraine-president-before-2027",
-     "vol24h": 69950,
+     "vol24h": 70552,
      "end": "2027-01-01",
      "multi": false,
      "outs": [
@@ -481,7 +481,7 @@
     {
      "title": "B200 average rental price in December 2026?",
      "slug": "b200-average-rental-price-in-december-2026",
-     "vol24h": 352053,
+     "vol24h": 357967,
      "end": "2027-01-01",
      "multi": true,
      "outs": [
@@ -535,37 +535,37 @@
      "zh": "2027年6月 H100 平均租賃價格？"
     },
     {
-     "title": "B300 average rental price in March 2027?",
-     "slug": "b300-average-rental-price-in-march-2027",
-     "vol24h": 231360,
-     "end": "2027-04-01",
+     "title": "H100 average rental price in December 2026?",
+     "slug": "h100-average-rental-price-in-december-2026",
+     "vol24h": 234171,
+     "end": "2027-01-01",
      "multi": true,
      "outs": [
       {
-       "name": "Above $4.00",
-       "yes": 99.2,
-       "d1": 4.7,
-       "zh": "高於 $4.00"
+       "name": "Above $2.40",
+       "yes": 95.5,
+       "d1": 2.0,
+       "zh": "高於 2.40 美元"
       },
       {
-       "name": "Above $6.00",
-       "yes": 92.5,
+       "name": "Above $2.50",
+       "yes": 93.5,
+       "d1": 1.0,
+       "zh": "高於 $2.50"
+      },
+      {
+       "name": "Above $2.60",
+       "yes": 91.5,
        "d1": null,
-       "zh": "高於 $6.00"
-      },
-      {
-       "name": "Above $8.00",
-       "yes": 90.5,
-       "d1": -2.0,
-       "zh": "高於 $8.00"
+       "zh": "高於 $2.60"
       }
      ],
-     "zh": "2027年3月 B300 平均租金價格？"
+     "zh": "2026年12月 H100 平均租用價格？"
     },
     {
      "title": "Jensen Huang out as NVIDIA CEO again by...?",
      "slug": "jensen-huang-out-as-nvidia-ceo-again-byptptpt",
-     "vol24h": 139450,
+     "vol24h": 137471,
      "end": "2028-01-01",
      "multi": true,
      "outs": [
@@ -577,8 +577,8 @@
       },
       {
        "name": "June 30, 2027",
-       "yes": 24.5,
-       "d1": null,
+       "yes": 25.0,
+       "d1": -1.5,
        "zh": "2027 年 6 月 30 日"
       },
       {
@@ -593,20 +593,20 @@
     {
      "title": "Will Anthropic’s valuation hit __ by December 31?",
      "slug": "will-anthropics-valuation-hit-by-december-31",
-     "vol24h": 34422,
+     "vol24h": 34403,
      "end": "2027-01-05",
      "multi": true,
      "outs": [
       {
        "name": "↑$1.6T",
        "yes": 23.0,
-       "d1": 2.0,
+       "d1": 2.5,
        "zh": "↑1.6兆美元"
       },
       {
        "name": "↓$800B",
-       "yes": 18.6,
-       "d1": -1.6,
+       "yes": 18.7,
+       "d1": -1.4,
        "zh": "↓8,000億美元"
       },
       {
@@ -660,14 +660,14 @@
      "outs": [
       {
        "name": "115-120m",
-       "yes": 91.8,
-       "d1": -2.3,
+       "yes": 94.3,
+       "d1": 0.2,
        "zh": "1.15億-1.2億"
       },
       {
        "name": "120-125m",
-       "yes": 4.1,
-       "d1": -0.4,
+       "yes": 5.1,
+       "d1": 0.9,
        "zh": "1.2億-1.25億"
       }
      ],
@@ -688,8 +688,8 @@
       },
       {
        "name": "Ayanna Pressley",
-       "yes": 1.1,
-       "d1": -0.2,
+       "yes": 1.2,
+       "d1": null,
        "zh": "阿揚娜·普雷斯利"
       },
       {
@@ -709,26 +709,26 @@
     {
      "title": "Predict.fun FDV above ___ one day after launch?",
      "slug": "predictfun-fdv-above-one-day-after-launch",
-     "vol24h": 597233,
+     "vol24h": 599430,
      "end": "2028-01-01",
      "multi": true,
      "outs": [
       {
        "name": "$100M",
-       "yes": 96.7,
-       "d1": 3.9,
+       "yes": 96.4,
+       "d1": 4.2,
        "zh": "1 億美元"
       },
       {
        "name": "$50M",
        "yes": 96.1,
-       "d1": 2.2,
+       "d1": 2.4,
        "zh": "5,000 萬美元"
       },
       {
        "name": "$200M",
-       "yes": 96.0,
-       "d1": 2.9,
+       "yes": 95.2,
+       "d1": 2.2,
        "zh": "2 億美元"
       }
      ],
@@ -737,7 +737,7 @@
     {
      "title": "What price will Bitcoin hit in November?",
      "slug": "what-price-will-bitcoin-hit-in-november-2026",
-     "vol24h": 473476,
+     "vol24h": 446783,
      "end": "2026-12-01",
      "multi": true,
      "outs": [
@@ -748,13 +748,13 @@
       },
       {
        "name": "↓ 57,500",
-       "yes": 35.5,
-       "d1": 2.0
+       "yes": 34.5,
+       "d1": 4.5
       },
       {
        "name": "↑ 62,500",
        "yes": 17.5,
-       "d1": -5.0
+       "d1": -6.0
       }
      ],
      "zh": "比特幣 11 月會達到什麼 價格？"
@@ -768,7 +768,7 @@
    "slug": "fed-decision-in-december-20260729232808632",
    "yes": 94.5,
    "d1": null,
-   "vol24h": 1422241,
+   "vol24h": 1495059,
    "end": "2026-12-10",
    "topic": "Fed／利率",
    "zh": "12月聯準會決議？— 升息25基點"
@@ -776,9 +776,9 @@
   {
    "question": "Predict.fun FDV above ___ one day after launch? — $100M",
    "slug": "predictfun-fdv-above-one-day-after-launch",
-   "yes": 96.7,
-   "d1": 3.9,
-   "vol24h": 597233,
+   "yes": 96.4,
+   "d1": 4.2,
+   "vol24h": 599430,
    "end": "2028-01-01",
    "topic": "加密貨幣",
    "zh": "Predict.fun 上線一天後 FDV 超過 ___？ — 1億美元"
@@ -786,9 +786,9 @@
   {
    "question": "Prime Minister of Israel after the next election? — Gadi Eizenkot",
    "slug": "who-will-be-the-next-prime-minister-of-israel-after-the-next-election",
-   "yes": 88.9,
-   "d1": 8.1,
-   "vol24h": 591342,
+   "yes": 89.3,
+   "d1": 8.4,
+   "vol24h": 592638,
    "end": "2026-10-28",
    "topic": "地緣政治",
    "zh": "下屆大選後的以色列總理？— 加迪·艾森科特"
@@ -798,7 +798,7 @@
    "slug": "what-price-will-bitcoin-hit-in-november-2026",
    "yes": 83.5,
    "d1": null,
-   "vol24h": 473476,
+   "vol24h": 446783,
    "end": "2026-12-01",
    "topic": "加密貨幣",
    "zh": "比特幣11月會漲到多少？ — ↑ 60,000"
@@ -806,9 +806,9 @@
   {
    "question": "2026 Taiwanese Local Elections: Party Winner — Kuomintang (KMT)",
    "slug": "2026-taiwanese-local-elections-party-winner",
-   "yes": 98.5,
-   "d1": 17.0,
-   "vol24h": 434790,
+   "yes": 98.6,
+   "d1": 16.6,
+   "vol24h": 433577,
    "end": "2026-11-29",
    "topic": "台灣選舉",
    "zh": "2026台灣地方選舉：勝出政黨 — 中國國民黨（國民黨）"
@@ -818,7 +818,7 @@
    "slug": "b200-average-rental-price-in-december-2026",
    "yes": 98.6,
    "d1": 1.1,
-   "vol24h": 352053,
+   "vol24h": 357967,
    "end": "2027-01-01",
    "topic": "AI／科技",
    "zh": "2026年12月 B200 平均租賃價格？— 高於 $6.20"
@@ -827,8 +827,8 @@
    "question": "2026 Taipei Mayoral Election: Margin of Victory — Chiang Wan-an 8-12%",
    "slug": "2026-taipei-mayoral-election-margin-of-victory-20261103233704870",
    "yes": 99.1,
-   "d1": 88.6,
-   "vol24h": 351580,
+   "d1": 88.1,
+   "vol24h": 353162,
    "end": "2026-11-29",
    "topic": "台灣選舉",
    "zh": "2026台北市長選舉：勝出差距 — 蔣萬安 8-12%"
@@ -838,7 +838,7 @@
    "slug": "trump-out-as-president-before-2027",
    "yes": 1.7,
    "d1": -0.4,
-   "vol24h": 275507,
+   "vol24h": 275517,
    "end": "2027-01-01",
    "topic": "地緣政治",
    "zh": "川普會在 2027 年以前卸任總統嗎？"
@@ -847,8 +847,8 @@
    "question": "Israel x Iran ceasefire continues through...? — November 30",
    "slug": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
    "yes": 98.6,
-   "d1": 2.2,
-   "vol24h": 269650,
+   "d1": 2.0,
+   "vol24h": 270402,
    "end": "2026-12-31",
    "topic": "地緣政治",
    "zh": "以伊停火協議持續到...? — 11月30日"
@@ -864,21 +864,21 @@
    "zh": "2027年6月 H100 平均租賃價格？— 高於 $1.40"
   },
   {
-   "question": "B300 average rental price in March 2027? — Above $4.00",
-   "slug": "b300-average-rental-price-in-march-2027",
-   "yes": 99.2,
-   "d1": 4.7,
-   "vol24h": 231360,
-   "end": "2027-04-01",
+   "question": "H100 average rental price in December 2026? — Above $2.40",
+   "slug": "h100-average-rental-price-in-december-2026",
+   "yes": 95.5,
+   "d1": 2.0,
+   "vol24h": 234171,
+   "end": "2027-01-01",
    "topic": "AI／科技",
-   "zh": "2027年3月 B300 平均租金價格？— 高於 $4.00"
+   "zh": "2026年12月 H100 平均租賃價格？— 高於 $2.40"
   },
   {
    "question": "Jensen Huang out as NVIDIA CEO again by...? — December 31, 2027",
    "slug": "jensen-huang-out-as-nvidia-ceo-again-byptptpt",
    "yes": 30.5,
    "d1": -3.0,
-   "vol24h": 139450,
+   "vol24h": 137471,
    "end": "2028-01-01",
    "topic": "AI／科技",
    "zh": "黃仁勳卸任輝達執行長的時間？ — 2027年12月31日"
@@ -888,7 +888,7 @@
    "slug": "will-the-us-invade-iran-before-2027",
    "yes": 4.5,
    "d1": -1.0,
-   "vol24h": 109118,
+   "vol24h": 109229,
    "end": "2027-01-01",
    "topic": "地緣政治",
    "zh": "美國會在 2027 年前進攻伊朗嗎？"
@@ -898,7 +898,7 @@
    "slug": "yunlin-county-magistrate-election-winner-20260813135716800",
    "yes": 95.2,
    "d1": 80.2,
-   "vol24h": 94621,
+   "vol24h": 94616,
    "end": "2026-11-29",
    "topic": "台灣選舉",
    "zh": "雲林縣長選舉勝出者 — 劉建國"
@@ -908,7 +908,7 @@
    "slug": "russia-military-action-against-eu-country-byptptpt",
    "yes": 55.0,
    "d1": 10.0,
-   "vol24h": 72708,
+   "vol24h": 72727,
    "end": "2028-01-01",
    "topic": "地緣政治",
    "zh": "俄羅斯對歐盟國家採取軍事行動於...？ — 2027年12月31日"
@@ -918,7 +918,7 @@
    "slug": "zelenskyy-out-as-ukraine-president-before-2027",
    "yes": 0.9,
    "d1": -1.2,
-   "vol24h": 69950,
+   "vol24h": 70552,
    "end": "2027-01-01",
    "topic": "地緣政治",
    "zh": "澤倫斯基會在2026年底前卸任烏克蘭總統嗎？"
@@ -934,51 +934,51 @@
    "zh": "誰會是下一任參議院多數黨領袖？ — 查克·舒默"
   },
   {
-   "question": "Will China invade Taiwan by end of 2026?",
-   "slug": "will-china-invade-taiwan-before-2027",
-   "yes": 1.4,
-   "d1": -0.2,
-   "vol24h": 46861,
-   "end": "2027-01-01",
-   "topic": "台海／中國",
-   "zh": "中國會在 2026 年底前侵略台灣嗎？"
-  },
-  {
    "question": "Next General Secretary of the Chinese Communist Party? — Xi Jinping",
    "slug": "next-general-secretary-of-the-chinese-communist-party",
-   "yes": 93.6,
-   "d1": 0.6,
-   "vol24h": 42079,
+   "yes": 94.0,
+   "d1": 1.1,
+   "vol24h": 48438,
    "end": "2028-01-01",
    "topic": "台海／中國",
    "zh": "下一任中國共產黨中央委員會總書記是誰？ — 習近平"
   },
   {
-   "question": "Which AI companies get a credit downgrade before 2028? — Oracle",
-   "slug": "which-ai-companies-get-a-credit-downgrade-before-2028",
-   "yes": 57.0,
-   "d1": 2.0,
-   "vol24h": 41596,
-   "end": "2028-01-01",
-   "topic": "經濟／通膨",
-   "zh": "哪家 AI 公司會在 2028 年前被降評？ — 甲骨文"
+   "question": "Will China invade Taiwan by end of 2026?",
+   "slug": "will-china-invade-taiwan-before-2027",
+   "yes": 1.4,
+   "d1": -0.2,
+   "vol24h": 46182,
+   "end": "2027-01-01",
+   "topic": "台海／中國",
+   "zh": "中國會在 2026 年底前侵略台灣嗎？"
   },
   {
    "question": "Netanyahu out by...? — June 30, 2027",
    "slug": "netanyahu-out-before-2027",
-   "yes": 89.5,
-   "d1": 4.0,
-   "vol24h": 41331,
+   "yes": 92.5,
+   "d1": 7.0,
+   "vol24h": 42306,
    "end": "2027-01-01",
    "topic": "地緣政治",
    "zh": "納坦雅胡會在 2027年6月30日前下台嗎？"
+  },
+  {
+   "question": "Which AI companies get a credit downgrade before 2028? — NVIDIA",
+   "slug": "which-ai-companies-get-a-credit-downgrade-before-2028",
+   "yes": 56.5,
+   "d1": 21.0,
+   "vol24h": 39325,
+   "end": "2028-01-01",
+   "topic": "經濟／通膨",
+   "zh": "哪家AI公司會在2028年前遭到信用降級？— 輝達"
   },
   {
    "question": "Fed Decision in January? — 25 bps increase",
    "slug": "fed-decision-in-january-20260729233815502",
    "yes": 53.5,
    "d1": null,
-   "vol24h": 38627,
+   "vol24h": 38665,
    "end": "2027-01-28",
    "topic": "Fed／利率",
    "zh": "聯準會一月決議？— 升息 25 基點"
@@ -987,8 +987,8 @@
    "question": "Will Anthropic’s valuation hit __ by December 31? — ↑$1.6T",
    "slug": "will-anthropics-valuation-hit-by-december-31",
    "yes": 23.0,
-   "d1": 2.0,
-   "vol24h": 34422,
+   "d1": 2.5,
+   "vol24h": 34403,
    "end": "2027-01-05",
    "topic": "AI／科技",
    "zh": "Anthropic 估值會在 12 月 31 日前達到 __ 嗎？— ↑1.6兆美元"
@@ -998,36 +998,36 @@
    "slug": "strait-of-hormuz-traffic-returns-to-normal-by-december-31",
    "yes": 2.7,
    "d1": -0.1,
-   "vol24h": 32781,
+   "vol24h": 33137,
    "end": "2027-01-01",
    "topic": "經濟／通膨",
    "zh": "荷姆茲海峽通航會在 12 月 31 日前恢復正常嗎？— 荷姆茲海峽通航恢復正常"
   },
   {
-   "question": "Another Fed rate hike in 2026?",
-   "slug": "another-fed-rate-hike-in-2026",
-   "yes": 95.6,
-   "d1": null,
-   "vol24h": 14373,
-   "end": "2026-12-10",
-   "topic": "Fed／利率",
-   "zh": "2026 年聯準會還會再升息嗎？"
-  },
-  {
    "question": "Best Chinese AI Company end of November? — Xiaomi",
    "slug": "best-chinese-ai-company-end-of-november",
-   "yes": 91.8,
-   "d1": 11.5,
-   "vol24h": 12486,
+   "yes": 91.1,
+   "d1": 8.9,
+   "vol24h": 12974,
    "end": "2026-12-01",
    "topic": "台海／中國",
    "zh": "11月底最佳中國AI公司？ — 小米"
   },
   {
+   "question": "Another Fed rate hike in 2026?",
+   "slug": "another-fed-rate-hike-in-2026",
+   "yes": 95.5,
+   "d1": -0.1,
+   "vol24h": 12554,
+   "end": "2026-12-10",
+   "topic": "Fed／利率",
+   "zh": "2026 年聯準會還會再升息嗎？"
+  },
+  {
    "question": "2026 Midterms: House Turnout — 115-120m",
    "slug": "2026-midterms-house-turnout",
-   "yes": 91.8,
-   "d1": -2.3,
+   "yes": 94.3,
+   "d1": 0.2,
    "vol24h": 12246,
    "end": "2026-11-04",
    "topic": "美國期中選舉",
@@ -1038,7 +1038,7 @@
    "slug": "how-high-will-inflation-get-in-2026",
    "yes": 4.5,
    "d1": 0.9,
-   "vol24h": 6713,
+   "vol24h": 6915,
    "end": "2027-02-01",
    "topic": "經濟／通膨",
    "zh": "2026年通膨率會升多高？ — 高於 4.5%"
@@ -1054,15 +1054,15 @@
    "zh": "期中選舉後的眾議院議長是哈金·傑佛里斯？"
   },
   {
-   "question": "What will gas hit by end of November? — ↑ $3.55",
-   "slug": "will-gas-hit-by-end-of-november-2026",
-   "yes": 46.1,
-   "d1": null,
-   "vol24h": 3247,
-   "end": "2026-11-30",
+   "question": "November Inflation China - Monthly — ≤0.0%",
+   "slug": "november-inflation-china-monthly-20261209",
+   "yes": 85.5,
+   "d1": -2.0,
+   "vol24h": 2562,
+   "end": "2026-12-09",
    "topic": "經濟／通膨",
-   "zh": "11月底前油價會達到多少？ — ↑ $3.55"
+   "zh": "中國11月通膨率 - 月增率 — ≤0.0%"
   }
  ],
- "updatedAt": "2026-11-29T05:52:28Z"
+ "updatedAt": "2026-11-29T06:33:21Z"
 }
