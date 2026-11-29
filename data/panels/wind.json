@@ -1,12 +1,17 @@
 {
  "label": "排行（做）× 討論（說）",
- "line": "這幾天台灣消費者聚焦於熱門電影票房、串流影音新作、科技新品與品牌跨界聯名話題。",
+ "line": "這幾天台灣消費者聚焦於強檔電影票房、科技話題與熱門聯名商品。",
  "topics": [
   {
    "name": "MapleStory Worlds",
-   "q": "MapleStory Worlds",
+   "q": "MapleStory Worlds 楓之谷世界",
    "cat": "遊戲",
    "do": [
+    {
+     "src": "App 營收",
+     "name": "楓之谷：放置冒險記",
+     "how": "爬升 51 名到第 14"
+    },
     {
      "src": "App 營收",
      "name": "MapleStory Worlds - 楓之谷世界",
@@ -14,7 +19,7 @@
     }
    ],
    "talk": [],
-   "y": 0.9,
+   "y": 0.96,
    "news7": 5,
    "news_p7": 3,
    "news_capped": false,
@@ -39,20 +44,54 @@
      "how": "本週票房第 1（2133 萬）"
     }
    ],
-   "talk": [],
+   "talk": [
+    {
+     "src": "新聞焦點",
+     "title": "【LEGO 開箱｜怪獸之王降臨前的序曲！40888 GODZILLA】"
+    }
+   ],
    "y": 0.95,
-   "news7": 30,
-   "news_p7": 24,
+   "news7": 33,
+   "news_p7": 27,
    "news_capped": false,
    "social": {
     "Threads": 95.3,
     "Dcard": 0
    },
-   "mentions": {},
+   "mentions": {
+    "新聞焦點": 1
+   },
    "x": 1.0,
    "talk_trend": "flat",
    "days": 7,
    "first": "2026-11-17",
+   "quad": "hit"
+  },
+  {
+   "name": "ChatGPT",
+   "q": "ChatGPT",
+   "cat": "App",
+   "do": [
+    {
+     "src": "App 營收",
+     "name": "ChatGPT",
+     "how": "第 1 名"
+    }
+   ],
+   "talk": [],
+   "y": 0.75,
+   "news7": 79,
+   "news_p7": 20,
+   "news_capped": true,
+   "social": {
+    "Threads": 192,
+    "Dcard": 30
+   },
+   "mentions": {},
+   "x": 1.0,
+   "talk_trend": "up",
+   "days": 7,
+   "first": "2026-11-14",
    "quad": "hit"
   },
   {
@@ -68,186 +107,65 @@
    ],
    "talk": [],
    "y": 0.9,
-   "news7": 19,
-   "news_p7": 22,
+   "news7": 5,
+   "news_p7": 10,
    "news_capped": false,
    "social": {
     "Threads": 165.1,
     "Dcard": 3
    },
    "mentions": {},
-   "x": 1.0,
-   "talk_trend": "flat",
+   "x": 0.79,
+   "talk_trend": "down",
    "days": 5,
    "first": "2026-11-25",
    "quad": "hit"
   },
   {
-   "name": "名偵探柯南",
-   "q": "名偵探柯南 第30號殺人事件",
-   "cat": "影視",
+   "name": "五月天",
+   "q": "五月天 阿信",
+   "cat": "人物",
    "do": [
     {
-     "src": "電影票房",
-     "name": "名偵探柯南 第30號殺人事件",
-     "how": "本週票房第 2（763 萬）"
+     "src": "KKBOX",
+     "name": "五月天 阿信 (Ashin) 棠棣賦 - 電視劇《兩京十五日》主題曲/片頭曲",
+     "how": "在榜上第 7 名（沒有在爬）"
     }
    ],
-   "talk": [],
-   "y": 0.87,
-   "news7": 12,
-   "news_p7": 3,
-   "news_capped": false,
-   "social": {
-    "Threads": 113.8,
-    "Dcard": 2
-   },
-   "mentions": {},
-   "x": 0.94,
-   "talk_trend": "up",
-   "days": 3,
-   "first": "2026-11-27",
-   "quad": "hit"
-  },
-  {
-   "name": "ChatGPT",
-   "q": "ChatGPT 應用程式",
-   "cat": "App",
-   "do": [
+   "talk": [
     {
-     "src": "App 營收",
-     "name": "ChatGPT",
-     "how": "第 1 名"
+     "src": "新聞焦點",
+     "title": "太曖昧！五月天阿信唱一半親密畫面閃瞎大巨蛋4萬人 告白：此生無憾"
     }
    ],
-   "talk": [],
-   "y": 0.75,
-   "news7": 18,
-   "news_p7": 21,
-   "news_capped": false,
-   "social": {
-    "Threads": 192,
-    "Dcard": 30
-   },
-   "mentions": {},
-   "x": 1.0,
-   "talk_trend": "flat",
-   "days": 7,
-   "first": "2026-11-14",
-   "quad": "hit"
-  },
-  {
-   "name": "麥當勞",
-   "q": "麥當勞",
-   "cat": "飲食",
-   "do": [
-    {
-     "src": "App 下載",
-     "name": "麥當勞APP",
-     "how": "在榜上第 11 名（沒有在爬）"
-    }
-   ],
-   "talk": [],
    "y": 0.5,
    "static": true,
-   "news7": 73,
-   "news_p7": 27,
-   "news_capped": true,
-   "mentions": {},
-   "x": 0.93,
-   "talk_trend": "up",
-   "days": 2,
-   "first": "2026-11-05",
-   "quad": "hit"
-  },
-  {
-   "name": "Spotify",
-   "q": "Spotify",
-   "cat": "App",
-   "do": [
-    {
-     "src": "Spotify",
-     "name": "BESTie - Love Options",
-     "how": "第 1 名"
-    }
-   ],
-   "talk": [],
-   "y": 0.75,
-   "news7": 19,
+   "news7": 71,
    "news_p7": 13,
    "news_capped": false,
-   "mentions": {},
-   "x": 0.65,
-   "talk_trend": "flat",
+   "mentions": {
+    "新聞焦點": 1
+   },
+   "x": 1.0,
+   "talk_trend": "up",
    "days": 3,
-   "first": "2026-11-09",
+   "first": "2026-11-20",
    "quad": "hit"
-  },
-  {
-   "name": "Netflix",
-   "q": "Netflix Miracles of the ER",
-   "cat": "影視",
-   "do": [
-    {
-     "src": "Netflix 影集",
-     "name": "Miracles of the ER",
-     "how": "上榜第 2 週、第 1 名"
-    },
-    {
-     "src": "Netflix 影集",
-     "name": "The Devil's Plan",
-     "how": "上榜第 2 週、第 5 名"
-    }
-   ],
-   "talk": [],
-   "y": 1.0,
-   "news7": 0,
-   "news_p7": 6,
-   "news_capped": false,
-   "social": {
-    "Threads": 46.2
-   },
-   "mentions": {},
-   "x": 0.25,
-   "talk_trend": "down",
-   "days": 4,
-   "first": "2026-11-09",
-   "quad": "new"
-  },
-  {
-   "name": "Disney+",
-   "q": "Disney+",
-   "cat": "影視",
-   "do": [],
-   "talk": [],
-   "y": 0.0,
-   "news7": 47,
-   "news_p7": 53,
-   "news_capped": true,
-   "social": {
-    "Threads": 0.1
-   },
-   "mentions": {},
-   "x": 0.85,
-   "talk_trend": "flat",
-   "days": 5,
-   "first": "2026-11-13",
-   "quad": "hype"
   },
   {
    "name": "黃仁勳",
-   "q": "黃仁勳 川普",
+   "q": "黃仁勳 輝達",
    "cat": "人物",
    "do": [],
    "talk": [
     {
      "src": "新聞焦點",
-     "title": "力挺到底！川普：黃仁勳沒問題 他不是美國安全威脅"
+     "title": "黃仁勳回鍋輝達談話全紀錄：坦承不忠、檢討高壓管理、撇清白宮干預，五大重點直擊"
     }
    ],
    "y": 0.0,
-   "news7": 88,
-   "news_p7": 12,
+   "news7": 78,
+   "news_p7": 22,
    "news_capped": true,
    "mentions": {
     "新聞焦點": 1
@@ -256,47 +174,6 @@
    "talk_trend": "up",
    "days": 6,
    "first": "2026-11-12",
-   "quad": "talk"
-  },
-  {
-   "name": "全聯",
-   "q": "全聯",
-   "cat": "品牌商品",
-   "do": [],
-   "talk": [],
-   "y": 0.0,
-   "news7": 86,
-   "news_p7": 14,
-   "news_capped": true,
-   "mentions": {},
-   "x": 0.97,
-   "talk_trend": "up",
-   "days": 3,
-   "first": "2026-11-24",
-   "quad": "talk"
-  },
-  {
-   "name": "島語",
-   "q": "島語 臺北大巨蛋店",
-   "cat": "飲食",
-   "do": [],
-   "talk": [
-    {
-     "src": "時尚媒體",
-     "title": "「島語」臺北大巨蛋店開幕！一島檯一餐酒，9座島檯近300道料理怎麼吃、怎麼喝？價格、訂位一次看"
-    }
-   ],
-   "y": 0.0,
-   "news7": 42,
-   "news_p7": 16,
-   "news_capped": false,
-   "mentions": {
-    "時尚媒體": 1
-   },
-   "x": 0.92,
-   "talk_trend": "up",
-   "days": 3,
-   "first": "2026-11-23",
    "quad": "talk"
   },
   {
@@ -324,25 +201,8 @@
    "quad": "talk"
   },
   {
-   "name": "樂天旅遊",
-   "q": "樂天旅遊",
-   "cat": "生活習慣",
-   "do": [],
-   "talk": [],
-   "y": 0.0,
-   "news7": 3,
-   "news_p7": 5,
-   "news_capped": false,
-   "mentions": {},
-   "x": 0.3,
-   "talk_trend": "down",
-   "days": 3,
-   "first": "2026-11-24",
-   "quad": "low"
-  },
-  {
    "name": "UNIQLO TW",
-   "q": "Uniqlo The Row",
+   "q": "UNIQLO The Row",
    "cat": "品牌商品",
    "do": [],
    "talk": [
@@ -366,13 +226,17 @@
   },
   {
    "name": "小米",
-   "q": "台灣小米 Xiaomi18 Pro Max",
+   "q": "小米 Xiaomi18 Pro Max",
    "cat": "品牌商品",
    "do": [],
    "talk": [
     {
      "src": "PTT",
      "title": "[情報] 台灣小米 Xiaomi18 Pro Max 早鳥44999起"
+    },
+    {
+     "src": "Mobile01",
+     "title": "台灣小米手機的後勤維修狀況如何"
     }
    ],
    "y": 0.0,
@@ -380,9 +244,10 @@
    "news_p7": 0,
    "news_capped": false,
    "mentions": {
-    "PTT": 1
+    "PTT": 1,
+    "Mobile01": 1
    },
-   "x": 0.1,
+   "x": 0.2,
    "talk_trend": "flat",
    "days": 3,
    "first": "2026-11-10",
@@ -391,11 +256,11 @@
  ],
  "quads": {
   "quiet": 1,
-  "hit": 6,
-  "new": 1,
-  "hype": 1,
-  "talk": 4,
-  "low": 3
+  "hit": 4,
+  "new": 0,
+  "hype": 0,
+  "talk": 2,
+  "low": 2
  },
  "src_do": [
   "App 下載",
@@ -421,5 +286,5 @@
  "hist_days": 27,
  "model": "gemini-3.5-flash-lite",
  "errs": [],
- "updatedAt": "2026-11-28T23:44:00Z"
+ "updatedAt": "2026-11-29T05:52:28Z"
 }
