@@ -25,12 +25,6 @@
    "at": "2026-11-30T01:35:48Z"
   },
   {
-   "source": "公視",
-   "title": "雲林縣長選舉驗票 2選舉名冊、3袋用餘票未尋獲",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4yLWhQSzlwNUNXWWlwZ001M1J6S2p5MWlLdmJveWc4N25VSklWeEoxalp6SDN3Z0dUbmgwOTkwbi1RSVYtaHA0QUpVMmpCLU0?oc=5",
-   "at": "2026-11-30T01:30:20Z"
-  },
-  {
    "source": "中央社",
    "title": "7艘共艦3艘公務船擾台　國軍嚴密監控",
    "url": "https://www.cna.com.tw/news/aipl/202611300019.aspx",
@@ -56,6 +50,12 @@
   },
   {
    "source": "公視",
+   "title": "雲林縣長選舉驗票 2選舉名冊、3袋用餘票未尋獲",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4yLWhQSzlwNUNXWWlwZ001M1J6S2p5MWlLdmJveWc4N25VSklWeEoxalp6SDN3Z0dUbmgwOTkwbi1RSVYtaHA0QUpVMmpCLU0?oc=5",
+   "at": "2026-11-30T00:28:36Z"
+  },
+  {
+   "source": "公視",
    "title": "廢除非核家園公投案通過 政院強調遵循三原則審慎作業",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE55MUVRanBVT1FRWDdVclBtQ3I3MWNyLVBkczhndDZFYlVTbmNWdElYbjZBc29tcjFzZDhKUTZGY1RRdmNPTjVaZGZFR1hFcGc?oc=5",
    "at": "2026-11-29T04:09:42Z"
@@ -75,17 +75,17 @@
  ],
  "intl": [
   {
+   "source": "BBC",
+   "title": "Kim Jong Un to visit China, says state media",
+   "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-11-30T03:37:32Z"
+  },
+  {
    "source": "Guardian",
    "title": "Right-wing figures hail Spain election as Le Pen celebrates ‘patriotic wave’ sweeping Euro",
    "url": "https://www.theguardian.com/world/2026/nov/30/right-wing-figures-hail-spain-election-results-pp-vox-win-europe",
    "at": "2026-11-30T03:17:40Z",
    "sec": "World news"
-  },
-  {
-   "source": "BBC",
-   "title": "Kim Jong Un to visit China, says state media",
-   "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-11-30T02:41:45Z"
   },
   {
    "source": "BBC",
@@ -633,9 +633,9 @@
     },
     {
      "source": "迷誠品",
-     "title": "中年上班族熱血的瞬間？青山裕企20年跳躍攝影集，用鏡頭解放西裝的束縛｜影像共讀",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tODlRQXQyUWFQdk9vVGRYekZ4b2MzQ2xpSXk3cHg4VW9wVlNLRGRmNFJxV1BPNDNmdU1kNXZGZTZxeWFVSUp6bDMwX2lKTHo3Z2FyQXlXcFVtVldVUWRJ?oc=5",
-     "at": "2026-11-29T22:08:19Z",
+     "title": "冬日最狂放電聖地【啵啵怪獸果力全開】主題樂園",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ERkxqakdvajJXUWFlSVdUampVNnktVjRzWjlCQ1gzalZaQjBMcmJ3YkFoM3hlNDRqLXU4Q0ZwRWNEcExUSHpkNmNPV1ZZcG15TDBXVzBsandXWVk?oc=5",
+     "at": "2026-11-30T03:04:20Z",
      "kw": "獨立書店 OR 誠品"
     },
     {
@@ -648,12 +648,12 @@
    ],
    "daily7": [
     4,
-    6,
-    12,
+    7,
+    13,
     20,
     22,
     35,
-    5
+    6
    ],
    "days7": [
     "2026-11-24",
@@ -883,7 +883,7 @@
     "hot": false
    },
    {
-    "term": "長選舉驗",
+    "term": "選舉驗票",
     "n": 2,
     "src": 2,
     "sources": [
@@ -898,6 +898,8 @@
    }
   ]
  },
- "errs": [],
- "updatedAt": "2026-11-30T03:28:53Z"
+ "errs": [
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
+ ],
+ "updatedAt": "2026-11-30T03:47:49Z"
 }
