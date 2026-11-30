@@ -62,10 +62,10 @@
       323,
       394,
       298,
-      219,
-      13
+      222,
+      32
      ],
-     "n14": 3966,
+     "n14": 3988,
      "topics": [
       [
        "交通建設",
@@ -73,11 +73,11 @@
       ],
       [
        "補助／發錢",
-       54
+       57
       ],
       [
        "產業／AI 科技",
-       49
+       50
       ],
       [
        "居住／社宅",
@@ -190,14 +190,14 @@
       117,
       244,
       257,
-      123,
-      6
+      124,
+      9
      ],
-     "n14": 1893,
+     "n14": 1897,
      "topics": [
       [
        "觀光／城市活動",
-       52
+       53
       ],
       [
        "交通建設",
@@ -300,10 +300,10 @@
       93,
       113,
       218,
-      154,
-      8
+      156,
+      15
      ],
-     "n14": 1519,
+     "n14": 1528,
      "topics": [
       [
        "運動／文化",
@@ -311,7 +311,7 @@
       ],
       [
        "補助／發錢",
-       56
+       58
       ],
       [
        "交通建設",
@@ -429,9 +429,9 @@
       64,
       199,
       63,
-      3
+      6
      ],
-     "n14": 896,
+     "n14": 899,
      "topics": [
       [
        "產業／AI 科技",
@@ -638,7 +638,7 @@
   },
   {
    "topic": "交通建設",
-   "score": 1.04,
+   "score": 1.03,
    "cities": [
     "台中",
     "台北",
@@ -649,7 +649,7 @@
   },
   {
    "topic": "觀光／城市活動",
-   "score": 1.01,
+   "score": 1.02,
    "cities": [
     "台中",
     "台南",
@@ -660,7 +660,7 @@
   },
   {
    "topic": "補助／發錢",
-   "score": 0.99,
+   "score": 1.01,
    "cities": [
     "台中",
     "台北",
@@ -687,7 +687,7 @@
   },
   {
    "topic": "居住／社宅",
-   "score": 0.18,
+   "score": 0.17,
    "cities": [
     "台北"
    ],
@@ -712,7 +712,11 @@
   "2026-11-30"
  ],
  "pollsAt": "2026-10-11",
- "errs": [],
+ "errs": [
+  "新聞 柯志恩: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%E6%9F%AF%E5%BF%97%E6%81%A9%22&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
+  "新聞 賴瑞隆: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%E8%B3%B4%E7%91%9E%E9%9A%86%22&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
+  "新聞 黃國昌: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%E9%BB%83%E5%9C%8B%E6%98%8C%22&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant"
+ ],
  "src": "Polymarket 公開報價（只看不押）＋ 情報站收進來的新聞與 PTT 標題 ＋ 手動整理民調",
- "updatedAt": "2026-11-29T23:45:15Z"
+ "updatedAt": "2026-11-30T00:24:19Z"
 }
