@@ -76,10 +76,29 @@
  "intl": [
   {
    "source": "Guardian",
+   "title": "UN group accuses Israel of crimes against humanity in Lebanon ",
+   "url": "https://www.theguardian.com/world/2026/dec/01/israel-crimes-against-humanity-lebanon-hezbollah-un-report-human-rights",
+   "at": "2026-12-01T11:33:37Z",
+   "sec": "World news"
+  },
+  {
+   "source": "Guardian",
    "title": "Estonia closes land border with Russia; four dead in Kyiv after attacks on Ukrainian citie",
    "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
-   "at": "2026-12-01T11:13:19Z",
+   "at": "2026-12-01T11:33:32Z",
    "sec": "World news"
+  },
+  {
+   "source": "BBC",
+   "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
+   "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-01T11:19:10Z"
+  },
+  {
+   "source": "BBC",
+   "title": "French mother sentenced to 16 years for role as IS propagandist",
+   "url": "https://www.bbc.co.uk/news/articles/cj04wgw4z6zno?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-01T11:16:35Z"
   },
   {
    "source": "Guardian",
@@ -134,25 +153,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/01/norway-university-gender-quotas-shortage-of-men",
    "at": "2026-12-01T09:53:25Z",
    "sec": "World news"
-  },
-  {
-   "source": "BBC",
-   "title": "Anthropic says it has found potential flaws in encryption technology",
-   "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-01T08:40:34Z"
-  },
-  {
-   "source": "Guardian",
-   "title": "Thames Water creditors put forward £10bn ‘final’ rescue offer",
-   "url": "https://www.theguardian.com/business/2026/dec/01/thames-water-creditors-final-rescue-offer",
-   "at": "2026-12-01T08:10:02Z",
-   "sec": "Business"
-  },
-  {
-   "source": "BBC",
-   "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
-   "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-01T07:59:30Z"
   }
  ],
  "groups": [
@@ -662,8 +662,8 @@
  ],
  "signals": {
   "gdelt": {
-   "vol": 2.529,
-   "vol_ratio": 1.2,
+   "vol": 2.55,
+   "vol_ratio": 1.21,
    "tone": 0.53,
    "tone_at": "2026-12-01T10:56:35Z",
    "spark": [
@@ -680,9 +680,9 @@
     1.979,
     1.938,
     2.295,
-    2.529
+    2.55
    ],
-   "at": "2026-12-01T10:56:35Z"
+   "at": "2026-12-01T11:36:19Z"
   },
   "wiki": {
    "zh": [
@@ -743,19 +743,19 @@
   "hot": [
    {
     "term": "Anthropic",
-    "n": 11,
-    "src": 9,
+    "n": 9,
+    "src": 7,
     "sources": [
      "Anthropic",
-     "BBC",
      "Business Ins",
-     "CMoney",
      "HN",
-     "KTVU"
+     "KTVU",
+     "LinkedIn",
+     "商傳媒"
     ],
     "sample": {
-     "title": "Anthropic says it has found potential flaws in encryption te",
-     "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss"
+     "title": "Anthropic 未發布 AI 抓出伺服器 18 年重大漏洞",
+     "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPUW5FZWtzMG1VTk04MWtpWTExalVlU200VFF3V0NWbThwLWpwSU9oMGJhbWlydEl2djFJbGxLZUtHOUxaamFpZVRmaVB3Xzh2eWtzTGx2WG1fNVNUZVVTenBVem94WE5URmRfNXFZdEQtVTcyLV9tLTJGbGF5ak9DdEJHcHFQcWJ0WVhISUxyUzQ0YnVEMVJCR3VKQjN1dGY5VUc0NHB1QUNjXzI4S0dJN2FDcUhiOXo1cTNvX1Fid2hfQTE4SlFkYlN6bTJkbG1STVV2aTA3b0Z0X05CMmFUdS11TmdxRUlmTzl6MmxxVm16NmxtZGVadzRrZndHaHRQTmh0UjQ2UkdtY09BTWxFRzVWanFHOWQ5S0ZsWQ?oc=5"
     },
     "hot": true
    },
@@ -840,7 +840,7 @@
     "hot": true
    },
    {
-    "term": "常見缺失",
+    "term": "大常見缺",
     "n": 3,
     "src": 3,
     "sources": [
@@ -855,7 +855,7 @@
     "hot": true
    },
    {
-    "term": "媽祖商圈",
+    "term": "港媽祖商",
     "n": 3,
     "src": 3,
     "sources": [
@@ -901,8 +901,6 @@
    }
   ]
  },
- "errs": [
-  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
- ],
- "updatedAt": "2026-12-01T11:16:24Z"
+ "errs": [],
+ "updatedAt": "2026-12-01T11:36:19Z"
 }
