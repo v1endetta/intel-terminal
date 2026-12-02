@@ -78,7 +78,14 @@
    "source": "BBC",
    "title": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
    "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-02T18:22:50Z"
+   "at": "2026-12-02T19:01:39Z"
+  },
+  {
+   "source": "Guardian",
+   "title": "Spain’s far-right Vox faces business lobby pushback over mass deportation plans",
+   "url": "https://www.theguardian.com/world/2026/dec/02/spain-vox-pushback-business-lobby-mass-deportation-plans",
+   "at": "2026-12-02T19:01:20Z",
+   "sec": "World news"
   },
   {
    "source": "BBC",
@@ -146,13 +153,6 @@
    "url": "https://www.theguardian.com/business/2026/dec/02/warren-buffett-biggest-investment-wins-and-flops-apple-tesco-heinz",
    "at": "2026-12-02T16:43:06Z",
    "sec": "Business"
-  },
-  {
-   "source": "Guardian",
-   "title": "Iran’s leaders vow to break US naval blockade as government braces for protests",
-   "url": "https://www.theguardian.com/world/2026/dec/02/iran-leaders-us-naval-blockade-hormuz-anniversary-protests",
-   "at": "2026-12-02T16:12:06Z",
-   "sec": "World news"
   }
  ],
  "groups": [
@@ -651,7 +651,7 @@
     8,
     9,
     22,
-    24,
+    23,
     37,
     39,
     0
@@ -904,6 +904,8 @@
    }
   ]
  },
- "errs": [],
- "updatedAt": "2026-12-02T18:43:15Z"
+ "errs": [
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
+ ],
+ "updatedAt": "2026-12-02T19:00:54Z"
 }
