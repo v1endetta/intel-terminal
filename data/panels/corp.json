@@ -253,17 +253,6 @@
    "ind": "其他"
   },
   {
-   "code": "7853",
-   "name": "政美應用",
-   "mk": "上市",
-   "apply": "2026-11-24",
-   "steps": 0,
-   "cap": 482435.0,
-   "uw": "元大",
-   "note": "科技事業",
-   "ind": "半導體業"
-  },
-  {
    "code": "7863",
    "name": "中科物流",
    "mk": "上櫃",
@@ -328,17 +317,6 @@
    "uw": "元大",
    "note": "",
    "ind": "電機機械"
-  },
-  {
-   "code": "7909",
-   "name": "鈺祥",
-   "mk": "上市",
-   "apply": "2026-10-06",
-   "steps": 2,
-   "cap": 705927.0,
-   "uw": "凱基",
-   "note": "",
-   "ind": "半導體業"
   },
   {
    "code": "7837",
@@ -418,28 +396,6 @@
    "ind": "電子零組件業"
   },
   {
-   "code": "8345",
-   "name": "超秦",
-   "mk": "上市",
-   "apply": "2026-09-02",
-   "steps": 2,
-   "cap": 600080.0,
-   "uw": "國泰",
-   "note": "",
-   "ind": "農業科技業"
-  },
-  {
-   "code": "7729",
-   "name": "仲恩生醫",
-   "mk": "上市",
-   "apply": "2026-09-02",
-   "steps": 2,
-   "cap": 806822.0,
-   "uw": "台中銀",
-   "note": "科技事業",
-   "ind": "生技醫療業"
-  },
-  {
    "code": "7789",
    "name": "開展",
    "mk": "上櫃",
@@ -449,17 +405,6 @@
    "uw": "台新",
    "note": "",
    "ind": "觀光餐旅"
-  },
-  {
-   "code": "7901",
-   "name": "大大寬頻",
-   "mk": "上市",
-   "apply": "2026-08-27",
-   "steps": 3,
-   "cap": 600000.0,
-   "uw": "國泰",
-   "note": "",
-   "ind": "通信網路業"
   },
   {
    "code": "7762",
@@ -473,7 +418,7 @@
    "ind": "生技醫療業"
   }
  ],
- "queue_n": 22,
+ "queue_n": 17,
  "control": [
   {
    "code": "3489",
@@ -844,8 +789,9 @@
  "conf_n": 0,
  "src": "證交所／櫃買中心 OpenAPI（公開申購、申請上市櫃、經營權及營業範圍異動專區）＋ 公開資訊觀測站 法人說明會一覽表",
  "errs": [
-  "法說會上市12月: SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&T",
-  "法說會上櫃12月: SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t100sb02_1?encodeURIComponent=1&step=1&firstin=1&off=1&T"
+  "申請上市: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "法說會上市12月: 沒有下載檔名",
+  "法說會上櫃12月: 沒有下載檔名"
  ],
- "updatedAt": "2026-12-02T07:55:00Z"
+ "updatedAt": "2026-12-02T13:55:02Z"
 }
