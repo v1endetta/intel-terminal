@@ -652,7 +652,7 @@
     21,
     23,
     37,
-    42,
+    44,
     3
    ],
    "days7": [
@@ -798,22 +798,6 @@
     "hot": true
    },
    {
-    "term": "Anthropic",
-    "n": 4,
-    "src": 4,
-    "sources": [
-     "Anthropic",
-     "CoinDesk",
-     "HN",
-     "TechCrunch"
-    ],
-    "sample": {
-     "title": "Amazon releases free coding AI tool Ergo that takes on Anthr",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZ1NEXzRQcmU1YmhnRmRudEJqamhWS2ZzQVI2anpWalExdW9VT1ZGQ2VKS0tGeWhsQmRLeWNRcWRhRVEtS3BVd1pYZEpISVhwTkdlc29taXFYd25XeVdxZVZSSVlIYjFiU0dtWEg3MzluZW1ZclVNUGhielNJRWlDTk13LWNpUlRQWGtiUXhFM2htdXZ4S1VCQXFuYmxSS3ZiR2M3Tk96b1E2RURiZnF5Rk5mRGFmMnIwY2lRUGtTY2dzODZJTlE?oc=5"
-    },
-    "hot": true
-   },
-   {
     "term": "交易",
     "n": 4,
     "src": 4,
@@ -841,6 +825,21 @@
     "sample": {
      "title": "黃仁勳造訪國會山莊後　突現身輝達華府GTC大會",
      "url": "https://www.cna.com.tw/news/aopl/202612030002.aspx"
+    },
+    "hot": true
+   },
+   {
+    "term": "Anthropic",
+    "n": 3,
+    "src": 3,
+    "sources": [
+     "Anthropic",
+     "HN",
+     "TechCrunch"
+    ],
+    "sample": {
+     "title": "AWS is making Anthropic Claude available on-premises for the",
+     "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
     },
     "hot": true
    },
@@ -905,6 +904,8 @@
    }
   ]
  },
- "errs": [],
- "updatedAt": "2026-12-02T23:09:06Z"
+ "errs": [
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
+ ],
+ "updatedAt": "2026-12-02T23:28:10Z"
 }
