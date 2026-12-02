@@ -76,6 +76,13 @@
  "intl": [
   {
    "source": "Guardian",
+   "title": "Milan’s La Scala to drop blackface from Otello for first time in its history",
+   "url": "https://www.theguardian.com/world/2026/dec/02/milan-la-scala-drop-blackface-otello-verdi-opera",
+   "at": "2026-12-02T07:00:25Z",
+   "sec": "World news"
+  },
+  {
+   "source": "Guardian",
    "title": "Wednesday briefing: Poundland is the latest high street store in crisis. Why does this kee",
    "url": "https://www.theguardian.com/world/2026/dec/02/wednesday-briefing-poundland-is-the-latest-high-street-store-in-crisis-why-does-this-keep-happening",
    "at": "2026-12-02T06:43:12Z",
@@ -147,12 +154,6 @@
    "url": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-business-letters-advice",
    "at": "2026-12-02T01:31:11Z",
    "sec": "Business"
-  },
-  {
-   "source": "BBC",
-   "title": "India wants a bigger parliament – but who wins, who loses?",
-   "url": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-02T01:15:13Z"
   }
  ],
  "groups": [
@@ -643,11 +644,11 @@
    "daily7": [
     7,
     9,
-    11,
+    10,
     22,
-    24,
-    38,
-    25
+    25,
+    36,
+    23
    ],
    "days7": [
     "2026-11-26",
@@ -742,23 +743,6 @@
   },
   "hot": [
    {
-    "term": "Anthropic",
-    "n": 7,
-    "src": 5,
-    "sources": [
-     "Anthropic",
-     "BigGo 財經",
-     "MacRumors",
-     "TechCrunch",
-     "TradingView"
-    ],
-    "sample": {
-     "title": "Anthropic 推出 Claude Apple Watch 应用",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxdFVnNjNvZVZvOUFHSU5Bd1ZNTVJLeHNoc09hN2QzbzNSWmVNWllNOU9LWE1vZHZOTVRsZ0xLbXFnRENqcXBYbnB0RGdmT1B5X19paW9SR1c1SWRwWWo3NnRXeTBBQQ?oc=5"
-    },
-    "hot": true
-   },
-   {
     "term": "Claude",
     "n": 5,
     "src": 5,
@@ -793,19 +777,18 @@
     "hot": true
    },
    {
-    "term": "OpenAI",
-    "n": 5,
+    "term": "Anthropic",
+    "n": 6,
     "src": 4,
     "sources": [
+     "Anthropic",
      "BigGo 財經",
-     "CMoney",
-     "OpenAI changelog",
-     "TechCrunch",
-     "鉅亨網"
+     "MacRumors",
+     "TradingView"
     ],
     "sample": {
-     "title": "Meta搶先OpenAI推出AI裝置 Muse Charm售價299美元",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mZENIWU9oY0g1QjAwWDVmTk9hRGNTZm9vdE5OVnNFWEcwYnRpUHVTbVhuOWN2WHM1eGtRRUw4b3QtZThHUUlVb0tmYjRxdmM?oc=5"
+     "title": "Anthropic 推出 Claude Apple Watch 应用",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxdFVnNjNvZVZvOUFHSU5Bd1ZNTVJLeHNoc09hN2QzbzNSWmVNWllNOU9LWE1vZHZOTVRsZ0xLbXFnRENqcXBYbnB0RGdmT1B5X19paW9SR1c1SWRwWWo3NnRXeTBBQQ?oc=5"
     },
     "hot": true
    },
@@ -854,6 +837,22 @@
     "sample": {
      "title": "網頁暗藏「隱形文字」悄悄奪權！AI 代理人恐淪駭客幫兇，專家揭三招守住主導權",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE51SHlPWk9HcW5xcFJrVE1aNkFDRXRCTFJXWEl3RERIUC1xdWQtcXZEYlJQdzlKNzhiTW4xWkNvYVZLWEZhVlVCZFNieUMwLXpINU5LaDhFRkJ1dTJSUTBua0s3cHg5dC1BWjNabHpaTzdkZTA?oc=5"
+    },
+    "hot": true
+   },
+   {
+    "term": "OpenAI",
+    "n": 4,
+    "src": 3,
+    "sources": [
+     "BigGo 財經",
+     "CMoney",
+     "OpenAI changelog",
+     "鉅亨網"
+    ],
+    "sample": {
+     "title": "Meta搶先OpenAI推出AI裝置 Muse Charm售價299美元",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mZENIWU9oY0g1QjAwWDVmTk9hRGNTZm9vdE5OVnNFWEcwYnRpUHVTbVhuOWN2WHM1eGtRRUw4b3QtZThHUUlVb0tmYjRxdmM?oc=5"
     },
     "hot": true
    },
@@ -907,5 +906,5 @@
  "errs": [
   "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
  ],
- "updatedAt": "2026-12-02T06:55:28Z"
+ "updatedAt": "2026-12-02T07:14:39Z"
 }
