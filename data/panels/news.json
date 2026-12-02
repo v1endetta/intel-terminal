@@ -2,6 +2,18 @@
  "tw": [
   {
    "source": "中央社",
+   "title": "AI概念股走跌　美股收盤漲跌互見",
+   "url": "https://www.cna.com.tw/news/afe/202612030015.aspx",
+   "at": "2026-12-02T21:29:37Z"
+  },
+  {
+   "source": "中央社",
+   "title": "中東地緣政治風險未歇　國際油價震盪收高",
+   "url": "https://www.cna.com.tw/news/afe/202612030014.aspx",
+   "at": "2026-12-02T21:03:34Z"
+  },
+  {
+   "source": "中央社",
    "title": "通膨就業數據支撐　歐股收高",
    "url": "https://www.cna.com.tw/news/afe/202612030006.aspx",
    "at": "2026-12-02T17:38:14Z"
@@ -35,18 +47,6 @@
    "title": "監院赴阿根廷出席伊比利美洲監察使年會　促跨國合作",
    "url": "https://www.cna.com.tw/news/aipl/202612020335.aspx",
    "at": "2026-12-02T14:20:36Z"
-  },
-  {
-   "source": "中央社",
-   "title": "茂林：美系客戶調價影響大　衝刺穿戴及消費產品",
-   "url": "https://www.cna.com.tw/news/afe/202612020327.aspx",
-   "at": "2026-12-02T13:28:16Z"
-  },
-  {
-   "source": "中央社",
-   "title": "英「最難」資安測試花5個月打造　OpenAI模型6小時內破解",
-   "url": "https://www.cna.com.tw/news/ait/202612020324.aspx",
-   "at": "2026-12-02T13:23:07Z"
   },
   {
    "source": "公視",
@@ -669,7 +669,7 @@
  "signals": {
   "gdelt": {
    "vol": 3.214,
-   "vol_ratio": 1.08,
+   "vol_ratio": 1.05,
    "tone": 0.91,
    "tone_at": "2026-12-02T21:35:21Z",
    "spark": [
@@ -688,7 +688,7 @@
     2.783,
     3.214
    ],
-   "at": "2026-12-02T21:35:21Z"
+   "at": "2026-12-02T22:15:44Z"
   },
   "wiki": {
    "zh": [
@@ -766,33 +766,17 @@
    },
    {
     "term": "OpenAI",
-    "n": 5,
-    "src": 5,
+    "n": 4,
+    "src": 4,
     "sources": [
      "HN",
      "OpenAI changelog",
      "TechCrunch",
-     "WSJ",
-     "中央社"
+     "WSJ"
     ],
     "sample": {
-     "title": "英「最難」資安測試花5個月打造　OpenAI模型6小時內破解",
-     "url": "https://www.cna.com.tw/news/ait/202612020324.aspx"
-    },
-    "hot": true
-   },
-   {
-    "term": "資安",
-    "n": 3,
-    "src": 3,
-    "sources": [
-     "中央社",
-     "大紀元",
-     "鉅亨網"
-    ],
-    "sample": {
-     "title": "英「最難」資安測試花5個月打造　OpenAI模型6小時內破解",
-     "url": "https://www.cna.com.tw/news/ait/202612020324.aspx"
+     "title": "Cisco, OpenAI Launch Project to Safeguard Agentic AI",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQWRzSVl5NXdtMlRvTWxOYmItRm53SkNyVGdNOVhPSkZGMV82cHJhdWNYeDRrLVlUaUxPTC1QX0IyX2d4UkNKTkF1NVd3d21tcUc5QWk4Wm1qUWl3QlVxOFBJV3lpaWxreUxWaEdpRXZpR29YcUpsa1dJYkVGMDh4a0llVUZJaDBYa3ZsbWNR?oc=5"
     },
     "hot": true
    },
@@ -822,6 +806,20 @@
     "sample": {
      "title": "黃仁勳造訪國會山莊後　突現身輝達華府GTC大會",
      "url": "https://www.cna.com.tw/news/aopl/202612030002.aspx"
+    },
+    "hot": false
+   },
+   {
+    "term": "美股",
+    "n": 4,
+    "src": 2,
+    "sources": [
+     "Yahoo股市",
+     "中央社"
+    ],
+    "sample": {
+     "title": "AI概念股走跌　美股收盤漲跌互見",
+     "url": "https://www.cna.com.tw/news/afe/202612030015.aspx"
     },
     "hot": false
    },
@@ -897,8 +895,6 @@
    }
   ]
  },
- "errs": [
-  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
- ],
- "updatedAt": "2026-12-02T21:56:00Z"
+ "errs": [],
+ "updatedAt": "2026-12-02T22:15:44Z"
 }
