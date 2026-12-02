@@ -14,6 +14,12 @@
   },
   {
    "source": "中央社",
+   "title": "台灣選戰AI生成內容多於美國　學者：中國模型廣泛使用恐是原因",
+   "url": "https://www.cna.com.tw/news/aipl/202612020036.aspx",
+   "at": "2026-12-02T01:10:40Z"
+  },
+  {
+   "source": "中央社",
    "title": "新台幣開盤貶2.7分　為32.97元",
    "url": "https://www.cna.com.tw/news/afe/202612020035.aspx",
    "at": "2026-12-02T01:05:38Z"
@@ -23,6 +29,12 @@
    "title": "台股開盤漲722.34點",
    "url": "https://www.cna.com.tw/news/afe/202612020034.aspx",
    "at": "2026-12-02T01:04:36Z"
+  },
+  {
+   "source": "中央社",
+   "title": "在台逾10年推糧食安全　亞蔬前主任沃培睿獲頒紫色大綬景星勳章",
+   "url": "https://www.cna.com.tw/news/aipl/202612020033.aspx",
+   "at": "2026-12-02T01:02:34Z"
   },
   {
    "source": "中央社",
@@ -37,16 +49,10 @@
    "at": "2026-12-02T00:48:27Z"
   },
   {
-   "source": "中央社",
-   "title": "巴菲特掌舵波克夏締造傳奇　60年年化報酬率近20%",
-   "url": "https://www.cna.com.tw/news/aopl/202612020027.aspx",
-   "at": "2026-12-02T00:36:21Z"
-  },
-  {
-   "source": "中央社",
-   "title": "AWS自研新晶片效能增10倍　2年內部署200萬顆輝達GPU",
-   "url": "https://www.cna.com.tw/news/ait/202612020025.aspx",
-   "at": "2026-12-02T00:34:16Z"
+   "source": "公視",
+   "title": "約4.6萬筆抽獎個資遭駭 中華電信：駭客用AI工具攻擊",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5d25taFNDS0dRTHFXU3pObWp2UHUtZC1mLTNmemNwVzRVNmFrNGEyS3hWakNSUFBUem9QdGhzRnppUHdvTnBESWRYTE5uLU0?oc=5",
+   "at": "2026-12-01T04:35:05Z"
   },
   {
    "source": "公視",
@@ -59,12 +65,6 @@
    "title": "卓揆薪資續凍 張惇涵批立院凍結條件違憲",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE15a2Q5RDNkcFFDZTZsdWZYT2xpYzAtOVpfV3ZzV2pYUWNIZ0xqN3NBeHdFYXBWOUtuUnVNcnd0cURXU1FJYXBPMzJodEdGSTA?oc=5",
    "at": "2026-11-30T11:40:00Z"
-  },
-  {
-   "source": "公視",
-   "title": "台中烘焙坊疑一氧化碳中毒 8人員工頭暈嘔吐住院觀察",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5LSXZCTU1zdUFVcG5adlZjZ2l3aXo5UFI5M2M3d0VlV0QzVHNjaTFsWHVpVG84Q0VHYldRcmVicGNYRWJ4OUQxM28yUE05TFU?oc=5",
-   "at": "2026-11-30T04:34:40Z"
   },
   {
    "source": "公視",
@@ -837,51 +837,6 @@
     "hot": true
    },
    {
-    "term": "巴菲特",
-    "n": 5,
-    "src": 3,
-    "sources": [
-     "PTT",
-     "中央社",
-     "風傳媒"
-    ],
-    "sample": {
-     "title": "巴菲特掌舵波克夏締造傳奇　60年年化報酬率近20%",
-     "url": "https://www.cna.com.tw/news/aopl/202612020027.aspx"
-    },
-    "hot": true
-   },
-   {
-    "term": "AWS",
-    "n": 4,
-    "src": 3,
-    "sources": [
-     "Data Center",
-     "OpenAI",
-     "中央社"
-    ],
-    "sample": {
-     "title": "AWS首推開源權重模型Ergo　整合新晶片加速推論",
-     "url": "https://www.cna.com.tw/news/ait/202612020031.aspx"
-    },
-    "hot": true
-   },
-   {
-    "term": "輝達",
-    "n": 4,
-    "src": 3,
-    "sources": [
-     "PTT",
-     "Yahoo股市",
-     "中央社"
-    ],
-    "sample": {
-     "title": "AWS自研新晶片效能增10倍　2年內部署200萬顆輝達GPU",
-     "url": "https://www.cna.com.tw/news/ait/202612020025.aspx"
-    },
-    "hot": true
-   },
-   {
     "term": "Apple Watch",
     "n": 3,
     "src": 3,
@@ -897,22 +852,69 @@
     "hot": true
    },
    {
-    "term": "Google",
+    "term": "Ergo",
+    "n": 3,
+    "src": 3,
+    "sources": [
+     "iThome",
+     "中央社",
+     "鏈新聞 ABMedia"
+    ],
+    "sample": {
+     "title": "AWS首推開源權重模型Ergo　整合新晶片加速推論",
+     "url": "https://www.cna.com.tw/news/ait/202612020031.aspx"
+    },
+    "hot": true
+   },
+   {
+    "term": "AWS",
+    "n": 3,
+    "src": 3,
+    "sources": [
+     "Data Center",
+     "OpenAI",
+     "中央社"
+    ],
+    "sample": {
+     "title": "AWS首推開源權重模型Ergo　整合新晶片加速推論",
+     "url": "https://www.cna.com.tw/news/ait/202612020031.aspx"
+    },
+    "hot": true
+   },
+   {
+    "term": "ADR",
+    "n": 3,
+    "src": 3,
+    "sources": [
+     "UDN",
+     "Yahoo股市",
+     "自由財經"
+    ],
+    "sample": {
+     "title": "傳川普政府有意入股輝達！AI股齊漲、美股4大指數收紅 台積電ADR飆3.54%",
+     "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxQZU9YYlZuQnhHWms3ZEw4YVlJZEhfUzBDNmJfeGFKcUVTVWR6X1ZPd0VfX0ZyQWFfMEIzckR3OG14WnlRNnFwZWpOLVpUdXpIMVVCajJGbUNWdm9KaklBUm9fWU0zcmNsWDFuZmxqVTFlZkpKREJhU0ZHc1NLWk5Qd1g3N3ZvUGVhdC03bE0zNnJwMmMwV3ZfTm01SHNqMmRYRHowbGpMN08wcTkzZGZGRm5TcUpyZVV2YW1TUTFzR0l0YlNjTXpWWTlOX3dEdmEyRWg0cHFGanRMVUotOXF1VFc3WlUyV2JtVG1teGJuSW5hd0VpQzB0SVFwaHNhZFRuT0lxVk90bGpSRlNTekhfdFJwSlpoWFlYOVJrSWtQcTF4cXR2RHlsZVFXVFJ3WnB3VWlzUVA5UW9mcUFmVm9EODlhdWpFRlNfSTlIUld2Mlh2VTI5eGRSLUZsZlF4Qld2M2tnWkpBM3lIam42NEZia05RRWNVQkZjYWNaaXROZThWTEpoQXJqaW1XV0tZZmdBQU0tX21YYzM?oc=5"
+    },
+    "hot": true
+   },
+   {
+    "term": "開源",
     "n": 3,
     "src": 3,
     "sources": [
      "BigGo 財經",
-     "Google AI 論壇",
-     "SiliconANGLE"
+     "中央社",
+     "鏈新聞 ABMedia"
     ],
     "sample": {
-     "title": "Google DeepMind launches lightweight CellGemma model to acce",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMXdwcXAtMHdYQUh3SHhWbTA0RkFGakI0Z3U0VlVWMXN6SWNDcXZYb2l0NnhBS1pkWEVhSlQxQWt0VU1ZcV9qWGNNU2t2cG1hSEt5TThGZ2JoUEFOY2dESkdnQUpWVVpwcDRSMW9KVklKYXVuUW9XVGc3d25VTTdDWXlGdHNJdnBLWFRzMGlVUXRjQVV5Sm5CMEh1VzlEZ3EwLXM2Z0ExRUxoMDZGdU5rTURqMTRDZnpCQzkzbTluYjBqN2VpamM3RQ?oc=5"
+     "title": "AWS首推開源權重模型Ergo　整合新晶片加速推論",
+     "url": "https://www.cna.com.tw/news/ait/202612020031.aspx"
     },
     "hot": true
    }
   ]
  },
- "errs": [],
- "updatedAt": "2026-12-02T02:03:40Z"
+ "errs": [
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
+ ],
+ "updatedAt": "2026-12-02T02:24:35Z"
 }
