@@ -1,10 +1,37 @@
 {
  "label": "排行（做）× 討論（說）",
- "line": "這幾天台灣消費者的注意力主要集中在熱門電影票房、AI與科技名人話題，以及各品牌的年末新品聯名與優惠活動。",
+ "line": "這幾天台灣消費者聚焦於電影票房新片、知名人權與科技話題、各大品牌跨界聯名與年末購物優惠。",
  "topics": [
   {
+   "name": "無印良品",
+   "q": "MUJI passport 台灣",
+   "cat": "App",
+   "do": [
+    {
+     "src": "App 下載",
+     "name": "MUJI passport 台灣",
+     "how": "新進榜第 7 名"
+    }
+   ],
+   "talk": [],
+   "y": 0.9,
+   "news7": 0,
+   "news_p7": 1,
+   "news_capped": false,
+   "social": {
+    "Threads": 168,
+    "Dcard": 16
+   },
+   "mentions": {},
+   "x": 0.4,
+   "talk_trend": "flat",
+   "days": 4,
+   "first": "2026-11-29",
+   "quad": "quiet"
+  },
+  {
    "name": "飢餓遊戲：黎明收割",
-   "q": "飢餓遊戲黎明收割",
+   "q": "飢餓遊戲 黎明收割",
    "cat": "影視",
    "do": [
     {
@@ -16,7 +43,7 @@
    "talk": [],
    "y": 0.95,
    "news7": 25,
-   "news_p7": 33,
+   "news_p7": 37,
    "news_capped": false,
    "social": {
     "Threads": 37.5,
@@ -25,13 +52,13 @@
    "mentions": {},
    "x": 0.99,
    "talk_trend": "flat",
-   "days": 2,
+   "days": 3,
    "first": "2026-12-01",
    "quad": "hit"
   },
   {
    "name": "哥吉拉-0.0",
-   "q": "哥吉拉0.0",
+   "q": "哥吉拉 0.0",
    "cat": "影視",
    "do": [
     {
@@ -42,8 +69,8 @@
    ],
    "talk": [],
    "y": 0.87,
-   "news7": 23,
-   "news_p7": 23,
+   "news7": 22,
+   "news_p7": 21,
    "news_capped": false,
    "social": {
     "Threads": 99.5,
@@ -69,8 +96,8 @@
    ],
    "talk": [],
    "y": 0.75,
-   "news7": 82,
-   "news_p7": 18,
+   "news7": 58,
+   "news_p7": 42,
    "news_capped": true,
    "social": {
     "Threads": 20.6,
@@ -78,7 +105,7 @@
    },
    "mentions": {},
    "x": 1.0,
-   "talk_trend": "up",
+   "talk_trend": "flat",
    "days": 7,
    "first": "2026-11-14",
    "quad": "hit"
@@ -106,43 +133,69 @@
     }
    ],
    "y": 0.82,
-   "news7": 41,
-   "news_p7": 27,
+   "news7": 43,
+   "news_p7": 28,
    "news_capped": false,
    "mentions": {
     "Dcard 美妝": 1
    },
-   "x": 0.91,
+   "x": 0.92,
    "talk_trend": "up",
-   "days": 2,
+   "days": 3,
    "first": "2026-11-30",
    "quad": "hit"
   },
   {
    "name": "魔物獵人：旅人",
-   "q": "魔物獵人旅人",
+   "q": "魔物獵人 旅人",
    "cat": "遊戲",
    "do": [
     {
      "src": "App 營收",
      "name": "魔物獵人：旅人",
-     "how": "爬升 36 名到第 20"
+     "how": "爬升 44 名到第 21"
     }
    ],
    "talk": [],
-   "y": 0.81,
-   "news7": 12,
-   "news_p7": 19,
+   "y": 0.89,
+   "news7": 14,
+   "news_p7": 13,
    "news_capped": false,
    "social": {
     "Threads": 0.3
    },
    "mentions": {},
-   "x": 0.57,
-   "talk_trend": "down",
-   "days": 4,
+   "x": 0.61,
+   "talk_trend": "flat",
+   "days": 5,
    "first": "2026-11-29",
    "quad": "hit"
+  },
+  {
+   "name": "Pokémon GO",
+   "q": "Pokémon GO 高雄",
+   "cat": "遊戲",
+   "do": [
+    {
+     "src": "App 營收",
+     "name": "Pokémon GO",
+     "how": "爬升 20 名到第 29"
+    }
+   ],
+   "talk": [
+    {
+     "src": "新聞焦點",
+     "title": "《Pokémon GO Tour 2027：阿羅拉》高雄活動票券12/3 8:00開賣"
+    }
+   ],
+   "y": 0.65,
+   "mentions": {
+    "新聞焦點": 1
+   },
+   "x": 0.4,
+   "days": 1,
+   "first": "2026-11-14",
+   "quad": "new"
   },
   {
    "name": "黃仁勳",
@@ -164,19 +217,23 @@
     },
     {
      "src": "新聞焦點",
-     "title": "美議員：黃仁勳對中國挑戰過於天真 約談過程常答「我不記得」"
+     "title": "輝達晶片流中疑雲延燒！盧比歐：若違反出口限制就須究責"
+    },
+    {
+     "src": "新聞焦點",
+     "title": "LTN經濟通》AI浪潮推進器? 成敗全在黃仁勳"
     }
    ],
    "y": 0.0,
-   "news7": 62,
-   "news_p7": 38,
+   "news7": 65,
+   "news_p7": 35,
    "news_capped": true,
    "social": {
     "Threads": 24.1
    },
    "mentions": {
     "PTT": 3,
-    "新聞焦點": 1
+    "新聞焦點": 2
    },
    "x": 1.0,
    "talk_trend": "up",
@@ -189,25 +246,18 @@
    "q": "周子瑜",
    "cat": "人物",
    "do": [],
-   "talk": [
-    {
-     "src": "新聞焦點",
-     "title": "備戰高雄AAA！子瑜媽曝女「勤練古箏」真實一幕"
-    }
-   ],
+   "talk": [],
    "y": 0.0,
-   "news7": 65,
-   "news_p7": 18,
+   "news7": 45,
+   "news_p7": 9,
    "news_capped": false,
    "social": {
     "Threads": 336
    },
-   "mentions": {
-    "新聞焦點": 1
-   },
+   "mentions": {},
    "x": 1.0,
    "talk_trend": "up",
-   "days": 1,
+   "days": 2,
    "first": "2026-12-02",
    "quad": "talk"
   },
@@ -223,25 +273,46 @@
     },
     {
      "src": "PTT",
+     "title": "[整理] 50-150萬新車ADAS先進駕駛輔助系統"
+    },
+    {
+     "src": "PTT",
      "title": "[菜單] 2026 RAV4 6代 旗艦"
     },
     {
      "src": "Mobile01",
-     "title": "台灣汽車市場2026年11月銷售報告｜CX-5衝上進口第三，國產休旅三強僅差11輛！"
+     "title": "都說 2.5L 稅金貴，我把 RAV4 跟 CR-V 一年要繳的錢算了一次"
     }
    ],
    "y": 0.0,
-   "news7": 13,
-   "news_p7": 21,
+   "news7": 12,
+   "news_p7": 17,
    "news_capped": false,
    "mentions": {
-    "PTT": 2,
+    "PTT": 3,
     "Mobile01": 1
    },
-   "x": 0.87,
-   "talk_trend": "down",
+   "x": 0.96,
+   "talk_trend": "flat",
    "days": 5,
-   "first": "2026-11-03",
+   "first": "2026-11-04",
+   "quad": "talk"
+  },
+  {
+   "name": "Tesla",
+   "q": "Tesla",
+   "cat": "品牌商品",
+   "do": [],
+   "talk": [],
+   "y": 0.0,
+   "news7": 63,
+   "news_p7": 37,
+   "news_capped": true,
+   "mentions": {},
+   "x": 0.9,
+   "talk_trend": "up",
+   "days": 2,
+   "first": "2026-11-18",
    "quad": "talk"
   },
   {
@@ -256,21 +327,75 @@
     }
    ],
    "y": 0.0,
-   "news7": 33,
-   "news_p7": 1,
+   "news7": 34,
+   "news_p7": 2,
    "news_capped": false,
    "mentions": {
     "時尚媒體": 1
    },
    "x": 0.87,
    "talk_trend": "up",
-   "days": 1,
+   "days": 2,
    "first": "2026-11-20",
    "quad": "talk"
   },
   {
+   "name": "蔡依林",
+   "q": "蔡依林",
+   "cat": "人物",
+   "do": [],
+   "talk": [],
+   "y": 0.0,
+   "news7": 14,
+   "news_p7": 86,
+   "news_capped": true,
+   "social": {
+    "Threads": 25.1
+   },
+   "mentions": {},
+   "x": 0.8,
+   "talk_trend": "down",
+   "days": 2,
+   "first": "2026-11-20",
+   "quad": "talk"
+  },
+  {
+   "name": "全聯",
+   "q": "全聯",
+   "cat": "品牌商品",
+   "do": [],
+   "talk": [],
+   "y": 0.0,
+   "news7": 26,
+   "news_p7": 30,
+   "news_capped": false,
+   "mentions": {},
+   "x": 0.72,
+   "talk_trend": "flat",
+   "days": 1,
+   "first": "2026-11-24",
+   "quad": "talk"
+  },
+  {
+   "name": "Coach",
+   "q": "Coach",
+   "cat": "品牌商品",
+   "do": [],
+   "talk": [],
+   "y": 0.0,
+   "news7": 21,
+   "news_p7": 16,
+   "news_capped": false,
+   "mentions": {},
+   "x": 0.67,
+   "talk_trend": "flat",
+   "days": 2,
+   "first": "2026-11-26",
+   "quad": "talk"
+  },
+  {
    "name": "星巴克",
-   "q": "星巴克 聯名",
+   "q": "星巴克 DINOTAENG",
    "cat": "品牌商品",
    "do": [],
    "talk": [
@@ -280,26 +405,104 @@
     }
    ],
    "y": 0.0,
-   "news7": 27,
-   "news_p7": 3,
+   "news7": 11,
+   "news_p7": 0,
    "news_capped": false,
    "mentions": {
     "時尚媒體": 1
    },
-   "x": 0.82,
+   "x": 0.64,
    "talk_trend": "up",
-   "days": 3,
+   "days": 4,
    "first": "2026-11-29",
    "quad": "talk"
+  },
+  {
+   "name": "小米",
+   "q": "小米 HyperOS",
+   "cat": "品牌商品",
+   "do": [],
+   "talk": [
+    {
+     "src": "Mobile01",
+     "title": "小米17T pro可更新HyperOS4了"
+    }
+   ],
+   "y": 0.0,
+   "news7": 8,
+   "news_p7": 2,
+   "news_capped": false,
+   "mentions": {
+    "Mobile01": 1
+   },
+   "x": 0.58,
+   "talk_trend": "up",
+   "days": 3,
+   "first": "2026-11-10",
+   "quad": "talk"
+  },
+  {
+   "name": "Panasonic",
+   "q": "Panasonic",
+   "cat": "品牌商品",
+   "do": [],
+   "talk": [],
+   "y": 0.0,
+   "news7": 9,
+   "news_p7": 19,
+   "news_capped": false,
+   "mentions": {},
+   "x": 0.5,
+   "talk_trend": "down",
+   "days": 3,
+   "first": "2026-11-20",
+   "quad": "talk"
+  },
+  {
+   "name": "爭鮮",
+   "q": "爭鮮 iPASS MONEY",
+   "cat": "飲食",
+   "do": [],
+   "talk": [
+    {
+     "src": "PTT",
+     "title": "[情報] iPASS MONEY 爭鮮餐飲集團 299-50 優惠券"
+    }
+   ],
+   "y": 0.0,
+   "news7": 2,
+   "news_p7": 0,
+   "news_capped": false,
+   "mentions": {
+    "PTT": 1
+   },
+   "x": 0.34,
+   "talk_trend": "flat",
+   "days": 2,
+   "first": "2026-11-29",
+   "quad": "low"
+  },
+  {
+   "name": "CASETiFY",
+   "q": "CASETiFY",
+   "cat": "品牌商品",
+   "do": [],
+   "talk": [],
+   "y": 0.0,
+   "mentions": {},
+   "x": 0.3,
+   "days": 5,
+   "first": "2026-11-24",
+   "quad": "low"
   }
  ],
  "quads": {
-  "quiet": 0,
+  "quiet": 1,
   "hit": 5,
-  "new": 0,
+  "new": 1,
   "hype": 0,
-  "talk": 5,
-  "low": 0
+  "talk": 11,
+  "low": 2
  },
  "src_do": [
   "App 下載",
@@ -324,6 +527,9 @@
  "social_at": "2026-12-02",
  "hist_days": 30,
  "model": "gemini-3.5-flash-lite",
- "errs": [],
- "updatedAt": "2026-12-02T14:44:53Z"
+ "errs": [
+  "Pokémon GO 新聞: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Pok%C3%A9mon%22+%22GO%22+%22%E9%AB%98%E9%9B%84%22+when%3A14d&hl=zh-TW&gl=TW",
+  "CASETiFY 新聞: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22CASETiFY%22+when%3A14d&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant"
+ ],
+ "updatedAt": "2026-12-02T20:44:54Z"
 }
