@@ -2,6 +2,12 @@
  "tw": [
   {
    "source": "中央社",
+   "title": "茂林：美系客戶調價影響大　衝刺穿戴及消費產品",
+   "url": "https://www.cna.com.tw/news/afe/202612020327.aspx",
+   "at": "2026-12-02T13:28:16Z"
+  },
+  {
+   "source": "中央社",
    "title": "英「最難」資安測試花5個月打造　OpenAI模型6小時內破解",
    "url": "https://www.cna.com.tw/news/ait/202612020324.aspx",
    "at": "2026-12-02T13:23:07Z"
@@ -43,12 +49,6 @@
    "at": "2026-12-02T12:29:45Z"
   },
   {
-   "source": "中央社",
-   "title": "全台最大地熱案場　將捷四磺子坪2期電廠獲籌設許可",
-   "url": "https://www.cna.com.tw/news/afe/202612020312.aspx",
-   "at": "2026-12-02T12:14:40Z"
-  },
-  {
    "source": "公視",
    "title": "台南七股魚塭周邊出現廢棄黃土 環團憂下雨污水危及養殖水質",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9Gckl5eW9oTU5vb0xCTUIzdWdKSDFmc2VreFFhS01vR2x1M29ONjlYMGVoUWZfYVpiUzNQUDNzdFNVM2k1Q3BZald0UThwZG8?oc=5",
@@ -78,8 +78,15 @@
    "source": "Guardian",
    "title": "Tributes pour in for famed investor Warren Buffett, the ‘Oracle of Omaha’ who dies aged 96",
    "url": "https://www.theguardian.com/business/live/2026/dec/02/tributes-warren-buffett-death-oil-prices-climb-berkeley-housebuilders-live-updates",
-   "at": "2026-12-02T14:24:23Z",
+   "at": "2026-12-02T14:44:16Z",
    "sec": "Business"
+  },
+  {
+   "source": "Guardian",
+   "title": "Risk of Ukraine war spreading to other countries has grown in an alarming way, Rubio says ",
+   "url": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates",
+   "at": "2026-12-02T14:41:55Z",
+   "sec": "World news"
   },
   {
    "source": "Guardian",
@@ -107,13 +114,6 @@
    "title": "Russia would gain foothold in Estonia in military attack, war simulation finds",
    "url": "https://www.theguardian.com/world/2026/dec/02/russia-estonia-nato-war-simulation",
    "at": "2026-12-02T13:56:04Z",
-   "sec": "World news"
-  },
-  {
-   "source": "Guardian",
-   "title": "Risk of Ukraine war spreading to other countries has grown in an alarming way, Rubio says ",
-   "url": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates",
-   "at": "2026-12-02T13:54:29Z",
    "sec": "World news"
   },
   {
@@ -655,7 +655,7 @@
     23,
     24,
     39,
-    42
+    43
    ],
    "days7": [
     "2026-11-26",
@@ -671,7 +671,7 @@
  "signals": {
   "gdelt": {
    "vol": 2.783,
-   "vol_ratio": 1.25,
+   "vol_ratio": 1.18,
    "tone": 0.88,
    "tone_at": "2026-12-02T12:33:28Z",
    "spark": [
@@ -690,7 +690,7 @@
     2.534,
     2.783
    ],
-   "at": "2026-12-02T13:10:46Z"
+   "at": "2026-12-02T14:44:53Z"
   },
   "wiki": {
    "zh": [
@@ -750,20 +750,52 @@
   },
   "hot": [
    {
+    "term": "OpenAI",
+    "n": 5,
+    "src": 5,
+    "sources": [
+     "HN",
+     "OpenAI changelog",
+     "TechCrunch",
+     "iThome",
+     "中央社"
+    ],
+    "sample": {
+     "title": "英「最難」資安測試花5個月打造　OpenAI模型6小時內破解",
+     "url": "https://www.cna.com.tw/news/ait/202612020324.aspx"
+    },
+    "hot": true
+   },
+   {
     "term": "資安",
-    "n": 6,
-    "src": 6,
+    "n": 5,
+    "src": 5,
     "sources": [
      "CIO Taiwan",
      "iThome",
      "中央社",
      "大紀元",
-     "富聯網",
      "鉅亨網"
     ],
     "sample": {
      "title": "英「最難」資安測試花5個月打造　OpenAI模型6小時內破解",
      "url": "https://www.cna.com.tw/news/ait/202612020324.aspx"
+    },
+    "hot": true
+   },
+   {
+    "term": "Anthropic",
+    "n": 6,
+    "src": 4,
+    "sources": [
+     "Anthropic",
+     "CoinDesk",
+     "HN",
+     "TechCrunch"
+    ],
+    "sample": {
+     "title": "Amazon releases free coding AI tool Ergo that takes on Anthr",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZ1NEXzRQcmU1YmhnRmRudEJqamhWS2ZzQVI2anpWalExdW9VT1ZGQ2VKS0tGeWhsQmRLeWNRcWRhRVEtS3BVd1pYZEpISVhwTkdlc29taXFYd25XeVdxZVZSSVlIYjFiU0dtWEg3MzluZW1ZclVNUGhielNJRWlDTk13LWNpUlRQWGtiUXhFM2htdXZ4S1VCQXFuYmxSS3ZiR2M3Tk96b1E2RURiZnF5Rk5mRGFmMnIwY2lRUGtTY2dzODZJTlE?oc=5"
     },
     "hot": true
    },
@@ -784,22 +816,6 @@
     "hot": true
    },
    {
-    "term": "駭客",
-    "n": 4,
-    "src": 4,
-    "sources": [
-     "TechNews 科技新",
-     "Yahoo股市",
-     "iThome",
-     "自由財經"
-    ],
-    "sample": {
-     "title": "網頁暗藏「隱形文字」悄悄奪權！AI 代理人恐淪駭客幫兇，專家揭三招守住主導權",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE51SHlPWk9HcW5xcFJrVE1aNkFDRXRCTFJXWEl3RERIUC1xdWQtcXZEYlJQdzlKNzhiTW4xWkNvYVZLWEZhVlVCZFNieUMwLXpINU5LaDhFRkJ1dTJSUTBua0s3cHg5dC1BWjNabHpaTzdkZTA?oc=5"
-    },
-    "hot": true
-   },
-   {
     "term": "攻擊",
     "n": 4,
     "src": 4,
@@ -812,36 +828,6 @@
     "sample": {
      "title": "【資安日報】12月2日，CISA警告駭客利用AI代理工具攻擊美國政府機關",
      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8tdXFxdXhhVnAyd0J0YXZVZmNGMmRBa20wMGpyaENiMHRGMVg2dUNXVy1sVEViUnpOb0J0ck5MSjFrS2l6cnJFbzM5OGNodw?oc=5"
-    },
-    "hot": true
-   },
-   {
-    "term": "Anthropic",
-    "n": 5,
-    "src": 3,
-    "sources": [
-     "Anthropic",
-     "CoinDesk",
-     "HN"
-    ],
-    "sample": {
-     "title": "Amazon releases free coding AI tool Ergo that takes on Anthr",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZ1NEXzRQcmU1YmhnRmRudEJqamhWS2ZzQVI2anpWalExdW9VT1ZGQ2VKS0tGeWhsQmRLeWNRcWRhRVEtS3BVd1pYZEpISVhwTkdlc29taXFYd25XeVdxZVZSSVlIYjFiU0dtWEg3MzluZW1ZclVNUGhielNJRWlDTk13LWNpUlRQWGtiUXhFM2htdXZ4S1VCQXFuYmxSS3ZiR2M3Tk96b1E2RURiZnF5Rk5mRGFmMnIwY2lRUGtTY2dzODZJTlE?oc=5"
-    },
-    "hot": true
-   },
-   {
-    "term": "OpenAI",
-    "n": 3,
-    "src": 3,
-    "sources": [
-     "OpenAI changelog",
-     "iThome",
-     "中央社"
-    ],
-    "sample": {
-     "title": "英「最難」資安測試花5個月打造　OpenAI模型6小時內破解",
-     "url": "https://www.cna.com.tw/news/ait/202612020324.aspx"
     },
     "hot": true
    },
@@ -891,24 +877,37 @@
     "hot": true
    },
    {
-    "term": "全台",
+    "term": "晶片",
+    "n": 3,
+    "src": 3,
+    "sources": [
+     "LINE TODAY",
+     "PTT",
+     "商傳媒"
+    ],
+    "sample": {
+     "title": "亞馬遜發表1.1兆參數開源模型Ergo！攜自研晶片Trainium3SR，寫程式效能稱霸美系開源| 數位時代",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZMmFqaEx1SVpYRzl1T0t1bHJkQmFCWmp0d3dfbVZwNFIxV1VZXzU1Zzg1WHhMUW9TRGtqMUVxUlhVVFJQQmtBTGFVdmJFWGVvWURncVZ3?oc=5"
+    },
+    "hot": true
+   },
+   {
+    "term": "台積",
     "n": 3,
     "src": 3,
     "sources": [
      "PTT",
-     "中央社",
-     "翻爆"
+     "公視新聞",
+     "永豐金證券"
     ],
     "sample": {
-     "title": "全台最大地熱案場　將捷四磺子坪2期電廠獲籌設許可",
-     "url": "https://www.cna.com.tw/news/afe/202612020312.aspx"
+     "title": "【零股排行榜】 盤中零股成交量TOP 20｜0050 元大台灣50、2330 台積電、00406A 主動中信台灣收益、0",
+     "url": "https://news.google.com/rss/articles/CBMirAVBVV95cUxOVUVDMHlmRmVRRWtEZkpORWVGbGpHSm5kN296Q3IzVDN4LU00YW9JaW9FMFJpT0ZFNHlxTjNpd256cVBUcm5ncHowMW1pMDFBTkUxVTFWVl9wenFQLXVzYnU0TXduVGNKX2pBMWh3bko4XzVEc2c1OUticDdULWN4N2ZBaXV1Mk1MbDZqOXNTMjZSWUFSeWFsNHFZSV9UZ2c2ZktKVWlOcFV1eUN3TDlvNUl6MlNQSlFRdlNnNWViU1llc2wxbmJNZXBXMkNnWXdlcTJhV2pwQ3hZSnAtMGZjeGRQYWVEbms2VFUzdHNIb1hfZmdJdTlNSHZGZGNZdVNsSGlGNkhQb1BHV1I0ZmxQMlF3LU1aSVJKTjJuMTRSZVIwV0FSZVAzTVFyTXNYTDdLdzRTdi1LNHB3b2pRdnBoU2JjU3dQVE5IVHdvVDZsMEVKa3VKbWNNd2NpZ2U3TzJxNjRCLXdLNnM5T2JybXlzNl8xcExNT1Q5bUo3YVZrem9zY2VyY1VBZnhZUDdmVmJ0dmxnOFA4SGlfTk5zM0Rlekp1TUwzV2gxQmxpMmlTbmVrMXVkLWh1TVdaUnBrbGhuSEh2U2tSaXhUVGVpbWRBRDNLZFRfcjU4UC1NUG5HZjJVSXBOSnl3d212TXBaa2o1VXZnbE8tZ3BFMnJNNkxwSEtPb2dTV1R6N1R3ZS1HUGZLOXZnOE9LUWpZbjlVTzBwSjRNckNxQjYzektSekp0d3JZTUd4Yllnd2hva2JSNGxBWWx5eHdfdUdoNXpka3RGVjdqNTFJaVBjZGpQRjdYcmdLLUxHeTdhMHVINTk4UEFQU3k0ZnpLOGlZVFlRWlYtUzU3VnlUNE0zV0FBMU8tay1aX09lakNPd0xJTmtYdVNVY0VZUnpqWVg0dlQ?oc=5"
     },
     "hot": true
    }
   ]
  },
- "errs": [
-  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
- ],
- "updatedAt": "2026-12-02T14:24:27Z"
+ "errs": [],
+ "updatedAt": "2026-12-02T14:44:53Z"
 }
