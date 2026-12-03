@@ -1,46 +1,6 @@
 {
  "items": [
   {
-   "d": "2026-12-02",
-   "t": "08:30",
-   "ts": 1796171400000,
-   "r": "澳",
-   "n": "GDP 季增",
-   "k": "data",
-   "imp": 3,
-   "ap": false,
-   "en": "GDP q/q",
-   "cur": "AUD",
-   "fc": "0.5%",
-   "pv": "0.4%"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "15:30",
-   "ts": 1796196600000,
-   "r": "瑞士",
-   "n": "CPI 月增",
-   "k": "data",
-   "imp": 3,
-   "ap": false,
-   "en": "CPI m/m",
-   "cur": "CHF",
-   "fc": "-0.2%",
-   "pv": "0.2%"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "16:40",
-   "ts": 1796200800000,
-   "r": "歐",
-   "n": "歐洲央行總裁 Lagarde 談話",
-   "k": "speech",
-   "imp": 2,
-   "ap": false,
-   "en": "ECB President Lagarde Speaks",
-   "cur": "EUR"
-  },
-  {
    "d": "2026-12-03",
    "t": "09:00",
    "ts": null,
@@ -1095,6 +1055,115 @@
    "imp": 1,
    "ap": false,
    "ex": "XKRX"
+  },
+  {
+   "d": "2027-01-01",
+   "t": null,
+   "ts": null,
+   "r": "台",
+   "n": "PMI／NMI（中經院）",
+   "k": "data",
+   "imp": 2,
+   "ap": true
+  },
+  {
+   "d": "2027-01-01",
+   "t": null,
+   "ts": null,
+   "r": "台",
+   "n": "台股休市：中華民國開國紀念日",
+   "k": "holiday",
+   "imp": 2,
+   "ap": false,
+   "ex": "TWSE"
+  },
+  {
+   "d": "2027-01-01",
+   "t": null,
+   "ts": null,
+   "r": "美",
+   "n": "美股休市：元旦",
+   "k": "holiday",
+   "imp": 2,
+   "ap": false,
+   "ex": "XNYS"
+  },
+  {
+   "d": "2027-01-01",
+   "t": null,
+   "ts": null,
+   "r": "德",
+   "n": "德股休市：元旦",
+   "k": "holiday",
+   "imp": 1,
+   "ap": false,
+   "ex": "XETR"
+  },
+  {
+   "d": "2027-01-01",
+   "t": null,
+   "ts": null,
+   "r": "港",
+   "n": "港股休市：一月一日",
+   "k": "holiday",
+   "imp": 1,
+   "ap": false,
+   "ex": "XHKG"
+  },
+  {
+   "d": "2027-01-01",
+   "t": null,
+   "ts": null,
+   "r": "日",
+   "n": "日股休市：年末年初休市；元旦",
+   "k": "holiday",
+   "imp": 1,
+   "ap": false,
+   "ex": "XJPX"
+  },
+  {
+   "d": "2027-01-01",
+   "t": null,
+   "ts": null,
+   "r": "韓",
+   "n": "韓股休市：元旦",
+   "k": "holiday",
+   "imp": 1,
+   "ap": false,
+   "ex": "XKRX"
+  },
+  {
+   "d": "2027-01-01",
+   "t": null,
+   "ts": null,
+   "r": "英",
+   "n": "英股休市：元旦",
+   "k": "holiday",
+   "imp": 1,
+   "ap": false,
+   "ex": "XLON"
+  },
+  {
+   "d": "2027-01-01",
+   "t": null,
+   "ts": null,
+   "r": "星",
+   "n": "新加坡股休市：元旦",
+   "k": "holiday",
+   "imp": 1,
+   "ap": false,
+   "ex": "XSES"
+  },
+  {
+   "d": "2027-01-01",
+   "t": null,
+   "ts": null,
+   "r": "中",
+   "n": "陸股休市：元旦",
+   "k": "holiday",
+   "imp": 1,
+   "ap": false,
+   "ex": "XSHG"
   }
  ],
  "hol": [
@@ -1491,11 +1560,11 @@
    "n": "復活節翌日"
   }
  ],
- "from": "2026-12-03",
- "to": "2026-12-31",
+ "from": "2026-12-04",
+ "to": "2027-01-01",
  "ff_until": "2026-12-04",
- "n": 90,
+ "n": 97,
  "errs": [],
  "src": "Forex Factory 週行事曆、FRED、證交所、交易所行事曆（holidays 套件）、公開資訊觀測站",
- "updatedAt": "2026-12-03T15:44:24Z"
+ "updatedAt": "2026-12-03T18:53:08Z"
 }
