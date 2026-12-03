@@ -1,10 +1,67 @@
 {
  "label": "排行（做）× 討論（說）",
- "line": "這幾天台灣消費者的注意力主要集中在年末影視強檔票房、串流音樂年度回顧，以及時尚精品與美妝節慶選禮。",
+ "line": "這幾天消費者的注意力集中在各大平台的年度音樂回顧、熱門電影票房以及數位串流話題。",
  "topics": [
   {
+   "name": "Spotify",
+   "q": "Spotify 年度回顧",
+   "cat": "App",
+   "do": [
+    {
+     "src": "App 下載",
+     "name": "Spotify - 音樂和 Podcast",
+     "how": "新進榜第 7 名"
+    },
+    {
+     "src": "Spotify",
+     "name": "BESTie - Love Options",
+     "how": "第 1 名"
+    },
+    {
+     "src": "Spotify",
+     "name": "Jess Lee - 甲乙丙丁 - 你我怎么两清",
+     "how": "第 2 名"
+    },
+    {
+     "src": "Spotify",
+     "name": "A2O - NEON (w/ A2O LITE)",
+     "how": "第 3 名"
+    }
+   ],
+   "talk": [
+    {
+     "src": "Mobile01",
+     "title": "Apple Music「音樂回憶 ’26」正式登場！全新回顧介面、歷年聆聽統計與年度排行榜同步公開"
+    },
+    {
+     "src": "時尚媒體",
+     "title": "Spotify 2026年度回顧來了！今年台灣年度熱門歌曲是盧廣仲的「這首」，最受歡迎台灣歌手依舊是「這位天王」"
+    },
+    {
+     "src": "時尚媒體",
+     "title": "Spotify 年度回顧出爐！為什麼 Z 世代這麼愛曬年度歌單？音樂品味如何成為社交名片"
+    }
+   ],
+   "y": 1.0,
+   "news7": 24,
+   "news_p7": 0,
+   "news_capped": false,
+   "social": {
+    "Threads": 15.6
+   },
+   "mentions": {
+    "Mobile01": 1,
+    "時尚媒體": 2
+   },
+   "x": 1.0,
+   "talk_trend": "up",
+   "days": 1,
+   "first": "2026-11-09",
+   "quad": "hit"
+  },
+  {
    "name": "飢餓遊戲：黎明收割",
-   "q": "飢餓遊戲 黎明收割 票房",
+   "q": "飢餓遊戲黎明收割",
    "cat": "影視",
    "do": [
     {
@@ -13,18 +70,25 @@
      "how": "本週票房第 1（5027 萬）"
     }
    ],
-   "talk": [],
+   "talk": [
+    {
+     "src": "時尚媒體",
+     "title": "兩代黑秘契相遇？《飢餓遊戲》演員伍迪·哈里遜與約瑟夫·扎達的跨世代對談！前輩忠告：別讓名氣沖昏頭"
+    }
+   ],
    "y": 0.95,
-   "news7": 14,
-   "news_p7": 15,
+   "news7": 23,
+   "news_p7": 35,
    "news_capped": false,
    "social": {
-    "Threads": 37.5,
+    "Threads": 104.8,
     "Dcard": 1
    },
-   "mentions": {},
-   "x": 0.87,
-   "talk_trend": "flat",
+   "mentions": {
+    "時尚媒體": 1
+   },
+   "x": 1.0,
+   "talk_trend": "down",
    "days": 3,
    "first": "2026-12-01",
    "quad": "hit"
@@ -42,11 +106,11 @@
    ],
    "talk": [],
    "y": 0.75,
-   "news7": 67,
-   "news_p7": 33,
+   "news7": 87,
+   "news_p7": 13,
    "news_capped": true,
    "social": {
-    "Threads": 20.6,
+    "Threads": 216,
     "Dcard": 30
    },
    "mentions": {},
@@ -54,56 +118,6 @@
    "talk_trend": "up",
    "days": 7,
    "first": "2026-11-14",
-   "quad": "hit"
-  },
-  {
-   "name": "天堂M",
-   "q": "天堂M",
-   "cat": "遊戲",
-   "do": [
-    {
-     "src": "App 營收",
-     "name": "天堂M",
-     "how": "爬升 57 名到第 10"
-    }
-   ],
-   "talk": [],
-   "y": 1.0,
-   "news7": 31,
-   "news_p7": 3,
-   "news_capped": false,
-   "mentions": {},
-   "x": 0.75,
-   "talk_trend": "up",
-   "days": 1,
-   "first": "2026-12-03",
-   "quad": "hit"
-  },
-  {
-   "name": "哥吉拉-0.0",
-   "q": "哥吉拉 0.0 票房",
-   "cat": "影視",
-   "do": [
-    {
-     "src": "電影票房",
-     "name": "哥吉拉-0.0",
-     "how": "本週票房第 2（1005 萬）"
-    }
-   ],
-   "talk": [],
-   "y": 0.87,
-   "news7": 7,
-   "news_p7": 4,
-   "news_capped": false,
-   "social": {
-    "Threads": 99.5,
-    "Dcard": 1
-   },
-   "mentions": {},
-   "x": 0.8,
-   "talk_trend": "up",
-   "days": 7,
-   "first": "2026-11-17",
    "quad": "hit"
   },
   {
@@ -119,45 +133,23 @@
    ],
    "talk": [],
    "y": 0.68,
-   "news7": 48,
-   "news_p7": 26,
-   "news_capped": false,
+   "news7": 63,
+   "news_p7": 37,
+   "news_capped": true,
+   "social": {
+    "Threads": 7,
+    "Dcard": 0
+   },
    "mentions": {},
-   "x": 0.85,
+   "x": 1.0,
    "talk_trend": "up",
    "days": 1,
    "first": "2026-11-14",
    "quad": "hit"
   },
   {
-   "name": "魔物獵人：旅人",
-   "q": "魔物獵人 旅人",
-   "cat": "遊戲",
-   "do": [
-    {
-     "src": "App 營收",
-     "name": "魔物獵人：旅人",
-     "how": "爬升 41 名到第 24"
-    }
-   ],
-   "talk": [],
-   "y": 0.86,
-   "news7": 15,
-   "news_p7": 11,
-   "news_capped": false,
-   "social": {
-    "Threads": 0.3
-   },
-   "mentions": {},
-   "x": 0.62,
-   "talk_trend": "flat",
-   "days": 5,
-   "first": "2026-11-29",
-   "quad": "hit"
-  },
-  {
    "name": "Netflix",
-   "q": "Netflix 排行",
+   "q": "Netflix 影集 榜",
    "cat": "影視",
    "do": [
     {
@@ -188,63 +180,76 @@
    ],
    "talk": [],
    "y": 1.0,
-   "news7": 8,
+   "news7": 7,
    "news_p7": 6,
    "news_capped": false,
+   "social": {
+    "Threads": 20.2
+   },
    "mentions": {},
-   "x": 0.48,
+   "x": 0.65,
    "talk_trend": "flat",
    "days": 4,
    "first": "2026-11-09",
-   "quad": "new"
+   "quad": "hit"
   },
   {
-   "name": "Spotify",
-   "q": "Spotify 音樂排行",
-   "cat": "音樂",
+   "name": "魔物獵人：旅人",
+   "q": "魔物獵人旅人",
+   "cat": "遊戲",
    "do": [
     {
-     "src": "App 下載",
-     "name": "Spotify - 音樂和 Podcast",
-     "how": "新進榜第 8 名"
-    },
-    {
-     "src": "Spotify",
-     "name": "Ronghao Li - 對等關係 (w/ A-Mei Chang)",
-     "how": "升 8 名到第 13"
-    },
-    {
-     "src": "Spotify",
-     "name": "Stefanie Sun - 開始懂了",
-     "how": "升 6 名到第 14"
-    },
-    {
-     "src": "Spotify",
-     "name": "Pets Tseng - 一個人想著一個人",
-     "how": "升 7 名到第 15"
-    },
-    {
-     "src": "Spotify",
-     "name": "郭家瑋 - 過了幾天(合唱版) (w/ DIOR 大穎)",
-     "how": "升 7 名到第 16"
+     "src": "App 營收",
+     "name": "魔物獵人：旅人",
+     "how": "爬升 35 名到第 30"
     }
    ],
    "talk": [],
-   "y": 1.0,
-   "news7": 2,
-   "news_p7": 2,
+   "y": 0.8,
+   "news7": 16,
+   "news_p7": 14,
    "news_capped": false,
+   "social": {
+    "Threads": 26.4
+   },
    "mentions": {},
-   "x": 0.24,
+   "x": 0.83,
    "talk_trend": "flat",
+   "days": 5,
+   "first": "2026-11-29",
+   "quad": "hit"
+  },
+  {
+   "name": "天堂M",
+   "q": "天堂M",
+   "cat": "遊戲",
+   "do": [
+    {
+     "src": "App 營收",
+     "name": "天堂M",
+     "how": "爬升 52 名到第 15"
+    }
+   ],
+   "talk": [],
+   "y": 0.97,
+   "news7": 17,
+   "news_p7": 0,
+   "news_capped": false,
+   "social": {
+    "Threads": 0,
+    "Dcard": 0
+   },
+   "mentions": {},
+   "x": 0.63,
+   "talk_trend": "up",
    "days": 1,
-   "first": "2026-11-09",
-   "quad": "new"
+   "first": "2026-12-03",
+   "quad": "hit"
   },
   {
    "name": "KKBOX",
-   "q": "KKBOX 風雲榜",
-   "cat": "音樂",
+   "q": "KKBOX REWIND",
+   "cat": "App",
    "do": [
     {
      "src": "KKBOX",
@@ -279,163 +284,223 @@
     }
    ],
    "y": 0.75,
-   "news7": 4,
-   "news_p7": 4,
+   "news7": 7,
+   "news_p7": 0,
    "news_capped": false,
+   "social": {
+    "Threads": 11.4
+   },
    "mentions": {
     "Mobile01": 1
    },
-   "x": 0.45,
-   "talk_trend": "flat",
+   "x": 0.72,
+   "talk_trend": "up",
    "days": 1,
    "first": "2026-12-03",
-   "quad": "new"
+   "quad": "hit"
   },
   {
-   "name": "楓之谷M",
-   "q": "楓之谷M",
+   "name": "絕區零",
+   "q": "絕區零",
    "cat": "遊戲",
    "do": [
     {
      "src": "App 營收",
-     "name": "楓之谷M - 奇幻冒險MMORPG",
-     "how": "爬升 37 名到第 42"
+     "name": "絕區零",
+     "how": "新進榜第 7 名"
     }
    ],
    "talk": [],
-   "y": 0.82,
-   "news7": 2,
-   "news_p7": 0,
+   "y": 0.9,
+   "news7": 11,
+   "news_p7": 7,
    "news_capped": false,
    "mentions": {},
-   "x": 0.24,
-   "talk_trend": "flat",
+   "x": 0.54,
+   "talk_trend": "up",
    "days": 1,
    "first": "2026-12-03",
-   "quad": "new"
+   "quad": "hit"
+  },
+  {
+   "name": "孫淑媚",
+   "q": "孫淑媚",
+   "cat": "人物",
+   "do": [
+    {
+     "src": "Google 熱搜",
+     "name": "孫淑媚",
+     "how": "搜尋 1000+"
+    }
+   ],
+   "talk": [
+    {
+     "src": "新聞焦點",
+     "title": "孫淑媚姐姐突發腦溢血昏迷！今晚送內湖三總 急發文求助"
+    }
+   ],
+   "y": 0.6,
+   "news7": 29,
+   "news_p7": 8,
+   "news_capped": false,
+   "mentions": {
+    "新聞焦點": 1
+   },
+   "x": 0.84,
+   "talk_trend": "up",
+   "days": 1,
+   "first": "2026-12-03",
+   "quad": "hit"
+  },
+  {
+   "name": "Apple Music",
+   "q": "Apple Music 音樂回憶",
+   "cat": "App",
+   "do": [],
+   "talk": [
+    {
+     "src": "Mobile01",
+     "title": "Apple Music「音樂回憶 ’26」正式登場！全新回顧介面、歷年聆聽統計與年度排行榜同步公開"
+    }
+   ],
+   "y": 0.0,
+   "news7": 15,
+   "news_p7": 0,
+   "news_capped": false,
+   "mentions": {
+    "Mobile01": 1
+   },
+   "x": 0.7,
+   "talk_trend": "up",
+   "days": 1,
+   "first": "2026-12-03",
+   "quad": "hype"
   },
   {
    "name": "黃仁勳",
-   "q": "黃仁勳 川普 H200",
+   "q": "黃仁勳",
    "cat": "人物",
    "do": [],
    "talk": [
     {
+     "src": "PTT",
+     "title": "[情報] 黃仁勳出席參議院公開聽證(中文直播)"
+    },
+    {
+     "src": "PTT",
+     "title": "[情報] Live: 黃仁勳 23:00 出席參議院聽證會"
+    },
+    {
      "src": "新聞焦點",
-     "title": "獅子大開口？美議員曝：川普親找黃仁勳談H200晶片對中銷售抽成"
+     "title": "美議員：輝達法務長答詢坦率多處說法與黃仁勳矛盾| 國際"
     }
    ],
    "y": 0.0,
-   "news7": 18,
-   "news_p7": 5,
-   "news_capped": false,
-   "social": {
-    "Threads": 24.1
-   },
+   "news7": 71,
+   "news_p7": 29,
+   "news_capped": true,
    "mentions": {
+    "PTT": 2,
     "新聞焦點": 1
    },
-   "x": 0.95,
+   "x": 1.0,
    "talk_trend": "up",
    "days": 7,
    "first": "2026-11-12",
    "quad": "talk"
   },
   {
-   "name": "Tesla",
-   "q": "Tesla 電動車",
-   "cat": "品牌商品",
-   "do": [],
-   "talk": [],
-   "y": 0.0,
-   "news7": 24,
-   "news_p7": 29,
-   "news_capped": false,
-   "mentions": {},
-   "x": 0.7,
-   "talk_trend": "flat",
-   "days": 2,
-   "first": "2026-11-18",
-   "quad": "talk"
-  },
-  {
-   "name": "DIOR",
-   "q": "Dior 週年慶",
-   "cat": "品牌商品",
-   "do": [
-    {
-     "src": "Spotify",
-     "name": "郭家瑋 過了幾天(合唱版) (w/ DIOR 大穎)",
-     "how": "在榜上第 16 名（沒有在爬）"
-    }
-   ],
-   "talk": [
-    {
-     "src": "Dcard 美妝",
-     "title": "Dior週年慶（1 則）"
-    }
-   ],
-   "y": 0.5,
-   "static": true,
-   "news7": 4,
-   "news_p7": 1,
-   "news_capped": false,
-   "mentions": {
-    "Dcard 美妝": 1
-   },
-   "x": 0.45,
-   "talk_trend": "up",
-   "days": 3,
-   "first": "2026-11-30",
-   "quad": "low"
-  },
-  {
    "name": "周子瑜",
-   "q": "周子瑜 VOGUE 封面",
+   "q": "周子瑜",
    "cat": "人物",
    "do": [],
    "talk": [
     {
-     "src": "時尚媒體",
-     "title": "封面人物｜再次，啟程，周子瑜 TZUYU ：「即使跌倒了，也要相信天不會真的塌下來，自己仍有站起來的勇氣。」"
+     "src": "新聞焦點",
+     "title": "周子瑜返台主持AAA！倒數2天先衝早餐店 美食清單曝光"
     }
    ],
    "y": 0.0,
-   "news7": 0,
-   "news_p7": 0,
+   "news7": 51,
+   "news_p7": 10,
    "news_capped": false,
-   "social": {
-    "Threads": 336
-   },
    "mentions": {
-    "時尚媒體": 1
+    "新聞焦點": 1
    },
-   "x": 0.4,
-   "talk_trend": "flat",
+   "x": 0.96,
+   "talk_trend": "up",
    "days": 2,
    "first": "2026-12-02",
-   "quad": "low"
+   "quad": "talk"
   },
   {
-   "name": "CHANEL",
-   "q": "CHANEL 佳節選禮 珠寶",
+   "name": "UGG",
+   "q": "UGG 雪靴 穿搭",
    "cat": "品牌商品",
    "do": [],
    "talk": [
     {
      "src": "時尚媒體",
-     "title": "心意是最美好的禮物！CHANEL 2026佳節選禮：珠寶腕錶七大系列推薦"
+     "title": "UGG雪靴怎麼搭？超模都在穿的「UGG＋Baggy寬褲」7種秋冬時髦公式，保暖又不顯臃腫！"
     }
    ],
    "y": 0.0,
-   "news7": 1,
+   "news7": 6,
    "news_p7": 0,
    "news_capped": false,
    "mentions": {
     "時尚媒體": 1
    },
-   "x": 0.25,
-   "talk_trend": "flat",
+   "x": 0.52,
+   "talk_trend": "up",
+   "days": 1,
+   "first": "2026-12-03",
+   "quad": "talk"
+  },
+  {
+   "name": "春水堂",
+   "q": "春水堂 菜單",
+   "cat": "飲食",
+   "do": [],
+   "talk": [
+    {
+     "src": "時尚媒體",
+     "title": "2026春水堂菜單推薦TOP10！珍珠奶茶、功夫麵以外這8道也必點"
+    }
+   ],
+   "y": 0.0,
+   "news7": 4,
+   "news_p7": 1,
+   "news_capped": false,
+   "mentions": {
+    "時尚媒體": 1
+   },
+   "x": 0.45,
+   "talk_trend": "up",
+   "days": 1,
+   "first": "2026-12-03",
+   "quad": "low"
+  },
+  {
+   "name": "神魔之塔",
+   "q": "神魔之塔 約會大作戰",
+   "cat": "遊戲",
+   "do": [],
+   "talk": [
+    {
+     "src": "新聞焦點",
+     "title": "《神魔之塔》與《約會大作戰》合作活動12/7 開跑一系列合作角色與心動之約活動即將登場《Tower of Saviors》"
+    }
+   ],
+   "y": 0.0,
+   "news7": 3,
+   "news_p7": 0,
+   "news_capped": false,
+   "mentions": {
+    "新聞焦點": 1
+   },
+   "x": 0.4,
+   "talk_trend": "up",
    "days": 1,
    "first": "2026-12-03",
    "quad": "low"
@@ -443,11 +508,11 @@
  ],
  "quads": {
   "quiet": 0,
-  "hit": 6,
-  "new": 4,
-  "hype": 0,
-  "talk": 2,
-  "low": 3
+  "hit": 10,
+  "new": 0,
+  "hype": 1,
+  "talk": 3,
+  "low": 2
  },
  "src_do": [
   "App 下載",
@@ -461,17 +526,16 @@
   "電影票房"
  ],
  "src_talk": [
-  "Dcard 美妝",
-  "LINE TODAY",
+  "Dcard 穿搭",
   "Mobile01",
   "PTT",
   "新聞焦點",
   "時尚媒體",
   "社群（Threads・Dcard・IG）"
  ],
- "social_at": "2026-12-02",
+ "social_at": "2026-12-03",
  "hist_days": 30,
  "model": "gemini-3.5-flash-lite",
  "errs": [],
- "updatedAt": "2026-12-03T09:08:37Z"
+ "updatedAt": "2026-12-03T15:12:31Z"
 }
