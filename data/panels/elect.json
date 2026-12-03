@@ -62,10 +62,10 @@
       227,
       197,
       189,
-      101,
-      13
+      103,
+      22
      ],
-     "n14": 3511,
+     "n14": 3522,
      "topics": [
       [
        "補助／發錢",
@@ -190,10 +190,10 @@
       129,
       35,
       26,
-      107,
-      10
+      109,
+      12
      ],
-     "n14": 1701,
+     "n14": 1705,
      "topics": [
       [
        "觀光／城市活動",
@@ -301,13 +301,13 @@
       112,
       113,
       50,
-      9
+      27
      ],
-     "n14": 1480,
+     "n14": 1498,
      "topics": [
       [
        "補助／發錢",
-       120
+       127
       ],
       [
        "交通建設",
@@ -429,9 +429,9 @@
       40,
       20,
       4,
-      0
+      1
      ],
-     "n14": 729,
+     "n14": 730,
      "topics": [
       [
        "觀光／城市活動",
@@ -553,13 +553,13 @@
      "news": [
       128,
       229,
-      96,
+      97,
       47,
       19,
       13,
-      0
+      1
      ],
-     "n14": 1145,
+     "n14": 1147,
      "topics": [
       [
        "產業／AI 科技",
@@ -627,7 +627,7 @@
  "wind": [
   {
    "topic": "補助／發錢",
-   "score": 1.55,
+   "score": 1.56,
    "cities": [
     "台中",
     "台北",
@@ -638,7 +638,7 @@
   },
   {
    "topic": "產業／AI 科技",
-   "score": 1.0,
+   "score": 0.99,
    "cities": [
     "台中",
     "台北",
@@ -660,7 +660,7 @@
   },
   {
    "topic": "交通建設",
-   "score": 0.9,
+   "score": 0.89,
    "cities": [
     "台中",
     "台北",
@@ -705,7 +705,10 @@
   "2026-12-03"
  ],
  "pollsAt": "2026-10-11",
- "errs": [],
+ "errs": [
+  "新聞 陳亭妃: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%E9%99%B3%E4%BA%AD%E5%A6%83%22&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
+  "新聞 黃國昌: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%E9%BB%83%E5%9C%8B%E6%98%8C%22&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant"
+ ],
  "src": "Polymarket 公開報價（只看不押）＋ 情報站收進來的新聞與 PTT 標題 ＋ 手動整理民調",
- "updatedAt": "2026-12-03T01:39:42Z"
+ "updatedAt": "2026-12-03T02:13:16Z"
 }
