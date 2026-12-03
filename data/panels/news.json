@@ -293,9 +293,9 @@
     4,
     0,
     8,
-    32,
+    33,
     55,
-    60,
+    59,
     11
    ],
    "days7": [
@@ -625,13 +625,6 @@
      "kw": "廟宇 OR 媽祖 OR 民間信仰"
     },
     {
-     "source": "BBC",
-     "title": "鞋盒內12枚「一文不值」的中國老銀元 以2.8萬英鎊拍賣成交",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LN2NScVFwcTJIRXYzUHozOTRVR05pSW52RG1FMnB4RFpNX2VOT01vQ2JwcGZnTlh6UElYYXdmbUxJWnEyR3RsQkZvSEYxeGV6Y2J1UUR2NWY2THhoV2EtSGl2ejZrVFHSAWxBVV95cUxOUUh0VVpNNzI3N3hPWlo4X3JiSmJNRE5lTW9ESHgzY2JGdVl6T0pOYkZpRVNjelFDbkVXdEJhN21mUmN0TFdMazAyVXB3MWVlTzlEUHR0dk4wSzhGT3l4U1I2cUxoWUNoTXhLV18?oc=5",
-     "at": "2026-11-29T03:25:22Z",
-     "kw": "紀念幣 OR 錢幣 拍賣"
-    },
-    {
      "source": "Zeek玩家誌",
      "title": "誠品生活新店「聖誕奇遇村」12/12耶誕派對登場！兒童專屬二手玩具市集與全台逾50場親子活動同步展開",
      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSb0RmVUxuVFNmQ3BIRGU2SEMtME5DYjZXYlVYM1hlMlhwRDg2dThhbm03VTMtX01TcEFzX25XLXdXQ3E1X1JvWWVMQ181MTJPbGc?oc=5",
@@ -644,11 +637,18 @@
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Id3ZfVVBPQVpyQzZpai1NeXNCTnFuZkU5WEFRN2k5NnhHb3pzOWtPMlJUVU42a0tYR0FhNVRHaTdNNlJXODhSWjlQbVFYTUE0NU5vTm5fcFFaZHFjUVRSOEJWWXRYRGVvNHY1T0FIcXhkLVFBTDZaLUJlUQ?oc=5",
      "at": "2026-11-30T16:30:00Z",
      "kw": "灣區 OR 舊金山 OR 加州 台灣人"
+    },
+    {
+     "source": "Yahoo新聞",
+     "title": "逆襲成功！「北屯班長」當選台中市議員 段體佩：終於贏了",
+     "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxQajF5eUdmZEV2cnNQSFdWSWxFVG5JdUx1ZFRXdjVnenRLUU02bjVEbmVYN2xDRnJEWThOX09uR0NwUi1BNG1XdTUwa04tRWVZVWhYSjJsQlplQlBLTHRiYXpIUkJiU3ZJOEtsQmttckR0RWd3eDNSZTZGa0JVVm1hNEdFVHZFUWRPcWJnNlFsYUQ4NFkyWV9CYWdFUHAxWWpJY0FKQ1BRTE1KdWFVNXpJZVREM0o5SFdMbTY1YzZKaFlFNXpobElqX0Vyd3ZBTzZyWVZ3MTVDNm9iZlRvOGMwcXE3UUk0Mi1ydFNFU3pPenZtZWxyOXYxODNGS08tQ1FPYzZHY1BEMm9yaDRiM3pTYWJ6Y0Z3WERYU3RkZlRZOHFtZ0dFcG4wcUNnYko2Nm1SXzA0NzlDMk5TYWpYbGNCVHNUOWhnN2FCNXFHdlE5TFYweFNjZ2RJR1N5bzBsMWlt?oc=5",
+     "at": "2026-11-29T04:10:44Z",
+     "kw": "潭子 OR 台中 北屯"
     }
    ],
    "daily7": [
     5,
-    8,
+    6,
     19,
     32,
     30,
@@ -900,6 +900,8 @@
    }
   ]
  },
- "errs": [],
- "updatedAt": "2026-12-03T21:39:39Z"
+ "errs": [
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
+ ],
+ "updatedAt": "2026-12-03T21:55:49Z"
 }
