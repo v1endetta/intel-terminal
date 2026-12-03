@@ -3,24 +3,31 @@
   "lanes": [
    {
     "from": "Shanghai",
+    "to": "Genoa",
+    "chg": 16.0,
+    "v": 5577.0,
+    "name": "上海→熱那亞"
+   },
+   {
+    "from": "Shanghai",
+    "to": "Rotterdam",
+    "chg": 15.0,
+    "v": 3994.0,
+    "name": "上海→鹿特丹"
+   },
+   {
+    "from": "Shanghai",
     "to": "New York",
-    "chg": -7.0,
-    "v": 7615.0,
+    "chg": -3.0,
+    "v": 7405.0,
     "name": "上海→紐約"
    },
    {
     "from": "Shanghai",
     "to": "Los Angeles",
-    "chg": -8.0,
-    "v": 6437.0,
+    "chg": 4.0,
+    "v": 6696.0,
     "name": "上海→洛杉磯"
-   },
-   {
-    "from": "Shanghai",
-    "to": "Genoa",
-    "chg": 8.0,
-    "v": 4802.0,
-    "name": "上海→熱那亞"
    }
   ],
   "wci": {
@@ -111,7 +118,22 @@
    "chg": -0.51
   }
  ],
- "storms": [],
+ "storms": [
+  {
+   "name": "SIX",
+   "level": "Green",
+   "ll": [
+    175.4,
+    -10.2
+   ],
+   "from": "2026-12-03T12:00",
+   "to": "2026-12-03T12:00",
+   "sev": "Tropical Storm (maximum wind speed of 74 km/h)",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1001354&episodeid=1&eventtype=TC",
+   "near": [],
+   "id": "1001354-1"
+  }
+ ],
  "ports": [
   {
    "name": "上海洋山",
@@ -375,6 +397,22 @@
  ],
  "news": [
   {
+   "source": "Supply Chain Dive",
+   "title": "Paper, plastic groups respond to new tariff proposal",
+   "url": "https://www.supplychaindive.com/news/paper-plastic-groups-respond-to-new-tariff-proposal/876135/",
+   "at": "2026-12-03T22:53:38+08:00",
+   "hot": true,
+   "zh": "紙業與塑膠公會回應新關稅提案"
+  },
+  {
+   "source": "FreightWaves",
+   "title": "US rail freight climbs 6.6% in latest week as intermodal surges 10%",
+   "url": "https://www.freightwaves.com/news/us-rail-freight-climbs-6-6-in-latest-week-as-intermodal-surges-10",
+   "at": "2026-12-03T22:27:31+08:00",
+   "hot": false,
+   "zh": "美國鐵路貨運最新一周攀升 6.6%，複合運送暴增 10%"
+  },
+  {
    "source": "The Loadstar",
    "title": "Freightos faces shareholder showdown as founder turns up the heat",
    "url": "https://theloadstar.com/freightos-faces-shareholder-showdown-as-founder-turns-up-the-heat/",
@@ -535,14 +573,6 @@
    "zh": "Avianca Cargo任命新執行長接替離職的迪亞哥・埃利亞斯"
   },
   {
-   "source": "FreightWaves",
-   "title": "Cold chain logistics adds 120,000-square-foot refrigerated warehouse at Port of Wilmington, NC",
-   "url": "https://www.freightwaves.com/news/cold-chain-logistics-adds-120000-square-foot-refrigerated-warehouse-at-port-of-wilmington-nc",
-   "at": "2026-12-03T01:35:43+08:00",
-   "hot": true,
-   "zh": "冷鏈物流業者在北卡羅來納州威爾明頓港新增12萬平方英尺冷藏倉庫"
-  },
-  {
    "source": "Supply Chain Dive",
    "title": "Dollar Tree feels weight of tighter trucking market, fuel costs",
    "url": "https://www.supplychaindive.com/news/dollar-tree-feels-weight-of-tighter-trucking-market-fuel-costs/875878/",
@@ -557,18 +587,10 @@
    "at": "2026-12-02T23:30:07+08:00",
    "hot": false,
    "zh": "沒有繼承人的女王：為什麼莫斯科的大型貨機與世界絕緣"
-  },
-  {
-   "source": "Supply Chain Dive",
-   "title": "La-Z-Boy targets fiscal 2028 finish for distribution overhaul",
-   "url": "https://www.supplychaindive.com/news/la-z-boy-targets-fiscal-2028-finish-for-distribution-overhaul/876020/",
-   "at": "2026-12-02T23:16:00+08:00",
-   "hot": false,
-   "zh": "La-Z-Boy目標在2028會計年度完成物流配送重整"
   }
  ],
  "threat": [],
  "errs": [],
  "src": "Drewry World Container Index（分航線）、Freightos FBX（只顯示變動，不顯示報價）、GDACS 全球熱帶氣旋（歐盟 JRC）、FreightWaves／Supply Chain Dive／The Loadstar",
- "updatedAt": "2026-12-03T14:18:58Z"
+ "updatedAt": "2026-12-03T15:19:42Z"
 }
