@@ -75,6 +75,13 @@
  ],
  "intl": [
   {
+   "source": "Guardian",
+   "title": "Burnham delays water industry bill after demanding route to public ownership",
+   "url": "https://www.theguardian.com/business/2026/dec/04/burnham-delays-water-industry-bill-after-demanding-route-to-public-ownership",
+   "at": "2026-12-04T19:37:56Z",
+   "sec": "Business"
+  },
+  {
    "source": "BBC",
    "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
    "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
@@ -82,7 +89,7 @@
   },
   {
    "source": "Guardian",
-   "title": "Burnham and Macron rebuke Russia for ‘crude disinformation’ over supposed Kaliningrad plot",
+   "title": "Burnham and Macron rebuke Russia’s ‘crude disinformation’ over supposed Kaliningrad plot",
    "url": "https://www.theguardian.com/world/2026/dec/04/burnham-and-macron-rebuke-russia-for-crude-disinformation-over-supposed-kaliningrad-plot",
    "at": "2026-12-04T18:49:14Z",
    "sec": "World news"
@@ -145,13 +152,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
    "at": "2026-12-04T16:07:39Z",
    "sec": "World news"
-  },
-  {
-   "source": "Guardian",
-   "title": "What has gone wrong at UK social housing specialist Vistry Group?",
-   "url": "https://www.theguardian.com/business/2026/dec/04/what-has-gone-wrong-at-uk-social-housing-specialist-vistry-group",
-   "at": "2026-12-04T16:00:00Z",
-   "sec": "Business"
   }
  ],
  "groups": [
@@ -749,15 +749,15 @@
   "hot": [
    {
     "term": "資安",
-    "n": 7,
-    "src": 7,
+    "n": 6,
+    "src": 6,
     "sources": [
      "CMoney投資網誌",
      "iThome",
      "商傳媒",
      "經濟日報",
-     "自由時報",
-     "鉅亨網"
+     "鉅亨網",
+     "青年日報"
     ],
     "sample": {
      "title": "遠傳旗下數聯資安登興櫃，揭露自研AI資安技術及三大發展方向",
@@ -844,21 +844,6 @@
     "hot": true
    },
    {
-    "term": "資安署",
-    "n": 3,
-    "src": 3,
-    "sources": [
-     "經濟日報",
-     "自由時報",
-     "青年日報"
-    ],
-    "sample": {
-     "title": "防駭客入侵竄改電子看板！資安署發布新規祭出4大防護措施",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1tLWR6Q3NvOVlJcUpEMjljSG9BSTluRlZtbFU4NUY3Nmg2VU12blRmS0dMSEZiV3ZHRW15dG1telNzLUkzQkNjTzQyRjhadmZZaTVGOHBZbDY?oc=5"
-    },
-    "hot": true
-   },
-   {
     "term": "聯合",
     "n": 3,
     "src": 3,
@@ -889,7 +874,7 @@
     "hot": true
    },
    {
-    "term": "醫院",
+    "term": "生醫",
     "n": 3,
     "src": 3,
     "sources": [
@@ -902,11 +887,25 @@
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBRTEVaNngxVUkzSzlheHBMZC1CTTRQQ1d2bXQtZ1MyZEZSSDYzQW01d21tc3FESlJaaU84YzhrM0ZSTENsTVMxSnFUZVBDbHRIZlk3YVlpc2ZZVmxmOHZHWVg5bUZPRkh3?oc=5"
     },
     "hot": true
+   },
+   {
+    "term": "Anthropic",
+    "n": 3,
+    "src": 2,
+    "sources": [
+     "Anthropic",
+     "Bloomberg.co"
+    ],
+    "sample": {
+     "title": "King Charles Gathers Nvidia, Anthropic in AI Guardrails Push",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcEtId25iVXI5cEszSHoyR0VkM2pxSjBQSkJsdDQwOTM5MHVycDBMclNwMjJ3d2tqaUNnSXNlRmhrMHotTzM5Wjd6cno0NjR5ZDFFM1hBcnMwUlJHcjJfNVRzVzhxc2dPOEdKdm9lZV9Ea3JqcG16aFd0aG5xR0FhRlNCNUYzLXVqSzR2UjJoMGoxYy1SM0VJcndxUkM1bmlhSHNhZm11SS05QldiczJrb0hCdXo?oc=5"
+    },
+    "hot": false
    }
   ]
  },
  "errs": [
   "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
  ],
- "updatedAt": "2026-12-04T19:24:22Z"
+ "updatedAt": "2026-12-04T19:43:51Z"
 }
