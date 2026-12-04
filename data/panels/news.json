@@ -78,8 +78,14 @@
    "source": "Guardian",
    "title": "UK’s FTSE 100 share index hits record high; US economy sheds jobs in November – business l",
    "url": "https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates",
-   "at": "2026-12-04T14:21:49Z",
+   "at": "2026-12-04T14:37:40Z",
    "sec": "Business"
+  },
+  {
+   "source": "BBC",
+   "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-04T14:36:12Z"
   },
   {
    "source": "Guardian",
@@ -94,12 +100,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
    "at": "2026-12-04T14:14:50Z",
    "sec": "World news"
-  },
-  {
-   "source": "BBC",
-   "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-04T14:12:33Z"
   },
   {
    "source": "Guardian",
@@ -652,8 +652,8 @@
     1,
     1,
     4,
-    8,
-    25,
+    9,
+    26,
     32,
     57
    ],
@@ -909,6 +909,8 @@
    }
   ]
  },
- "errs": [],
- "updatedAt": "2026-12-04T14:24:00Z"
+ "errs": [
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
+ ],
+ "updatedAt": "2026-12-04T14:39:16Z"
 }
