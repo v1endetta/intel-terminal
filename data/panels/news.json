@@ -651,8 +651,8 @@
    "daily7": [
     2,
     4,
-    10,
-    25,
+    9,
+    24,
     33,
     57,
     1
@@ -912,6 +912,8 @@
    }
   ]
  },
- "errs": [],
- "updatedAt": "2026-12-04T16:47:23Z"
+ "errs": [
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
+ ],
+ "updatedAt": "2026-12-04T17:09:32Z"
 }
