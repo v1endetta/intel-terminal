@@ -747,13 +747,12 @@
   "hot": [
    {
     "term": "OpenAI",
-    "n": 7,
-    "src": 6,
+    "n": 6,
+    "src": 5,
     "sources": [
      "AAstocks",
      "Bloomberg.co",
      "CRN",
-     "TechCrunch",
      "Unite.AI",
      "流動日報"
     ],
@@ -825,21 +824,6 @@
     "hot": true
    },
    {
-    "term": "資安",
-    "n": 4,
-    "src": 3,
-    "sources": [
-     "CIO Taiwan",
-     "iThome",
-     "商傳媒"
-    ],
-    "sample": {
-     "title": "遠傳旗下數聯資安登興櫃，揭露自研AI資安技術及三大發展方向",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1JMUhsc3JwS0JaSFNQVTJWWWNUalJsUWoweXBkREJueHpHOVdqV2NtTWFGUlp5Z19LRlBmS3pLdTQ4UTl0ZFVRNWViVDZFQQ?oc=5"
-    },
-    "hot": true
-   },
-   {
     "term": "媽祖",
     "n": 3,
     "src": 3,
@@ -895,11 +879,25 @@
      "url": "https://www.theguardian.com/business/2026/dec/04/burnham-delays-water-industry-bill-after-demanding-route-to-public-ownership"
     },
     "hot": false
+   },
+   {
+    "term": "輝達",
+    "n": 3,
+    "src": 2,
+    "sources": [
+     "PTT",
+     "自由財經"
+    ],
+    "sample": {
+     "title": "AI類股全倒！輝達延後提交財報文件早盤重摔9％ 台積電ADR跌5％",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pMURrdkpIVTlVeE9aampGenQtdmt5T1U1NldfVlVkd25uMHZGLXpGNkQ5cFd4Vk5rLTM1TUl5NjdDaWJNWUllMW05VlVHVUdhZEtZdTd5bDltV3VIV0R30gFkQVVfeXFMTURCa3VkLUZvTTl2ZVdEbW5tMExPX0NULTFMY0NZLThmc09YVTNVbzAyODFCcU1KdnFhcmVKZGpRaTBxeHlxYVBmVU5kWm51VGJTeDY5QmZRdll1bEEzQk9UYmxfUg?oc=5"
+    },
+    "hot": false
    }
   ]
  },
  "errs": [
   "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
  ],
- "updatedAt": "2026-12-04T22:40:53Z"
+ "updatedAt": "2026-12-04T23:02:38Z"
 }
