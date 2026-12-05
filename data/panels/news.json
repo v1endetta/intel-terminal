@@ -2,6 +2,12 @@
  "tw": [
   {
    "source": "中央社",
+   "title": "紐時：輝達、蘋果仍仰賴台製晶片　台積電亞利桑那廠難改變現況",
+   "url": "https://www.cna.com.tw/news/aopl/202612050141.aspx",
+   "at": "2026-12-05T07:43:56Z"
+  },
+  {
+   "source": "中央社",
    "title": "NGO國際人才計畫結訓　外交部盼學員開拓合作契機",
    "url": "https://www.cna.com.tw/news/aipl/202612050135.aspx",
    "at": "2026-12-05T07:19:43Z"
@@ -41,12 +47,6 @@
    "title": "泰國聯手輝達培育AI開發人才　5萬組免費API金鑰開放申請",
    "url": "https://www.cna.com.tw/news/afe/202612050100.aspx",
    "at": "2026-12-05T05:21:25Z"
-  },
-  {
-   "source": "中央社",
-   "title": "賴總統：民主無回頭路　團結一心才能守住民主防線",
-   "url": "https://www.cna.com.tw/news/aipl/202612050096.aspx",
-   "at": "2026-12-05T05:03:16Z"
   },
   {
    "source": "公視",
@@ -272,10 +272,10 @@
      "kw": "ChatGPT OR Claude OR Gemini 新功能 OR 新模型"
     },
     {
-     "source": "鉅亨網",
-     "title": "AI代理人導購流量暴增 黑五實際下單仍冷清",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1IbEZoYzh4SF9mb2txdVA1YkJVTWJwMnlZM1NxLTYyMmZBeHpxaURJbUJVb09TT294VFpycXl2NEs0WTU1cGhkZGY5SS0wUkk?oc=5",
-     "at": "2026-12-04T12:30:03Z",
+     "source": "商傳媒",
+     "title": "AWS 強化雲端資安 讓 AI Agent 擁有獨立身分憑證",
+     "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPcnFMU2V6aFBUZl9PQmtYeDdLOFRqYkE0bHBMWnJtNXMwNm1YcmJsamJSUzUyNWNhQXlqcXA5UjBzZlN5b0hBRkUwcDZOY2VZYXdJSXVmZzZEcm16cDM1QVBDOGFFRnlUcENHMmZOMVBmVEExbzZyOTVZSlIxc0ZETXo5TmF0RGctYXpnZWFYNEdYQ2hWS0d2X3ZKRUMwVVNQSmFZdlE3aDJ4akd5eXo0cmpnbW5XUGNiWWs0TGRHWDdRc1BlOVAySUV1QlJDVFZmNmJqb2JYekZ0ejJyNENzTnhzQXhjeHlMUHgtSWdVLTM0cGhPX05FZ3RXY3ZuVzV6alJrbWkxXzIxcmRkS25NX2h1N3Y3eDZ5S0s4WGNIOG9fVmtET0xWcUJNMXVSdHN1OFNSZ0w2azU?oc=5",
+     "at": "2026-12-05T04:25:39Z",
      "kw": "AI agent OR AI 代理人 OR 智慧代理"
     },
     {
@@ -289,7 +289,7 @@
    "daily7": [
     0,
     7,
-    18,
+    17,
     40,
     37,
     28,
@@ -547,8 +547,8 @@
     11,
     14,
     20,
-    79,
-    83
+    75,
+    85
    ],
    "days7": [
     "2026-11-29",
@@ -743,6 +743,22 @@
   },
   "hot": [
    {
+    "term": "輝達",
+    "n": 6,
+    "src": 4,
+    "sources": [
+     "PTT",
+     "Yahoo股市",
+     "中央社",
+     "鉅亨網"
+    ],
+    "sample": {
+     "title": "紐時：輝達、蘋果仍仰賴台製晶片　台積電亞利桑那廠難改變現況",
+     "url": "https://www.cna.com.tw/news/aopl/202612050141.aspx"
+    },
+    "hot": true
+   },
+   {
     "term": "Anthropic",
     "n": 5,
     "src": 4,
@@ -759,7 +775,7 @@
     "hot": true
    },
    {
-    "term": "輝達",
+    "term": "台積電",
     "n": 5,
     "src": 4,
     "sources": [
@@ -769,8 +785,8 @@
      "鉅亨網"
     ],
     "sample": {
-     "title": "輝達內控風波　投顧：台股短線震盪長線看多",
-     "url": "https://www.cna.com.tw/news/afe/202612050106.aspx"
+     "title": "紐時：輝達、蘋果仍仰賴台製晶片　台積電亞利桑那廠難改變現況",
+     "url": "https://www.cna.com.tw/news/aopl/202612050141.aspx"
     },
     "hot": true
    },
@@ -787,22 +803,6 @@
     "sample": {
      "title": "白沙屯媽祖直播、路線、定位！12/5三峽「最新位置、駐駕點」速看",
      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1oTzVQZHRJczg5ZHBrVXdydk42NTZoeVVZSTE1bVU2V2xaQmIzYjZRMWFCR3FKaXJqdm51aEE3amJNdmVmS0FnLUlaZ1fSAVJBVV95cUxNVEZxbDR3Y2tnMEUzaU13cm1pTEEtQjhKQkQySWJuNzFBYWtmeW9jVzZXQ3dud3U5UF8wZUVrOC1GNUQ1NHgwYTNIZ2Z2MEJoMmdn?oc=5"
-    },
-    "hot": true
-   },
-   {
-    "term": "台積電",
-    "n": 4,
-    "src": 4,
-    "sources": [
-     "PTT",
-     "Yahoo股市",
-     "中央社",
-     "鉅亨網"
-    ],
-    "sample": {
-     "title": "台積電亞利桑那州廠擴建　專家：台灣研發、美國擴產互補模式成形",
-     "url": "https://www.cna.com.tw/news/afe/202612050105.aspx"
     },
     "hot": true
    },
@@ -901,5 +901,5 @@
  "errs": [
   "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
  ],
- "updatedAt": "2026-12-05T07:51:36Z"
+ "updatedAt": "2026-12-05T08:14:10Z"
 }
