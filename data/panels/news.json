@@ -2,6 +2,12 @@
  "tw": [
   {
    "source": "中央社",
+   "title": "NGO國際人才計畫結訓　外交部盼學員開拓合作契機",
+   "url": "https://www.cna.com.tw/news/aipl/202612050135.aspx",
+   "at": "2026-12-05T07:19:43Z"
+  },
+  {
+   "source": "中央社",
    "title": "輸銀3大核心業務成長　明年完成100億元增資計畫",
    "url": "https://www.cna.com.tw/news/afe/202612050121.aspx",
    "at": "2026-12-05T06:34:13Z"
@@ -41,12 +47,6 @@
    "title": "AI威脅加密技術　Google、Mozilla擬淘汰舊標準",
    "url": "https://www.cna.com.tw/news/ait/202612050092.aspx",
    "at": "2026-12-05T04:47:08Z"
-  },
-  {
-   "source": "中央社",
-   "title": "公股銀衝刺信用卡收益　聚焦高端商務、旅遊族群",
-   "url": "https://www.cna.com.tw/news/afe/202612050091.aspx",
-   "at": "2026-12-05T04:44:06Z"
   },
   {
    "source": "公視",
@@ -743,22 +743,6 @@
   },
   "hot": [
    {
-    "term": "OpenAI",
-    "n": 6,
-    "src": 4,
-    "sources": [
-     "HN",
-     "OpenAI 論壇",
-     "PTT",
-     "TechCrunch"
-    ],
-    "sample": {
-     "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-     "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
-    },
-    "hot": true
-   },
-   {
     "term": "Anthropic",
     "n": 5,
     "src": 4,
@@ -791,7 +775,7 @@
     "hot": true
    },
    {
-    "term": "沙屯媽祖",
+    "term": "白沙屯媽",
     "n": 4,
     "src": 4,
     "sources": [
@@ -823,6 +807,21 @@
     "hot": true
    },
    {
+    "term": "OpenAI",
+    "n": 5,
+    "src": 3,
+    "sources": [
+     "HN",
+     "PTT",
+     "TechCrunch"
+    ],
+    "sample": {
+     "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+     "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+    },
+    "hot": true
+   },
+   {
     "term": "共機",
     "n": 3,
     "src": 3,
@@ -838,13 +837,13 @@
     "hot": true
    },
    {
-    "term": "贊境",
+    "term": "三峽",
     "n": 3,
     "src": 3,
     "sources": [
+     "NOWnews今日新聞",
      "TEEPR 亮新聞",
-     "台灣好新聞",
-     "華視新聞網"
+     "台灣好新聞"
     ],
     "sample": {
      "title": "「白沙屯媽祖」三峽鶯歌贊境到12/6！粉紅超跑走進校園老街",
@@ -853,13 +852,13 @@
     "hot": true
    },
    {
-    "term": "三峽",
+    "term": "贊境",
     "n": 3,
     "src": 3,
     "sources": [
-     "NOWnews今日新聞",
      "TEEPR 亮新聞",
-     "台灣好新聞"
+     "台灣好新聞",
+     "華視新聞網"
     ],
     "sample": {
      "title": "「白沙屯媽祖」三峽鶯歌贊境到12/6！粉紅超跑走進校園老街",
@@ -897,6 +896,8 @@
    }
   ]
  },
- "errs": [],
- "updatedAt": "2026-12-05T07:14:29Z"
+ "errs": [
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
+ ],
+ "updatedAt": "2026-12-05T07:33:11Z"
 }
