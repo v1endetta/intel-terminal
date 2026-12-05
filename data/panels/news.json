@@ -8,6 +8,12 @@
   },
   {
    "source": "中央社",
+   "title": "科技疑慮引爆比特幣拋售潮　MaiCoin籲理性區辨市場臆測",
+   "url": "https://www.cna.com.tw/news/afe/202612050083.aspx",
+   "at": "2026-12-05T04:14:48Z"
+  },
+  {
+   "source": "中央社",
    "title": "談族群政治參與　民進黨：應從選舉動員延伸至日常治理",
    "url": "https://www.cna.com.tw/news/aipl/202612050079.aspx",
    "at": "2026-12-05T04:06:40Z"
@@ -41,12 +47,6 @@
    "title": "賴總統選後整軍　策勵營助新科首長兌現政見",
    "url": "https://www.cna.com.tw/news/aipl/202612050048.aspx",
    "at": "2026-12-05T02:41:33Z"
-  },
-  {
-   "source": "中央社",
-   "title": "台北2大商場明年拚晉身百億俱樂部　百貨版圖重組",
-   "url": "https://www.cna.com.tw/news/afe/202612050041.aspx",
-   "at": "2026-12-05T02:18:18Z"
   },
   {
    "source": "公視",
@@ -666,8 +666,8 @@
  ],
  "signals": {
   "gdelt": {
-   "vol": 3.652,
-   "vol_ratio": 1.42,
+   "vol": 2.887,
+   "vol_ratio": 1.1,
    "tone": 0.73,
    "tone_at": "2026-12-05T02:59:44Z",
    "spark": [
@@ -684,9 +684,9 @@
     2.783,
     2.005,
     2.741,
-    3.652
+    2.887
    ],
-   "at": "2026-12-05T03:57:39Z"
+   "at": "2026-12-05T04:58:28Z"
   },
   "wiki": {
    "zh": [
@@ -747,17 +747,16 @@
   "hot": [
    {
     "term": "OpenAI",
-    "n": 6,
-    "src": 4,
+    "n": 5,
+    "src": 3,
     "sources": [
      "HN",
      "OpenAI 論壇",
-     "TechCrunch",
-     "Unite.AI"
+     "TechCrunch"
     ],
     "sample": {
-     "title": "OpenAI Announces ChatGPT Enterprise Discounts for California",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPU0tUWjBhX3pSZFpKb0VqejhETE55d2tUaVJDRjUxdDFMWnhSc0NQLWwzLVotaWNsWDZWeVZ2MDFRbndZLWFXamZpSFBhQzB0MDdNOFJaOFZJUGxISU41M092dkt1LUI2OHRjZmdSaGpsN0xrVl9LRXVfd09ZTXNRRE5udlNYTkJLckNzeGZtVEgxbkVCeGc?oc=5"
+     "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+     "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
     },
     "hot": true
    },
@@ -892,8 +891,6 @@
    }
   ]
  },
- "errs": [
-  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
- ],
- "updatedAt": "2026-12-05T04:39:17Z"
+ "errs": [],
+ "updatedAt": "2026-12-05T04:58:28Z"
 }
