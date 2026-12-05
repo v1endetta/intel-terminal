@@ -13,7 +13,7 @@
   "wiki_down": {
    "cat": "熱潮還是趨勢",
    "desc": "退燒的主題 3 個月後仍比其他主題冷",
-   "open": 8,
+   "open": 10,
    "done": 0,
    "hits": 0,
    "brier": null,
@@ -63,7 +63,7 @@
   "veg_revert": {
    "cat": "生活成本",
    "desc": "兩週內漲超過 20% 的菜，再兩週會回落",
-   "open": 4,
+   "open": 5,
    "done": 12,
    "hits": 5,
    "brier": 0.293,
@@ -73,7 +73,7 @@
   "elect_fav": {
    "cat": "事件機率",
    "desc": "預測市場看好的候選人當選",
-   "open": 0,
+   "open": 5,
    "done": 7,
    "hits": 6,
    "brier": 0.117,
@@ -223,6 +223,66 @@
    "due": "2026-11",
    "status": "open",
    "base": 106.4711496
+  },
+  {
+   "id": "2026-12-06-elect_fav-84",
+   "made": "2026-12-06",
+   "rule": "elect_fav",
+   "subject": "台北",
+   "text": "台北市長：蔣萬安 當選",
+   "prob": 1.0,
+   "due": "2026-11-29",
+   "status": "open",
+   "en": "Chiang Wan-an",
+   "slug": "taipei-mayor-election-winner-20260813125857100"
+  },
+  {
+   "id": "2026-12-06-elect_fav-85",
+   "made": "2026-12-06",
+   "rule": "elect_fav",
+   "subject": "新北",
+   "text": "新北市長：李四川 當選",
+   "prob": 1.0,
+   "due": "2026-11-29",
+   "status": "open",
+   "en": "Lee Shu-chuan",
+   "slug": "new-taipei-mayor-election-winner-20260813125857200"
+  },
+  {
+   "id": "2026-12-06-elect_fav-86",
+   "made": "2026-12-06",
+   "rule": "elect_fav",
+   "subject": "台中",
+   "text": "台中市長：何欣純 當選",
+   "prob": 1.0,
+   "due": "2026-11-29",
+   "status": "open",
+   "en": "Ho Hsin-chun",
+   "slug": "taichung-mayor-election-winner-20260813125857400"
+  },
+  {
+   "id": "2026-12-06-elect_fav-87",
+   "made": "2026-12-06",
+   "rule": "elect_fav",
+   "subject": "台南",
+   "text": "台南市長：陳亭妃 當選",
+   "prob": 1.0,
+   "due": "2026-11-29",
+   "status": "open",
+   "en": "Chen Ting-fei",
+   "slug": "tainan-mayor-election-winner-20260813125857500"
+  },
+  {
+   "id": "2026-12-06-elect_fav-88",
+   "made": "2026-12-06",
+   "rule": "elect_fav",
+   "subject": "高雄",
+   "text": "高雄市長：賴瑞隆 當選",
+   "prob": 1.0,
+   "due": "2026-11-29",
+   "status": "open",
+   "en": "Lai Jui-lung",
+   "slug": "kaohsiung-mayor-election-winner-20260813125857600"
   },
   {
    "id": "2026-10-11-wiki_up-0",
@@ -472,6 +532,17 @@
    "base": 58.2
   },
   {
+   "id": "2026-12-06-veg_revert-83",
+   "made": "2026-12-06",
+   "rule": "veg_revert",
+   "subject": "小黃瓜",
+   "text": "小黃瓜（32.0 元）兩週後會比現在便宜",
+   "prob": 0.48,
+   "due": "2026-12-18",
+   "status": "open",
+   "base": 32.0
+  },
+  {
    "id": "2026-10-17-thesis-45",
    "made": "2026-10-17",
    "rule": "thesis",
@@ -525,6 +596,26 @@
    "rev": "r2"
   },
   {
+   "id": "2026-12-06-wiki_down-81",
+   "made": "2026-12-06",
+   "rule": "wiki_down",
+   "subject": "ChatGPT",
+   "text": "「ChatGPT」到 2027/02 仍比其他主題冷",
+   "prob": 0.68,
+   "due": "2027-02",
+   "status": "open"
+  },
+  {
+   "id": "2026-12-06-wiki_down-82",
+   "made": "2026-12-06",
+   "rule": "wiki_down",
+   "subject": "醫學美容",
+   "text": "「醫學美容」到 2027/02 仍比其他主題冷",
+   "prob": 0.68,
+   "due": "2027-02",
+   "status": "open"
+  },
+  {
    "id": "2026-10-17-thesis-50",
    "made": "2026-10-17",
    "rule": "thesis",
@@ -557,99 +648,6 @@
    "prob": 0.54,
    "due": "2027-03",
    "status": "open"
-  },
-  {
-   "id": "2026-10-11-wiki_abroad-5",
-   "made": "2026-10-11",
-   "rule": "wiki_abroad",
-   "subject": "露營",
-   "text": "「露營」國外先熱，台灣到 2027/03 也會轉熱",
-   "prob": 0.54,
-   "due": "2027-03",
-   "status": "open"
-  },
-  {
-   "id": "2026-10-11-wiki_abroad-10",
-   "made": "2026-10-11",
-   "rule": "wiki_abroad",
-   "subject": "精釀啤酒",
-   "text": "「精釀啤酒」國外先熱，台灣到 2027/03 也會轉熱",
-   "prob": 0.54,
-   "due": "2027-03",
-   "status": "open"
-  },
-  {
-   "id": "2026-10-11-wiki_abroad-15",
-   "made": "2026-10-11",
-   "rule": "wiki_abroad",
-   "subject": "生成式人工智慧",
-   "text": "「生成式人工智慧」國外先熱，台灣到 2027/03 也會轉熱",
-   "prob": 0.54,
-   "due": "2027-03",
-   "status": "open"
-  },
-  {
-   "id": "2026-10-17-thesis-48",
-   "made": "2026-10-17",
-   "rule": "thesis",
-   "subject": "t7",
-   "text": "【房市量縮價撐】2027 年 3 月台北房價指數半年跌幅不超過 3%",
-   "prob": 0.7,
-   "due": "2027-03-01",
-   "status": "open",
-   "metric": "tpe6",
-   "op": ">",
-   "target": -3,
-   "rev": "r2"
-  },
-  {
-   "id": "2026-10-17-thesis-53",
-   "made": "2026-10-17",
-   "rule": "thesis",
-   "subject": "g2",
-   "text": "【中國內需弱】2027 年 3 月台灣對中港非機電出口近 3 月年增仍低於 5%",
-   "prob": 0.6,
-   "due": "2027-03-01",
-   "status": "open",
-   "metric": "cn_nonee",
-   "op": "<",
-   "target": 5,
-   "rev": "r2"
-  },
-  {
-   "id": "2026-10-17-thesis-38",
-   "made": "2026-10-17",
-   "rule": "thesis",
-   "subject": "t1",
-   "text": "【AI 資本支出到 2027 上半年不收手】雲端五大 2027 年第 1 季資本支出年增仍高於 20%",
-   "prob": 0.65,
-   "due": "2027-03-31",
-   "status": "open",
-   "metric": "ai_capex_yoy",
-   "op": ">",
-   "target": 20,
-   "rev": "r2"
-  },
-  {
-   "id": "2026-11-08-wiki_abroad-64",
-   "made": "2026-11-08",
-   "rule": "wiki_abroad",
-   "subject": "古著",
-   "text": "「古著」國外先熱，台灣到 2027/04 也會轉熱",
-   "prob": 0.54,
-   "due": "2027-04",
-   "status": "open"
-  },
-  {
-   "id": "2026-10-11-chain_gap-25",
-   "made": "2026-10-11",
-   "rule": "chain_gap",
-   "subject": "毛孩",
-   "text": "「毛孩」相關新店到 2027/04 年增高於現在（-11%），供給會跟上",
-   "prob": 0.5,
-   "due": "2027-04-11",
-   "status": "open",
-   "base": -11
   }
  ],
  "recent": [
@@ -816,10 +814,10 @@
    "resolved": "2026-11-20"
   }
  ],
- "n_open": 60,
+ "n_open": 68,
  "n_done": 21,
  "n_hit": 12,
- "gen_at": "2026-11-29",
+ "gen_at": "2026-12-06",
  "bt_at": "2026-11-30",
- "updatedAt": "2026-12-05T15:42:30Z"
+ "updatedAt": "2026-12-05T16:01:16Z"
 }
