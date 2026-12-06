@@ -2,6 +2,12 @@
  "tw": [
   {
    "source": "中央社",
+   "title": "13處投開票所票數相同　江啟臣、何欣純都要求說明",
+   "url": "https://www.cna.com.tw/news/aipl/202612060191.aspx",
+   "at": "2026-12-06T14:43:31Z"
+  },
+  {
+   "source": "中央社",
    "title": "經濟部：研議擴大高階晶片等出口管制配套作法",
    "url": "https://www.cna.com.tw/news/afe/202612060178.aspx",
    "at": "2026-12-06T12:36:57Z"
@@ -49,12 +55,6 @@
    "at": "2026-12-06T09:48:49Z"
   },
   {
-   "source": "中央社",
-   "title": "國銀富豪戶管理資產規模破3.4兆元　存款比率探近5年新低",
-   "url": "https://www.cna.com.tw/news/afe/202612060126.aspx",
-   "at": "2026-12-06T08:48:02Z"
-  },
-  {
    "source": "公視",
    "title": "動漫《尼古喵喵》出現菸品疑慮 國健署擬提自律公約",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE13cVFVbW52Q2VNc3E3c2NaUUlGelNrRjhZOHpld2FqMmJBT1MwS19nNFFVRlZNN0luajFyOEUwRjFmeVloS3ljLTMxb2JCZk0?oc=5",
@@ -74,6 +74,13 @@
   }
  ],
  "intl": [
+  {
+   "source": "Guardian",
+   "title": "Breaking the wave? Latin America’s ‘orange’ tide of Trumpism turns sallow",
+   "url": "https://www.theguardian.com/world/2026/dec/06/latin-america-rightwing-surge-orange-tide-falters-trumpism",
+   "at": "2026-12-06T15:11:22Z",
+   "sec": "World news"
+  },
   {
    "source": "Guardian",
    "title": "Wall Street’s opening bell sounds a different tune as 23 hours-a-day trading begins",
@@ -119,13 +126,6 @@
    "url": "https://www.theguardian.com/business/2026/dec/06/universities-are-part-of-the-bedrock-of-uk-plc-but-they-are-being-left-to-sink-or-swim",
    "at": "2026-12-06T11:10:30Z",
    "sec": "Business"
-  },
-  {
-   "source": "Guardian",
-   "title": "Breaking the wave? Latin America’s ‘orange’ tide of Trumpism turns sallow",
-   "url": "https://www.theguardian.com/world/2026/dec/06/latin-america-rightwing-surge-orange-tide-falters-trumpism",
-   "at": "2026-12-06T11:00:54Z",
-   "sec": "World news"
   },
   {
    "source": "BBC",
@@ -550,8 +550,8 @@
     10,
     16,
     55,
-    53,
-    57
+    52,
+    58
    ],
    "days7": [
     "2026-11-30",
@@ -908,6 +908,8 @@
    }
   ]
  },
- "errs": [],
- "updatedAt": "2026-12-06T14:57:32Z"
+ "errs": [
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
+ ],
+ "updatedAt": "2026-12-06T15:18:27Z"
 }
