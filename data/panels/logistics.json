@@ -56,99 +56,70 @@
   {
    "code": "FBX",
    "name": "全球綜合",
-   "chg": 0.86
+   "chg": 1.21
   },
   {
    "code": "FBX01",
    "name": "中國→美西",
-   "chg": -7.98
+   "chg": -8.55
   },
   {
    "code": "FBX02",
    "name": "美西→中國",
-   "chg": 9.45
+   "chg": 7.57
   },
   {
    "code": "FBX03",
    "name": "中國→美東",
-   "chg": -5.56
+   "chg": -6.02
   },
   {
    "code": "FBX04",
    "name": "美東→中國",
-   "chg": -7.66
+   "chg": -5.11
   },
   {
    "code": "FBX11",
    "name": "中國→北歐",
-   "chg": 13.47
+   "chg": 15.58
   },
   {
    "code": "FBX12",
    "name": "北歐→中國",
-   "chg": -17.99
+   "chg": -19.1
   },
   {
    "code": "FBX13",
    "name": "中國→地中海",
-   "chg": 18.43
+   "chg": 20.0
   },
   {
    "code": "FBX14",
    "name": "地中海→中國",
-   "chg": 0.0
+   "chg": 25.3
   },
   {
    "code": "FBX21",
    "name": "美東→北歐",
-   "chg": 14.9
+   "chg": 12.17
   },
   {
    "code": "FBX22",
    "name": "北歐→美東",
-   "chg": -3.02
+   "chg": -3.16
   },
   {
    "code": "FBX24",
    "name": "北歐→南美東",
-   "chg": 5.1
+   "chg": 1.72
   },
   {
    "code": "FBX26",
    "name": "北歐→南美西",
-   "chg": -1.22
+   "chg": -1.25
   }
  ],
- "storms": [
-  {
-   "name": "BERTRAND",
-   "level": "Green",
-   "ll": [
-    84.95,
-    -5.45
-   ],
-   "from": "2026-12-03T06:00",
-   "to": "2026-12-06T00:00",
-   "sev": "Tropical Cyclone (maximum wind speed of 222 km/h)",
-   "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=15&eventtype=TC",
-   "near": [],
-   "id": "1001353-15"
-  },
-  {
-   "name": "XAVIER",
-   "level": "Green",
-   "ll": [
-    169.0,
-    -11.0
-   ],
-   "from": "2026-12-03T12:00",
-   "to": "2026-12-05T00:00",
-   "sev": "Tropical Storm (maximum wind speed of 83 km/h)",
-   "url": "https://www.gdacs.org/report.aspx?eventid=1001354&episodeid=4&eventtype=TC",
-   "near": [],
-   "id": "1001354-4"
-  }
- ],
+ "storms": [],
  "ports": [
   {
    "name": "上海洋山",
@@ -605,7 +576,9 @@
   }
  ],
  "threat": [],
- "errs": [],
+ "errs": [
+  "GDACS: ReadTimeout: HTTPSConnectionPool(host='www.gdacs.org', port=443): Read timed out. (read timeout=40)"
+ ],
  "src": "Drewry World Container Index（分航線）、Freightos FBX（只顯示變動，不顯示報價）、GDACS 全球熱帶氣旋（歐盟 JRC）、FreightWaves／Supply Chain Dive／The Loadstar",
- "updatedAt": "2026-12-06T03:10:37Z"
+ "updatedAt": "2026-12-06T04:28:51Z"
 }
