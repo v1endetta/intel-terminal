@@ -75,6 +75,12 @@
  ],
  "intl": [
   {
+   "source": "BBC",
+   "title": "Israel says it targeted Hamas military chief in overnight Gaza strike",
+   "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-06T07:26:23Z"
+  },
+  {
    "source": "Guardian",
    "title": "UK prosecution of ousted Myanmar ambassador ‘undermines’ ICJ genocide ruling",
    "url": "https://www.theguardian.com/world/2026/dec/06/uk-prosecution-ousted-myanmar-ambassador-kyaw-zwar-minn-icj-genocide-ruling",
@@ -145,12 +151,6 @@
    "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
    "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-05T19:04:15Z"
-  },
-  {
-   "source": "BBC",
-   "title": "Hezbollah says it is launching political campaign to defend its existence",
-   "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-05T18:55:01Z"
   }
  ],
  "groups": [
@@ -291,9 +291,9 @@
    "daily7": [
     7,
     16,
-    32,
-    35,
-    24,
+    31,
+    37,
+    23,
     12,
     5
    ],
@@ -536,10 +536,10 @@
      "kw": "資安 新創 OR 資安 募資 OR 資安 併購"
     },
     {
-     "source": "Forbes",
-     "title": "DoorDash Data Breach: How Hackers Use AI And What Consumers Must Do Now",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUUhMTGQ4aUxPYnV0dlVwTk9xOElLUC1wR1R5S1VHY0JTVWF6eGxQaHppaXh2aXpsUjJyN1pBUktwYTJaN2F0NnQ0Z0pCUG1IZEMwVkFYdkozSXdYVzZVUjdLNFhIV3JhdWRUcmJIWmNNbkVWWnUwSWx0YkcyTXFrZUQ0VklsS3VyQkVVcGxVaHhaZHowRzdpS2JJb0p3X2RTdGpiYWZwSFY1UXBhRGFENHlnMk92Z1lFb19Taml3?oc=5",
-     "at": "2026-12-05T16:21:09Z",
+     "source": "shattered.io",
+     "title": "DoorDash AI Breach: 4 Countries, 0 User Counts Public",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQekVIVEFJRm5yaXdsQlVPeWZORHJlbTFRV3VUZ094SEpjcFh5TUU3UGs3ZThZaEp0RTV4ak1aZ1ZtYktnMl9yS2tfaHIxWElvVmxqUGFpMl9DNnNWdl9HT2trU255NmE0b1duU2NSTEI0bzFDMkF3VWpITXB2MEVKc2dvQjl6aW9lalQ3V1RFcDlVY1k?oc=5",
+     "at": "2026-12-06T01:57:03Z",
      "kw": "en:cybersecurity breach OR ransomware OR \"zero-day\""
     }
    ],
@@ -548,9 +548,9 @@
     11,
     13,
     23,
-    68,
+    67,
     63,
-    33
+    32
    ],
    "days7": [
     "2026-11-30",
@@ -646,13 +646,13 @@
     }
    ],
    "daily7": [
-    6,
+    7,
     4,
     8,
     9,
-    42,
+    43,
     30,
-    22
+    23
    ],
    "days7": [
     "2026-11-30",
@@ -888,21 +888,23 @@
     "hot": false
    },
    {
-    "term": "輝達",
-    "n": 4,
+    "term": "Google",
+    "n": 3,
     "src": 2,
     "sources": [
-     "PTT",
-     "中央社"
+     "Google AI 論壇",
+     "HN"
     ],
     "sample": {
-     "title": "晶片業者尋求降低對輝達依賴　SK海力士台積電面臨營收集中風險",
-     "url": "https://www.cna.com.tw/news/aopl/202612060102.aspx"
+     "title": "URGENT – Google AI Pro quota completely exhausted within les",
+     "url": "https://discuss.ai.google.dev/t/urgent-google-ai-pro-quota-completely-exhausted-within-less-than-10-minutes/209943"
     },
     "hot": false
    }
   ]
  },
- "errs": [],
- "updatedAt": "2026-12-06T07:08:56Z"
+ "errs": [
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
+ ],
+ "updatedAt": "2026-12-06T07:33:04Z"
 }
