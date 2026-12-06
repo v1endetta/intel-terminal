@@ -291,7 +291,7 @@
     8,
     16,
     37,
-    36,
+    37,
     24,
     12,
     2
@@ -545,10 +545,10 @@
    "daily7": [
     0,
     11,
-    13,
+    12,
     24,
     78,
-    77,
+    75,
     9
    ],
    "days7": [
@@ -865,21 +865,21 @@
     "hot": false
    },
    {
-    "term": "Public",
+    "term": "LVMH",
     "n": 2,
     "src": 2,
     "sources": [
-     "Dezeen",
-     "Homeland Sec"
+     "巴士的報",
+     "蕃新聞"
     ],
     "sample": {
-     "title": "UK Moves to Ban Ransomware Payments by Public Sector and Cri",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOS2FxelRFMVBWb2JNYmdHMlhrcUVJNTh2c3h3Z0V4d1J6SHFHWUx1aVlCcU1DNFlqV0YwMnlYQmo3bU9vZlRUX0p3bU12dlZpWVk4SVUyVTQwQmw0Tm9GMVlTQkNHTEpVUnMzdEEwODlFdlItdnd0TC1yZng4T3M5TnpCSkhOMlJzcHdiUGZndmRzV1I2UTRpazNRR09zVm44SUg2NXhyMWhldnV2UTQwNlpuTEZ4MnlYZGx3MmJRV0VScENjMzFRSEFublFrN3dTRUpFaUVYVm01bHNBazJtUUpDOA?oc=5"
+     "title": "歐洲首富阿爾諾77歲未言休 LVMH控股公司合夥人年齡上限延至95歲",
+     "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxORWZDNVhyazU5SnMtMFNGMlh0U0txSFhpeG5zVnNYQ3NDZ09YSnJnTkE4R2E1UUV0LUlpX05FYmRoNU04SngtVG1CeHBxdG9iZ08tbnRjMHRxZHJkcW9VOUdxRlY0aElCSHk5VHlSb2RKeWlqdm0tTTA5ZGh1YXVvUzBGOXJybkVDeEc0R2wxTGk0YTYtSF9VWWxSbUxVLUR3OFZoMzExYm5EaXo0eTRVWi1Zc3ZCVVFqUVY2MFIwbHpjRUh4M0trZHBzNTlIVVBEZFRFcVIxcjNTX2w0YmRTQmtQcmJhWGY2NUw4elBMTmFteUszdGhBRWpuTWNINVdfaUY0QkxMbTZlbWozVV9hd19CMnRoaXpyU255YnVhcUczOFVSbU12NHZUWUZtZzZ2NWp6THQ4SlA4SHhLSUxsRUdMeDBfdkxiUGdWcVZaT0dTVm5RdTI3c0U3b1c2cjlsR29GSUdGUFdIUmM?oc=5"
     },
     "hot": false
    },
    {
-    "term": "LVMH",
+    "term": "歐洲首富",
     "n": 2,
     "src": 2,
     "sources": [
@@ -894,6 +894,8 @@
    }
   ]
  },
- "errs": [],
- "updatedAt": "2026-12-06T01:11:18Z"
+ "errs": [
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
+ ],
+ "updatedAt": "2026-12-06T01:30:50Z"
 }
