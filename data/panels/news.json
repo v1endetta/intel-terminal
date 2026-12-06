@@ -75,6 +75,13 @@
  ],
  "intl": [
   {
+   "source": "Guardian",
+   "title": "Wall Street’s opening bell sounds a different tune as 23 hours-a-day trading begins",
+   "url": "https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins",
+   "at": "2026-12-06T14:39:33Z",
+   "sec": "Business"
+  },
+  {
    "source": "BBC",
    "title": "Surfer dies in shark attack in eastern Australia",
    "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
@@ -144,13 +151,6 @@
    "title": "UK prosecution of ousted Myanmar ambassador ‘undermines’ ICJ genocide ruling",
    "url": "https://www.theguardian.com/world/2026/dec/06/uk-prosecution-ousted-myanmar-ambassador-kyaw-zwar-minn-icj-genocide-ruling",
    "at": "2026-12-06T07:00:49Z",
-   "sec": "World news"
-  },
-  {
-   "source": "Guardian",
-   "title": "Romania’s 2024 election was annulled. Two years on, voters still question why",
-   "url": "https://www.theguardian.com/world/2026/dec/06/romanias-2024-election-was-annulled-two-years-on-voters-still-question-why",
-   "at": "2026-12-06T07:00:48Z",
    "sec": "World news"
   }
  ],
@@ -688,7 +688,7 @@
     1.304,
     0.181
    ],
-   "at": "2026-12-06T13:58:57Z"
+   "at": "2026-12-06T14:57:32Z"
   },
   "wiki": {
    "zh": [
@@ -767,12 +767,13 @@
    },
    {
     "term": "OpenAI",
-    "n": 6,
-    "src": 5,
+    "n": 7,
+    "src": 6,
     "sources": [
      "Anthropic",
      "BBC",
      "HN",
+     "OpenAI 論壇",
      "PTT",
      "鉅亨網"
     ],
@@ -796,22 +797,6 @@
     "sample": {
      "title": "程式碼外洩曝光！Google Gemini 4傳將推5款新模型Ultra最受矚目| 科技",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42Q0dCVWx6R3R2VC11Y2F4aEExemtiQ1VnREdES04zQlFxMXNxaGRheUFNaWZLRjdZZjBpakR4Q2ZsTXBCZWtqSFd6VUVaLUFaZFlLbkM3dTNsYm8?oc=5"
-    },
-    "hot": true
-   },
-   {
-    "term": "升息",
-    "n": 4,
-    "src": 4,
-    "sources": [
-     "PTT",
-     "Rti 中央廣播電臺",
-     "中央社",
-     "鉅亨網"
-    ],
-    "sample": {
-     "title": "共同社：日銀告知政府下週決策會議擬升息1碼",
-     "url": "https://www.cna.com.tw/news/aopl/202612060175.aspx"
     },
     "hot": true
    },
@@ -843,6 +828,21 @@
     "sample": {
      "title": "經濟部：研議擴大高階晶片等出口管制配套作法",
      "url": "https://www.cna.com.tw/news/afe/202612060178.aspx"
+    },
+    "hot": true
+   },
+   {
+    "term": "升息",
+    "n": 3,
+    "src": 3,
+    "sources": [
+     "PTT",
+     "中央社",
+     "鉅亨網"
+    ],
+    "sample": {
+     "title": "共同社：日銀告知政府下週決策會議擬升息1碼",
+     "url": "https://www.cna.com.tw/news/aopl/202612060175.aspx"
     },
     "hot": true
    },
@@ -908,8 +908,6 @@
    }
   ]
  },
- "errs": [
-  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
- ],
- "updatedAt": "2026-12-06T14:35:39Z"
+ "errs": [],
+ "updatedAt": "2026-12-06T14:57:32Z"
 }
