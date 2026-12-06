@@ -76,6 +76,19 @@
  "intl": [
   {
    "source": "BBC",
+   "title": "Surfer dies in shark attack in eastern Australia",
+   "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-06T13:24:41Z"
+  },
+  {
+   "source": "Guardian",
+   "title": "Israeli ultra-Orthodox leaders discuss joining Eisenkot coalition as deadline looms",
+   "url": "https://www.theguardian.com/world/2026/dec/06/israeli-ultra-orthodox-leaders-meet-eisenkot-for-coalition-talks-before-sunday-deadline",
+   "at": "2026-12-06T13:22:16Z",
+   "sec": "World news"
+  },
+  {
+   "source": "BBC",
    "title": "Hamas military chief killed in overnight Gaza strike",
    "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-06T12:17:02Z"
@@ -105,13 +118,6 @@
    "title": "Breaking the wave? Latin America’s ‘orange’ tide of Trumpism turns sallow",
    "url": "https://www.theguardian.com/world/2026/dec/06/latin-america-rightwing-surge-orange-tide-falters-trumpism",
    "at": "2026-12-06T11:00:54Z",
-   "sec": "World news"
-  },
-  {
-   "source": "Guardian",
-   "title": "Israeli ultra-Orthodox leaders discuss joining Eisenkot coalition as deadline looms",
-   "url": "https://www.theguardian.com/world/2026/dec/06/israeli-ultra-orthodox-leaders-meet-eisenkot-for-coalition-talks-before-sunday-deadline",
-   "at": "2026-12-06T10:53:08Z",
    "sec": "World news"
   },
   {
@@ -146,13 +152,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/06/romanias-2024-election-was-annulled-two-years-on-voters-still-question-why",
    "at": "2026-12-06T07:00:48Z",
    "sec": "World news"
-  },
-  {
-   "source": "Guardian",
-   "title": "Fortnum & Mason boss vows to double down on ‘absolutely critical’ diversity initiatives ",
-   "url": "https://www.theguardian.com/business/2026/dec/06/fortnum-mason-boss-diversity-initiatives-equality-act-taskforce",
-   "at": "2026-12-06T06:00:48Z",
-   "sec": "Business"
   }
  ],
  "groups": [
@@ -749,12 +748,13 @@
   },
   "hot": [
    {
-    "term": "Anthropic",
+    "term": "OpenAI",
     "n": 7,
-    "src": 5,
+    "src": 6,
     "sources": [
      "Anthropic",
      "BBC",
+     "BigGo 財經",
      "HN",
      "PTT",
      "鉅亨網"
@@ -766,12 +766,12 @@
     "hot": true
    },
    {
-    "term": "OpenAI",
-    "n": 6,
+    "term": "Anthropic",
+    "n": 7,
     "src": 5,
     "sources": [
+     "Anthropic",
      "BBC",
-     "BigGo 財經",
      "HN",
      "PTT",
      "鉅亨網"
@@ -905,6 +905,8 @@
    }
   ]
  },
- "errs": [],
- "updatedAt": "2026-12-06T13:16:04Z"
+ "errs": [
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
+ ],
+ "updatedAt": "2026-12-06T13:36:19Z"
 }
