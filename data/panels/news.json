@@ -68,12 +68,26 @@
   },
   {
    "source": "公視",
-   "title": "阿帕契模擬器預算遭疑超支挪用 顧立雄認行政疏失、未違預算法",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE12TjU4SnZScFdET0JfYjRNcHE3dmgzM3RQWV9zSnRDY19aeWUzRUdicGhwMGpwSUxHOXFVcWtUd0FNMGNiOV9EelBSTzc4RG8?oc=5",
-   "at": "2026-12-03T06:06:50Z"
+   "title": "國發會規劃設主權基金 擬以資本額3百億成立專責機構",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5Xc1B5RTB2bldHVDFXd1NrMGVtZXppVE9tTk5WNERybnRCVk9rM3o3SzJQdTFmUVlMcEZzREdLelcydlo4S18xN1dnMzZHekU?oc=5",
+   "at": "2026-12-03T12:16:28Z"
   }
  ],
  "intl": [
+  {
+   "source": "Guardian",
+   "title": "Universities are part of the bedrock of UK plc but theyare being left to sink or swim | He",
+   "url": "https://www.theguardian.com/business/2026/dec/06/universities-are-part-of-the-bedrock-of-uk-plc-but-they-are-being-left-to-sink-or-swim",
+   "at": "2026-12-06T11:10:30Z",
+   "sec": "Business"
+  },
+  {
+   "source": "Guardian",
+   "title": "Breaking the wave? Latin America’s ‘orange’ tide of Trumpism turns sallow",
+   "url": "https://www.theguardian.com/world/2026/dec/06/latin-america-rightwing-surge-orange-tide-falters-trumpism",
+   "at": "2026-12-06T11:00:54Z",
+   "sec": "World news"
+  },
   {
    "source": "Guardian",
    "title": "Israeli ultra-Orthodox leaders meet Eisenkot for coalition talks before Sunday deadline",
@@ -139,19 +153,6 @@
    "title": "Surfer dies in shark attack in eastern Australia",
    "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-06T03:04:45Z"
-  },
-  {
-   "source": "Guardian",
-   "title": "Ukraine war briefing: More than 600,000 Russian troops killed in war, says British spy chi",
-   "url": "https://www.theguardian.com/world/2026/dec/06/ukraine-war-briefing-more-than-600000-russian-troops-killed-in-war-says-british-spy-chief",
-   "at": "2026-12-06T02:27:18Z",
-   "sec": "World news"
-  },
-  {
-   "source": "BBC",
-   "title": "US military executes Fort Hood attacker by firing squad",
-   "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-05T21:48:29Z"
   }
  ],
  "groups": [
@@ -292,7 +293,7 @@
    "daily7": [
     7,
     15,
-    28,
+    27,
     33,
     22,
     11,
@@ -549,9 +550,9 @@
     11,
     10,
     16,
-    62,
+    63,
     53,
-    53
+    52
    ],
    "days7": [
     "2026-11-30",
@@ -800,13 +801,12 @@
    },
    {
     "term": "資安",
-    "n": 5,
-    "src": 5,
+    "n": 4,
+    "src": 4,
     "sources": [
      "FTNN新聞",
      "PTT",
      "中央社",
-     "自由財經",
      "鏡新聞"
     ],
     "sample": {
@@ -906,6 +906,8 @@
    }
   ]
  },
- "errs": [],
- "updatedAt": "2026-12-06T11:00:04Z"
+ "errs": [
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
+ ],
+ "updatedAt": "2026-12-06T11:17:19Z"
 }
