@@ -63,13 +63,13 @@
       144,
       143,
       164,
-      126
+      144
      ],
-     "n14": 3129,
+     "n14": 3147,
      "topics": [
       [
        "補助／發錢",
-       62
+       64
       ],
       [
        "交通建設",
@@ -77,11 +77,11 @@
       ],
       [
        "產業／AI 科技",
-       39
+       40
       ],
       [
        "觀光／城市活動",
-       30
+       31
       ]
      ]
     }
@@ -191,9 +191,9 @@
       71,
       47,
       87,
-      55
+      60
      ],
-     "n14": 1561,
+     "n14": 1566,
      "topics": [
       [
        "補助／發錢",
@@ -301,13 +301,13 @@
       135,
       37,
       18,
-      38
+      54
      ],
-     "n14": 1360,
+     "n14": 1376,
      "topics": [
       [
        "補助／發錢",
-       199
+       204
       ],
       [
        "產業／AI 科技",
@@ -627,7 +627,7 @@
  "wind": [
   {
    "topic": "補助／發錢",
-   "score": 2.63,
+   "score": 2.64,
    "cities": [
     "台中",
     "台北",
@@ -650,7 +650,7 @@
   },
   {
    "topic": "交通建設",
-   "score": 0.67,
+   "score": 0.66,
    "cities": [
     "台中",
     "台北",
@@ -705,7 +705,12 @@
   "2026-12-06"
  ],
  "pollsAt": "2026-10-11",
- "errs": [],
+ "errs": [
+  "新聞 謝龍介: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%E8%AC%9D%E9%BE%8D%E4%BB%8B%22&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
+  "新聞 陳亭妃: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%E9%99%B3%E4%BA%AD%E5%A6%83%22&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
+  "新聞 林義豐: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%E6%9E%97%E7%BE%A9%E8%B1%90%22&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
+  "新聞 賴瑞隆: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%E8%B3%B4%E7%91%9E%E9%9A%86%22&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant"
+ ],
  "src": "Polymarket 公開報價（只看不押）＋ 情報站收進來的新聞與 PTT 標題 ＋ 手動整理民調",
- "updatedAt": "2026-12-06T12:39:18Z"
+ "updatedAt": "2026-12-06T13:16:04Z"
 }
