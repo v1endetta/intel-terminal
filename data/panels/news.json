@@ -2,6 +2,36 @@
  "tw": [
   {
    "source": "中央社",
+   "title": "教召擴大　軍事專家余宗基：未必針對戴維森窗口",
+   "url": "https://www.cna.com.tw/news/acn/202612060164.aspx",
+   "at": "2026-12-06T10:47:26Z"
+  },
+  {
+   "source": "中央社",
+   "title": "捷克國會議員訪台　府：台捷是彼此信賴民主盟友",
+   "url": "https://www.cna.com.tw/news/aipl/202612060163.aspx",
+   "at": "2026-12-06T10:45:24Z"
+  },
+  {
+   "source": "中央社",
+   "title": "許宇甄：藍白合出現裂痕　可思考將兩黨磋商機制規範化",
+   "url": "https://www.cna.com.tw/news/aipl/202612060160.aspx",
+   "at": "2026-12-06T10:36:17Z"
+  },
+  {
+   "source": "中央社",
+   "title": "防範跨國鎮壓  檢察官林達：政府應盡速修反滲透法",
+   "url": "https://www.cna.com.tw/news/acn/202612060149.aspx",
+   "at": "2026-12-06T09:58:53Z"
+  },
+  {
+   "source": "中央社",
+   "title": "陳志鴻：健康台灣深耕計畫3價值5亮點　締造新里程碑",
+   "url": "https://www.cna.com.tw/news/ahel/202612060147.aspx",
+   "at": "2026-12-06T09:48:49Z"
+  },
+  {
+   "source": "中央社",
    "title": "國銀富豪戶管理資產規模破3.4兆元　存款比率探近5年新低",
    "url": "https://www.cna.com.tw/news/afe/202612060126.aspx",
    "at": "2026-12-06T08:48:02Z"
@@ -17,36 +47,6 @@
    "title": "台壽資安事件涉客戶個資　籲民眾留意冒名聯繫或詐騙",
    "url": "https://www.cna.com.tw/news/afe/202612060114.aspx",
    "at": "2026-12-06T07:43:35Z"
-  },
-  {
-   "source": "中央社",
-   "title": "柔佛新加坡經濟擬邁向整合  新山資本潮考驗城市治理",
-   "url": "https://www.cna.com.tw/news/aopl/202612060109.aspx",
-   "at": "2026-12-06T07:13:24Z"
-  },
-  {
-   "source": "中央社",
-   "title": "柔佛新加坡捷運逐漸完工　跨境生活圈吸通勤投資族搶進新山房市",
-   "url": "https://www.cna.com.tw/news/aopl/202612060106.aspx",
-   "at": "2026-12-06T07:03:18Z"
-  },
-  {
-   "source": "中央社",
-   "title": "晶片業者尋求降低對輝達依賴　SK海力士台積電面臨營收集中風險",
-   "url": "https://www.cna.com.tw/news/aopl/202612060102.aspx",
-   "at": "2026-12-06T06:51:09Z"
-  },
-  {
-   "source": "中央社",
-   "title": "民進黨指中國介選3大階段　盼政府民間共築國安防線",
-   "url": "https://www.cna.com.tw/news/aipl/202612060098.aspx",
-   "at": "2026-12-06T06:38:00Z"
-  },
-  {
-   "source": "中央社",
-   "title": "政院核定孫儉元調升駐希臘代表　林東亨任領務局長",
-   "url": "https://www.cna.com.tw/news/aipl/202612060079.aspx",
-   "at": "2026-12-06T05:52:20Z"
   },
   {
    "source": "公視",
@@ -90,7 +90,7 @@
   },
   {
    "source": "Guardian",
-   "title": "Israeli ultra-Orthodox leaders meet Eisenkot for coalition talks before Sunday deadline",
+   "title": "Israeli ultra-Orthodox leaders discuss joining Eisenkot coalition as deadline looms",
    "url": "https://www.theguardian.com/world/2026/dec/06/israeli-ultra-orthodox-leaders-meet-eisenkot-for-coalition-talks-before-sunday-deadline",
    "at": "2026-12-06T10:53:08Z",
    "sec": "World news"
@@ -649,7 +649,7 @@
    ],
    "daily7": [
     7,
-    4,
+    5,
     6,
     8,
     36,
@@ -879,17 +879,17 @@
     "hot": true
    },
    {
-    "term": "台積",
+    "term": "出現",
     "n": 3,
     "src": 3,
     "sources": [
-     "Facebook",
      "PTT",
-     "中央社"
+     "中央社",
+     "公視"
     ],
     "sample": {
-     "title": "晶片業者尋求降低對輝達依賴　SK海力士台積電面臨營收集中風險",
-     "url": "https://www.cna.com.tw/news/aopl/202612060102.aspx"
+     "title": "許宇甄：藍白合出現裂痕　可思考將兩黨磋商機制規範化",
+     "url": "https://www.cna.com.tw/news/aipl/202612060160.aspx"
     },
     "hot": true
    },
@@ -910,6 +910,8 @@
    }
   ]
  },
- "errs": [],
- "updatedAt": "2026-12-06T11:38:47Z"
+ "errs": [
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
+ ],
+ "updatedAt": "2026-12-06T11:56:48Z"
 }
