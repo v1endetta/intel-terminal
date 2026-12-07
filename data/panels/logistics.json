@@ -119,7 +119,22 @@
    "chg": -1.25
   }
  ],
- "storms": [],
+ "storms": [
+  {
+   "name": "BERTRAND",
+   "level": "Green",
+   "ll": [
+    83.48,
+    -4.75
+   ],
+   "from": "2026-12-03T06:00",
+   "to": "2026-12-07T06:00",
+   "sev": "Intense Tropical Cyclone (maximum wind speed of 243 km/h)",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=20&eventtype=TC",
+   "near": [],
+   "id": "1001353-20"
+  }
+ ],
  "ports": [
   {
    "name": "上海洋山",
@@ -384,6 +399,38 @@
  "news": [
   {
    "source": "The Loadstar",
+   "title": "‘Cyber incident’ creates more cargo chaos for Transnet at Durban",
+   "url": "https://theloadstar.com/cyber-incident-creates-more-cargo-chaos-for-transnet-at-durban/",
+   "at": "2026-12-07T21:13:52+08:00",
+   "hot": true,
+   "zh": "「網路事件」導致德班港的楚斯內特貨運混亂加劇"
+  },
+  {
+   "source": "The Loadstar",
+   "title": "AI could slash forwarder headcount 50% to 80%, says project44 founder",
+   "url": "https://theloadstar.com/ai-could-slash-forwarder-headcount-50-to-80-says-project44-founder/",
+   "at": "2026-12-07T21:04:47+08:00",
+   "hot": false,
+   "zh": "project44創辦人表示：AI恐讓貨代業人力大砍50%至80%"
+  },
+  {
+   "source": "The Loadstar",
+   "title": "Hi-tech still soaking up airfreight capacity ahead of supply-demand imbalance",
+   "url": "https://theloadstar.com/hi-tech-still-soaking-up-airfreight-capacity-ahead-of-supply-demand-imbalance/",
+   "at": "2026-12-07T20:52:46+08:00",
+   "hot": true,
+   "zh": "在供需失衡前，高科技產品仍持續吸納空運產能"
+  },
+  {
+   "source": "The Loadstar",
+   "title": "Maersk and ESL team up for weekly India-Red Sea shuttle to Jeddah",
+   "url": "https://theloadstar.com/maersk-and-esl-team-up-for-weekly-india-red-sea-shuttle-to-jeddah/",
+   "at": "2026-12-07T20:24:30+08:00",
+   "hot": true,
+   "zh": "馬斯克與ESL合作推出印度至吉達的每週紅海接駁航線"
+  },
+  {
+   "source": "The Loadstar",
    "title": "Opportunists snap up older car-carrier ships to fill export gap",
    "url": "https://theloadstar.com/opportunists-snap-up-older-car-carrier-ships-to-fill-export-gap/",
    "at": "2026-12-07T20:14:25+08:00",
@@ -447,14 +494,6 @@
    "zh": "進口商如何使用穩定幣準時支付供應商"
   },
   {
-   "source": "The Loadstar",
-   "title": "News in Brief Podcast | Week 48 | MEPC 85, rising BAFs and airfreight predictions",
-   "url": "https://theloadstar.com/news-in-brief-podcast-week-48-mepc-85-rising-bafs-and-airfreight-predictions/",
-   "at": "2026-12-07T01:00:51+08:00",
-   "hot": true,
-   "zh": "物流快訊 Podcast｜第 48 週：MEPC 85、燃油附加費調漲與空運預測"
-  },
-  {
    "source": "FreightWaves",
    "title": "Borderlands Mexico: Breaking the border’s ‘digital wall’ could transform trucking gateways",
    "url": "https://www.freightwaves.com/news/borderlands-mexico-breaking-the-borders-digital-wall-could-transform-trucking-gateways",
@@ -493,14 +532,6 @@
    "at": "2026-12-05T08:30:00+08:00",
    "hot": false,
    "zh": "經紀商透明度規則完成OMB審查，即將發布"
-  },
-  {
-   "source": "The Loadstar",
-   "title": "Nvidia delays quarterly filing; identifies ‘material weaknesses in internal control’; re-evaluates ‘certain shipments of controlled products’",
-   "url": "https://theloadstar.com/nvidia-delays-quarterly-filing-identifies-material-weaknesses-in-internal-control-and-re-evaluates-certain-shipments-of-controlled-products/",
-   "at": "2026-12-05T07:42:23+08:00",
-   "hot": false,
-   "zh": "輝達延遲提交季報；發現「內部控制有重大缺失」；重新評估「部分管制產品的出貨」"
   },
   {
    "source": "FreightWaves",
@@ -557,28 +588,10 @@
    "at": "2026-12-04T23:44:07+08:00",
    "hot": false,
    "zh": "Freightmate 推出貨運承攬業者專用 AI 平台"
-  },
-  {
-   "source": "Supply Chain Dive",
-   "title": "How B2B payments are evolving",
-   "url": "https://www.supplychaindive.com/news/how-b2b-payments-are-evolving/876420/",
-   "at": "2026-12-04T23:24:00+08:00",
-   "hot": false,
-   "zh": "B2B 支付趨勢演變"
-  },
-  {
-   "source": "Supply Chain Dive",
-   "title": "UniUni could reduce US operations via potential Gofo deal, lawsuit claims",
-   "url": "https://www.supplychaindive.com/news/uniuni-could-reduce-us-operations-via-potential-gofo-deal-lawsuit-claims/875988/",
-   "at": "2026-12-04T22:58:49+08:00",
-   "hot": false,
-   "zh": "訴訟指出 UniUni 可能透過與 Gofo 的潛在交易縮減美國業務"
   }
  ],
  "threat": [],
- "errs": [
-  "GDACS: HTTPError: 400 Client Error: Bad Request for url: https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=TC&alertlevel=Green%3BOrange%3BRed"
- ],
+ "errs": [],
  "src": "Drewry World Container Index（分航線）、Freightos FBX（只顯示變動，不顯示報價）、GDACS 全球熱帶氣旋（歐盟 JRC）、FreightWaves／Supply Chain Dive／The Loadstar",
- "updatedAt": "2026-12-07T12:15:33Z"
+ "updatedAt": "2026-12-07T13:18:49Z"
 }
