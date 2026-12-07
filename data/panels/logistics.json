@@ -119,22 +119,7 @@
    "chg": -1.25
   }
  ],
- "storms": [
-  {
-   "name": "BERTRAND",
-   "level": "Green",
-   "ll": [
-    83.48,
-    -4.75
-   ],
-   "from": "2026-12-03T06:00",
-   "to": "2026-12-07T06:00",
-   "sev": "Intense Tropical Cyclone (maximum wind speed of 243 km/h)",
-   "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=20&eventtype=TC",
-   "near": [],
-   "id": "1001353-20"
-  }
- ],
+ "storms": [],
  "ports": [
   {
    "name": "上海洋山",
@@ -399,6 +384,38 @@
  "news": [
   {
    "source": "The Loadstar",
+   "title": "Opportunists snap up older car-carrier ships to fill export gap",
+   "url": "https://theloadstar.com/opportunists-snap-up-older-car-carrier-ships-to-fill-export-gap/",
+   "at": "2026-12-07T20:14:25+08:00",
+   "hot": false,
+   "zh": "投機者搶購老舊汽車運輸船以填補出口缺口"
+  },
+  {
+   "source": "FreightWaves",
+   "title": "DOJ delays comment on high-stakes Union Pacific-Norfolk Southern railroad merger until January 15",
+   "url": "https://www.freightwaves.com/news/doj-delays-comment-on-high-stakes-union-pacific-norfolk-southern-railroad-merger-until-january-15",
+   "at": "2026-12-07T20:00:00+08:00",
+   "hot": false,
+   "zh": "美國司法部將針對聯合太平洋與諾福克南方鐵路備受關注的合併案之評論延至1月15日"
+  },
+  {
+   "source": "The Loadstar",
+   "title": "OceanX: Teaching the leaders of tomorrow in Lörrach",
+   "url": "https://theloadstar.com/oceanx-teaching-the-leaders-of-tomorrow-in-lorrach/",
+   "at": "2026-12-07T19:45:02+08:00",
+   "hot": true,
+   "zh": "OceanX：在勒拉赫培育未來的領導者"
+  },
+  {
+   "source": "The Loadstar",
+   "title": "Hydrogen pipeline fire shuts down port activity at Maasvlakte",
+   "url": "https://theloadstar.com/hydrogen-pipeline-fire-shuts-down-port-activity-at-maasvlakte/",
+   "at": "2026-12-07T19:11:50+08:00",
+   "hot": true,
+   "zh": "氫氣管線起火導致馬斯弗拉克特港口作業停擺"
+  },
+  {
+   "source": "The Loadstar",
    "title": "Five legal earthquakes that reshaped logistics in 2026",
    "url": "https://theloadstar.com/five-legal-earthquakes-that-reshaped-logistics-in-2026/",
    "at": "2026-12-07T19:03:21+08:00",
@@ -550,48 +567,18 @@
    "zh": "B2B 支付趨勢演變"
   },
   {
-   "source": "FreightWaves",
-   "title": "Feds want to redefine freight brokers as cargo theft losses hit $725 million",
-   "url": "https://www.freightwaves.com/news/feds-want-to-redefine-freight-brokers-as-cargo-theft-losses-hit-725-million",
-   "at": "2026-12-04T23:02:41+08:00",
-   "hot": false,
-   "zh": "聯邦機構擬重新定義貨運經紀商，貨物竊盜損失達 7.25 億美元"
-  },
-  {
    "source": "Supply Chain Dive",
    "title": "UniUni could reduce US operations via potential Gofo deal, lawsuit claims",
    "url": "https://www.supplychaindive.com/news/uniuni-could-reduce-us-operations-via-potential-gofo-deal-lawsuit-claims/875988/",
    "at": "2026-12-04T22:58:49+08:00",
    "hot": false,
    "zh": "訴訟指出 UniUni 可能透過與 Gofo 的潛在交易縮減美國業務"
-  },
-  {
-   "source": "The Loadstar",
-   "title": "Shippers should brace for spot rate hikes and tighter space pre-Xmas",
-   "url": "https://theloadstar.com/shippers-should-brace-for-spot-rate-hikes-and-tighter-space-pre-xmas/",
-   "at": "2026-12-04T21:26:25+08:00",
-   "hot": true,
-   "zh": "耶誕節前貨主應做好現貨運費上漲與艙位吃緊的準備"
-  },
-  {
-   "source": "The Loadstar",
-   "title": "Congestion bites, but early lunar new year boosts intra-Asia box rates",
-   "url": "https://theloadstar.com/congestion-bites-but-early-lunar-new-year-boosts-intra-asia-box-rates/",
-   "at": "2026-12-04T20:50:50+08:00",
-   "hot": true,
-   "zh": "塞港衝擊，但農曆春節提早到，亞洲區間貨櫃運價漲"
-  },
-  {
-   "source": "The Loadstar",
-   "title": "The flavour of the Chile-China cherry trade is changing",
-   "url": "https://theloadstar.com/the-flavour-of-the-chile-china-cherry-trade-is-changing/",
-   "at": "2026-12-04T20:41:21+08:00",
-   "hot": false,
-   "zh": "智利與中國的櫻桃貿易風向變了"
   }
  ],
  "threat": [],
- "errs": [],
+ "errs": [
+  "GDACS: HTTPError: 400 Client Error: Bad Request for url: https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=TC&alertlevel=Green%3BOrange%3BRed"
+ ],
  "src": "Drewry World Container Index（分航線）、Freightos FBX（只顯示變動，不顯示報價）、GDACS 全球熱帶氣旋（歐盟 JRC）、FreightWaves／Supply Chain Dive／The Loadstar",
- "updatedAt": "2026-12-07T11:07:04Z"
+ "updatedAt": "2026-12-07T12:15:33Z"
 }
