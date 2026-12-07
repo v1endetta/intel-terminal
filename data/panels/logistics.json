@@ -1,0 +1,597 @@
+{
+ "drewry": {
+  "lanes": [
+   {
+    "from": "Shanghai",
+    "to": "Genoa",
+    "chg": 16.0,
+    "v": 5577.0,
+    "name": "上海→熱那亞"
+   },
+   {
+    "from": "Shanghai",
+    "to": "Rotterdam",
+    "chg": 15.0,
+    "v": 3994.0,
+    "name": "上海→鹿特丹"
+   },
+   {
+    "from": "Shanghai",
+    "to": "New York",
+    "chg": -3.0,
+    "v": 7405.0,
+    "name": "上海→紐約"
+   },
+   {
+    "from": "Shanghai",
+    "to": "Los Angeles",
+    "chg": 4.0,
+    "v": 6696.0,
+    "name": "上海→洛杉磯"
+   }
+  ],
+  "wci": {
+   "name": "Drewry WCI",
+   "value": 4308.0,
+   "unit": "USD/40ft",
+   "date": "03 Dec 2026",
+   "chg_pct": 7.0,
+   "chg_label": "週%",
+   "spark": [
+    4468.0,
+    4434.0,
+    4351.0,
+    4485.0,
+    4585.0,
+    4429.0,
+    4389.0,
+    4305.0,
+    4176.0,
+    4032.0,
+    4308.0
+   ]
+  }
+ },
+ "fbx": [
+  {
+   "code": "FBX",
+   "name": "全球綜合",
+   "chg": 1.21
+  },
+  {
+   "code": "FBX01",
+   "name": "中國→美西",
+   "chg": -8.55
+  },
+  {
+   "code": "FBX02",
+   "name": "美西→中國",
+   "chg": 7.57
+  },
+  {
+   "code": "FBX03",
+   "name": "中國→美東",
+   "chg": -6.02
+  },
+  {
+   "code": "FBX04",
+   "name": "美東→中國",
+   "chg": -5.11
+  },
+  {
+   "code": "FBX11",
+   "name": "中國→北歐",
+   "chg": 15.58
+  },
+  {
+   "code": "FBX12",
+   "name": "北歐→中國",
+   "chg": -19.1
+  },
+  {
+   "code": "FBX13",
+   "name": "中國→地中海",
+   "chg": 20.0
+  },
+  {
+   "code": "FBX14",
+   "name": "地中海→中國",
+   "chg": 25.3
+  },
+  {
+   "code": "FBX21",
+   "name": "美東→北歐",
+   "chg": 12.17
+  },
+  {
+   "code": "FBX22",
+   "name": "北歐→美東",
+   "chg": -3.16
+  },
+  {
+   "code": "FBX24",
+   "name": "北歐→南美東",
+   "chg": 1.72
+  },
+  {
+   "code": "FBX26",
+   "name": "北歐→南美西",
+   "chg": -1.25
+  }
+ ],
+ "storms": [
+  {
+   "name": "BERTRAND",
+   "level": "Green",
+   "ll": [
+    83.48,
+    -4.75
+   ],
+   "from": "2026-12-03T06:00",
+   "to": "2026-12-07T06:00",
+   "sev": "Intense Tropical Cyclone (maximum wind speed of 243 km/h)",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=20&eventtype=TC",
+   "near": [],
+   "id": "1001353-20"
+  }
+ ],
+ "ports": [
+  {
+   "name": "上海洋山",
+   "ll": [
+    122.07,
+    30.62
+   ]
+  },
+  {
+   "name": "寧波舟山",
+   "ll": [
+    121.85,
+    29.93
+   ]
+  },
+  {
+   "name": "深圳",
+   "ll": [
+    114.27,
+    22.57
+   ]
+  },
+  {
+   "name": "廣州南沙",
+   "ll": [
+    113.6,
+    22.75
+   ]
+  },
+  {
+   "name": "青島",
+   "ll": [
+    120.3,
+    36.07
+   ]
+  },
+  {
+   "name": "天津",
+   "ll": [
+    117.78,
+    38.98
+   ]
+  },
+  {
+   "name": "廈門",
+   "ll": [
+    118.07,
+    24.47
+   ]
+  },
+  {
+   "name": "香港",
+   "ll": [
+    114.15,
+    22.3
+   ]
+  },
+  {
+   "name": "高雄",
+   "ll": [
+    120.28,
+    22.6
+   ]
+  },
+  {
+   "name": "基隆／台北",
+   "ll": [
+    121.74,
+    25.15
+   ]
+  },
+  {
+   "name": "台中",
+   "ll": [
+    120.5,
+    24.27
+   ]
+  },
+  {
+   "name": "釜山",
+   "ll": [
+    129.05,
+    35.08
+   ]
+  },
+  {
+   "name": "東京灣",
+   "ll": [
+    139.8,
+    35.6
+   ]
+  },
+  {
+   "name": "大阪神戶",
+   "ll": [
+    135.2,
+    34.65
+   ]
+  },
+  {
+   "name": "新加坡",
+   "ll": [
+    103.8,
+    1.26
+   ]
+  },
+  {
+   "name": "巴生",
+   "ll": [
+    101.3,
+    3.0
+   ]
+  },
+  {
+   "name": "林查班",
+   "ll": [
+    100.88,
+    13.08
+   ]
+  },
+  {
+   "name": "胡志明／蓋梅",
+   "ll": [
+    107.03,
+    10.55
+   ]
+  },
+  {
+   "name": "馬尼拉",
+   "ll": [
+    120.95,
+    14.6
+   ]
+  },
+  {
+   "name": "可倫坡",
+   "ll": [
+    79.85,
+    6.95
+   ]
+  },
+  {
+   "name": "孟買新港",
+   "ll": [
+    72.95,
+    18.95
+   ]
+  },
+  {
+   "name": "杰貝阿里",
+   "ll": [
+    55.05,
+    25.01
+   ]
+  },
+  {
+   "name": "鹿特丹",
+   "ll": [
+    4.05,
+    51.95
+   ]
+  },
+  {
+   "name": "安特衛普",
+   "ll": [
+    4.3,
+    51.28
+   ]
+  },
+  {
+   "name": "漢堡",
+   "ll": [
+    9.95,
+    53.53
+   ]
+  },
+  {
+   "name": "洛杉磯／長灘",
+   "ll": [
+    -118.25,
+    33.74
+   ]
+  },
+  {
+   "name": "奧克蘭",
+   "ll": [
+    -122.3,
+    37.8
+   ]
+  },
+  {
+   "name": "西雅圖／塔科馬",
+   "ll": [
+    -122.4,
+    47.27
+   ]
+  },
+  {
+   "name": "溫哥華",
+   "ll": [
+    -123.1,
+    49.29
+   ]
+  },
+  {
+   "name": "曼薩尼約（墨）",
+   "ll": [
+    -104.3,
+    19.07
+   ]
+  },
+  {
+   "name": "拉薩羅卡德納斯（墨）",
+   "ll": [
+    -102.18,
+    17.94
+   ]
+  },
+  {
+   "name": "韋拉克魯斯（墨）",
+   "ll": [
+    -96.13,
+    19.2
+   ]
+  },
+  {
+   "name": "休士頓",
+   "ll": [
+    -95.0,
+    29.6
+   ]
+  },
+  {
+   "name": "薩凡納",
+   "ll": [
+    -81.1,
+    32.08
+   ]
+  },
+  {
+   "name": "紐約／紐澤西",
+   "ll": [
+    -74.1,
+    40.67
+   ]
+  },
+  {
+   "name": "巴拿馬運河",
+   "ll": [
+    -79.7,
+    9.1
+   ]
+  },
+  {
+   "name": "桑托斯",
+   "ll": [
+    -46.3,
+    -23.95
+   ]
+  }
+ ],
+ "news": [
+  {
+   "source": "The Loadstar",
+   "title": "How importers are using stablecoins to pay suppliers on time",
+   "url": "https://theloadstar.com/how-importers-are-using-stablecoins-to-pay-suppliers-on-time/",
+   "at": "2026-12-07T08:01:55+08:00",
+   "hot": false,
+   "zh": "進口商如何使用穩定幣準時支付供應商"
+  },
+  {
+   "source": "The Loadstar",
+   "title": "News in Brief Podcast | Week 48 | MEPC 85, rising BAFs and airfreight predictions",
+   "url": "https://theloadstar.com/news-in-brief-podcast-week-48-mepc-85-rising-bafs-and-airfreight-predictions/",
+   "at": "2026-12-07T01:00:51+08:00",
+   "hot": true,
+   "zh": "物流快訊 Podcast｜第 48 週：MEPC 85、燃油附加費調漲與空運預測"
+  },
+  {
+   "source": "FreightWaves",
+   "title": "Borderlands Mexico: Breaking the border’s ‘digital wall’ could transform trucking gateways",
+   "url": "https://www.freightwaves.com/news/borderlands-mexico-breaking-the-borders-digital-wall-could-transform-trucking-gateways",
+   "at": "2026-12-06T20:00:00+08:00",
+   "hot": true,
+   "zh": ""
+  },
+  {
+   "source": "FreightWaves",
+   "title": "Spot and rejection rate separation suggests shipper strategy shift",
+   "url": "https://www.freightwaves.com/news/spot-and-rejection-rate-separation-suggests-shipper-strategy-shift",
+   "at": "2026-12-06T09:30:00+08:00",
+   "hot": false,
+   "zh": "現貨價與拒載率分歧，暗示貨主策略轉變"
+  },
+  {
+   "source": "FreightWaves",
+   "title": "Samsara adds autonomous trucks to its safety and ELD tools",
+   "url": "https://www.freightwaves.com/news/samsara-autonomous-trucks-eld",
+   "at": "2026-12-05T21:00:00+08:00",
+   "hot": false,
+   "zh": "Samsara 在安全與電子行車記錄器工具中加入自動駕駛卡車"
+  },
+  {
+   "source": "FreightWaves",
+   "title": "Nebraska troopers find $119K in stolen copper inside semi with fake plates",
+   "url": "https://www.freightwaves.com/news/nebraska-troopers-find-119k-in-stolen-copper-inside-semi-with-fake-plates",
+   "at": "2026-12-05T19:00:00+08:00",
+   "hot": false,
+   "zh": "內布拉斯加州警在一輛掛假車牌的大貨車內搜出價值11.9萬美元的失竊紅銅"
+  },
+  {
+   "source": "FreightWaves",
+   "title": "Broker transparency rule out of OMB review, heads toward release",
+   "url": "https://www.freightwaves.com/news/broker-transparency-rule-out-of-omb-review-heads-toward-release",
+   "at": "2026-12-05T08:30:00+08:00",
+   "hot": false,
+   "zh": "經紀商透明度規則完成OMB審查，即將發布"
+  },
+  {
+   "source": "The Loadstar",
+   "title": "Nvidia delays quarterly filing; identifies ‘material weaknesses in internal control’; re-evaluates ‘certain shipments of controlled products’",
+   "url": "https://theloadstar.com/nvidia-delays-quarterly-filing-identifies-material-weaknesses-in-internal-control-and-re-evaluates-certain-shipments-of-controlled-products/",
+   "at": "2026-12-05T07:42:23+08:00",
+   "hot": false,
+   "zh": "輝達延遲提交季報；發現「內部控制有重大缺失」；重新評估「部分管制產品的出貨」"
+  },
+  {
+   "source": "FreightWaves",
+   "title": "Amazon prepares to launch drone delivery in Australia",
+   "url": "https://www.freightwaves.com/news/amazon-prepares-to-launch-drone-delivery-in-australia",
+   "at": "2026-12-05T03:19:14+08:00",
+   "hot": false,
+   "zh": "亞馬遜準備在澳洲推出無人機外送"
+  },
+  {
+   "source": "FreightWaves",
+   "title": "ATA warns PRO Act threatens trucking’s independent contractor model",
+   "url": "https://www.freightwaves.com/news/ata-warns-pro-act-threatens-truckings-independent-contractor-model",
+   "at": "2026-12-05T03:03:39+08:00",
+   "hot": false,
+   "zh": "美國卡車運輸協會警告PRO法案危及貨運業獨立承攬商模式"
+  },
+  {
+   "source": "FreightWaves",
+   "title": "Class 8 truck orders skyrocket 147% in November, hit four-year high",
+   "url": "https://www.freightwaves.com/news/class-8-truck-orders-skyrocket-147-in-november-hit-four-year-high",
+   "at": "2026-12-05T00:04:40+08:00",
+   "hot": false,
+   "zh": "11月8級重卡訂單暴增147%，創四年新高"
+  },
+  {
+   "source": "FreightWaves",
+   "title": "Saia’s November tonnage result tempered by tough prior-year comp",
+   "url": "https://www.freightwaves.com/news/saias-november-tonnage-result-tempered-by-tough-prior-year-comp",
+   "at": "2026-12-04T23:57:04+08:00",
+   "hot": false,
+   "zh": "受去年同期高基期影響，Saia 11月貨運量成長放緩"
+  },
+  {
+   "source": "FreightWaves",
+   "title": "Truck transportation jobs again more than year ago, may stick this time",
+   "url": "https://www.freightwaves.com/news/truck-transportation-jobs-again-more-than-year-ago-may-stick-this-time",
+   "at": "2026-12-04T23:52:15+08:00",
+   "hot": false,
+   "zh": "卡車運輸業職缺再超去年同期，這次可能穩住了"
+  },
+  {
+   "source": "Supply Chain Dive",
+   "title": "Shippers aim to scale transport provider networks in 2027",
+   "url": "https://www.supplychaindive.com/news/shippers-aim-to-scale-transport-provider-networks-in-2027/876180/",
+   "at": "2026-12-04T23:51:00+08:00",
+   "hot": true,
+   "zh": "貨主目標在2027年擴大運輸供應商網絡"
+  },
+  {
+   "source": "FreightWaves",
+   "title": "Freightmate launches AI platform for freight forwarders",
+   "url": "https://www.freightwaves.com/news/freightmate-launches-ai-forwarding-platform",
+   "at": "2026-12-04T23:44:07+08:00",
+   "hot": false,
+   "zh": "Freightmate 推出貨運承攬業者專用 AI 平台"
+  },
+  {
+   "source": "Supply Chain Dive",
+   "title": "How B2B payments are evolving",
+   "url": "https://www.supplychaindive.com/news/how-b2b-payments-are-evolving/876420/",
+   "at": "2026-12-04T23:24:00+08:00",
+   "hot": false,
+   "zh": "B2B 支付趨勢演變"
+  },
+  {
+   "source": "FreightWaves",
+   "title": "Feds want to redefine freight brokers as cargo theft losses hit $725 million",
+   "url": "https://www.freightwaves.com/news/feds-want-to-redefine-freight-brokers-as-cargo-theft-losses-hit-725-million",
+   "at": "2026-12-04T23:02:41+08:00",
+   "hot": false,
+   "zh": "聯邦機構擬重新定義貨運經紀商，貨物竊盜損失達 7.25 億美元"
+  },
+  {
+   "source": "Supply Chain Dive",
+   "title": "UniUni could reduce US operations via potential Gofo deal, lawsuit claims",
+   "url": "https://www.supplychaindive.com/news/uniuni-could-reduce-us-operations-via-potential-gofo-deal-lawsuit-claims/875988/",
+   "at": "2026-12-04T22:58:49+08:00",
+   "hot": false,
+   "zh": "訴訟指出 UniUni 可能透過與 Gofo 的潛在交易縮減美國業務"
+  },
+  {
+   "source": "The Loadstar",
+   "title": "Shippers should brace for spot rate hikes and tighter space pre-Xmas",
+   "url": "https://theloadstar.com/shippers-should-brace-for-spot-rate-hikes-and-tighter-space-pre-xmas/",
+   "at": "2026-12-04T21:26:25+08:00",
+   "hot": true,
+   "zh": "耶誕節前貨主應做好現貨運費上漲與艙位吃緊的準備"
+  },
+  {
+   "source": "The Loadstar",
+   "title": "Congestion bites, but early lunar new year boosts intra-Asia box rates",
+   "url": "https://theloadstar.com/congestion-bites-but-early-lunar-new-year-boosts-intra-asia-box-rates/",
+   "at": "2026-12-04T20:50:50+08:00",
+   "hot": true,
+   "zh": "塞港衝擊，但農曆春節提早到，亞洲區間貨櫃運價漲"
+  },
+  {
+   "source": "The Loadstar",
+   "title": "The flavour of the Chile-China cherry trade is changing",
+   "url": "https://theloadstar.com/the-flavour-of-the-chile-china-cherry-trade-is-changing/",
+   "at": "2026-12-04T20:41:21+08:00",
+   "hot": false,
+   "zh": "智利與中國的櫻桃貿易風向變了"
+  },
+  {
+   "source": "The Loadstar",
+   "title": "Ocean freight reliability on major east-west trades worsens",
+   "url": "https://theloadstar.com/ocean-freight-reliability-on-major-east-west-trades-worsens/",
+   "at": "2026-12-04T20:30:31+08:00",
+   "hot": false,
+   "zh": "東西向主要航線的海運準點率惡化"
+  },
+  {
+   "source": "The Loadstar",
+   "title": "Scan Global Logistics: unsaleable at coveted PE return",
+   "url": "https://theloadstar.com/scan-global-logistics-unsaleable-at-coveted-pe-return/",
+   "at": "2026-12-04T20:19:34+08:00",
+   "hot": false,
+   "zh": "Scan Global Logistics：難以達到私募股權期待的報酬率"
+  },
+  {
+   "source": "The Loadstar",
+   "title": "Air freight’s new growth engine has a Washington problem",
+   "url": "https://theloadstar.com/air-freights-new-engine-has-a-washington-problem/",
+   "at": "2026-12-04T20:03:43+08:00",
+   "hot": false,
+   "zh": "航空貨運的新成長引擎面臨華府問題"
+  }
+ ],
+ "threat": [],
+ "errs": [],
+ "src": "Drewry World Container Index（分航線）、Freightos FBX（只顯示變動，不顯示報價）、GDACS 全球熱帶氣旋（歐盟 JRC）、FreightWaves／Supply Chain Dive／The Loadstar",
+ "updatedAt": "2026-12-07T07:53:08Z"
+}
