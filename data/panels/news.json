@@ -75,6 +75,12 @@
  ],
  "intl": [
   {
+   "source": "BBC",
+   "title": "Belgian murderer swaps clothes with daughter to escape prison",
+   "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-07T17:08:23Z"
+  },
+  {
    "source": "Guardian",
    "title": "Seven-day countdown for Israel’s parliament to vote on Eisenkot government officially unde",
    "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
@@ -145,13 +151,6 @@
    "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
    "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-07T13:10:26Z"
-  },
-  {
-   "source": "Guardian",
-   "title": "‘Fossil fuel handout’ diesel rebate for big miners should be capped in mid-year budget, un",
-   "url": "https://www.theguardian.com/business/2026/dec/08/actu-plea-cap-diesel-rebates-for-big-miners-mid-year-budget-myefo",
-   "at": "2026-12-07T13:01:24Z",
-   "sec": "Business"
   }
  ],
  "groups": [
@@ -743,7 +742,7 @@
     "hot": true
    },
    {
-    "term": "Meta",
+    "term": "Muse",
     "n": 4,
     "src": 4,
     "sources": [
@@ -759,7 +758,7 @@
     "hot": true
    },
    {
-    "term": "Muse",
+    "term": "Meta",
     "n": 4,
     "src": 4,
     "sources": [
@@ -866,7 +865,7 @@
     "hot": true
    },
    {
-    "term": "積電",
+    "term": "台積",
     "n": 3,
     "src": 3,
     "sources": [
@@ -883,7 +882,7 @@
   ]
  },
  "errs": [
-  "gdelt: RuntimeError: gdelt empty"
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
  ],
- "updatedAt": "2026-12-07T17:05:50Z"
+ "updatedAt": "2026-12-07T17:25:04Z"
 }
