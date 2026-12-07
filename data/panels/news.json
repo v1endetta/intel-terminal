@@ -75,6 +75,12 @@
  ],
  "intl": [
   {
+   "source": "BBC",
+   "title": "What we know about New York subway killing of chef Liang Jie Cai",
+   "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-07T20:04:54Z"
+  },
+  {
    "source": "Guardian",
    "title": "Deported academic Andreas Malm says French police’s claims against him are ‘slander and fa",
    "url": "https://www.theguardian.com/world/2026/dec/07/academic-andreas-malm-french-police-slander-fabrication",
@@ -87,12 +93,6 @@
    "url": "https://www.theguardian.com/business/2026/dec/08/actu-plea-cap-diesel-rebates-for-big-miners-mid-year-budget-myefo",
    "at": "2026-12-07T19:05:56Z",
    "sec": "Business"
-  },
-  {
-   "source": "BBC",
-   "title": "What we know about New York subway killing of chef Liang Jie Cai",
-   "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-07T19:03:43Z"
   },
   {
    "source": "Guardian",
@@ -838,21 +838,6 @@
     "hot": true
    },
    {
-    "term": "You",
-    "n": 3,
-    "src": 3,
-    "sources": [
-     "INT",
-     "OpenAI 論壇",
-     "Unite.AI"
-    ],
-    "sample": {
-     "title": "“You’re still learning – we all are”",
-     "url": "https://www.itsnicethat.com/articles/creative-career-condundrums-if-you-could-jobs-advice-071226"
-    },
-    "hot": true
-   },
-   {
     "term": "美股",
     "n": 3,
     "src": 3,
@@ -881,11 +866,26 @@
      "url": "https://www.cna.com.tw/news/ait/202612070242.aspx"
     },
     "hot": true
+   },
+   {
+    "term": "積電",
+    "n": 3,
+    "src": 3,
+    "sources": [
+     "PTT",
+     "TradingView",
+     "Yahoo股市"
+    ],
+    "sample": {
+     "title": "盤中速報 - 台積電ADR(TSM-US)大跌5.19%，報339.82美元",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1a0ZNTXFjZTRUeWl0aFFYZ2xoVG1ibzIwUEdTWXFGWDRCei1oVU5hdEFlWnV4NWxxQkdnMWozaktfbHJxNWJkY0dzWk80YmJmS3VBX0ozVWhoTU5jeUUxanJ5TXQ?oc=5"
+    },
+    "hot": true
    }
   ]
  },
  "errs": [
-  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
+  "gdelt: RuntimeError: gdelt empty"
  ],
- "updatedAt": "2026-12-07T19:54:36Z"
+ "updatedAt": "2026-12-07T20:14:32Z"
 }
