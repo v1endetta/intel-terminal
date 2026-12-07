@@ -76,6 +76,12 @@
  "intl": [
   {
    "source": "BBC",
+   "title": "White House uses $300m in settlement funds for Trump's DC projects",
+   "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-07T20:26:16Z"
+  },
+  {
+   "source": "BBC",
    "title": "What we know about New York subway killing of chef Liang Jie Cai",
    "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-07T20:04:54Z"
@@ -127,12 +133,6 @@
    "title": "Nvidia shares fall further as Huang's affair delays financial filing",
    "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-07T17:49:22Z"
-  },
-  {
-   "source": "BBC",
-   "title": "White House uses $300m in settlement funds for Trump's DC projects, reports say",
-   "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-07T17:38:53Z"
   },
   {
    "source": "BBC",
@@ -648,7 +648,7 @@
     }
    ],
    "daily7": [
-    3,
+    4,
     5,
     24,
     26,
@@ -885,7 +885,7 @@
   ]
  },
  "errs": [
-  "gdelt: RuntimeError: gdelt empty"
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
  ],
- "updatedAt": "2026-12-07T20:14:32Z"
+ "updatedAt": "2026-12-07T20:29:58Z"
 }
