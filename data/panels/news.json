@@ -75,17 +75,17 @@
  ],
  "intl": [
   {
+   "source": "Guardian",
+   "title": "Seven-day countdown for Israel’s parliament to vote on Eisenkot government officially unde",
+   "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
+   "at": "2026-12-07T15:37:36Z",
+   "sec": "World news"
+  },
+  {
    "source": "BBC",
    "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel",
    "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-07T15:21:07Z"
-  },
-  {
-   "source": "Guardian",
-   "title": "Seven-day countdown for Israel’s parliament to vote on Eisenkot government officially unde",
-   "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
-   "at": "2026-12-07T15:12:55Z",
-   "sec": "World news"
   },
   {
    "source": "Guardian",
@@ -788,6 +788,21 @@
     "hot": true
    },
    {
+    "term": "OpenAI",
+    "n": 3,
+    "src": 3,
+    "sources": [
+     "Anthropic",
+     "Investing.co",
+     "TechCrunch"
+    ],
+    "sample": {
+     "title": "OpenAI to launch Korea pop-up for Dots agentic service - rep",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVTJXZUF2eHZPRjhEbFdOLXlQaHB6MzdZTC1paHFqZ2ZLeHMzc1hja2wzajlwNGU2RmMzNmVWR2NfZWRJcEdFdnduS3pWYUNWbzV1Yk5tblhMRkFSY2FFQ19pWEdTVGpXUDV1N0dpaTQ0bjQ5X2duTDdiSkc2cTZEWGxXdWpIRkpUdXpmZkVwdzNESUdNY1p6RHJNZ1Mtb1ZLOTNJSzhvMEtURmtvTTJKSk9PenFSZGt5VVpB?oc=5"
+    },
+    "hot": true
+   },
+   {
     "term": "Tesla",
     "n": 3,
     "src": 3,
@@ -861,26 +876,11 @@
      "url": "https://www.cna.com.tw/news/afe/202612070295.aspx"
     },
     "hot": true
-   },
-   {
-    "term": "升息",
-    "n": 3,
-    "src": 3,
-    "sources": [
-     "PTT",
-     "經濟日報",
-     "自由財經"
-    ],
-    "sample": {
-     "title": "Fed 利率走向撲朔迷離！投資人升息、降息兩頭都防",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xeDlXZ1VpOXQxaDhXWW5BN2RPbGJxYWZDNnYzcUE5WDRrbnlvZ21COFJwaVZueFd1ekhmQU5Fa3RIMVRDLUVCZnRPY3dsbUx2UXFpMUR6OW1RQdIBX0FVX3lxTE9qU0NqNFIzQXREUWxlNktYWjMyejdMRjZTeEZLZHl2WlBnaGZWc0xkOTQwdkVPMXBWUWxZTFpfakpwZnA1YnBTWVN6QUJGZ1JjaFVmQVFPbm5SSkhaNWlJ?oc=5"
-    },
-    "hot": true
    }
   ]
  },
  "errs": [
-  "gdelt: RuntimeError: gdelt empty"
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
  ],
- "updatedAt": "2026-12-07T15:31:53Z"
+ "updatedAt": "2026-12-07T15:48:47Z"
 }
