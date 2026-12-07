@@ -245,7 +245,7 @@
     4,
     2,
     3,
-    7,
+    5,
     2
    ],
    "days7": [
@@ -276,10 +276,10 @@
      "kw": "ChatGPT OR Claude OR Gemini 新功能 OR 新模型"
     },
     {
-     "source": "iThome",
-     "title": "MCP參考伺服器修補32項漏洞，AI代理人操作惡意Git儲存庫恐執行未授權程式",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9LbHhGdVlVbzJOS1hPWlhseThfQl9oanFRLVdEY3Q2b2Fid19QU0Z1UnQ3ZjI2SHpGUS1Sc3FSMUl6N1AxYTRzcHFqQkNTdw?oc=5",
-     "at": "2026-12-07T14:27:23Z",
+     "source": "CMoney投資網誌",
+     "title": "AI代理人攻佔消費戰場：美國一成五帳務外洩風險升溫、經濟樂觀與財務壓力拉鋸",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNEJMRWIyZlVvSVI1X3dNa0ZNenpIbEFJSzNHVjYtd0M3NHV6eTdkcERETElidUFRLTVuby1kQ3p5U01jcjBudjFITEtYV0pybE1XQjRfSVZOekRvTVZMbi1HY1VrSEU5Uy1NRXNNX2dMZ2YzNlNtZGplRDk0MVBwbFptVEdNT2V5XzBVRV9n?oc=5",
+     "at": "2026-12-07T21:00:26Z",
      "kw": "AI agent OR AI 代理人 OR 智慧代理"
     },
     {
@@ -297,7 +297,7 @@
     11,
     11,
     30,
-    6
+    7
    ],
    "days7": [
     "2026-12-02",
@@ -726,23 +726,6 @@
   },
   "hot": [
    {
-    "term": "SpaceX",
-    "n": 5,
-    "src": 5,
-    "sources": [
-     "PTT",
-     "TechCrunch",
-     "Yahoo股市",
-     "xAI",
-     "中央社"
-    ],
-    "sample": {
-     "title": "與SpaceX合併談判破局　特斯拉早盤股價重挫逾12%",
-     "url": "https://www.cna.com.tw/news/afe/202612070298.aspx"
-    },
-    "hot": true
-   },
-   {
     "term": "資安",
     "n": 5,
     "src": 4,
@@ -759,18 +742,34 @@
     "hot": true
    },
    {
-    "term": "合併",
+    "term": "SpaceX",
     "n": 4,
     "src": 4,
     "sources": [
-     "BigGo 財經",
      "PTT",
      "Yahoo股市",
+     "xAI",
      "中央社"
     ],
     "sample": {
      "title": "與SpaceX合併談判破局　特斯拉早盤股價重挫逾12%",
      "url": "https://www.cna.com.tw/news/afe/202612070298.aspx"
+    },
+    "hot": true
+   },
+   {
+    "term": "Meta",
+    "n": 4,
+    "src": 4,
+    "sources": [
+     "9to5Mac",
+     "Dezeen",
+     "HN",
+     "Reuters"
+    ],
+    "sample": {
+     "title": "Meta launches Muse AI agent in EU",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS3FKV1VxX0xPcjhyZGNoVHo3X19wMmhUSGU0N0JIcEdhR2ZsaHd6TS1wXzdwMmhtY3dlYnE1aUxpcnFQbE1BRFRjSzN5R1lHRDlxZ0N0a21jUmJGeFltN2tLQjlIODlZVHhmLXFydE1iRmw5QnlfMjhMa1M5cmFhTXQyMA?oc=5"
     },
     "hot": true
    },
@@ -786,21 +785,6 @@
     "sample": {
      "title": "韓國國家AI資料中心遭駭　輝達GPU驅動程式漏洞疑成破口",
      "url": "https://www.cna.com.tw/news/ait/202612070242.aspx"
-    },
-    "hot": true
-   },
-   {
-    "term": "Meta",
-    "n": 3,
-    "src": 3,
-    "sources": [
-     "9to5Mac",
-     "Dezeen",
-     "Reuters"
-    ],
-    "sample": {
-     "title": "Meta launches Muse AI agent in EU",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS3FKV1VxX0xPcjhyZGNoVHo3X19wMmhUSGU0N0JIcEdhR2ZsaHd6TS1wXzdwMmhtY3dlYnE1aUxpcnFQbE1BRFRjSzN5R1lHRDlxZ0N0a21jUmJGeFltN2tLQjlIODlZVHhmLXFydE1iRmw5QnlfMjhMa1M5cmFhTXQyMA?oc=5"
     },
     "hot": true
    },
@@ -878,11 +862,25 @@
      "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxPQjFuaEJqcVJybEc4WXktOG40aXUwVnJ5MjNBeDVhSWJneVk0MlRZNnNDQmxMQjR6UmQ5Z1phN01KTjczQTdSazNwRjVLV2FrLTB1U3BXbmd3MEo3MEIyLVVvT2tTc1BJT1hoWV92NlJwY2NGS3hsVTB0b0tBbUJJU25BYlRLYkk4Tmx6MUlQaVlXeVMwVDJfRk80UmhMcGpxVDdZNnVtUUgxV3BHeFc0UDhIQ1IxNC1xTUdtVmxFN0N0aV9LdnpmeGhuR1hJaHo3Z1NJR0k3VXJCZHN0aWFTWloxekxEVUYwanFGUG5fcFlZQUJmTmRLNVZZdEN5ZW9MN3ZEaTViOHRUVWpwTDBWM1pUT3BSQmdBQnl1MF8xQksteFZrVHZQdmIyVFI0YVJGYnlnUTM3MGdGUy1qa3hkMklkRVJaRy1HWTVkbWQ3UWk4R2tmWU5GUHdZY2RVZ0hIZlBOVVJ4anNUVkVseUVieDRZMERYZ2pGYlRPQ09WeU01eXNDYVBMelFDX3Y3VXB4UmtEUlFNRnY0Ul9ueXlZMXhia3gtYUJTczVJU3ktM1h4TjItY0pyOTlicnNsMVRZbWc?oc=5"
     },
     "hot": true
+   },
+   {
+    "term": "Anthropic",
+    "n": 3,
+    "src": 2,
+    "sources": [
+     "Anthropic",
+     "PTT"
+    ],
+    "sample": {
+     "title": "Anthropic announces closing of initial public offering, incl",
+     "url": "https://www.anthropic.com/news/ipo-close"
+    },
+    "hot": false
    }
   ]
  },
  "errs": [
   "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
  ],
- "updatedAt": "2026-12-07T21:19:28Z"
+ "updatedAt": "2026-12-07T21:38:26Z"
 }
