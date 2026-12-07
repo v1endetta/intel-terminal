@@ -119,22 +119,7 @@
    "chg": -1.25
   }
  ],
- "storms": [
-  {
-   "name": "BERTRAND",
-   "level": "Green",
-   "ll": [
-    83.31,
-    -5.14
-   ],
-   "from": "2026-12-03T06:00",
-   "to": "2026-12-07T12:00",
-   "sev": "Intense Tropical Cyclone (maximum wind speed of 243 km/h)",
-   "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=21&eventtype=TC",
-   "near": [],
-   "id": "1001353-21"
-  }
- ],
+ "storms": [],
  "ports": [
   {
    "name": "上海洋山",
@@ -399,6 +384,22 @@
  "news": [
   {
    "source": "FreightWaves",
+   "title": "ArcBest sees slowdown in LTL growth rates during November",
+   "url": "https://www.freightwaves.com/news/arcbest-sees-slowdown-in-ltl-growth-rates-during-november",
+   "at": "2026-12-08T01:23:09+08:00",
+   "hot": false,
+   "zh": ""
+  },
+  {
+   "source": "FreightWaves",
+   "title": "Volvo opens $700M Class 8 truck plant in Mexico",
+   "url": "https://www.freightwaves.com/news/volvo-opens-700m-class-8-truck-plant-in-mexico",
+   "at": "2026-12-08T00:56:07+08:00",
+   "hot": true,
+   "zh": ""
+  },
+  {
+   "source": "FreightWaves",
    "title": "Cathay Pacific taps subsidiary to operate A330 cargo jet across SE Asia",
    "url": "https://www.freightwaves.com/news/cathay-pacific-taps-subsidiary-to-operate-a330-cargo-jet-across-se-asia",
    "at": "2026-12-08T00:10:57+08:00",
@@ -572,26 +573,12 @@
    "at": "2026-12-06T09:30:00+08:00",
    "hot": false,
    "zh": "現貨價與拒載率分歧，暗示貨主策略轉變"
-  },
-  {
-   "source": "FreightWaves",
-   "title": "Samsara adds autonomous trucks to its safety and ELD tools",
-   "url": "https://www.freightwaves.com/news/samsara-autonomous-trucks-eld",
-   "at": "2026-12-05T21:00:00+08:00",
-   "hot": false,
-   "zh": "Samsara 在安全與電子行車記錄器工具中加入自動駕駛卡車"
-  },
-  {
-   "source": "FreightWaves",
-   "title": "Nebraska troopers find $119K in stolen copper inside semi with fake plates",
-   "url": "https://www.freightwaves.com/news/nebraska-troopers-find-119k-in-stolen-copper-inside-semi-with-fake-plates",
-   "at": "2026-12-05T19:00:00+08:00",
-   "hot": false,
-   "zh": "內布拉斯加州警在一輛掛假車牌的大貨車內搜出價值11.9萬美元的失竊紅銅"
   }
  ],
  "threat": [],
- "errs": [],
+ "errs": [
+  "GDACS: ReadTimeout: HTTPSConnectionPool(host='www.gdacs.org', port=443): Read timed out. (read timeout=40)"
+ ],
  "src": "Drewry World Container Index（分航線）、Freightos FBX（只顯示變動，不顯示報價）、GDACS 全球熱帶氣旋（歐盟 JRC）、FreightWaves／Supply Chain Dive／The Loadstar",
- "updatedAt": "2026-12-07T16:32:44Z"
+ "updatedAt": "2026-12-07T17:32:47Z"
 }
