@@ -75,17 +75,17 @@
  ],
  "intl": [
   {
+   "source": "Guardian",
+   "title": "AI demand drives China trade surplus to record high – business live",
+   "url": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates",
+   "at": "2026-12-08T08:23:38Z",
+   "sec": "Business"
+  },
+  {
    "source": "BBC",
    "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts d",
    "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-08T08:04:14Z"
-  },
-  {
-   "source": "Guardian",
-   "title": "AI demand drives China trade surplus to record high – business live",
-   "url": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates",
-   "at": "2026-12-08T08:00:10Z",
-   "sec": "Business"
   },
   {
    "source": "Guardian",
@@ -651,11 +651,11 @@
    "daily7": [
     3,
     3,
-    28,
-    23,
+    26,
+    22,
     25,
     21,
-    38
+    40
    ],
    "days7": [
     "2026-12-02",
@@ -881,7 +881,7 @@
   ]
  },
  "errs": [
-  "gdelt: RuntimeError: gdelt empty"
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
  ],
- "updatedAt": "2026-12-08T08:16:20Z"
+ "updatedAt": "2026-12-08T08:34:18Z"
 }
