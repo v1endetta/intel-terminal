@@ -75,17 +75,17 @@
  ],
  "intl": [
   {
+   "source": "BBC",
+   "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+   "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-08T18:23:44Z"
+  },
+  {
    "source": "Guardian",
    "title": "Labour should be bolder than the Tories with stamp duty on shares – just abolish it | Nils",
    "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/08/labour-should-be-bolder-than-the-tories-over-stamp-duty-on-shares-just-abolish-it",
    "at": "2026-12-08T18:20:37Z",
    "sec": "Business"
-  },
-  {
-   "source": "BBC",
-   "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
-   "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-08T18:10:39Z"
   },
   {
    "source": "Guardian",
@@ -762,6 +762,22 @@
     "hot": true
    },
    {
+    "term": "Nvidia",
+    "n": 4,
+    "src": 4,
+    "sources": [
+     "BBC",
+     "HN",
+     "TechCrunch",
+     "硬是要學"
+    ],
+    "sample": {
+     "title": "Executive linked to Megaspeed charged with conspiring to div",
+     "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
+    },
+    "hot": true
+   },
+   {
     "term": "OpenAI",
     "n": 4,
     "src": 4,
@@ -790,37 +806,6 @@
     "sample": {
      "title": "巨生生醫(6827)受邀於CMR 2026發表MPB-2354創新研究成果結合細胞治療與MRI追蹤技術打造影像導向精準再",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80dWIzbnJtT3NtNG5QNnhqb0UxdlNZaXV4dGpLSnFRRDJQSDRndlQ2bEpIbVlnYW5HM2JRUXJ3TWRFT3JCbGN0Vk42NHkxODRYWlBGLWlVVHF5QnJLaUdLUk5jNkhNaUEweDNJOXFR?oc=5"
-    },
-    "hot": true
-   },
-   {
-    "term": "誠品",
-    "n": 4,
-    "src": 4,
-    "sources": [
-     "經理人",
-     "自由藝文網",
-     "財訊",
-     "迷誠品"
-    ],
-    "sample": {
-     "title": "年輕人更愛逛書店了？2026誠品年度閱讀報告揭曉4大觀察與新據點搶先看",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GR1d4LW1aQUVXY295dUxvSm1qdXJ3S0ZyYS1Cc3hYcU8zdWNBcW5uSVlEdnAtUC1YRVVvbEFaSUl1UEtNaVFySVZFZ3N6OXc0VEtaNHpoU05WR2M?oc=5"
-    },
-    "hot": true
-   },
-   {
-    "term": "Nvidia",
-    "n": 3,
-    "src": 3,
-    "sources": [
-     "BBC",
-     "TechCrunch",
-     "硬是要學"
-    ],
-    "sample": {
-     "title": "Executive linked to Megaspeed charged with conspiring to div",
-     "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
     },
     "hot": true
    },
@@ -898,11 +883,26 @@
      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxORHVzTnZwb3hxT1FFbC01Si1pMUxBV213RVBsc1ZfYkpLVjVia0JHTXVfdmp5dzN2QTd4WmU4YU5nSHNkeTM1Z0x4WFFWY3pGMVk4ODJ6VmlVdUxBai0xQldPYUpMeWxWcWthYktnSGF5X29xQ1J1RFp1YVJaajVGdG8yZFp6MXN5Y2M1aWllZk5leExvS1VIdGM0NGd4QWwwblFtUWltREthQWg2NUttNWpCYXczTTJkNW43Zjh5LWMxYXBhYWtMblhDS3ZJeTBiSFc4Q1puWGFveUJsVUUzMmZGV0s0OU1qQThoZW5waG5MY2djMUtlVkN0elVpWk16?oc=5"
     },
     "hot": true
+   },
+   {
+    "term": "兵推",
+    "n": 3,
+    "src": 3,
+    "sources": [
+     "中央社 CNA",
+     "自由時報",
+     "香港01"
+    ],
+    "sample": {
+     "title": "關係跌谷底！五角大廈擬排除加拿大 參與部分美軍演、兵推",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WTXBrMGZ2QlQzLXJ5TWJaV3RSTTBoZEU2TzlacTZUek5CQUYyMFQ1UUxEMzJOSGJOeWs4ZzcxcDlHNVl1eEloZmxHSEQ0akFucjdiY3RVX3htTGt0SEd1NEt5TlpmZ9IBa0FVX3lxTE5FUTRUTGExbkdxT3IyRU0wMUlOb3pQVTh0dDFZUlpDSlcyM2hzSERlSGZUUldfUV9PUmpQQl9QeGRFY3RneXhQMURVX3IwZV8yUzl3Skw4RUVZdUEzVTBFaHI2RHo2Q1V4RkIw?oc=5"
+    },
+    "hot": true
    }
   ]
  },
  "errs": [
   "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
  ],
- "updatedAt": "2026-12-08T18:22:39Z"
+ "updatedAt": "2026-12-08T18:41:19Z"
 }
