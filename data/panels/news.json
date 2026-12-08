@@ -68,9 +68,9 @@
   },
   {
    "source": "公視",
-   "title": "火焰山崖壁年退縮達2.6公尺 林保署監測地質、設警示牌",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE54YkNXeUhmSlM3ZUdzcDFUSmEwdlVqb184bHVhazYxX19PQVY4dWtkMEUxNTIzZTJYLUN4bWpPMENYRm8wdjRpUFdhVXhGb0k?oc=5",
-   "at": "2026-12-06T04:20:01Z"
+   "title": "日本加碼國防預算 無人機成軍工合作新焦點",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9wRzhCZnY5WGI1U1ZzNHdGSXUtU1RMOUV2eUxQcDIzLTlNanF2RG80RjJ6a3BLcnpoWG4wbG9hVWJBUjZ6NGpYV014MlBnY1U?oc=5",
+   "at": "2026-12-07T01:00:34Z"
   }
  ],
  "intl": [
@@ -759,22 +759,6 @@
     "hot": true
    },
    {
-    "term": "OpenAI",
-    "n": 4,
-    "src": 4,
-    "sources": [
-     "Anthropic",
-     "TechCrunch",
-     "T客邦",
-     "iThome"
-    ],
-    "sample": {
-     "title": "OpenAI 與 Anthropic 聯合發布聲明！AI 發現現有網路加密技術弱點、 加速後量子密碼遷移",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOXJ0ZVc0S3RjVEVQRF9qVHFlTk9IdzZ2QkExMGNER25OWEtNYU1LZTM2bUhEQ2c4NXNYZ0ZWejY4T0lGVGpzRkpSV1JtTWNKU3lWTHVtbzBzZTZuUkZKWmRSczJIV1pWVHAyZlFJLUEyZEJaLWhrdE9oWlZnVmFfY2lmeTlXUXRX?oc=5"
-    },
-    "hot": true
-   },
-   {
     "term": "台積電",
     "n": 4,
     "src": 4,
@@ -837,6 +821,21 @@
     "hot": true
    },
    {
+    "term": "OpenAI",
+    "n": 3,
+    "src": 3,
+    "sources": [
+     "Anthropic",
+     "T客邦",
+     "iThome"
+    ],
+    "sample": {
+     "title": "OpenAI 與 Anthropic 聯合發布聲明！AI 發現現有網路加密技術弱點、 加速後量子密碼遷移",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOXJ0ZVc0S3RjVEVQRF9qVHFlTk9IdzZ2QkExMGNER25OWEtNYU1LZTM2bUhEQ2c4NXNYZ0ZWejY4T0lGVGpzRkpSV1JtTWNKU3lWTHVtbzBzZTZuUkZKWmRSczJIV1pWVHAyZlFJLUEyZEJaLWhrdE9oWlZnVmFfY2lmeTlXUXRX?oc=5"
+    },
+    "hot": true
+   },
+   {
     "term": "跌近",
     "n": 3,
     "src": 3,
@@ -884,7 +883,7 @@
   ]
  },
  "errs": [
-  "gdelt: RuntimeError: gdelt empty"
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
  ],
- "updatedAt": "2026-12-08T03:32:23Z"
+ "updatedAt": "2026-12-08T03:52:25Z"
 }
