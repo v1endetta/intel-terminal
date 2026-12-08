@@ -82,6 +82,12 @@
    "sec": "Business"
   },
   {
+   "source": "BBC",
+   "title": "Retail giant Woolworths websites down after new suspected cyberattack",
+   "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-08T06:52:29Z"
+  },
+  {
    "source": "Guardian",
    "title": "Tuesday briefing: As Russia’s aggression escalates, Zelenskyy is bidding for a breakthroug",
    "url": "https://www.theguardian.com/world/2026/dec/08/tuesday-briefing-as-russias-aggression-escalates-zelenskyy-is-bidding-for-a-breakthrough",
@@ -123,6 +129,12 @@
    "sec": "World news"
   },
   {
+   "source": "BBC",
+   "title": "Ethiopian athlete Frehiwot Gesese found dead at 20",
+   "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-08T05:00:20Z"
+  },
+  {
    "source": "Guardian",
    "title": "‘Please don’t get angry’: South Korea’s banks struggle to keep up with demand for free cal",
    "url": "https://www.theguardian.com/world/2026/dec/08/south-korea-banks-free-calendars",
@@ -140,20 +152,6 @@
    "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts d",
    "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-08T03:23:34Z"
-  },
-  {
-   "source": "Guardian",
-   "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
-   "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
-   "at": "2026-12-08T02:59:17Z",
-   "sec": "World news"
-  },
-  {
-   "source": "Guardian",
-   "title": "Ukraine war briefing: Zelenskyy claims ‘Russia now at its weakest on battlefield in years’",
-   "url": "https://www.theguardian.com/world/2026/dec/08/ukraine-war-briefing-zelenskyy-claims-russia-now-at-its-weakest-on-battlefield-in-years",
-   "at": "2026-12-08T01:02:18Z",
-   "sec": "World news"
   }
  ],
  "groups": [
@@ -650,10 +648,10 @@
    ],
    "daily7": [
     3,
-    4,
-    34,
+    3,
+    32,
     20,
-    22,
+    21,
     22,
     33
    ],
@@ -788,7 +786,7 @@
     "hot": true
    },
    {
-    "term": "台積電",
+    "term": "ADR",
     "n": 3,
     "src": 3,
     "sources": [
@@ -803,7 +801,7 @@
     "hot": true
    },
    {
-    "term": "ADR",
+    "term": "台積電",
     "n": 3,
     "src": 3,
     "sources": [
@@ -848,6 +846,20 @@
     "hot": true
    },
    {
+    "term": "情報",
+    "n": 4,
+    "src": 2,
+    "sources": [
+     "CMoney投資網誌",
+     "PTT"
+    ],
+    "sample": {
+     "title": "誠品生活年銷首破1000萬冊邁向獲利，預計2027進駐日本雙城-財經焦點情報站",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZDJUVnJxV3VXaDJKSldpV251RFhEVlFQU24wRXZTbFQxUUhTODE3V0ppeHFJYnN2UGozV1BIeVgxdXZEWHJmaHVxVTVKS0dnY1BVWGFKMDlYZjV3dkZkNmVSZnZnb1hyRFJNVjVWS1NSbWVaNWRTbnB5andHeDJhTFh3?oc=5"
+    },
+    "hot": false
+   },
+   {
     "term": "ChatGPT",
     "n": 3,
     "src": 2,
@@ -860,25 +872,11 @@
      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VOThJYWlQVzhEVGowLTNtZDZ0Ujd5RjFCVmpTQnJKQWdhWW5tZGJPdmF6ZUZvSTlHOVBIQllOSEp5UHp3UThVanVMMGVLaTJHWWtnMkk2MzBnZTVV0gFiQVVfeXFMT0RTRmZjVDU0MDhBYmZsMGI0dllrdlItNlNpOE5DWVl3U190M2tzVHdFMzd3bGFKZC1wVU0zbHduNmt3UV9VTFlBWlRIQV9qUFhKb3pDRUlqT2s0VG4xalpibWc?oc=5"
     },
     "hot": false
-   },
-   {
-    "term": "資產",
-    "n": 3,
-    "src": 2,
-    "sources": [
-     "Yahoo 財經",
-     "中央社"
-    ],
-    "sample": {
-     "title": "中石化活化資產　3.63萬坪高雄亞灣區土地12/29開標",
-     "url": "https://www.cna.com.tw/news/afe/202612080116.aspx"
-    },
-    "hot": false
    }
   ]
  },
  "errs": [
   "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
  ],
- "updatedAt": "2026-12-08T06:57:14Z"
+ "updatedAt": "2026-12-08T07:15:40Z"
 }
