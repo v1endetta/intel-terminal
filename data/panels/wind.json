@@ -1,11 +1,11 @@
 {
  "label": "排行（做）× 討論（說）",
- "line": "這幾天台灣消費者的目光聚焦於熱門遊戲改版活動、強檔影視作品及車市漲價與新車預售等生活消費話題。",
+ "line": "這幾天台灣消費者的注意力主要集中在電影票房、串流影音娛樂、熱門手遊與車市動態上。",
  "topics": [
   {
-   "name": "我們的藍調時光",
-   "q": "我們的藍調時光",
-   "cat": "影視",
+   "name": "Netflix",
+   "q": "Netflix",
+   "cat": "App",
    "do": [
     {
      "src": "Netflix 影集",
@@ -13,23 +13,16 @@
      "how": "上榜第 1 週、第 1 名"
     }
    ],
-   "talk": [
-    {
-     "src": "新聞焦點",
-     "title": "《我們的藍調時光》11角色台韓對比！周渝民演李炳憲角色，鍾欣凌演技穩，張鈞甯大突破"
-    }
-   ],
+   "talk": [],
    "y": 1.0,
-   "news7": 97,
-   "news_p7": 3,
+   "news7": 96,
+   "news_p7": 4,
    "news_capped": true,
-   "mentions": {
-    "新聞焦點": 1
-   },
-   "x": 1.0,
+   "mentions": {},
+   "x": 0.99,
    "talk_trend": "up",
-   "days": 1,
-   "first": "2026-12-09",
+   "days": 2,
+   "first": "2026-11-13",
    "quad": "hit"
   },
   {
@@ -45,11 +38,11 @@
    ],
    "talk": [],
    "y": 0.95,
-   "news7": 21,
-   "news_p7": 26,
+   "news7": 24,
+   "news_p7": 27,
    "news_capped": false,
    "social": {
-    "Threads": 197.1,
+    "Threads": 157.8,
     "Dcard": 0
    },
    "mentions": {},
@@ -60,36 +53,60 @@
    "quad": "hit"
   },
   {
-   "name": "神魔之塔",
-   "q": "神魔之塔",
-   "cat": "遊戲",
+   "name": "Spotify",
+   "q": "Spotify",
+   "cat": "App",
    "do": [
     {
-     "src": "App 營收",
-     "name": "神魔之塔",
-     "how": "爬升 73 名到第 6"
+     "src": "App 下載",
+     "name": "Spotify - 音樂和 Podcast",
+     "how": "爬升 52 名到第 47"
+    }
+   ],
+   "talk": [],
+   "y": 0.97,
+   "news7": 91,
+   "news_p7": 9,
+   "news_capped": true,
+   "mentions": {},
+   "x": 0.98,
+   "talk_trend": "up",
+   "days": 5,
+   "first": "2026-11-13",
+   "quad": "hit"
+  },
+  {
+   "name": "哥吉拉-0.0",
+   "q": "哥吉拉0.0",
+   "cat": "影視",
+   "do": [
+    {
+     "src": "電影票房",
+     "name": "哥吉拉-0.0",
+     "how": "本週票房第 3（854 萬）"
     }
    ],
    "talk": [
     {
-     "src": "新聞焦點",
-     "title": "《神魔之塔》與《約會大作戰》合作活動12/7 開跑一系列合作角色與心動之約活動即將登場- 遊戲新聞"
+     "src": "PTT",
+     "title": "[討論] 《哥吉拉與金剛：超新星》電影預告！"
     }
    ],
-   "y": 1.0,
-   "news7": 7,
-   "news_p7": 5,
+   "y": 0.79,
+   "news7": 36,
+   "news_p7": 11,
    "news_capped": false,
    "social": {
-    "Threads": 58
+    "Threads": 80.3,
+    "Dcard": 0
    },
    "mentions": {
-    "新聞焦點": 1
+    "PTT": 1
    },
-   "x": 0.82,
-   "talk_trend": "flat",
-   "days": 3,
-   "first": "2026-12-03",
+   "x": 1.0,
+   "talk_trend": "up",
+   "days": 7,
+   "first": "2026-11-17",
    "quad": "hit"
   },
   {
@@ -105,11 +122,11 @@
    ],
    "talk": [],
    "y": 0.75,
-   "news7": 63,
-   "news_p7": 37,
+   "news7": 62,
+   "news_p7": 38,
    "news_capped": true,
    "social": {
-    "Threads": 216,
+    "Threads": 66.6,
     "Dcard": 30
    },
    "mentions": {},
@@ -120,35 +137,8 @@
    "quad": "hit"
   },
   {
-   "name": "哥吉拉-0.0",
-   "q": "哥吉拉0.0",
-   "cat": "影視",
-   "do": [
-    {
-     "src": "電影票房",
-     "name": "哥吉拉-0.0",
-     "how": "本週票房第 3（854 萬）"
-    }
-   ],
-   "talk": [],
-   "y": 0.79,
-   "news7": 37,
-   "news_p7": 9,
-   "news_capped": false,
-   "social": {
-    "Threads": 1.5,
-    "Dcard": 0
-   },
-   "mentions": {},
-   "x": 0.85,
-   "talk_trend": "up",
-   "days": 6,
-   "first": "2026-11-17",
-   "quad": "hit"
-  },
-  {
    "name": "A-Lin",
-   "q": "A-Lin 花見",
+   "q": "A-Lin",
    "cat": "音樂",
    "do": [
     {
@@ -159,41 +149,129 @@
    ],
    "talk": [],
    "y": 0.71,
-   "news7": 1,
-   "news_p7": 17,
-   "news_capped": false,
-   "mentions": {},
-   "x": 0.15,
-   "talk_trend": "down",
-   "days": 1,
-   "first": "2026-12-09",
-   "quad": "new"
-  },
-  {
-   "name": "黃仁勳",
-   "q": "黃仁勳",
-   "cat": "人物",
-   "do": [],
-   "talk": [
-    {
-     "src": "新聞焦點",
-     "title": "美學者：黃仁勳作證始終避答這1題 美10年資安設防時間恐泡湯"
-    }
-   ],
-   "y": 0.0,
-   "news7": 82,
-   "news_p7": 18,
+   "news7": 32,
+   "news_p7": 68,
    "news_capped": true,
    "social": {
-    "Threads": 288
+    "Threads": 134.9
    },
+   "mentions": {},
+   "x": 1.0,
+   "talk_trend": "down",
+   "days": 2,
+   "first": "2026-12-09",
+   "quad": "hit"
+  },
+  {
+   "name": "YouTube",
+   "q": "YouTube",
+   "cat": "App",
+   "do": [
+    {
+     "src": "App 營收",
+     "name": "YouTube",
+     "how": "第 2 名"
+    }
+   ],
+   "talk": [],
+   "y": 0.7,
+   "news7": 95,
+   "news_p7": 5,
+   "news_capped": true,
+   "mentions": {},
+   "x": 0.99,
+   "talk_trend": "up",
+   "days": 5,
+   "first": "2026-12-04",
+   "quad": "hit"
+  },
+  {
+   "name": "神魔之塔",
+   "q": "神魔之塔",
+   "cat": "遊戲",
+   "do": [
+    {
+     "src": "App 營收",
+     "name": "神魔之塔",
+     "how": "爬升 73 名到第 6"
+    }
+   ],
+   "talk": [],
+   "y": 1.0,
+   "news7": 8,
+   "news_p7": 5,
+   "news_capped": false,
+   "social": {
+    "Threads": 15.5,
+    "Dcard": 0
+   },
+   "mentions": {},
+   "x": 0.66,
+   "talk_trend": "up",
+   "days": 3,
+   "first": "2026-12-03",
+   "quad": "hit"
+  },
+  {
+   "name": "張忠謀",
+   "q": "張忠謀",
+   "cat": "人物",
+   "do": [
+    {
+     "src": "Google 熱搜",
+     "name": "張忠謀",
+     "how": "搜尋 10000+"
+    }
+   ],
+   "talk": [
+    {
+     "src": "PTT",
+     "title": "[新聞] 台積電是台灣矽盾？張忠謀稱不這麼認為"
+    },
+    {
+     "src": "新聞焦點",
+     "title": "台積電是台灣矽盾？張忠謀稱不這麼認為 「赴海外設廠因台灣缺電」"
+    }
+   ],
+   "y": 0.6,
+   "news7": 60,
+   "news_p7": 12,
+   "news_capped": false,
    "mentions": {
+    "PTT": 1,
     "新聞焦點": 1
    },
    "x": 1.0,
    "talk_trend": "up",
-   "days": 5,
-   "first": "2026-11-12",
+   "days": 1,
+   "first": "2026-12-10",
+   "quad": "hit"
+  },
+  {
+   "name": "TOYOTA",
+   "q": "TOYOTA 漲價",
+   "cat": "品牌商品",
+   "do": [],
+   "talk": [
+    {
+     "src": "PTT",
+     "title": "[新聞] 撐不住了！TOYOTA汽車明年將全面漲價"
+    }
+   ],
+   "y": 0.0,
+   "news7": 25,
+   "news_p7": 0,
+   "news_capped": false,
+   "social": {
+    "Threads": 216
+   },
+   "mentions": {
+    "PTT": 1
+   },
+   "x": 1.0,
+   "talk_trend": "up",
+   "days": 2,
+   "first": "2026-12-09",
    "quad": "talk"
   },
   {
@@ -212,97 +290,61 @@
     }
    ],
    "y": 0.0,
-   "news7": 26,
+   "news7": 29,
    "news_p7": 3,
    "news_capped": false,
+   "social": {
+    "Threads": 57.1
+   },
    "mentions": {
     "PTT": 1,
     "Mobile01": 1
    },
-   "x": 0.92,
+   "x": 1.0,
    "talk_trend": "up",
-   "days": 1,
+   "days": 2,
    "first": "2026-12-09",
    "quad": "talk"
   },
   {
-   "name": "TOYOTA",
-   "q": "TOYOTA 漲價",
-   "cat": "品牌商品",
+   "name": "黃仁勳",
+   "q": "黃仁勳",
+   "cat": "人物",
    "do": [],
    "talk": [
     {
-     "src": "PTT",
-     "title": "[新聞] 撐不住了！TOYOTA汽車明年將全面漲價"
+     "src": "新聞焦點",
+     "title": "黃仁勳風暴延燒下一個換「他」？專家稱深層政府介入示警科技巨頭自主權受考驗- 國際"
     },
     {
-     "src": "Mobile01",
-     "title": "和泰車TOYOTA新車售價明年首季喊漲"
+     "src": "新聞焦點",
+     "title": "黃仁勳恐二度下台？輝達內控風暴延燒PwC傳擬辭任審計、22年合作恐生變- 國際"
     }
    ],
    "y": 0.0,
-   "news7": 25,
-   "news_p7": 0,
-   "news_capped": false,
-   "mentions": {
-    "PTT": 1,
-    "Mobile01": 1
+   "news7": 83,
+   "news_p7": 17,
+   "news_capped": true,
+   "social": {
+    "Threads": 205.1
    },
-   "x": 0.91,
+   "mentions": {
+    "新聞焦點": 2
+   },
+   "x": 1.0,
    "talk_trend": "up",
-   "days": 1,
-   "first": "2026-12-09",
+   "days": 5,
+   "first": "2026-11-12",
    "quad": "talk"
-  },
-  {
-   "name": "洗碗機",
-   "q": "洗碗機 推薦",
-   "cat": "品牌商品",
-   "do": [],
-   "talk": [],
-   "y": 0.0,
-   "news7": 6,
-   "news_p7": 4,
-   "news_capped": false,
-   "mentions": {},
-   "x": 0.42,
-   "talk_trend": "up",
-   "days": 3,
-   "first": "2026-12-01",
-   "quad": "low"
-  },
-  {
-   "name": "洗地機",
-   "q": "洗地機 推薦",
-   "cat": "品牌商品",
-   "do": [],
-   "talk": [
-    {
-     "src": "Mobile01",
-     "title": "家裡已經有掃地機，還要買洗地機嗎？"
-    }
-   ],
-   "y": 0.0,
-   "news7": 1,
-   "news_p7": 6,
-   "news_capped": false,
-   "mentions": {
-    "Mobile01": 1
-   },
-   "x": 0.25,
-   "talk_trend": "down",
-   "days": 1,
-   "first": "2026-12-01",
-   "quad": "low"
   }
  ],
  "quads": {
   "quiet": 0,
-  "hit": 5,
-  "new": 1,
+  "hit": 9,
+  "new": 0,
   "hype": 0,
   "talk": 3,
-  "low": 2
+  "low": 0
  },
  "src_do": [
   "App 下載",
@@ -316,17 +358,17 @@
   "電影票房"
  ],
  "src_talk": [
-  "Dcard 美妝",
-  "LINE TODAY",
+  "Dcard 穿搭",
+  "Dcard 網購",
   "Mobile01",
   "PTT",
   "新聞焦點",
   "時尚媒體",
   "社群（Threads・Dcard・IG）"
  ],
- "social_at": "2026-12-08",
+ "social_at": "2026-12-09",
  "hist_days": 30,
  "model": "gemini-3.5-flash-lite",
  "errs": [],
- "updatedAt": "2026-12-09T10:45:18Z"
+ "updatedAt": "2026-12-09T16:52:14Z"
 }
