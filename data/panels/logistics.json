@@ -119,7 +119,41 @@
    "chg": -1.25
   }
  ],
- "storms": [],
+ "storms": [
+  {
+   "name": "KAANI",
+   "level": "Green",
+   "ll": [
+    78.9,
+    1.4
+   ],
+   "from": "2026-12-08T06:00",
+   "to": "2026-12-09T06:00",
+   "sev": "Tropical Storm (maximum wind speed of 120 km/h)",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1001355&episodeid=5&eventtype=TC",
+   "near": [
+    {
+     "port": "可倫坡",
+     "km": 626
+    }
+   ],
+   "id": "1001355-5"
+  },
+  {
+   "name": "BERTRAND",
+   "level": "Green",
+   "ll": [
+    79.83,
+    -7.32
+   ],
+   "from": "2026-12-03T06:00",
+   "to": "2026-12-09T06:00",
+   "sev": "Intense Tropical Cyclone (maximum wind speed of 243 km/h)",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=28&eventtype=TC",
+   "near": [],
+   "id": "1001353-28"
+  }
+ ],
  "ports": [
   {
    "name": "上海洋山",
@@ -384,6 +418,14 @@
  "news": [
   {
    "source": "The Loadstar",
+   "title": "Until the wheels come off: record fleet size prioritises capital allocation",
+   "url": "https://theloadstar.com/until-the-wheels-come-off-record-fleet-size-prioritises-capital-allocation/",
+   "at": "2026-12-09T18:49:22+08:00",
+   "hot": true,
+   "zh": "運 to 運滿為止：創紀錄的船隊規模優先考慮資金配置"
+  },
+  {
+   "source": "The Loadstar",
    "title": "Early Lunar New Year could flatter rates just as you sign 2027 contracts",
    "url": "https://theloadstar.com/early-lunar-new-year-could-flatter-rates-just-as-you-sign-2027-contracts/",
    "at": "2026-12-09T08:01:56+08:00",
@@ -565,20 +607,10 @@
    "at": "2026-12-08T19:30:33+08:00",
    "hot": false,
    "zh": "業界反擊美國海關急推進口商新規"
-  },
-  {
-   "source": "The Loadstar",
-   "title": "CNBC: HSBC’s Parash Jain – ‘Chaos is the norm now’ (VIDEO)",
-   "url": "https://theloadstar.com/cnbc-hsbcs-parash-jain-chaos-is-the-norm-now-video/",
-   "at": "2026-12-08T19:10:28+08:00",
-   "hot": true,
-   "zh": ""
   }
  ],
  "threat": [],
- "errs": [
-  "GDACS: ReadTimeout: HTTPSConnectionPool(host='www.gdacs.org', port=443): Read timed out. (read timeout=40)"
- ],
+ "errs": [],
  "src": "Drewry World Container Index（分航線）、Freightos FBX（只顯示變動，不顯示報價）、GDACS 全球熱帶氣旋（歐盟 JRC）、FreightWaves／Supply Chain Dive／The Loadstar",
- "updatedAt": "2026-12-09T10:04:33Z"
+ "updatedAt": "2026-12-09T11:05:41Z"
 }
