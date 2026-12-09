@@ -8,6 +8,12 @@
   },
   {
    "source": "中央社",
+   "title": "防偷拍風險　澳洲新南威爾斯州2027學年起公校禁用智慧眼鏡",
+   "url": "https://www.cna.com.tw/news/ait/202612090166.aspx",
+   "at": "2026-12-09T07:01:34Z"
+  },
+  {
+   "source": "中央社",
    "title": "捷克跨黨派議員團訪台　林佳龍盼推動具體合作計畫",
    "url": "https://www.cna.com.tw/news/aipl/202612090164.aspx",
    "at": "2026-12-09T06:55:30Z"
@@ -43,12 +49,6 @@
    "at": "2026-12-09T06:14:45Z"
   },
   {
-   "source": "中央社",
-   "title": "12月台股期指跌410點",
-   "url": "https://www.cna.com.tw/news/afe/202612090142.aspx",
-   "at": "2026-12-09T06:14:43Z"
-  },
-  {
    "source": "公視",
    "title": "台南運鈔車監守自盜案 檢偵結起訴5嫌",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBoTzVOdEVBY0NGX296QmR4RGs4c3dhdGpzZ0t2b1p3bHJmR2tTR1Jqc1dQcG82b0otRWk3RFpJbTAzdU5pY2FYc21pTlN4X1E?oc=5",
@@ -74,6 +74,13 @@
   }
  ],
  "intl": [
+  {
+   "source": "Guardian",
+   "title": "White House does not want Ukraine to win war, suggests Zelenskyy – Europe live",
+   "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
+   "at": "2026-12-09T09:08:10Z",
+   "sec": "World news"
+  },
   {
    "source": "Guardian",
    "title": "JCB boss called to answer questions from MPs over claims its diggers are sold to Russia – ",
@@ -147,13 +154,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/09/in-south-korea-one-family-turns-a-field-of-cabbages-into-a-year-of-kimchi",
    "at": "2026-12-09T00:11:54Z",
    "sec": "World news"
-  },
-  {
-   "source": "Guardian",
-   "title": "Christmas retail jobs in UK ‘could be at risk from employment reforms’",
-   "url": "https://www.theguardian.com/business/2026/dec/09/uk-christmas-retail-jobs-at-risk-employment-reforms",
-   "at": "2026-12-09T00:01:52Z",
-   "sec": "Business"
   }
  ],
  "groups": [
@@ -801,7 +801,7 @@
     "hot": true
    },
    {
-    "term": "ADR",
+    "term": "台積電",
     "n": 4,
     "src": 4,
     "sources": [
@@ -817,7 +817,7 @@
     "hot": true
    },
    {
-    "term": "台積電",
+    "term": "ADR",
     "n": 4,
     "src": 4,
     "sources": [
@@ -910,6 +910,8 @@
    }
   ]
  },
- "errs": [],
- "updatedAt": "2026-12-09T08:56:08Z"
+ "errs": [
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
+ ],
+ "updatedAt": "2026-12-09T09:14:29Z"
 }
