@@ -3,11 +3,21 @@
   {
    "source": "OpenAI 論壇",
    "vendor": "openai",
+   "title": "Severe regression since Dec 5 in chat quality and tool access, no answers here. 5.6/6.0/6.",
+   "url": "https://community.openai.com/t/severe-regression-since-dec-5-in-chat-quality-and-tool-access-no-answers-here-5-6-6-0-6-2/1427676",
+   "replies": 12,
+   "likes": 3,
+   "views": 147,
+   "at": "2026-12-08T18:44:37Z"
+  },
+  {
+   "source": "OpenAI 論壇",
+   "vendor": "openai",
    "title": "The Death of ChatGPT: Is OpenAI Destroying Its Own Success?",
    "url": "https://community.openai.com/t/the-death-of-chatgpt-is-openai-destroying-its-own-success/1427819",
    "replies": 3,
    "likes": 5,
-   "views": 103,
+   "views": 108,
    "at": "2026-12-09T00:27:37Z"
   },
   {
@@ -17,7 +27,7 @@
    "url": "https://community.openai.com/t/email-for-dots-you-ve-got-dotmail/1427782",
    "replies": 0,
    "likes": 2,
-   "views": 297,
+   "views": 310,
    "at": "2026-12-08T22:29:45Z"
   },
   {
@@ -25,9 +35,9 @@
    "vendor": "openai",
    "title": "OpenAI, This Update Is a Slap in the Face to Paying Customers — I Finally Canceled My Subs",
    "url": "https://community.openai.com/t/openai-this-update-is-a-slap-in-the-face-to-paying-customers-i-finally-canceled-my-subscription/1428148",
-   "replies": 1,
+   "replies": 2,
    "likes": 4,
-   "views": 37,
+   "views": 54,
    "at": "2026-12-09T12:04:49Z"
   },
   {
@@ -37,28 +47,8 @@
    "url": "https://community.openai.com/t/please-keep-read-aloud-its-more-valuable-than-you-may-realize/1427766",
    "replies": 2,
    "likes": 5,
-   "views": 64,
+   "views": 65,
    "at": "2026-12-08T21:28:17Z"
-  },
-  {
-   "source": "OpenAI 論壇",
-   "vendor": "openai",
-   "title": "Severe regression since Dec 5 in chat quality and tool access, no answers here. 5.6/6.0/6.",
-   "url": "https://community.openai.com/t/severe-regression-since-dec-5-in-chat-quality-and-tool-access-no-answers-here-5-6-6-0-6-2/1427676",
-   "replies": 12,
-   "likes": 3,
-   "views": 139,
-   "at": "2026-12-08T18:44:37Z"
-  },
-  {
-   "source": "Google AI 論壇",
-   "vendor": "google",
-   "title": "[Bug] Gemini fails with \"Agent execution terminated due to error\" on v2.39.0, Claude works",
-   "url": "https://discuss.ai.google.dev/t/bug-gemini-fails-with-agent-execution-terminated-due-to-error-on-v2-39-0-claude-works/211259",
-   "replies": 0,
-   "likes": 2,
-   "views": 63,
-   "at": "2026-12-09T03:13:09Z"
   },
   {
    "source": "Google AI 論壇",
@@ -67,8 +57,28 @@
    "url": "https://discuss.ai.google.dev/t/anti-consumer-policies/211322",
    "replies": 3,
    "likes": 4,
-   "views": 57,
+   "views": 63,
    "at": "2026-12-09T04:50:40Z"
+  },
+  {
+   "source": "Google AI 論壇",
+   "vendor": "google",
+   "title": "[Bug] Gemini fails with \"Agent execution terminated due to error\" on v2.39.0, Claude works",
+   "url": "https://discuss.ai.google.dev/t/bug-gemini-fails-with-agent-execution-terminated-due-to-error-on-v2-39-0-claude-works/211259",
+   "replies": 0,
+   "likes": 2,
+   "views": 67,
+   "at": "2026-12-09T03:13:09Z"
+  },
+  {
+   "source": "Google AI 論壇",
+   "vendor": "google",
+   "title": "[Quota Bug] 5-hour quota completely exhausted in under 1 hour with fewer than 5 prompts",
+   "url": "https://discuss.ai.google.dev/t/quota-bug-5-hour-quota-completely-exhausted-in-under-1-hour-with-fewer-than-5-prompts/211135",
+   "replies": 2,
+   "likes": 3,
+   "views": 77,
+   "at": "2026-12-08T16:10:36Z"
   },
   {
    "source": "Google AI 論壇",
@@ -77,7 +87,7 @@
    "url": "https://discuss.ai.google.dev/t/critical-quota-bug-single-failed-claude-opus-5-5-request-consumed-50-weekly-and-100-five-hour-quota/211183",
    "replies": 0,
    "likes": 1,
-   "views": 208,
+   "views": 220,
    "at": "2026-12-08T20:46:56Z"
   },
   {
@@ -89,16 +99,6 @@
    "likes": 3,
    "views": 54,
    "at": "2026-12-08T18:42:28Z"
-  },
-  {
-   "source": "Google AI 論壇",
-   "vendor": "google",
-   "title": "[Quota Bug] 5-hour quota completely exhausted in under 1 hour with fewer than 5 prompts",
-   "url": "https://discuss.ai.google.dev/t/quota-bug-5-hour-quota-completely-exhausted-in-under-1-hour-with-fewer-than-5-prompts/211135",
-   "replies": 2,
-   "likes": 3,
-   "views": 71,
-   "at": "2026-12-08T16:10:36Z"
   }
  ],
  "changelogs": [
@@ -297,9 +297,9 @@
  ],
  "errs": [],
  "diag": [
-  "Gemini changelog md: got html 156068b",
+  "Gemini changelog md: got html 156048b",
   "DeepSeek updates md: 21527b 0 entries head='# Change Log\\n\\n***\\n\\n## Date: 2026-11-13\\n\\n### Releasing the fu'",
   "xAI release notes md: 20190b 0 entries head='#### Release notes\\n\\n# Release notes\\n\\n## November\\n\\n### grok-b'"
  ],
- "updatedAt": "2026-12-09T14:25:41Z"
+ "updatedAt": "2026-12-09T15:26:06Z"
 }
