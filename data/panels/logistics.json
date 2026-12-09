@@ -119,7 +119,41 @@
    "chg": -1.25
   }
  ],
- "storms": [],
+ "storms": [
+  {
+   "name": "SIX",
+   "level": "Green",
+   "ll": [
+    79.6,
+    3.3
+   ],
+   "from": "2026-12-08T06:00",
+   "to": "2026-12-08T18:00",
+   "sev": "Tropical Storm (maximum wind speed of 130 km/h)",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1001355&episodeid=3&eventtype=TC",
+   "near": [
+    {
+     "port": "可倫坡",
+     "km": 407
+    }
+   ],
+   "id": "1001355-3"
+  },
+  {
+   "name": "BERTRAND",
+   "level": "Green",
+   "ll": [
+    80.48,
+    -6.84
+   ],
+   "from": "2026-12-03T06:00",
+   "to": "2026-12-08T18:00",
+   "sev": "Intense Tropical Cyclone (maximum wind speed of 243 km/h)",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=26&eventtype=TC",
+   "near": [],
+   "id": "1001353-26"
+  }
+ ],
  "ports": [
   {
    "name": "上海洋山",
@@ -576,9 +610,7 @@
   }
  ],
  "threat": [],
- "errs": [
-  "GDACS: HTTPError: 400 Client Error: Bad Request for url: https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=TC&alertlevel=Green%3BOrange%3BRed"
- ],
+ "errs": [],
  "src": "Drewry World Container Index（分航線）、Freightos FBX（只顯示變動，不顯示報價）、GDACS 全球熱帶氣旋（歐盟 JRC）、FreightWaves／Supply Chain Dive／The Loadstar",
- "updatedAt": "2026-12-09T00:06:38Z"
+ "updatedAt": "2026-12-09T01:11:42Z"
 }
