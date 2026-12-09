@@ -1,11 +1,11 @@
 {
  "label": "排行（做）× 討論（說）",
- "line": "這幾天台灣消費者的注意力主要集中在電影票房、串流影音娛樂、熱門手遊與車市動態上。",
+ "line": "這幾天台灣消費者的注意力主要集中在熱門影視作品排行、新片票房以及年末話題車款與冬季限定餐飲的討論上。",
  "topics": [
   {
-   "name": "Netflix",
-   "q": "Netflix",
-   "cat": "App",
+   "name": "我們的藍調時光",
+   "q": "我們的藍調時光",
+   "cat": "影視",
    "do": [
     {
      "src": "Netflix 影集",
@@ -13,16 +13,27 @@
      "how": "上榜第 1 週、第 1 名"
     }
    ],
-   "talk": [],
+   "talk": [
+    {
+     "src": "新聞焦點",
+     "title": "看《藍調時光》氣到血壓飆！高中生懷孕竟「哭求爸養」 網轟：要腦中風"
+    }
+   ],
    "y": 1.0,
-   "news7": 96,
-   "news_p7": 4,
+   "news7": 99,
+   "news_p7": 1,
    "news_capped": true,
-   "mentions": {},
-   "x": 0.99,
+   "social": {
+    "Threads": 43.4,
+    "Dcard": 0
+   },
+   "mentions": {
+    "新聞焦點": 1
+   },
+   "x": 1.0,
    "talk_trend": "up",
    "days": 2,
-   "first": "2026-11-13",
+   "first": "2026-12-09",
    "quad": "hit"
   },
   {
@@ -38,7 +49,7 @@
    ],
    "talk": [],
    "y": 0.95,
-   "news7": 24,
+   "news7": 23,
    "news_p7": 27,
    "news_capped": false,
    "social": {
@@ -53,29 +64,6 @@
    "quad": "hit"
   },
   {
-   "name": "Spotify",
-   "q": "Spotify",
-   "cat": "App",
-   "do": [
-    {
-     "src": "App 下載",
-     "name": "Spotify - 音樂和 Podcast",
-     "how": "爬升 52 名到第 47"
-    }
-   ],
-   "talk": [],
-   "y": 0.97,
-   "news7": 91,
-   "news_p7": 9,
-   "news_capped": true,
-   "mentions": {},
-   "x": 0.98,
-   "talk_trend": "up",
-   "days": 5,
-   "first": "2026-11-13",
-   "quad": "hit"
-  },
-  {
    "name": "哥吉拉-0.0",
    "q": "哥吉拉0.0",
    "cat": "影視",
@@ -86,27 +74,54 @@
      "how": "本週票房第 3（854 萬）"
     }
    ],
-   "talk": [
-    {
-     "src": "PTT",
-     "title": "[討論] 《哥吉拉與金剛：超新星》電影預告！"
-    }
-   ],
+   "talk": [],
    "y": 0.79,
-   "news7": 36,
+   "news7": 32,
    "news_p7": 11,
    "news_capped": false,
    "social": {
     "Threads": 80.3,
     "Dcard": 0
    },
-   "mentions": {
-    "PTT": 1
-   },
+   "mentions": {},
    "x": 1.0,
    "talk_trend": "up",
    "days": 7,
    "first": "2026-11-17",
+   "quad": "hit"
+  },
+  {
+   "name": "神魔之塔",
+   "q": "神魔之塔",
+   "cat": "遊戲",
+   "do": [
+    {
+     "src": "App 營收",
+     "name": "神魔之塔",
+     "how": "爬升 89 名到第 7"
+    }
+   ],
+   "talk": [
+    {
+     "src": "新聞焦點",
+     "title": "《神魔之塔》與《約會大作戰》合作活動12/7 開跑一系列合作角色與心動之約活動即將登場《Tower of Saviors》"
+    }
+   ],
+   "y": 1.0,
+   "news7": 9,
+   "news_p7": 5,
+   "news_capped": false,
+   "social": {
+    "Threads": 15.5,
+    "Dcard": 0
+   },
+   "mentions": {
+    "新聞焦點": 1
+   },
+   "x": 0.78,
+   "talk_trend": "up",
+   "days": 3,
+   "first": "2026-12-03",
    "quad": "hit"
   },
   {
@@ -122,8 +137,8 @@
    ],
    "talk": [],
    "y": 0.75,
-   "news7": 62,
-   "news_p7": 38,
+   "news7": 63,
+   "news_p7": 37,
    "news_capped": true,
    "social": {
     "Threads": 66.6,
@@ -138,7 +153,7 @@
   },
   {
    "name": "A-Lin",
-   "q": "A-Lin",
+   "q": "A-Lin 花見",
    "cat": "音樂",
    "do": [
     {
@@ -149,80 +164,79 @@
    ],
    "talk": [],
    "y": 0.71,
-   "news7": 32,
-   "news_p7": 68,
-   "news_capped": true,
+   "news7": 1,
+   "news_p7": 15,
+   "news_capped": false,
    "social": {
     "Threads": 134.9
    },
    "mentions": {},
-   "x": 1.0,
+   "x": 0.47,
    "talk_trend": "down",
    "days": 2,
    "first": "2026-12-09",
-   "quad": "hit"
+   "quad": "new"
   },
   {
-   "name": "YouTube",
-   "q": "YouTube",
-   "cat": "App",
+   "name": "徐佳瑩",
+   "q": "徐佳瑩 聲音的隱喻",
+   "cat": "音樂",
    "do": [
     {
-     "src": "App 營收",
-     "name": "YouTube",
-     "how": "第 2 名"
+     "src": "YouTube 熱門",
+     "name": "徐佳瑩 LaLa Hsu【聲音的隱喻 Between Sounds】Official Music Video",
+     "how": "7 天內上架、發燒第 9"
     }
    ],
    "talk": [],
-   "y": 0.7,
-   "news7": 95,
-   "news_p7": 5,
-   "news_capped": true,
+   "y": 0.48,
+   "news7": 27,
+   "news_p7": 15,
+   "news_capped": false,
    "mentions": {},
-   "x": 0.99,
+   "x": 0.72,
+   "talk_trend": "up",
+   "days": 2,
+   "first": "2026-12-08",
+   "quad": "hype"
+  },
+  {
+   "name": "黃仁勳",
+   "q": "黃仁勳",
+   "cat": "人物",
+   "do": [],
+   "talk": [
+    {
+     "src": "PTT",
+     "title": "[新聞] NVIDIA壓線交季報 黃仁勳年薪砍至1美元"
+    },
+    {
+     "src": "新聞焦點",
+     "title": "美學者：黃仁勳作證始終避答這1題 美10年資安設防時間恐泡湯"
+    }
+   ],
+   "y": 0.0,
+   "news7": 83,
+   "news_p7": 17,
+   "news_capped": true,
+   "social": {
+    "Threads": 205.1
+   },
+   "mentions": {
+    "PTT": 1,
+    "新聞焦點": 1
+   },
+   "x": 1.0,
    "talk_trend": "up",
    "days": 5,
-   "first": "2026-12-04",
-   "quad": "hit"
-  },
-  {
-   "name": "神魔之塔",
-   "q": "神魔之塔",
-   "cat": "遊戲",
-   "do": [
-    {
-     "src": "App 營收",
-     "name": "神魔之塔",
-     "how": "爬升 73 名到第 6"
-    }
-   ],
-   "talk": [],
-   "y": 1.0,
-   "news7": 8,
-   "news_p7": 5,
-   "news_capped": false,
-   "social": {
-    "Threads": 15.5,
-    "Dcard": 0
-   },
-   "mentions": {},
-   "x": 0.66,
-   "talk_trend": "up",
-   "days": 3,
-   "first": "2026-12-03",
-   "quad": "hit"
+   "first": "2026-11-12",
+   "quad": "talk"
   },
   {
    "name": "張忠謀",
    "q": "張忠謀",
    "cat": "人物",
-   "do": [
-    {
-     "src": "Google 熱搜",
-     "name": "張忠謀",
-     "how": "搜尋 10000+"
-    }
-   ],
+   "do": [],
    "talk": [
     {
      "src": "PTT",
@@ -230,12 +244,12 @@
     },
     {
      "src": "新聞焦點",
-     "title": "台積電是台灣矽盾？張忠謀稱不這麼認為 「赴海外設廠因台灣缺電」"
+     "title": "張忠謀不認為台積電是矽盾 直言在美設廠成本是2倍"
     }
    ],
-   "y": 0.6,
-   "news7": 60,
-   "news_p7": 12,
+   "y": 0.0,
+   "news7": 81,
+   "news_p7": 13,
    "news_capped": false,
    "mentions": {
     "PTT": 1,
@@ -245,7 +259,7 @@
    "talk_trend": "up",
    "days": 1,
    "first": "2026-12-10",
-   "quad": "hit"
+   "quad": "talk"
   },
   {
    "name": "TOYOTA",
@@ -283,22 +297,17 @@
     {
      "src": "PTT",
      "title": "[情報] Nissan Qashqai預售價單一規格125.9萬"
-    },
-    {
-     "src": "Mobile01",
-     "title": "Qashqai配備規格表公開！扭力樑、BOSE音響 無HUD、天窗跟通風座椅"
     }
    ],
    "y": 0.0,
-   "news7": 29,
+   "news7": 28,
    "news_p7": 3,
    "news_capped": false,
    "social": {
     "Threads": 57.1
    },
    "mentions": {
-    "PTT": 1,
-    "Mobile01": 1
+    "PTT": 1
    },
    "x": 1.0,
    "talk_trend": "up",
@@ -307,44 +316,109 @@
    "quad": "talk"
   },
   {
-   "name": "黃仁勳",
-   "q": "黃仁勳",
-   "cat": "人物",
+   "name": "UNIQLO",
+   "q": "UNIQLO 崔始源",
+   "cat": "品牌商品",
    "do": [],
    "talk": [
     {
-     "src": "新聞焦點",
-     "title": "黃仁勳風暴延燒下一個換「他」？專家稱深層政府介入示警科技巨頭自主權受考驗- 國際"
-    },
-    {
-     "src": "新聞焦點",
-     "title": "黃仁勳恐二度下台？輝達內控風暴延燒PwC傳擬辭任審計、22年合作恐生變- 國際"
+     "src": "時尚媒體",
+     "title": "崔始源「招財衣」來自Uniqlo！把590元半開領上衣穿出5萬元的貴氣，想招財得包色？"
     }
    ],
    "y": 0.0,
-   "news7": 83,
-   "news_p7": 17,
-   "news_capped": true,
-   "social": {
-    "Threads": 205.1
-   },
+   "news7": 7,
+   "news_p7": 0,
+   "news_capped": false,
    "mentions": {
-    "新聞焦點": 2
+    "時尚媒體": 1
    },
-   "x": 1.0,
+   "x": 0.55,
    "talk_trend": "up",
-   "days": 5,
-   "first": "2026-11-12",
+   "days": 4,
+   "first": "2026-12-04",
    "quad": "talk"
+  },
+  {
+   "name": "精選春節禮盒",
+   "q": "春節禮盒推薦",
+   "cat": "品牌商品",
+   "do": [],
+   "talk": [
+    {
+     "src": "時尚媒體",
+     "title": "2027過年禮盒推薦｜人氣春節禮盒、年節伴手禮精選，送長輩、企業送禮不踩雷（持續更新）"
+    }
+   ],
+   "y": 0.0,
+   "news7": 5,
+   "news_p7": 2,
+   "news_capped": false,
+   "mentions": {
+    "時尚媒體": 1
+   },
+   "x": 0.49,
+   "talk_trend": "up",
+   "days": 2,
+   "first": "2026-11-30",
+   "quad": "low"
+  },
+  {
+   "name": "台北蚤之市",
+   "q": "台北德國聖誕市集",
+   "cat": "活動",
+   "do": [],
+   "talk": [
+    {
+     "src": "時尚媒體",
+     "title": "2026台北德國聖誕市集12/11～12/13圓山花博登場！84攤必逛亮點、美食、營業時間一次看"
+    }
+   ],
+   "y": 0.0,
+   "news7": 2,
+   "news_p7": 1,
+   "news_capped": false,
+   "mentions": {
+    "時尚媒體": 1
+   },
+   "x": 0.34,
+   "talk_trend": "flat",
+   "days": 2,
+   "first": "2026-12-08",
+   "quad": "low"
+  },
+  {
+   "name": "草莓季甜點",
+   "q": "萬波草莓歐蕾",
+   "cat": "飲食",
+   "do": [],
+   "talk": [
+    {
+     "src": "時尚媒體",
+     "title": "萬波「米麻糬草莓歐蕾」回歸！3款冬季草莓飲12/11開賣"
+    }
+   ],
+   "y": 0.0,
+   "news7": 0,
+   "news_p7": 0,
+   "news_capped": false,
+   "mentions": {
+    "時尚媒體": 1
+   },
+   "x": 0.1,
+   "talk_trend": "flat",
+   "days": 2,
+   "first": "2026-12-08",
+   "quad": "low"
   }
  ],
  "quads": {
   "quiet": 0,
-  "hit": 9,
-  "new": 0,
-  "hype": 0,
-  "talk": 3,
-  "low": 0
+  "hit": 5,
+  "new": 1,
+  "hype": 1,
+  "talk": 5,
+  "low": 3
  },
  "src_do": [
   "App 下載",
@@ -370,5 +444,5 @@
  "hist_days": 30,
  "model": "gemini-3.5-flash-lite",
  "errs": [],
- "updatedAt": "2026-12-09T16:52:14Z"
+ "updatedAt": "2026-12-09T23:11:57Z"
 }
