@@ -75,6 +75,12 @@
  ],
  "intl": [
   {
+   "source": "BBC",
+   "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+   "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-09T19:29:10Z"
+  },
+  {
    "source": "Guardian",
    "title": "Canada unveils new ‘North Star’ foreign policy plan to reduce reliance on US",
    "url": "https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us",
@@ -121,12 +127,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/09/whos-who-in-the-all-male-afd-cabinet-appointed-by-ulrich-siegmund-in-saxony-anhalt",
    "at": "2026-12-09T18:14:41Z",
    "sec": "World news"
-  },
-  {
-   "source": "BBC",
-   "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
-   "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-09T18:09:28Z"
   },
   {
    "source": "Guardian",
@@ -768,25 +768,8 @@
     "hot": true
    },
    {
-    "term": "資安",
-    "n": 5,
-    "src": 5,
-    "sources": [
-     "CIO Taiwan",
-     "UDN",
-     "報新聞 Mega New",
-     "永豐金證券",
-     "鉅亨網"
-    ],
-    "sample": {
-     "title": "【簡報包】AI 攻擊加速擴散 53 起國際資安事件揭露企業新風險",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB4cHZDV0xjY2dHc3o3UTA2YmdXRmlwTG1XbUFBNWVfcy1YZlVuUVJiY1JNa1ZGZGwyNkp1RDlFSGxIcEdX?oc=5"
-    },
-    "hot": true
-   },
-   {
     "term": "Anthropic",
-    "n": 5,
+    "n": 4,
     "src": 4,
     "sources": [
      "Anthropic",
@@ -797,22 +780,6 @@
     "sample": {
      "title": "Google launches its Gemini Agent for Workspace with support ",
      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRzFCZ2E4WkNsc3lKbFpXbFJOUFU5X3lqa2RweFhmQWRhajB5cVJUOExKS2VRR0tXZ1BGUUZxcnBPN19nYlJBb3VsRFJnWHA3SG9ObHZzYlRITUxCZUxsUjdDa1FKSWFUaVl3QnlDSGlnT1c5QzNueVhfUjRLZlJjdmF1ZTctQlYtNEdVdDRnTXhpbWlSbnBSRTN4RlAtYUVRX3lCejBQYTkzdkNvc0FuVGVBWDRmVmFrV3lGVjhDZGhXbEFvUXZHRGExMXBxOVJ2U1cxdUlZS2Y5SkUtOHdqZHIxT0RBZ294d0FQRG5B?oc=5"
-    },
-    "hot": true
-   },
-   {
-    "term": "OpenAI",
-    "n": 4,
-    "src": 4,
-    "sources": [
-     "Anthropic",
-     "BigGo 財經",
-     "OpenAI",
-     "VentureBeat"
-    ],
-    "sample": {
-     "title": "Zscaler推出AI代理監控套件，獲OpenAI與輝達模型支援",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5FTkdPUllGcTF0OUEtb1VGXzdrdGRxQUN6dHFrUllEeXFtUzVHeXBTdVB2Qk5COHNiUXJHVFoxNmc1MFltS1ZORk9ySS14V2tQNnRaMXFUTEsxNDlOTkphanpSLXNramx6OG5taFF4TXQ4X2ZmR3B2SWJ3?oc=5"
     },
     "hot": true
    },
@@ -833,17 +800,33 @@
     "hot": true
    },
    {
-    "term": "聯準會",
+    "term": "資安",
+    "n": 4,
+    "src": 4,
+    "sources": [
+     "CIO Taiwan",
+     "UDN",
+     "報新聞 Mega New",
+     "鉅亨網"
+    ],
+    "sample": {
+     "title": "【簡報包】AI 攻擊加速擴散 53 起國際資安事件揭露企業新風險",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB4cHZDV0xjY2dHc3o3UTA2YmdXRmlwTG1XbUFBNWVfcy1YZlVuUVJiY1JNa1ZGZGwyNkp1RDlFSGxIcEdX?oc=5"
+    },
+    "hot": true
+   },
+   {
+    "term": "Claude",
     "n": 5,
     "src": 3,
     "sources": [
-     "中央社",
-     "數位時代",
-     "永豐金證券"
+     "HN",
+     "TechCrunch",
+     "TradingView"
     ],
     "sample": {
-     "title": "市場靜待聯準會決策　歐股收紅",
-     "url": "https://www.cna.com.tw/news/afe/202612100003.aspx"
+     "title": "ANT stock slips in premarket as Anthropic announces Claude e",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYXU1RjRXWVU4N2VXUWJZSGdvTkM5TmFpWlRMaURTS1B6MkxMejc5WUJ4Q2Jrb2w1UE5GS1JhUG1iTFZ3N1EzWUNLb0RUazB2ak1zSlB3QmtmU3FXVFMwZkFrV243d1VOZVZBYXVaVjhoZjhTa0w3MVZMMkxLTkphWko3SEg4OHJRQTF5VnBydTEtbUgtVmZKckk0OUczWUU4eTkwUnJZb19xZzJXVzhJRWc1ZHIyWlh5NjloQk1raFRNaTQtaTBJTzAzWEw?oc=5"
     },
     "hot": true
    },
@@ -863,17 +846,17 @@
     "hot": true
    },
    {
-    "term": "美股",
-    "n": 4,
+    "term": "OpenAI",
+    "n": 3,
     "src": 3,
     "sources": [
-     "Yahoo新聞",
-     "中央社",
-     "永豐金證券"
+     "BigGo 財經",
+     "OpenAI",
+     "VentureBeat"
     ],
     "sample": {
-     "title": "美股開低　市場靜待聯準會決策",
-     "url": "https://www.cna.com.tw/news/afe/202612090350.aspx"
+     "title": "Zscaler推出AI代理監控套件，獲OpenAI與輝達模型支援",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5FTkdPUllGcTF0OUEtb1VGXzdrdGRxQUN6dHFrUllEeXFtUzVHeXBTdVB2Qk5COHNiUXJHVFoxNmc1MFltS1ZORk9ySS14V2tQNnRaMXFUTEsxNDlOTkphanpSLXNramx6OG5taFF4TXQ4X2ZmR3B2SWJ3?oc=5"
     },
     "hot": true
    },
@@ -906,11 +889,26 @@
      "url": "https://www.cna.com.tw/news/aopl/202612090353.aspx"
     },
     "hot": true
+   },
+   {
+    "term": "美股",
+    "n": 3,
+    "src": 3,
+    "sources": [
+     "Yahoo新聞",
+     "中央社",
+     "永豐金證券"
+    ],
+    "sample": {
+     "title": "美股開低　市場靜待聯準會決策",
+     "url": "https://www.cna.com.tw/news/afe/202612090350.aspx"
+    },
+    "hot": true
    }
   ]
  },
  "errs": [
   "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
  ],
- "updatedAt": "2026-12-09T19:18:39Z"
+ "updatedAt": "2026-12-09T19:33:49Z"
 }
