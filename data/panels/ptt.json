@@ -2,13 +2,6 @@
  "label": "推文 ≥30",
  "items": [
   {
-   "board": "HatePolitics",
-   "title": "[LIVE] 現在宅知道 撲馬老師有人ㄅ雷啦！",
-   "push": 100,
-   "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796817730.A.CD0.html",
-   "date": "12/09"
-  },
-  {
    "board": "Stock",
    "title": "[閒聊] 2026/12/09 盤後閒聊",
    "push": 100,
@@ -44,6 +37,13 @@
    "date": "12/07"
   },
   {
+   "board": "Stock",
+   "title": "[新聞] 微軟AI落後對手2-3個月！執行長坦承是故",
+   "push": 82,
+   "url": "https://www.ptt.cc/bbs/Stock/M.1796806503.A.CDF.html",
+   "date": "12/09"
+  },
+  {
    "board": "Lifeismoney",
    "title": "[情報] pchome 100P購物金",
    "push": 82,
@@ -56,13 +56,6 @@
    "push": 82,
    "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796485911.A.55D.html",
    "date": "12/05"
-  },
-  {
-   "board": "Stock",
-   "title": "[新聞] 微軟AI落後對手2-3個月！執行長坦承是故",
-   "push": 78,
-   "url": "https://www.ptt.cc/bbs/Stock/M.1796806503.A.CDF.html",
-   "date": "12/09"
   },
   {
    "board": "car",
@@ -114,6 +107,13 @@
    "date": "11/26"
   },
   {
+   "board": "Stock",
+   "title": "[新聞] 德州布縣就台積電擬建的晶片廠舉行市政",
+   "push": 62,
+   "url": "https://www.ptt.cc/bbs/Stock/M.1796820853.A.834.html",
+   "date": "12/09"
+  },
+  {
    "board": "Lifeismoney",
    "title": "[集中] 贈送集中文",
    "push": 62,
@@ -149,6 +149,13 @@
    "date": "12/09"
   },
   {
+   "board": "Stock",
+   "title": "[新聞] 持續看好！群聯潘健成預告領股息再加碼自家",
+   "push": 50,
+   "url": "https://www.ptt.cc/bbs/Stock/M.1796815429.A.CD2.html",
+   "date": "12/09"
+  },
+  {
    "board": "car",
    "title": "[心得] Nissan ePOWER 後勤保養",
    "push": 49,
@@ -161,13 +168,6 @@
    "push": 48,
    "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796792915.A.74B.html",
    "date": "12/09"
-  },
-  {
-   "board": "Lifeismoney",
-   "title": "[情報] 摩斯大冰奶 買12送12 一杯30",
-   "push": 48,
-   "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796427969.A.5F6.html",
-   "date": "12/05"
   }
  ],
  "boards": [
@@ -175,12 +175,12 @@
    "board": "Gossiping",
    "zh": "八卦",
    "facet": "大眾",
-   "n": 24,
-   "today": 24,
-   "heat": 43,
+   "n": 40,
+   "today": 40,
+   "heat": 175,
    "boom": 0,
    "boo": 0,
-   "mood": 0.54,
+   "mood": 0.85,
    "spark": [
     214,
     118,
@@ -229,18 +229,26 @@
     82,
     173,
     56,
-    43
+    175
    ],
-   "top": []
+   "top": [
+    {
+     "board": "Gossiping",
+     "title": "[問卦] 印象最好的黑人",
+     "push": 35,
+     "url": "https://www.ptt.cc/bbs/Gossiping/M.1796821604.A.EED.html",
+     "date": "12/09"
+    }
+   ]
   },
   {
    "board": "HatePolitics",
    "zh": "政黑",
    "facet": "政治",
-   "n": 36,
-   "today": 36,
-   "heat": 199,
-   "boom": 1,
+   "n": 27,
+   "today": 27,
+   "heat": 102,
+   "boom": 0,
    "boo": 0,
    "mood": 0.81,
    "spark": [
@@ -291,28 +299,20 @@
     282,
     149,
     284,
-    199
+    102
    ],
-   "top": [
-    {
-     "board": "HatePolitics",
-     "title": "[LIVE] 現在宅知道 撲馬老師有人ㄅ雷啦！",
-     "push": 100,
-     "url": "https://www.ptt.cc/bbs/HatePolitics/M.1796817730.A.CD0.html",
-     "date": "12/09"
-    }
-   ]
+   "top": []
   },
   {
    "board": "Stock",
    "zh": "股板",
    "facet": "市場",
-   "n": 30,
-   "today": 30,
-   "heat": 650,
+   "n": 35,
+   "today": 35,
+   "heat": 781,
    "boom": 2,
    "boo": 1,
-   "mood": 0.9,
+   "mood": 0.89,
    "spark": [
     1194,
     1309,
@@ -361,7 +361,7 @@
     1065,
     523,
     577,
-    650
+    781
    ],
    "top": [
     {
@@ -381,7 +381,7 @@
     {
      "board": "Stock",
      "title": "[新聞] 微軟AI落後對手2-3個月！執行長坦承是故",
-     "push": 78,
+     "push": 82,
      "url": "https://www.ptt.cc/bbs/Stock/M.1796806503.A.CDF.html",
      "date": "12/09"
     }
@@ -393,10 +393,10 @@
    "facet": "生活",
    "n": 20,
    "today": 2,
-   "heat": 132,
+   "heat": 133,
    "boom": 0,
    "boo": 0,
-   "mood": 0.9,
+   "mood": 0.95,
    "spark": [
     138,
     139,
@@ -445,7 +445,7 @@
     131,
     130,
     130,
-    132
+    133
    ],
    "top": []
   },
@@ -455,7 +455,7 @@
    "facet": "消費",
    "n": 39,
    "today": 8,
-   "heat": 1224,
+   "heat": 1229,
    "boom": 1,
    "boo": 0,
    "mood": 0.97,
@@ -507,7 +507,7 @@
     1194,
     1216,
     1221,
-    1224
+    1229
    ],
    "top": [
     {
@@ -539,10 +539,10 @@
    "facet": "消費",
    "n": 38,
    "today": 23,
-   "heat": 402,
+   "heat": 409,
    "boom": 0,
    "boo": 0,
-   "mood": 0.66,
+   "mood": 0.68,
    "spark": [
     398,
     413,
@@ -591,7 +591,7 @@
     358,
     389,
     392,
-    402
+    409
    ],
    "top": [
     {
@@ -616,7 +616,7 @@
    "facet": "消費",
    "n": 24,
    "today": 7,
-   "heat": 723,
+   "heat": 725,
    "boom": 0,
    "boo": 0,
    "mood": 0.96,
@@ -668,7 +668,7 @@
     704,
     721,
     722,
-    723
+    725
    ],
    "top": [
     {
@@ -762,7 +762,7 @@
    "facet": "職場",
    "n": 21,
    "today": 4,
-   "heat": 227,
+   "heat": 228,
    "boom": 0,
    "boo": 0,
    "mood": 0.71,
@@ -814,7 +814,7 @@
     526,
     526,
     528,
-    227
+    228
    ],
    "top": [
     {
@@ -961,12 +961,12 @@
    "board": "movie",
    "zh": "電影",
    "facet": "文化",
-   "n": 22,
-   "today": 12,
-   "heat": 317,
+   "n": 25,
+   "today": 15,
+   "heat": 319,
    "boom": 0,
    "boo": 0,
-   "mood": 0.77,
+   "mood": 0.68,
    "spark": [
     298,
     315,
@@ -1015,7 +1015,7 @@
     529,
     300,
     311,
-    317
+    319
    ],
    "top": [
     {
@@ -1035,7 +1035,7 @@
     {
      "board": "movie",
      "title": "Fw: [情報] 岡恩跟蝙蝠俠導演產生的分歧",
-     "push": 34,
+     "push": 35,
      "url": "https://www.ptt.cc/bbs/movie/M.1796786155.A.9D2.html",
      "date": "12/09"
     }
@@ -1043,5 +1043,5 @@
   }
  ],
  "breaking": [],
- "updatedAt": "2026-12-09T13:06:36Z"
+ "updatedAt": "2026-12-09T13:40:35Z"
 }
