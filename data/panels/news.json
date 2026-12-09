@@ -283,21 +283,21 @@
      "kw": "AI agent OR AI 代理人 OR 智慧代理"
     },
     {
-     "source": "Ticker News",
-     "title": "OpenAI announces faster ChatGPT safety interventions",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaXhQaVJnNVYwcUktZkZrU0pWVmlzNVo0QW55VnE5VzdXNWl6VENRckk4ZXRKWFZaTmNRMjVHa0sxTzhWRnZwTFdCN01BNFBDRUl2a3hYNVR3cnBDZGhFeHJ0bUctcTRuSTlSMWhuRmxYb2ZNZUFDUWdKR2NqS1A2Y1ZoTXNIbExpRVg4bA?oc=5",
-     "at": "2026-12-09T21:36:09Z",
+     "source": "FedScoop",
+     "title": "CFTC announces intent to buy Anthropic services without open competition",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9JTm1mLThUYllNaGNFTkNCcWRlV3Y5cm1EVVVXTHdHc0Jld1R3aHV3d1l5SWY4V1FFZ0VkSldZTEI0WkVWSnJ1VFFkdGRGMHRsdXBVUGFWZWxKUDlVbDZLcE81SU43WUd6STl4clNtUksxeWc?oc=5",
+     "at": "2026-12-09T22:31:51Z",
      "kw": "en:OpenAI OR Anthropic OR \"Google DeepMind\" launches OR announces OR releases"
     }
    ],
    "daily7": [
     5,
-    6,
+    5,
     5,
     14,
     36,
     67,
-    18
+    20
    ],
    "days7": [
     "2026-12-04",
@@ -374,7 +374,7 @@
      "source": "UDN",
      "title": "Fed決策／全票通過升息1碼符合預期暗示明年再升息兩次| 全球財經| 全球",
      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9pMzZOYTVRalo4TXRFZE1DOUFSb1dTN0xfbUVickdFY2M1ZWJRMzRMUlF6TnpCOUNPckNLaWlrUGI1eEZyclp4OEhUQ3p3VU14?oc=5",
-     "at": "2026-12-09T21:09:03Z",
+     "at": "2026-12-09T19:29:24Z",
      "kw": "聯準會 利率 OR FOMC"
     },
     {
@@ -395,11 +395,11 @@
    "daily7": [
     1,
     2,
-    3,
+    4,
     14,
-    15,
-    72,
-    39
+    16,
+    66,
+    45
    ],
    "days7": [
     "2026-12-04",
@@ -446,10 +446,10 @@
    "daily7": [
     3,
     9,
-    6,
-    10,
+    7,
+    11,
     16,
-    29,
+    31,
     3
    ],
    "days7": [
@@ -546,13 +546,13 @@
     }
    ],
    "daily7": [
-    14,
+    13,
     5,
     1,
     11,
-    22,
-    113,
-    33
+    20,
+    106,
+    43
    ],
    "days7": [
     "2026-12-04",
@@ -597,12 +597,12 @@
     }
    ],
    "daily7": [
-    17,
-    4,
+    18,
+    2,
     5,
-    10,
+    9,
     4,
-    13,
+    14,
     3
    ],
    "days7": [
@@ -750,14 +750,14 @@
   "hot": [
    {
     "term": "Anthropic",
-    "n": 8,
+    "n": 7,
     "src": 6,
     "sources": [
      "9to5Mac",
      "Anthropic",
      "BigGo 財經",
+     "FedScoop",
      "HN",
-     "VentureBeat",
      "流動日報"
     ],
     "sample": {
@@ -784,15 +784,31 @@
     "hot": true
    },
    {
-    "term": "OpenAI",
-    "n": 6,
+    "term": "升息",
+    "n": 7,
     "src": 5,
+    "sources": [
+     "PTT",
+     "UDN",
+     "Yahoo股市",
+     "中央社",
+     "風傳媒"
+    ],
+    "sample": {
+     "title": "聯準會升息1碼　美股收盤互有漲跌",
+     "url": "https://www.cna.com.tw/news/afe/202612100014.aspx"
+    },
+    "hot": true
+   },
+   {
+    "term": "OpenAI",
+    "n": 5,
+    "src": 4,
     "sources": [
      "CNBC",
      "OpenAI",
      "OpenAI 論壇",
-     "Ticker News",
-     "VentureBeat"
+     "Ticker News"
     ],
     "sample": {
      "title": "OpenAI announces ChatGPT interventions to limit potentially ",
@@ -801,18 +817,18 @@
     "hot": true
    },
    {
-    "term": "升息",
-    "n": 6,
+    "term": "Fed",
+    "n": 5,
     "src": 4,
     "sources": [
+     "Guardian",
      "PTT",
      "UDN",
-     "中央社",
-     "動區動趨"
+     "Yahoo股市"
     ],
     "sample": {
-     "title": "聯準會升息1碼　美股收盤互有漲跌",
-     "url": "https://www.cna.com.tw/news/afe/202612100014.aspx"
+     "title": "Fed votes to raise interest rates for second time this year ",
+     "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation"
     },
     "hot": true
    },
@@ -849,42 +865,27 @@
     "hot": true
    },
    {
-    "term": "Fed",
-    "n": 4,
-    "src": 3,
-    "sources": [
-     "Guardian",
-     "PTT",
-     "UDN"
-    ],
-    "sample": {
-     "title": "Fed votes to raise interest rates for second time this year ",
-     "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation"
-    },
-    "hot": true
-   },
-   {
-    "term": "ChatGPT",
+    "term": "暗示",
     "n": 3,
     "src": 3,
     "sources": [
-     "CNBC",
-     "HN",
-     "Ticker News"
+     "PTT",
+     "UDN",
+     "Yahoo股市"
     ],
     "sample": {
-     "title": "OpenAI announces ChatGPT interventions to limit potentially ",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWX2RrRWE3bFBzN2V5ZVVZOVRWMmlubFhrVVNOb3Y0Z245V2hJX1A4QXBWTzVyeUh2UDhodG5QTGlMTUpKRjNiR1FMemJycW0zRjZ6WU1wOWJheTFodXZGVlF6SDBUUHNiMXlQTXFIQXpLVEFpSWgwSmluNNIBgAFBVV95cUxPZ3VpckFIdGlOeV9aclZaVDlWdkpQNDNkV1VjaFRkM25HeGRHdUxqZFI5STcwb0dNQ3hJZFAyVlNSR1NENEdYYk1qbThqLUJDZXlSVEc3Vm1PdzdVc2VaUkFxZmpydXBmeFBMRE4xTGZIVmlGV3B5YzVjTXNlei15TQ?oc=5"
+     "title": "Fed決策／全票通過升息1碼符合預期暗示明年再升息兩次| 全球財經| 全球",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9pMzZOYTVRalo4TXRFZE1DOUFSb1dTN0xfbUVickdFY2M1ZWJRMzRMUlF6TnpCOUNPckNLaWlrUGI1eEZyclp4OEhUQ3p3VU14?oc=5"
     },
     "hot": true
    },
    {
-    "term": "聯準會",
+    "term": "會升息",
     "n": 4,
     "src": 2,
     "sources": [
      "中央社",
-     "動區動趨"
+     "風傳媒"
     ],
     "sample": {
      "title": "聯準會升息1碼　美股收盤互有漲跌",
@@ -897,12 +898,12 @@
     "n": 3,
     "src": 2,
     "sources": [
-     "TechCrunch",
-     "VentureBeat"
+     "Google AI",
+     "TechCrunch"
     ],
     "sample": {
-     "title": "Google launches its Gemini Agent for Workspace with support ",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRzFCZ2E4WkNsc3lKbFpXbFJOUFU5X3lqa2RweFhmQWRhajB5cVJUOExKS2VRR0tXZ1BGUUZxcnBPN19nYlJBb3VsRFJnWHA3SG9ObHZzYlRITUxCZUxsUjdDa1FKSWFUaVl3QnlDSGlnT1c5QzNueVhfUjRLZlJjdmF1ZTctQlYtNEdVdDRnTXhpbWlSbnBSRTN4RlAtYUVRX3lCejBQYTkzdkNvc0FuVGVBWDRmVmFrV3lGVjhDZGhXbEFvUXZHRGExMXBxOVJ2U1cxdUlZS2Y5SkUtOHdqZHIxT0RBZ294d0FQRG5B?oc=5"
+     "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes t",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOS1BQ0pBbFFJb04zckdMMk9TeWxjbkJpUUhGbkFCQlhsYUFUVUk1R3hLY2gySGhJSkdKR2FiczRTQjBnTE0xaFM2NUlkSDNMQ3NOZWNVWkdXVGtZY0wzWHBPNXEtTnVnM2ljam9YYWtYYnBUNTJ2Z0pTaURoRWcyd0NtbGtiMkdQaGpObWhnYkhXUVExN3RZd3NuLThNam9OcGkwdw?oc=5"
     },
     "hot": false
    }
@@ -911,5 +912,5 @@
  "errs": [
   "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
  ],
- "updatedAt": "2026-12-09T22:26:05Z"
+ "updatedAt": "2026-12-09T22:46:29Z"
 }
