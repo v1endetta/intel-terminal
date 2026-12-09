@@ -1,10 +1,40 @@
 {
  "label": "排行（做）× 討論（說）",
- "line": "這幾天台灣消費者的注意力主要集中在熱門電影票房、強檔遊戲動態、車市價格波動以及各類生活娛樂與藝文活動的討論。",
+ "line": "這幾天台灣消費者的目光聚焦於熱門遊戲改版活動、強檔影視作品及車市漲價與新車預售等生活消費話題。",
  "topics": [
   {
+   "name": "我們的藍調時光",
+   "q": "我們的藍調時光",
+   "cat": "影視",
+   "do": [
+    {
+     "src": "Netflix 影集",
+     "name": "Our Blues",
+     "how": "上榜第 1 週、第 1 名"
+    }
+   ],
+   "talk": [
+    {
+     "src": "新聞焦點",
+     "title": "《我們的藍調時光》11角色台韓對比！周渝民演李炳憲角色，鍾欣凌演技穩，張鈞甯大突破"
+    }
+   ],
+   "y": 1.0,
+   "news7": 97,
+   "news_p7": 3,
+   "news_capped": true,
+   "mentions": {
+    "新聞焦點": 1
+   },
+   "x": 1.0,
+   "talk_trend": "up",
+   "days": 1,
+   "first": "2026-12-09",
+   "quad": "hit"
+  },
+  {
    "name": "飢餓遊戲：黎明收割",
-   "q": "飢餓遊戲 黎明收割",
+   "q": "飢餓遊戲黎明收割",
    "cat": "影視",
    "do": [
     {
@@ -15,8 +45,8 @@
    ],
    "talk": [],
    "y": 0.95,
-   "news7": 24,
-   "news_p7": 27,
+   "news7": 21,
+   "news_p7": 26,
    "news_capped": false,
    "social": {
     "Threads": 197.1,
@@ -30,26 +60,36 @@
    "quad": "hit"
   },
   {
-   "name": "Spotify",
-   "q": "Spotify",
-   "cat": "App",
+   "name": "神魔之塔",
+   "q": "神魔之塔",
+   "cat": "遊戲",
    "do": [
     {
-     "src": "App 下載",
-     "name": "Spotify - 音樂和 Podcast",
-     "how": "爬升 58 名到第 41"
+     "src": "App 營收",
+     "name": "神魔之塔",
+     "how": "爬升 73 名到第 6"
     }
    ],
-   "talk": [],
+   "talk": [
+    {
+     "src": "新聞焦點",
+     "title": "《神魔之塔》與《約會大作戰》合作活動12/7 開跑一系列合作角色與心動之約活動即將登場- 遊戲新聞"
+    }
+   ],
    "y": 1.0,
-   "news7": 68,
-   "news_p7": 6,
+   "news7": 7,
+   "news_p7": 5,
    "news_capped": false,
-   "mentions": {},
-   "x": 0.92,
-   "talk_trend": "up",
-   "days": 6,
-   "first": "2026-11-13",
+   "social": {
+    "Threads": 58
+   },
+   "mentions": {
+    "新聞焦點": 1
+   },
+   "x": 0.82,
+   "talk_trend": "flat",
+   "days": 3,
+   "first": "2026-12-03",
    "quad": "hit"
   },
   {
@@ -65,8 +105,8 @@
    ],
    "talk": [],
    "y": 0.75,
-   "news7": 67,
-   "news_p7": 33,
+   "news7": 63,
+   "news_p7": 37,
    "news_capped": true,
    "social": {
     "Threads": 216,
@@ -80,34 +120,8 @@
    "quad": "hit"
   },
   {
-   "name": "神魔之塔",
-   "q": "神魔之塔",
-   "cat": "遊戲",
-   "do": [
-    {
-     "src": "App 營收",
-     "name": "神魔之塔",
-     "how": "爬升 73 名到第 6"
-    }
-   ],
-   "talk": [],
-   "y": 1.0,
-   "news7": 4,
-   "news_p7": 5,
-   "news_capped": false,
-   "social": {
-    "Threads": 58
-   },
-   "mentions": {},
-   "x": 0.62,
-   "talk_trend": "flat",
-   "days": 3,
-   "first": "2026-12-03",
-   "quad": "hit"
-  },
-  {
    "name": "哥吉拉-0.0",
-   "q": "哥吉拉 0.0",
+   "q": "哥吉拉0.0",
    "cat": "影視",
    "do": [
     {
@@ -116,47 +130,21 @@
      "how": "本週票房第 3（854 萬）"
     }
    ],
-   "talk": [
-    {
-     "src": "Mobile01",
-     "title": "【影訊】太空哥吉拉有望登場怪獸宇宙？ 《哥吉拉與金剛：超新星》首支前導預告公開！"
-    }
-   ],
+   "talk": [],
    "y": 0.79,
+   "news7": 37,
+   "news_p7": 9,
+   "news_capped": false,
    "social": {
     "Threads": 1.5,
     "Dcard": 0
    },
-   "mentions": {
-    "Mobile01": 1
-   },
-   "x": 0.46,
+   "mentions": {},
+   "x": 0.85,
+   "talk_trend": "up",
    "days": 6,
    "first": "2026-11-17",
-   "quad": "new"
-  },
-  {
-   "name": "大港開唱",
-   "q": "大港開唱門票",
-   "cat": "活動",
-   "do": [
-    {
-     "src": "Google 熱搜",
-     "name": "大港開唱門票",
-     "how": "搜尋 100+"
-    }
-   ],
-   "talk": [],
-   "y": 0.6,
-   "news7": 7,
-   "news_p7": 0,
-   "news_capped": false,
-   "mentions": {},
-   "x": 0.45,
-   "talk_trend": "up",
-   "days": 2,
-   "first": "2026-12-06",
-   "quad": "new"
+   "quad": "hit"
   },
   {
    "name": "A-Lin",
@@ -171,80 +159,15 @@
    ],
    "talk": [],
    "y": 0.71,
-   "mentions": {},
-   "x": 0.3,
-   "days": 1,
-   "first": "2026-12-09",
-   "quad": "new"
-  },
-  {
-   "name": "YouTube",
-   "q": "YouTube",
-   "cat": "App",
-   "do": [
-    {
-     "src": "App 營收",
-     "name": "YouTube",
-     "how": "第 2 名"
-    }
-   ],
-   "talk": [],
-   "y": 0.7,
-   "mentions": {},
-   "x": 0.3,
-   "days": 5,
-   "first": "2026-12-04",
-   "quad": "new"
-  },
-  {
-   "name": "PolarPop",
-   "q": "PolarPop 復古底片",
-   "cat": "App",
-   "do": [
-    {
-     "src": "App 下載",
-     "name": "PolarPop - 復古底片與地圖足跡",
-     "how": "新進榜第 12 名"
-    }
-   ],
-   "talk": [],
-   "y": 0.9,
-   "news7": 0,
-   "news_p7": 0,
+   "news7": 1,
+   "news_p7": 17,
    "news_capped": false,
-   "social": {
-    "Threads": 0
-   },
    "mentions": {},
-   "x": 0.0,
-   "talk_trend": "flat",
-   "days": 2,
-   "first": "2026-12-08",
-   "quad": "new"
-  },
-  {
-   "name": "GTA 6",
-   "q": "GTA 6",
-   "cat": "遊戲",
-   "do": [],
-   "talk": [
-    {
-     "src": "新聞焦點",
-     "title": "《GTA 6》不負眾望拿下年度第一！TIME評選2026最佳遊戲Top 10：漫威、惡靈古堡、007都上榜了"
-    }
-   ],
-   "y": 0.0,
-   "news7": 86,
-   "news_p7": 14,
-   "news_capped": true,
-   "mentions": {
-    "新聞焦點": 1
-   },
-   "x": 1.0,
-   "talk_trend": "up",
+   "x": 0.15,
+   "talk_trend": "down",
    "days": 1,
    "first": "2026-12-09",
-   "quad": "hype"
+   "quad": "new"
   },
   {
    "name": "黃仁勳",
@@ -258,8 +181,8 @@
     }
    ],
    "y": 0.0,
-   "news7": 84,
-   "news_p7": 16,
+   "news7": 82,
+   "news_p7": 18,
    "news_capped": true,
    "social": {
     "Threads": 288
@@ -271,30 +194,6 @@
    "talk_trend": "up",
    "days": 5,
    "first": "2026-11-12",
-   "quad": "talk"
-  },
-  {
-   "name": "Costco",
-   "q": "好市多",
-   "cat": "品牌商品",
-   "do": [],
-   "talk": [
-    {
-     "src": "Dcard 美妝",
-     "title": "好市多（1 則）"
-    }
-   ],
-   "y": 0.0,
-   "news7": 94,
-   "news_p7": 6,
-   "news_capped": true,
-   "mentions": {
-    "Dcard 美妝": 1
-   },
-   "x": 1.0,
-   "talk_trend": "up",
-   "days": 4,
-   "first": "2026-12-04",
    "quad": "talk"
   },
   {
@@ -313,45 +212,21 @@
     }
    ],
    "y": 0.0,
-   "news7": 21,
+   "news7": 26,
    "news_p7": 3,
    "news_capped": false,
    "mentions": {
     "PTT": 1,
     "Mobile01": 1
    },
-   "x": 0.87,
+   "x": 0.92,
    "talk_trend": "up",
    "days": 1,
    "first": "2026-12-09",
    "quad": "talk"
   },
   {
-   "name": "台北蚤之市",
-   "q": "台北蚤之市",
-   "cat": "活動",
-   "do": [],
-   "talk": [
-    {
-     "src": "時尚媒體",
-     "title": "老物市集「台北蚤之市」12/11-12/13 登場，史上最大規模，300 家品牌＋百萬件古物聖誕尋寶一次逛過癮"
-    }
-   ],
-   "y": 0.0,
-   "news7": 14,
-   "news_p7": 0,
-   "news_capped": false,
-   "mentions": {
-    "時尚媒體": 1
-   },
-   "x": 0.69,
-   "talk_trend": "up",
-   "days": 2,
-   "first": "2026-12-08",
-   "quad": "talk"
-  },
-  {
-   "name": "Toyota",
+   "name": "TOYOTA",
    "q": "TOYOTA 漲價",
    "cat": "品牌商品",
    "do": [],
@@ -366,54 +241,68 @@
     }
    ],
    "y": 0.0,
+   "news7": 25,
+   "news_p7": 0,
+   "news_capped": false,
    "mentions": {
     "PTT": 1,
     "Mobile01": 1
    },
-   "x": 0.5,
-   "days": 4,
-   "first": "2026-11-19",
+   "x": 0.91,
+   "talk_trend": "up",
+   "days": 1,
+   "first": "2026-12-09",
    "quad": "talk"
   },
   {
-   "name": "DIOR",
-   "q": "Dior 早秋大秀",
+   "name": "洗碗機",
+   "q": "洗碗機 推薦",
    "cat": "品牌商品",
-   "do": [
-    {
-     "src": "Spotify",
-     "name": "郭家瑋 過了幾天(合唱版) (w/ DIOR 大穎)",
-     "how": "在榜上第 18 名（沒有在爬）"
-    }
-   ],
-   "talk": [
-    {
-     "src": "時尚媒體",
-     "title": "Dior 2027早秋大秀解析｜Jonathan Anderson何以向這位被遺忘的愛爾蘭設計師致敬？"
-    }
-   ],
-   "y": 0.5,
-   "static": true,
-   "news7": 5,
-   "news_p7": 2,
+   "do": [],
+   "talk": [],
+   "y": 0.0,
+   "news7": 6,
+   "news_p7": 4,
    "news_capped": false,
-   "mentions": {
-    "時尚媒體": 1
-   },
-   "x": 0.49,
+   "mentions": {},
+   "x": 0.42,
    "talk_trend": "up",
    "days": 3,
-   "first": "2026-11-30",
+   "first": "2026-12-01",
+   "quad": "low"
+  },
+  {
+   "name": "洗地機",
+   "q": "洗地機 推薦",
+   "cat": "品牌商品",
+   "do": [],
+   "talk": [
+    {
+     "src": "Mobile01",
+     "title": "家裡已經有掃地機，還要買洗地機嗎？"
+    }
+   ],
+   "y": 0.0,
+   "news7": 1,
+   "news_p7": 6,
+   "news_capped": false,
+   "mentions": {
+    "Mobile01": 1
+   },
+   "x": 0.25,
+   "talk_trend": "down",
+   "days": 1,
+   "first": "2026-12-01",
    "quad": "low"
   }
  ],
  "quads": {
   "quiet": 0,
-  "hit": 4,
-  "new": 5,
-  "hype": 1,
-  "talk": 5,
-  "low": 1
+  "hit": 5,
+  "new": 1,
+  "hype": 0,
+  "talk": 3,
+  "low": 2
  },
  "src_do": [
   "App 下載",
@@ -438,11 +327,6 @@
  "social_at": "2026-12-08",
  "hist_days": 30,
  "model": "gemini-3.5-flash-lite",
- "errs": [
-  "哥吉拉-0.0 新聞: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%E5%93%A5%E5%90%89%E6%8B%89%22+%220.0%22+when%3A14d&hl=zh-TW&gl=TW&ceid=TW%",
-  "Toyota 新聞: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22TOYOTA%22+%22%E6%BC%B2%E5%83%B9%22+when%3A14d&hl=zh-TW&gl=TW&ceid=TW%3Azh-H",
-  "YouTube 新聞: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22YouTube%22+when%3A14d&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
-  "A-Lin 新聞: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22A-Lin%22+%22%E8%8A%B1%E8%A6%8B%22+when%3A14d&hl=zh-TW&gl=TW&ceid=TW%3Azh-Ha"
- ],
- "updatedAt": "2026-12-09T04:28:46Z"
+ "errs": [],
+ "updatedAt": "2026-12-09T10:45:18Z"
 }
