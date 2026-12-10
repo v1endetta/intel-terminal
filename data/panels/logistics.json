@@ -119,41 +119,7 @@
    "chg": -1.25
   }
  ],
- "storms": [
-  {
-   "name": "KAANI",
-   "level": "Green",
-   "ll": [
-    78.9,
-    1.4
-   ],
-   "from": "2026-12-08T06:00",
-   "to": "2026-12-09T06:00",
-   "sev": "Tropical Storm (maximum wind speed of 120 km/h)",
-   "url": "https://www.gdacs.org/report.aspx?eventid=1001355&episodeid=5&eventtype=TC",
-   "near": [
-    {
-     "port": "可倫坡",
-     "km": 626
-    }
-   ],
-   "id": "1001355-5"
-  },
-  {
-   "name": "BERTRAND",
-   "level": "Green",
-   "ll": [
-    79.83,
-    -7.32
-   ],
-   "from": "2026-12-03T06:00",
-   "to": "2026-12-09T06:00",
-   "sev": "Intense Tropical Cyclone (maximum wind speed of 243 km/h)",
-   "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=28&eventtype=TC",
-   "near": [],
-   "id": "1001353-28"
-  }
- ],
+ "storms": [],
  "ports": [
   {
    "name": "上海洋山",
@@ -418,6 +384,14 @@
  "news": [
   {
    "source": "The Loadstar",
+   "title": "Transnet cyberattack – when ports invoke force majeure, who’s left holding the cargo?",
+   "url": "https://theloadstar.com/transnet-cyberattack-when-ports-invoke-force-majeure-whos-left-holding-the-cargo/",
+   "at": "2026-12-10T17:37:29+08:00",
+   "hot": true,
+   "zh": "Transnet 遭受網路攻擊：當港口宣告不可抗力，卡在半路的貨物該怎麼辦？"
+  },
+  {
+   "source": "The Loadstar",
    "title": "Why smaller freight forwarders have a head start on AI, and how they could waste it",
    "url": "https://theloadstar.com/why-smaller-freight-forwarders-have-a-head-start-on-ai-and-how-they-could-waste-it/",
    "at": "2026-12-10T08:01:58+08:00",
@@ -599,18 +573,12 @@
    "at": "2026-12-09T20:18:08+08:00",
    "hot": true,
    "zh": "進口商當心：新關稅逼近，合約應加入退場條款"
-  },
-  {
-   "source": "Supply Chain Dive",
-   "title": "American Outdoor Brands prices tariffs into new products",
-   "url": "https://www.supplychaindive.com/news/american-outdoor-brands-prices-tariffs-into-new-products/876635/",
-   "at": "2026-12-09T20:08:00+08:00",
-   "hot": true,
-   "zh": "美國戶外品牌將關稅成本計入新產品價格"
   }
  ],
  "threat": [],
- "errs": [],
+ "errs": [
+  "GDACS: ReadTimeout: HTTPSConnectionPool(host='www.gdacs.org', port=443): Read timed out. (read timeout=40)"
+ ],
  "src": "Drewry World Container Index（分航線）、Freightos FBX（只顯示變動，不顯示報價）、GDACS 全球熱帶氣旋（歐盟 JRC）、FreightWaves／Supply Chain Dive／The Loadstar",
- "updatedAt": "2026-12-10T08:46:44Z"
+ "updatedAt": "2026-12-10T09:55:04Z"
 }

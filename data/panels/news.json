@@ -76,17 +76,23 @@
  "intl": [
   {
    "source": "Guardian",
-   "title": "UK AI firm Nscale halts construction of $45bn Anthropic datacentre amid funding squeeze – ",
-   "url": "https://www.theguardian.com/business/live/2026/dec/10/uk-house-price-falls-demand-falters-recovery-stock-markets-ftse-fed-nvidia-latest-news-updates",
-   "at": "2026-12-10T09:33:43Z",
-   "sec": "Business"
+   "title": "Vladimir Putin holds annual televised news conference – Europe live",
+   "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
+   "at": "2026-12-10T09:55:47Z",
+   "sec": "World news"
+  },
+  {
+   "source": "BBC",
+   "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy ",
+   "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-10T09:49:13Z"
   },
   {
    "source": "Guardian",
-   "title": "Vladimir Putin holds annual televised news conference – Europe live",
-   "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
-   "at": "2026-12-10T09:30:51Z",
-   "sec": "World news"
+   "title": "UK AI firm Nscale halts construction of $45bn Anthropic datacentre amid funding squeeze – ",
+   "url": "https://www.theguardian.com/business/live/2026/dec/10/uk-house-price-falls-demand-falters-recovery-stock-markets-ftse-fed-nvidia-latest-news-updates",
+   "at": "2026-12-10T09:45:22Z",
+   "sec": "Business"
   },
   {
    "source": "Guardian",
@@ -140,12 +146,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/10/iran-clandestine-network-europe-terror-plots",
    "at": "2026-12-10T05:00:18Z",
    "sec": "World news"
-  },
-  {
-   "source": "BBC",
-   "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy ",
-   "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-10T03:59:52Z"
   },
   {
    "source": "Guardian",
@@ -243,8 +243,8 @@
     2,
     2,
     2,
+    3,
     4,
-    5,
     2,
     2
    ],
@@ -262,10 +262,10 @@
    "name": "AI 大廠與模型",
    "items": [
     {
-     "source": "纽约时报中文网",
-     "title": "Anthropic和OpenAI稱發現互聯網加密技術漏洞- 紐約時報中文網",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNmVpVGFaUTdNQkh5eGJxSnRYNjFLOUVYWWNPNklERlhzVGhYYVBkOHd4aDgwYjJaUV8wcU1GNU40eTdCa25nQ2VRV3N2V2xyMHpoQ3JrZzRQRUNDa0JSekswU0dZZElFaTluVVdJUUFPa2lyUFJWenBmODNfZXducGt6RmZVbzhQUEl6VW1RM0RNMnVXWTdndg?oc=5",
-     "at": "2026-12-10T05:50:07Z",
+     "source": "TechNews 科技新",
+     "title": "Anthropic 推出 Claude Explore 頁面，讓團隊取用同事打造的 AI 小工具",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRGI1aWVhR1dlQ3ZoNHhNbVNiZG9TbTVEMm5YN0lXcEpjQnlzU0xEQjFVckZWQ0ROaU05ZVZlRzVjbEdFNTU5Z3VKQXluQTdiVS11SHVXQlgwWjE3dC15OTMtemFjaTd1NFlzYndJZ3p4dHh0X253cXVlNmo3Q3NDUmVMUXZsWTJsb05FRWlzQXRvQUNjUGc5LWhwcG9udnpJb3ROMENiS0xIT3RYeGc?oc=5",
+     "at": "2026-12-10T08:03:41Z",
      "kw": "OpenAI OR Anthropic OR DeepMind 發布 OR 推出"
     },
     {
@@ -297,7 +297,7 @@
     13,
     31,
     58,
-    45
+    46
    ],
    "days7": [
     "2026-12-04",
@@ -649,12 +649,12 @@
    ],
    "daily7": [
     7,
-    8,
-    18,
+    9,
+    17,
     13,
-    46,
-    35,
-    48
+    45,
+    33,
+    51
    ],
    "days7": [
     "2026-12-04",
@@ -749,6 +749,24 @@
   },
   "hot": [
    {
+    "term": "Anthropic",
+    "n": 8,
+    "src": 7,
+    "sources": [
+     "Anthropic",
+     "BigGo 財經",
+     "FedScoop",
+     "Guardian",
+     "HN",
+     "TechNews 科技新"
+    ],
+    "sample": {
+     "title": "UK AI firm Nscale halts construction of $45bn Anthropic data",
+     "url": "https://www.theguardian.com/business/live/2026/dec/10/uk-house-price-falls-demand-falters-recovery-stock-markets-ftse-fed-nvidia-latest-news-updates"
+    },
+    "hot": true
+   },
+   {
     "term": "資安",
     "n": 8,
     "src": 7,
@@ -763,24 +781,6 @@
     "sample": {
      "title": "資安ETF值得投資嗎？00875今年大漲逾64%，成分股、配息、績效與風險一次看！｜豐雲學堂2026 年 12 月",
      "url": "https://news.google.com/rss/articles/CBMivgNBVV95cUxPQ0stOVVyOThqT0QwRk1sbDNqSU40QXU4bGtTaW95ekNnWUZ1c3JDREVQZmFzY0RTQk1BWEFFLThJVXNUSjJCV2E5aF9EblNYazR1UURKTWR5ellCSWgxUE5Gcjlwa0U3Z0NtNGZ2TEo1c1RnMW1TWWFVWDRjdll0WEhqbnZwYXFKTkoyTkwzY0dhck4zaExTUzhVal80MDZmQzZrbzZETTFaaG9PMXJycUNkSHg2MDRKS3JlLU1lNUxwdjJQeXFxVUxyUnl5NHdDSE5EOEtKa1A2TmYyb0NHTl9FU0laOHo0emd0T21xWTRxQmtWaXdEYVFsOHg3dnk2dDJIOVVyVTBlRTg5eHRBUlBLZUZZOWdMVUw4YlBIYm5nMjRmbGxDZHE1azF4Y2hZcjBMU1UxakM5NjdLYVBCZjh5NzlTd1ZtLTd6NjA5NE1OTC1SRjhGU3ppWmZsU1h5N24xOUFnWUtsRkcxUXQtMm1WNHRNT3dsaU9jZ0Z6NjF1YXllclhFNVdueFJLblVzcVE0N3ViQjBIbzBUWVR1WU1DeDI1eEhnVm4zSGFlejNmcGl0ZERUNURFR1JQUQ?oc=5"
-    },
-    "hot": true
-   },
-   {
-    "term": "Anthropic",
-    "n": 7,
-    "src": 6,
-    "sources": [
-     "Anthropic",
-     "BigGo 財經",
-     "FedScoop",
-     "Guardian",
-     "HN",
-     "纽约时报中文网"
-    ],
-    "sample": {
-     "title": "UK AI firm Nscale halts construction of $45bn Anthropic data",
-     "url": "https://www.theguardian.com/business/live/2026/dec/10/uk-house-price-falls-demand-falters-recovery-stock-markets-ftse-fed-nvidia-latest-news-updates"
     },
     "hot": true
    },
@@ -867,7 +867,7 @@
     "hot": true
    },
    {
-    "term": "IIS",
+    "term": "資安署",
     "n": 4,
     "src": 4,
     "sources": [
@@ -883,7 +883,7 @@
     "hot": true
    },
    {
-    "term": "資安署",
+    "term": "IIS",
     "n": 4,
     "src": 4,
     "sources": [
@@ -916,6 +916,8 @@
    }
   ]
  },
- "errs": [],
- "updatedAt": "2026-12-10T09:31:14Z"
+ "errs": [
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
+ ],
+ "updatedAt": "2026-12-10T09:55:04Z"
 }
