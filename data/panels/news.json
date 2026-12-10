@@ -78,7 +78,7 @@
    "source": "Guardian",
    "title": "Eisenkot pledges to ‘heal the wounds’ in Israel as parliament prepares to vote on his new ",
    "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
-   "at": "2026-12-10T16:29:43Z",
+   "at": "2026-12-10T16:50:39Z",
    "sec": "World news"
   },
   {
@@ -294,7 +294,7 @@
     3,
     4,
     9,
-    26,
+    25,
     48,
     63,
     1
@@ -398,8 +398,8 @@
     10,
     13,
     32,
-    101,
-    0
+    92,
+    2
    ],
    "days7": [
     "2026-12-05",
@@ -448,7 +448,7 @@
     4,
     8,
     12,
-    24,
+    25,
     19,
     0
    ],
@@ -549,10 +549,10 @@
     4,
     1,
     8,
-    10,
-    24,
-    149,
-    0
+    9,
+    23,
+    146,
+    6
    ],
    "days7": [
     "2026-12-05",
@@ -575,10 +575,10 @@
      "kw": "生技 新藥 OR 生技 募資 OR 生技 授權"
     },
     {
-     "source": "CMoney",
-     "title": "【即時新聞】Celldex(CLDX)宣布發行新股籌資逾2.5億美元，將用於推動蕁麻疹新藥商業化",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1VUWF3OF9LM0NJQlUxU3hHaTFOUndlc1BxSktZTktoall0Mm1FX1RLek1BWkpsUGlnLVFBYUhZMm9LSlJIZXlwWkpvdFQ4ODN2UEVRZUQ5NUo?oc=5",
-     "at": "2026-12-10T13:22:57Z",
+     "source": "蕃新聞",
+     "title": "外泌體掀起美妝保養新趨勢 PuraVida推雙新品搶攻熟齡市場",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0tV2JSOVlsYUdRTnNiRlpqaENTRkVGdXBmWGRQQTE1Zm5UbkJ4OXJJYlMteWV1QnBBOUJfXzUxYmJ3QVFPWWN2WHphM2lQMngxTkE?oc=5",
+     "at": "2026-12-10T11:27:17Z",
      "kw": "細胞治療 OR 基因治療 OR 再生醫療 OR 外泌體"
     },
     {
@@ -768,11 +768,12 @@
    },
    {
     "term": "Anthropic",
-    "n": 5,
-    "src": 5,
+    "n": 6,
+    "src": 6,
     "sources": [
      "Anthropic",
      "Guardian",
+     "HN",
      "TechCrunch",
      "中央社",
      "纽约时报中文网"
@@ -786,11 +787,12 @@
    {
     "term": "Google",
     "n": 5,
-    "src": 4,
+    "src": 5,
     "sources": [
      "AI Magazine",
      "HN",
      "NOWnews今日新聞",
+     "TechCrunch",
      "mashdigi.com"
     ],
     "sample": {
@@ -847,7 +849,22 @@
     "hot": true
    },
    {
-    "term": "山邊媽祖",
+    "term": "Nscale",
+    "n": 3,
+    "src": 3,
+    "sources": [
+     "Guardian",
+     "HN",
+     "TechCrunch"
+    ],
+    "sample": {
+     "title": "UK firm Nscale halts work on Anthropic datacentre amid finan",
+     "url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing"
+    },
+    "hot": true
+   },
+   {
+    "term": "淡水老街",
     "n": 3,
     "src": 3,
     "sources": [
@@ -890,26 +907,11 @@
      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBxSVBxT3RVSE11U0JaeEt3X1lVLWRESVRaZHdSQklRSzJiMlFZSW5LRnZ5V3oxS1lhYmlhYm5mcEtxRmlaWGVXMmZ4am1NOENI0gFWQVVfeXFMUGItakpiaWtZbkVmT3VOQVRjZHF5ekswZ0s0ZU5vRXppeDNsUmxwem92WDNhMzhIWi1FYWhqc2wyUVJ6eWlBNy1MNU53MFJ5enMzOEY1eVE?oc=5"
     },
     "hot": true
-   },
-   {
-    "term": "調查局",
-    "n": 3,
-    "src": 3,
-    "sources": [
-     "Yahoo新聞",
-     "品傳媒",
-     "自由時報"
-    ],
-    "sample": {
-     "title": "台中捷運北屯機廠採購案遇調查局調閱資料 中捷稱配合釐清、營運正常",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5kZUdlZ0YxYXhUN05iQmdyemVaV1ZqRVN3bjdZcnNUVXk3cXMtbkc1cnhHQzRHc3ZsVm1RWmNpWWJVVjV3ZnBCR1Q3WVZ4c0E?oc=5"
-    },
-    "hot": true
    }
   ]
  },
  "errs": [
-  "gdelt: ReadTimeout: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=25)"
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
  ],
- "updatedAt": "2026-12-10T16:29:56Z"
+ "updatedAt": "2026-12-10T16:50:07Z"
 }
