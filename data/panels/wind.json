@@ -1,37 +1,49 @@
 {
  "label": "排行（做）× 討論（說）",
- "line": "這幾天台灣消費者的目光聚焦在熱門電影票房、車市動態話題以及串流影音與音樂排行榜上。",
+ "line": "這幾天台灣消費者聚焦於 AI 工具應用、熱門影視作品與車市新訊動態",
  "topics": [
   {
-   "name": "我們的藍調時光",
-   "q": "我們的藍調時光",
-   "cat": "影視",
+   "name": "ChatGPT",
+   "q": "ChatGPT 應用程式",
+   "cat": "App",
    "do": [
     {
-     "src": "Netflix 影集",
-     "name": "Our Blues",
-     "how": "上榜第 1 週、第 1 名"
+     "src": "App 營收",
+     "name": "ChatGPT",
+     "how": "第 1 名"
+    },
+    {
+     "src": "App 下載",
+     "name": "Muse：AI 個人助理",
+     "how": "新進榜第 2 名"
     }
    ],
-   "talk": [],
+   "talk": [
+    {
+     "src": "新聞焦點",
+     "title": "AI助手首度包辦美國App Store前二！ChatGPT連莊、Gemini從第10衝上第2"
+    }
+   ],
    "y": 1.0,
-   "news7": 95,
-   "news_p7": 5,
-   "news_capped": true,
+   "news7": 28,
+   "news_p7": 18,
+   "news_capped": false,
    "social": {
-    "Threads": 43.4,
-    "Dcard": 0
+    "Threads": 66.6,
+    "Dcard": 30
    },
-   "mentions": {},
+   "mentions": {
+    "新聞焦點": 1
+   },
    "x": 1.0,
    "talk_trend": "up",
-   "days": 2,
-   "first": "2026-12-09",
+   "days": 7,
+   "first": "2026-11-14",
    "quad": "hit"
   },
   {
    "name": "飢餓遊戲：黎明收割",
-   "q": "飢餓遊戲 黎明收割",
+   "q": "飢餓遊戲：黎明收割",
    "cat": "影視",
    "do": [
     {
@@ -42,8 +54,8 @@
    ],
    "talk": [],
    "y": 0.95,
-   "news7": 24,
-   "news_p7": 27,
+   "news7": 23,
+   "news_p7": 24,
    "news_capped": false,
    "social": {
     "Threads": 157.8,
@@ -57,8 +69,42 @@
    "quad": "hit"
   },
   {
+   "name": "神魔之塔",
+   "q": "神魔之塔",
+   "cat": "遊戲",
+   "do": [
+    {
+     "src": "App 營收",
+     "name": "神魔之塔",
+     "how": "爬升 89 名到第 7"
+    }
+   ],
+   "talk": [
+    {
+     "src": "新聞焦點",
+     "title": "《神魔之塔》「鳶一折紙」將開放潛能解放夢魘級王者「反轉靈裝‧ 鳶一折紙」同步降臨- 股市爆料同學會"
+    }
+   ],
+   "y": 1.0,
+   "news7": 11,
+   "news_p7": 7,
+   "news_capped": false,
+   "social": {
+    "Threads": 15.5,
+    "Dcard": 0
+   },
+   "mentions": {
+    "新聞焦點": 1
+   },
+   "x": 0.82,
+   "talk_trend": "up",
+   "days": 3,
+   "first": "2026-12-03",
+   "quad": "hit"
+  },
+  {
    "name": "哥吉拉-0.0",
-   "q": "哥吉拉0.0",
+   "q": "哥吉拉-0.0",
    "cat": "影視",
    "do": [
     {
@@ -69,8 +115,8 @@
    ],
    "talk": [],
    "y": 0.79,
-   "news7": 30,
-   "news_p7": 13,
+   "news7": 28,
+   "news_p7": 14,
    "news_capped": false,
    "social": {
     "Threads": 80.3,
@@ -84,57 +130,36 @@
    "quad": "hit"
   },
   {
-   "name": "ChatGPT",
-   "q": "ChatGPT",
-   "cat": "App",
+   "name": "黃仁勳",
+   "q": "黃仁勳",
+   "cat": "人物",
    "do": [
     {
-     "src": "App 營收",
-     "name": "ChatGPT",
-     "how": "第 1 名"
+     "src": "Google 熱搜",
+     "name": "黃仁勳復職輝達年薪1美元與財務長克雷斯獲得高額報酬的詳細原因",
+     "how": "搜尋 2000+"
     }
    ],
-   "talk": [],
-   "y": 0.75,
-   "news7": 60,
-   "news_p7": 40,
+   "talk": [
+    {
+     "src": "新聞焦點",
+     "title": "「我要美女老闆照片！」輝達晶片走私案私訊曝光 牽出黃仁勳外遇對象"
+    }
+   ],
+   "y": 0.6,
+   "news7": 78,
+   "news_p7": 22,
    "news_capped": true,
    "social": {
-    "Threads": 66.6,
-    "Dcard": 30
+    "Threads": 205.1
    },
-   "mentions": {},
+   "mentions": {
+    "新聞焦點": 1
+   },
    "x": 1.0,
    "talk_trend": "up",
-   "days": 7,
-   "first": "2026-11-14",
-   "quad": "hit"
-  },
-  {
-   "name": "神魔之塔",
-   "q": "神魔之塔",
-   "cat": "遊戲",
-   "do": [
-    {
-     "src": "App 營收",
-     "name": "神魔之塔",
-     "how": "爬升 89 名到第 7"
-    }
-   ],
-   "talk": [],
-   "y": 1.0,
-   "news7": 11,
-   "news_p7": 5,
-   "news_capped": false,
-   "social": {
-    "Threads": 15.5,
-    "Dcard": 0
-   },
-   "mentions": {},
-   "x": 0.72,
-   "talk_trend": "up",
-   "days": 3,
-   "first": "2026-12-03",
+   "days": 5,
+   "first": "2026-11-12",
    "quad": "hit"
   },
   {
@@ -176,45 +201,37 @@
    ],
    "talk": [],
    "y": 0.48,
-   "news7": 28,
-   "news_p7": 18,
+   "news7": 29,
+   "news_p7": 16,
    "news_capped": false,
    "mentions": {},
-   "x": 0.73,
+   "x": 0.74,
    "talk_trend": "up",
    "days": 2,
    "first": "2026-12-08",
    "quad": "hype"
   },
   {
-   "name": "黃仁勳",
-   "q": "黃仁勳",
+   "name": "周子瑜",
+   "q": "周子瑜 AAA",
    "cat": "人物",
-   "do": [],
-   "talk": [
+   "do": [
     {
-     "src": "PTT",
-     "title": "[新聞] 聽證會後黃仁勳形象受挫！46%美國人對他"
-    },
-    {
-     "src": "PTT",
-     "title": "[新聞] NVIDIA壓線交季報 黃仁勳年薪砍至1美元"
+     "src": "YouTube 熱門",
+     "name": "子瑜AAA口誤變成主持梗？派翠克一句話讓她大笑了｜小娛樂",
+     "how": "7 天內上架、發燒第 9"
     }
    ],
-   "y": 0.0,
-   "news7": 75,
-   "news_p7": 25,
+   "talk": [],
+   "y": 0.48,
+   "news7": 99,
+   "news_p7": 1,
    "news_capped": true,
-   "social": {
-    "Threads": 205.1
-   },
-   "mentions": {
-    "PTT": 2
-   },
+   "mentions": {},
    "x": 1.0,
    "talk_trend": "up",
    "days": 5,
-   "first": "2026-11-12",
+   "first": "2026-12-02",
    "quad": "talk"
   },
   {
@@ -229,7 +246,7 @@
     },
     {
      "src": "Mobile01",
-     "title": "New 2027 TOYOTA YARIS"
+     "title": "新Corolla不走純油電？Toyota：保留汽油版守住親民價格暫無純電版規劃"
     }
    ],
    "y": 0.0,
@@ -261,8 +278,8 @@
     }
    ],
    "y": 0.0,
-   "news7": 28,
-   "news_p7": 3,
+   "news7": 26,
+   "news_p7": 4,
    "news_capped": false,
    "social": {
     "Threads": 57.1
@@ -277,127 +294,28 @@
    "quad": "talk"
   },
   {
-   "name": "張忠謀",
-   "q": "張忠謀 Podcast",
-   "cat": "人物",
-   "do": [],
-   "talk": [
-    {
-     "src": "新聞焦點",
-     "title": "張忠謀上 Podcast 不認為台積電是台灣矽盾 強調不會介入地緣政治問題"
-    }
-   ],
-   "y": 0.0,
-   "news7": 22,
-   "news_p7": 0,
-   "news_capped": false,
-   "mentions": {
-    "新聞焦點": 1
-   },
-   "x": 0.78,
-   "talk_trend": "up",
-   "days": 1,
-   "first": "2026-12-10",
-   "quad": "talk"
-  },
-  {
-   "name": "台北蚤之市",
-   "q": "台北蚤之市",
-   "cat": "活動",
-   "do": [],
-   "talk": [
-    {
-     "src": "時尚媒體",
-     "title": "2026「台北蚤之市」集結台日歐百萬件老物，6大必逛亮點＆入場資訊一次看"
-    }
-   ],
-   "y": 0.0,
-   "news7": 19,
-   "news_p7": 0,
-   "news_capped": false,
-   "mentions": {
-    "時尚媒體": 1
-   },
-   "x": 0.75,
-   "talk_trend": "up",
-   "days": 2,
-   "first": "2026-12-08",
-   "quad": "talk"
-  },
-  {
-   "name": "CASETiFY",
-   "q": "CASETiFY",
-   "cat": "品牌商品",
-   "do": [],
-   "talk": [],
-   "y": 0.0,
-   "news7": 17,
-   "news_p7": 15,
-   "news_capped": false,
-   "mentions": {},
-   "x": 0.63,
-   "talk_trend": "flat",
-   "days": 2,
-   "first": "2026-11-24",
-   "quad": "talk"
-  },
-  {
-   "name": "UNIQLO",
-   "q": "崔始源 UNIQLO",
+   "name": "精選春節禮盒",
+   "q": "2027 過年禮盒",
    "cat": "品牌商品",
    "do": [],
    "talk": [
     {
      "src": "時尚媒體",
-     "title": "崔始源「招財衣」來自Uniqlo！把590元半開領上衣穿出5萬元的貴氣，想招財得包色？"
+     "title": "2027過年禮盒推薦｜人氣春節禮盒、年節伴手禮精選，送長輩、企業送禮不踩雷（持續更新）"
     }
    ],
    "y": 0.0,
-   "news7": 7,
-   "news_p7": 0,
+   "news7": 8,
+   "news_p7": 2,
    "news_capped": false,
    "mentions": {
     "時尚媒體": 1
    },
-   "x": 0.55,
+   "x": 0.58,
    "talk_trend": "up",
-   "days": 4,
-   "first": "2026-12-04",
+   "days": 2,
+   "first": "2026-11-30",
    "quad": "talk"
-  },
-  {
-   "name": "洗地機",
-   "q": "洗地機",
-   "cat": "品牌商品",
-   "do": [],
-   "talk": [],
-   "y": 0.0,
-   "news7": 4,
-   "news_p7": 6,
-   "news_capped": false,
-   "mentions": {},
-   "x": 0.35,
-   "talk_trend": "down",
-   "days": 2,
-   "first": "2026-12-01",
-   "quad": "low"
-  },
-  {
-   "name": "Owala",
-   "q": "Owala",
-   "cat": "品牌商品",
-   "do": [],
-   "talk": [],
-   "y": 0.0,
-   "news7": 2,
-   "news_p7": 3,
-   "news_capped": false,
-   "mentions": {},
-   "x": 0.24,
-   "talk_trend": "down",
-   "days": 2,
-   "first": "2026-12-08",
-   "quad": "low"
   }
  ],
  "quads": {
@@ -405,8 +323,8 @@
   "hit": 5,
   "new": 1,
   "hype": 1,
-  "talk": 7,
-  "low": 2
+  "talk": 4,
+  "low": 0
  },
  "src_do": [
   "App 下載",
@@ -432,5 +350,5 @@
  "hist_days": 30,
  "model": "gemini-3.5-flash-lite",
  "errs": [],
- "updatedAt": "2026-12-10T05:15:09Z"
+ "updatedAt": "2026-12-10T11:22:18Z"
 }
