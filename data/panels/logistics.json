@@ -120,41 +120,7 @@
    "chg": -1.25
   }
  ],
- "storms": [
-  {
-   "name": "KAANI",
-   "level": "Green",
-   "ll": [
-    78.9,
-    1.4
-   ],
-   "from": "2026-12-08T06:00",
-   "to": "2026-12-09T06:00",
-   "sev": "Tropical Storm (maximum wind speed of 120 km/h)",
-   "url": "https://www.gdacs.org/report.aspx?eventid=1001355&episodeid=5&eventtype=TC",
-   "near": [
-    {
-     "port": "可倫坡",
-     "km": 626
-    }
-   ],
-   "id": "1001355-5"
-  },
-  {
-   "name": "BERTRAND",
-   "level": "Green",
-   "ll": [
-    79.83,
-    -7.32
-   ],
-   "from": "2026-12-03T06:00",
-   "to": "2026-12-09T06:00",
-   "sev": "Intense Tropical Cyclone (maximum wind speed of 243 km/h)",
-   "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=28&eventtype=TC",
-   "near": [],
-   "id": "1001353-28"
-  }
- ],
+ "storms": [],
  "ports": [
   {
    "name": "上海洋山",
@@ -418,6 +384,14 @@
  ],
  "news": [
   {
+   "source": "FreightWaves",
+   "title": "Nuclear verdict for TQL; says it was hit by double-brokering",
+   "url": "https://www.freightwaves.com/news/nuclear-verdict-for-tql-says-it-was-hit-by-double-brokering",
+   "at": "2026-12-11T06:32:06+08:00",
+   "hot": true,
+   "zh": "TQL遭天價陪審團判賠；稱受雙重仲介詐騙所害"
+  },
+  {
    "source": "Supply Chain Dive",
    "title": "PepsiCo puts food, beverage supply chain combination on ice",
    "url": "https://www.supplychaindive.com/news/pepsico-puts-food-beverage-supply-chain-combination-on-ice/876975/",
@@ -530,14 +504,6 @@
    "zh": "非食品消費品公司如何重整供應鏈以吸收不斷上升的成本"
   },
   {
-   "source": "FreightWaves",
-   "title": "Amazon testing last-mile delivery robots in Texas",
-   "url": "https://www.freightwaves.com/news/amazon-testing-last-mile-delivery-robots-in-texas",
-   "at": "2026-12-11T02:44:48+08:00",
-   "hot": false,
-   "zh": "亞馬遜正在德州測試最後一哩配送機器人"
-  },
-  {
    "source": "Supply Chain Dive",
    "title": "Fed raises main rate by quarter point, seeking to curb rising inflation",
    "url": "https://www.supplychaindive.com/news/fed-raises-main-rate-by-quarter-point-seeking-to-curb-rising-inflation/876936/",
@@ -611,7 +577,9 @@
   }
  ],
  "threat": [],
- "errs": [],
+ "errs": [
+  "GDACS: HTTPError: 400 Client Error: Bad Request for url: https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=TC&alertlevel=Green%3BOrange%3BRed"
+ ],
  "src": "Drewry World Container Index（分航線）、Freightos FBX（只顯示變動，不顯示報價）、GDACS 全球熱帶氣旋（歐盟 JRC）、FreightWaves／Supply Chain Dive／The Loadstar",
- "updatedAt": "2026-12-10T21:37:42Z"
+ "updatedAt": "2026-12-10T23:01:43Z"
 }
