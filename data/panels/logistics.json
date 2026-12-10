@@ -120,7 +120,41 @@
    "chg": -1.25
   }
  ],
- "storms": [],
+ "storms": [
+  {
+   "name": "KAANI",
+   "level": "Green",
+   "ll": [
+    78.9,
+    1.4
+   ],
+   "from": "2026-12-08T06:00",
+   "to": "2026-12-09T06:00",
+   "sev": "Tropical Storm (maximum wind speed of 120 km/h)",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1001355&episodeid=5&eventtype=TC",
+   "near": [
+    {
+     "port": "可倫坡",
+     "km": 626
+    }
+   ],
+   "id": "1001355-5"
+  },
+  {
+   "name": "BERTRAND",
+   "level": "Green",
+   "ll": [
+    79.83,
+    -7.32
+   ],
+   "from": "2026-12-03T06:00",
+   "to": "2026-12-09T06:00",
+   "sev": "Intense Tropical Cyclone (maximum wind speed of 243 km/h)",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=28&eventtype=TC",
+   "near": [],
+   "id": "1001353-28"
+  }
+ ],
  "ports": [
   {
    "name": "上海洋山",
@@ -384,6 +418,22 @@
  ],
  "news": [
   {
+   "source": "Supply Chain Dive",
+   "title": "PepsiCo puts food, beverage supply chain combination on ice",
+   "url": "https://www.supplychaindive.com/news/pepsico-puts-food-beverage-supply-chain-combination-on-ice/876975/",
+   "at": "2026-12-11T05:30:00+08:00",
+   "hot": false,
+   "zh": "百事公司暫緩食品與飲料供應鏈整合計畫"
+  },
+  {
+   "source": "FreightWaves",
+   "title": "Texas-based carrier with 71 trucks, 66 drivers shuts down",
+   "url": "https://www.freightwaves.com/news/texas-based-carrier-with-71-trucks-66-drivers-shuts-down",
+   "at": "2026-12-11T05:22:02+08:00",
+   "hot": false,
+   "zh": "德州擁有71輛卡車與66名司機的運輸公司倒閉"
+  },
+  {
    "source": "FreightWaves",
    "title": "Diesel Down $1 in 5 Weeks: Why Oil Could Snap Back",
    "url": "https://www.freightwaves.com/news/diesel-down-1-in-5-weeks-why-oil-could-snap-back",
@@ -488,14 +538,6 @@
    "zh": "亞馬遜正在德州測試最後一哩配送機器人"
   },
   {
-   "source": "FreightWaves",
-   "title": "East Coast Warehouse & Distribution grows to 14 locations, adds 5M SF after acquiring trucker P. Judge, port warehouser",
-   "url": "https://www.freightwaves.com/news/east-coast-warehouse-distribution-grows-to-14-locations-adds-5m-sf-after-acquiring-trucker-p-judge-port-warehouser",
-   "at": "2026-12-11T02:42:22+08:00",
-   "hot": true,
-   "zh": "East Coast Warehouse & Distribution收購貨運商P. Judge與港口倉儲業者後，據點擴增至14個，新增500萬平方英尺空間"
-  },
-  {
    "source": "Supply Chain Dive",
    "title": "Fed raises main rate by quarter point, seeking to curb rising inflation",
    "url": "https://www.supplychaindive.com/news/fed-raises-main-rate-by-quarter-point-seeking-to-curb-rising-inflation/876936/",
@@ -566,20 +608,10 @@
    "at": "2026-12-10T17:37:29+08:00",
    "hot": true,
    "zh": "Transnet 遭受網路攻擊：當港口宣告不可抗力，卡在半路的貨物該怎麼辦？"
-  },
-  {
-   "source": "The Loadstar",
-   "title": "Why smaller freight forwarders have a head start on AI, and how they could waste it",
-   "url": "https://theloadstar.com/why-smaller-freight-forwarders-have-a-head-start-on-ai-and-how-they-could-waste-it/",
-   "at": "2026-12-10T08:01:58+08:00",
-   "hot": false,
-   "zh": "為什麼小型貨代在AI上搶占先機，以及他們又將如何浪費優勢"
   }
  ],
  "threat": [],
- "errs": [
-  "GDACS: ReadTimeout: HTTPSConnectionPool(host='www.gdacs.org', port=443): Read timed out. (read timeout=40)"
- ],
+ "errs": [],
  "src": "Drewry World Container Index（分航線）、Freightos FBX（只顯示變動，不顯示報價）、GDACS 全球熱帶氣旋（歐盟 JRC）、FreightWaves／Supply Chain Dive／The Loadstar",
- "updatedAt": "2026-12-10T20:25:51Z"
+ "updatedAt": "2026-12-10T21:37:42Z"
 }
