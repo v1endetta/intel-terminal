@@ -3,31 +3,31 @@
   "lanes": [
    {
     "from": "Shanghai",
-    "to": "Genoa",
-    "chg": 16.0,
-    "v": 5577.0,
-    "name": "上海→熱那亞"
-   },
-   {
-    "from": "Shanghai",
     "to": "Rotterdam",
-    "chg": 15.0,
-    "v": 3994.0,
+    "chg": 6.0,
+    "v": 4244.0,
     "name": "上海→鹿特丹"
    },
    {
     "from": "Shanghai",
-    "to": "New York",
-    "chg": -3.0,
-    "v": 7405.0,
-    "name": "上海→紐約"
+    "to": "Genoa",
+    "chg": 4.0,
+    "v": 5793.0,
+    "name": "上海→熱那亞"
    },
    {
     "from": "Shanghai",
     "to": "Los Angeles",
-    "chg": 4.0,
-    "v": 6696.0,
+    "chg": -3.0,
+    "v": 6523.0,
     "name": "上海→洛杉磯"
+   },
+   {
+    "from": "Shanghai",
+    "to": "New York",
+    "chg": 0.0,
+    "v": null,
+    "name": "上海→紐約"
    }
   ],
   "wci": {
@@ -383,6 +383,22 @@
  ],
  "news": [
   {
+   "source": "The Loadstar",
+   "title": "CMA CGM wins 25-year concession to operate Brazil’s Fortaleza port",
+   "url": "https://theloadstar.com/cma-cgm-wins-25-year-concession-to-operate-brazils-fortaleza-port/",
+   "at": "2026-12-10T23:01:53+08:00",
+   "hot": true,
+   "zh": "達飛集團取得巴西福塔雷薩港 25 年營運權"
+  },
+  {
+   "source": "FreightWaves",
+   "title": "Retailers raise cargo import forecast, December to be busiest on record",
+   "url": "https://www.freightwaves.com/news/retailers-raise-cargo-import-forecast-december-to-be-busiest-on-record",
+   "at": "2026-12-10T22:43:42+08:00",
+   "hot": false,
+   "zh": "零售商上調貨物進口預測，12月將創下史上最繁忙紀錄"
+  },
+  {
    "source": "FreightWaves",
    "title": "Final Mile Grows Up: Why Big-and-Bulky Delivery Is Now a Test of Process and Speed",
    "url": "https://www.freightwaves.com/news/final-mile-grows-up-why-big-and-bulky-delivery-is-now-a-test-of-process-and-speed",
@@ -535,14 +551,6 @@
    "zh": "航商將調度人員的經驗傳承轉移至AI軟體"
   },
   {
-   "source": "FreightWaves",
-   "title": "Korean Air takes smorgasbord approach to freighter fleet",
-   "url": "https://www.freightwaves.com/news/korean-air-takes-smorgasbord-approach-to-freighter-fleet",
-   "at": "2026-12-09T23:57:28+08:00",
-   "hot": false,
-   "zh": "大韓航空對貨機機隊採取多元並進策略"
-  },
-  {
    "source": "The Loadstar",
    "title": "Busy US project sector has little room to absorb legislation windfall",
    "url": "https://theloadstar.com/busy-project-sector-has-little-room-to-absorb-legislation-windfall/",
@@ -565,20 +573,12 @@
    "at": "2026-12-09T22:50:00+08:00",
    "hot": false,
    "zh": "奧多明尼聯運公司新增專屬限時貨運服務"
-  },
-  {
-   "source": "Supply Chain Dive",
-   "title": "CBP’s looming import rule change sparks concern among supply chain stakeholders",
-   "url": "https://www.supplychaindive.com/news/cbps-looming-import-rule-change-sparks-concern-among-supply-chain-stakehol/876706/",
-   "at": "2026-12-09T22:38:51+08:00",
-   "hot": false,
-   "zh": "美國海關即將修改進口規則，引發供應鏈利害關係人擔憂"
   }
  ],
  "threat": [],
  "errs": [
-  "GDACS: HTTPError: 400 Client Error: Bad Request for url: https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=TC&alertlevel=Green%3BOrange%3BRed"
+  "GDACS: ReadTimeout: HTTPSConnectionPool(host='www.gdacs.org', port=443): Read timed out. (read timeout=40)"
  ],
  "src": "Drewry World Container Index（分航線）、Freightos FBX（只顯示變動，不顯示報價）、GDACS 全球熱帶氣旋（歐盟 JRC）、FreightWaves／Supply Chain Dive／The Loadstar",
- "updatedAt": "2026-12-10T14:08:22Z"
+ "updatedAt": "2026-12-10T15:09:11Z"
 }
