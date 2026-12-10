@@ -119,41 +119,7 @@
    "chg": -1.25
   }
  ],
- "storms": [
-  {
-   "name": "KAANI",
-   "level": "Green",
-   "ll": [
-    78.9,
-    1.4
-   ],
-   "from": "2026-12-08T06:00",
-   "to": "2026-12-09T06:00",
-   "sev": "Tropical Storm (maximum wind speed of 120 km/h)",
-   "url": "https://www.gdacs.org/report.aspx?eventid=1001355&episodeid=5&eventtype=TC",
-   "near": [
-    {
-     "port": "可倫坡",
-     "km": 626
-    }
-   ],
-   "id": "1001355-5"
-  },
-  {
-   "name": "BERTRAND",
-   "level": "Green",
-   "ll": [
-    79.83,
-    -7.32
-   ],
-   "from": "2026-12-03T06:00",
-   "to": "2026-12-09T06:00",
-   "sev": "Intense Tropical Cyclone (maximum wind speed of 243 km/h)",
-   "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=28&eventtype=TC",
-   "near": [],
-   "id": "1001353-28"
-  }
- ],
+ "storms": [],
  "ports": [
   {
    "name": "上海洋山",
@@ -418,6 +384,14 @@
  "news": [
   {
    "source": "FreightWaves",
+   "title": "Final Mile Grows Up: Why Big-and-Bulky Delivery Is Now a Test of Process and Speed",
+   "url": "https://www.freightwaves.com/news/final-mile-grows-up-why-big-and-bulky-delivery-is-now-a-test-of-process-and-speed",
+   "at": "2026-12-10T22:05:00+08:00",
+   "hot": false,
+   "zh": "最後一哩路長大了：為什麼大型與笨重商品配送現在是流程與速度的考驗"
+  },
+  {
+   "source": "FreightWaves",
    "title": "Six transportation firms file for bankruptcy as year-end nears",
    "url": "https://www.freightwaves.com/news/six-transportation-firms-file-for-bankruptcy-as-year-end-nears",
    "at": "2026-12-10T21:00:00+08:00",
@@ -569,14 +543,6 @@
    "zh": "大韓航空對貨機機隊採取多元並進策略"
   },
   {
-   "source": "FreightWaves",
-   "title": "Judge lets shipper pursue Trinity Logistics over $178K copper theft",
-   "url": "https://www.freightwaves.com/news/judge-lets-shipper-pursue-trinity-logistics-over-178k-copper-theft",
-   "at": "2026-12-09T23:05:30+08:00",
-   "hot": false,
-   "zh": "法官允許貨主就 17.8 萬美元銅竊案對三一物流提告"
-  },
-  {
    "source": "The Loadstar",
    "title": "Busy US project sector has little room to absorb legislation windfall",
    "url": "https://theloadstar.com/busy-project-sector-has-little-room-to-absorb-legislation-windfall/",
@@ -610,7 +576,9 @@
   }
  ],
  "threat": [],
- "errs": [],
+ "errs": [
+  "GDACS: HTTPError: 400 Client Error: Bad Request for url: https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=TC&alertlevel=Green%3BOrange%3BRed"
+ ],
  "src": "Drewry World Container Index（分航線）、Freightos FBX（只顯示變動，不顯示報價）、GDACS 全球熱帶氣旋（歐盟 JRC）、FreightWaves／Supply Chain Dive／The Loadstar",
- "updatedAt": "2026-12-10T13:07:12Z"
+ "updatedAt": "2026-12-10T14:08:22Z"
 }
