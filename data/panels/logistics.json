@@ -119,7 +119,41 @@
    "chg": -1.25
   }
  ],
- "storms": [],
+ "storms": [
+  {
+   "name": "KAANI",
+   "level": "Green",
+   "ll": [
+    78.9,
+    1.4
+   ],
+   "from": "2026-12-08T06:00",
+   "to": "2026-12-09T06:00",
+   "sev": "Tropical Storm (maximum wind speed of 120 km/h)",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1001355&episodeid=5&eventtype=TC",
+   "near": [
+    {
+     "port": "可倫坡",
+     "km": 626
+    }
+   ],
+   "id": "1001355-5"
+  },
+  {
+   "name": "BERTRAND",
+   "level": "Green",
+   "ll": [
+    79.83,
+    -7.32
+   ],
+   "from": "2026-12-03T06:00",
+   "to": "2026-12-09T06:00",
+   "sev": "Intense Tropical Cyclone (maximum wind speed of 243 km/h)",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=28&eventtype=TC",
+   "near": [],
+   "id": "1001353-28"
+  }
+ ],
  "ports": [
   {
    "name": "上海洋山",
@@ -384,6 +418,30 @@
  "news": [
   {
    "source": "The Loadstar",
+   "title": "Arctic box ship transits soar as Asia-Europe sailings expand",
+   "url": "https://theloadstar.com/arctic-box-ship-transits-soar-as-asia-europe-sailings-expand/",
+   "at": "2026-12-10T19:52:44+08:00",
+   "hot": false,
+   "zh": "亞歐航線擴增，北極貨櫃船通行量激增"
+  },
+  {
+   "source": "The Loadstar",
+   "title": "Prepare for air cargo volatility, as black swans become grey swans",
+   "url": "https://theloadstar.com/prepare-for-air-cargo-volatility-as-black-swans-become-grey-swans/",
+   "at": "2026-12-10T19:43:00+08:00",
+   "hot": false,
+   "zh": "黑天鵝變灰天鵝，航空貨運波動剉咧等"
+  },
+  {
+   "source": "The Loadstar",
+   "title": "Kandla switch puts India-Africa shipping carrier partnership in doubt",
+   "url": "https://theloadstar.com/kandla-switch-puts-india-africa-shipping-carrier-partnership-in-doubt/",
+   "at": "2026-12-10T19:30:50+08:00",
+   "hot": true,
+   "zh": "坎德拉港改點，印非航運聯盟生變"
+  },
+  {
+   "source": "The Loadstar",
    "title": "Transnet cyberattack – when ports invoke force majeure, who’s left holding the cargo?",
    "url": "https://theloadstar.com/transnet-cyberattack-when-ports-invoke-force-majeure-whos-left-holding-the-cargo/",
    "at": "2026-12-10T17:37:29+08:00",
@@ -456,11 +514,11 @@
   },
   {
    "source": "The Loadstar",
-   "title": "Guarulhos cargo curbs swamp Viracopos as Brazil air freight rates surge",
+   "title": "Guarulhos cargo curbs swamp Viracopos as Brazil airfreight rates surge",
    "url": "https://theloadstar.com/guarulhos-cargo-curbs-swamp-viracopos-as-brazil-air-freight-rates-surge/",
    "at": "2026-12-10T01:22:31+08:00",
    "hot": true,
-   "zh": "瓜魯柳斯機場貨運管制癱瘓維拉科波斯機場，巴西空運費率飆升"
+   "zh": "瓜魯尤斯機場貨運限管癱瘓維拉科波斯，巴西空運費率飆升"
   },
   {
    "source": "Supply Chain Dive",
@@ -549,36 +607,10 @@
    "at": "2026-12-09T21:41:52+08:00",
    "hot": false,
    "zh": "隨著亞歐貨櫃貿易增加，航商大舉投入運能"
-  },
-  {
-   "source": "The Loadstar",
-   "title": "‘Factories standing still’ after cyber hit at Transnet brings cargo chaos to ports",
-   "url": "https://theloadstar.com/factories-standing-still-after-cyber-hit-at-transnet-brings-cargo-chaos-to-ports/",
-   "at": "2026-12-09T21:16:57+08:00",
-   "hot": true,
-   "zh": "Transnet遭網路攻擊致「工廠停工」，掀起港口貨運亂象"
-  },
-  {
-   "source": "The Loadstar",
-   "title": "Europe-LatAm trades remain stable, with a note of caution on costs",
-   "url": "https://theloadstar.com/europe-latam-trades-remain-stable-with-a-note-of-caution-on-costs/",
-   "at": "2026-12-09T20:43:40+08:00",
-   "hot": false,
-   "zh": "歐洲與拉丁美洲貿易保持穩定，惟成本仍需謹慎"
-  },
-  {
-   "source": "The Loadstar",
-   "title": "Warning to importers: build exit clause into contracts as new tariffs loom",
-   "url": "https://theloadstar.com/warning-to-importers-build-exit-clause-into-contracts-as-new-tariffs-loom/",
-   "at": "2026-12-09T20:18:08+08:00",
-   "hot": true,
-   "zh": "進口商當心：新關稅逼近，合約應加入退場條款"
   }
  ],
  "threat": [],
- "errs": [
-  "GDACS: ReadTimeout: HTTPSConnectionPool(host='www.gdacs.org', port=443): Read timed out. (read timeout=40)"
- ],
+ "errs": [],
  "src": "Drewry World Container Index（分航線）、Freightos FBX（只顯示變動，不顯示報價）、GDACS 全球熱帶氣旋（歐盟 JRC）、FreightWaves／Supply Chain Dive／The Loadstar",
- "updatedAt": "2026-12-10T10:56:01Z"
+ "updatedAt": "2026-12-10T12:03:04Z"
 }
