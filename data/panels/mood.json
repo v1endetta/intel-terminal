@@ -1,43 +1,42 @@
 {
  "taiwan": {
-  "score": -0.2,
-  "label": "擔憂",
+  "score": -0.3,
+  "label": "焦慮擔憂",
   "themes": [
-   "股市與物價壓力",
-   "LINE隱私謠言",
-   "車市漲價與新車"
+   "股市修正",
+   "LINE隱私恐慌",
+   "車市漲價"
   ],
-  "line": "台灣人今天關注股市回檔與物價調漲，並被LINE上流傳的隱私設定與作票謠言干擾。"
+  "line": "台灣人今天關注股市回檔與車價調漲，LINE群組則高度流傳隱私設定與選舉謠言。"
  },
  "overseas": {
-  "score": -0.5,
-  "label": "憤怒",
+  "score": -0.4,
+  "label": "悲觀焦慮",
   "themes": [
-   "關稅與通膨",
-   "企業裁員潮",
-   "科技巨頭爭議"
+   "關稅醜聞",
+   "通膨壓力",
+   "AI與裁員"
   ],
-  "line": "海外輿論聚焦川普關稅政策帶來的通膨痛苦、企業裁員及科技業動盪。"
+  "line": "海外社群聚焦關稅爭議、物價飆漲及經濟壓力帶來的裁員焦慮。"
  },
  "sources": {
   "PTT": {
-   "score": -0.1,
-   "note": "股市民怨與車市漲價"
+   "score": -0.4,
+   "note": "股市下修與車市漲價"
   },
   "Mobile01": {
    "score": -0.2,
-   "note": "消費緊縮與經濟憂慮"
+   "note": "消費緊縮與車屋討論"
   },
   "LINE": {
-   "score": -0.4,
-   "note": "謠言頻傳與個資焦慮"
+   "score": -0.5,
+   "note": "相簿隱私與作票謠言"
   }
  },
- "watch": "盯緊LINE群組流傳的隱私與選務謠言擴散狀況。",
+ "watch": "盯緊股市後續動向與LINE流傳的隱私安全謠言擴散。",
  "_grounding": [],
  "model": "gemini-3.5-flash-lite",
  "spark_tw": [
-  -0.6,
   -0.6,
   -0.2,
   -0.3,
@@ -108,10 +107,10 @@
   -0.2,
   -0.2,
   -0.3,
-  -0.2
+  -0.2,
+  -0.3
  ],
  "spark_os": [
-  -0.3,
   -0.3,
   -0.4,
   -0.2,
@@ -182,16 +181,16 @@
   -0.3,
   -0.3,
   -0.4,
-  -0.5
+  -0.5,
+  -0.4
  ],
  "n_inputs": {
   "PTT": 24,
   "LINE（Cofacts）": 15,
   "Threads": 0,
   "Mobile01": 25,
-  "Bluesky（國外）": 10
+  "Bluesky（國外）": 14
  },
  "missing": "Dcard、Threads、IG（年輕族群、女性）還沒涵蓋",
- "updatedAt": "2026-12-10T16:15:03Z",
- "error": "2026-12-10T17:15:59Z RuntimeError: gemini-3.6-flash 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. "
+ "updatedAt": "2026-12-10T18:20:08Z"
 }
