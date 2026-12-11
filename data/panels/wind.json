@@ -1,30 +1,7 @@
 {
  "label": "排行（做）× 討論（說）",
- "line": "這幾天台灣消費者的注意力高度集中在AI話題、熱門影視音樂作品及年末車市與節慶購物上。",
+ "line": "這幾天台灣消費者的注意力高度集中在 Meta 新 AI 應用、熱門串流影集與院線票房大作。",
  "topics": [
-  {
-   "name": "我們的藍調時光",
-   "q": "我們的藍調時光",
-   "cat": "影視",
-   "do": [
-    {
-     "src": "Netflix 影集",
-     "name": "Our Blues",
-     "how": "上榜第 1 週、第 1 名"
-    }
-   ],
-   "talk": [],
-   "y": 1.0,
-   "news7": 96,
-   "news_p7": 4,
-   "news_capped": true,
-   "mentions": {},
-   "x": 0.99,
-   "talk_trend": "up",
-   "days": 2,
-   "first": "2026-12-09",
-   "quad": "hit"
-  },
   {
    "name": "A-Lin",
    "q": "A-Lin",
@@ -33,7 +10,7 @@
     {
      "src": "KKBOX",
      "name": "A-Lin - 花見",
-     "how": "升 4 名到第 8"
+     "how": "升 4 名到第 4"
     },
     {
      "src": "YouTube 熱門",
@@ -42,9 +19,9 @@
     }
    ],
    "talk": [],
-   "y": 0.93,
-   "news7": 47,
-   "news_p7": 53,
+   "y": 1.0,
+   "news7": 50,
+   "news_p7": 50,
    "news_capped": true,
    "social": {
     "Threads": 44.7
@@ -57,8 +34,58 @@
    "quad": "hit"
   },
   {
+   "name": "Netflix",
+   "q": "Netflix",
+   "cat": "App",
+   "do": [
+    {
+     "src": "Netflix 影集",
+     "name": "Our Blues",
+     "how": "上榜第 1 週、第 1 名"
+    },
+    {
+     "src": "Netflix 影集",
+     "name": "Fool Night",
+     "how": "上榜第 2 週、第 2 名"
+    },
+    {
+     "src": "Netflix 影集",
+     "name": "River of No Return",
+     "how": "上榜第 2 週、第 3 名"
+    },
+    {
+     "src": "Netflix 影集",
+     "name": "The Story Untold",
+     "how": "上榜第 1 週、第 7 名"
+    },
+    {
+     "src": "Netflix 電影",
+     "name": "Spider-Man: Brand New Day",
+     "how": "上榜第 2 週、第 1 名"
+    }
+   ],
+   "talk": [
+    {
+     "src": "Mobile01",
+     "title": "大家OTT都怎麼訂閱啊"
+    }
+   ],
+   "y": 1.0,
+   "news7": 85,
+   "news_p7": 15,
+   "news_capped": true,
+   "mentions": {
+    "Mobile01": 1
+   },
+   "x": 1.0,
+   "talk_trend": "up",
+   "days": 2,
+   "first": "2026-11-13",
+   "quad": "hit"
+  },
+  {
    "name": "飢餓遊戲：黎明收割",
-   "q": "飢餓遊戲黎明收割",
+   "q": "飢餓遊戲 黎明收割",
    "cat": "影視",
    "do": [
     {
@@ -69,72 +96,61 @@
    ],
    "talk": [],
    "y": 0.95,
-   "news7": 22,
-   "news_p7": 28,
+   "news7": 23,
+   "news_p7": 27,
    "news_capped": false,
    "social": {
     "Threads": 81,
     "Dcard": 0
    },
    "mentions": {},
-   "x": 0.97,
+   "x": 0.98,
    "talk_trend": "flat",
    "days": 7,
    "first": "2026-12-01",
    "quad": "hit"
   },
   {
-   "name": "哥吉拉-0.0",
-   "q": "哥吉拉-0.0",
-   "cat": "影視",
-   "do": [
-    {
-     "src": "電影票房",
-     "name": "哥吉拉-0.0",
-     "how": "本週票房第 3（854 萬）"
-    }
-   ],
-   "talk": [],
-   "y": 0.79,
-   "news7": 26,
-   "news_p7": 18,
-   "news_capped": false,
-   "social": {
-    "Threads": 106.8,
-    "Dcard": 0
-   },
-   "mentions": {},
-   "x": 1.0,
-   "talk_trend": "flat",
-   "days": 7,
-   "first": "2026-11-17",
-   "quad": "hit"
-  },
-  {
-   "name": "ChatGPT",
-   "q": "ChatGPT",
+   "name": "Muse from Meta",
+   "q": "Muse Meta",
    "cat": "App",
    "do": [
     {
-     "src": "App 營收",
-     "name": "ChatGPT",
-     "how": "第 1 名"
+     "src": "App 下載",
+     "name": "Muse from Meta",
+     "how": "新進榜第 1 名"
     }
    ],
-   "talk": [],
-   "y": 0.75,
-   "news7": 66,
-   "news_p7": 34,
+   "talk": [
+    {
+     "src": "Mobile01",
+     "title": "Muse ai 邀請碼"
+    },
+    {
+     "src": "Mobile01",
+     "title": "MuseAI 邀請碼"
+    },
+    {
+     "src": "Mobile01",
+     "title": "Muse 這套真的好用"
+    },
+    {
+     "src": "時尚媒體",
+     "title": "Meta「Muse AI」是什麼？台灣免費下載！幫你訂高鐵票、整理IG珍藏，實測下載與隱私設定"
+    }
+   ],
+   "y": 0.9,
+   "news7": 98,
+   "news_p7": 2,
    "news_capped": true,
-   "social": {
-    "Threads": 264,
-    "Dcard": 30
+   "mentions": {
+    "Mobile01": 3,
+    "時尚媒體": 1
    },
-   "mentions": {},
    "x": 1.0,
    "talk_trend": "up",
-   "days": 7,
-   "first": "2026-11-14",
+   "days": 1,
+   "first": "2026-12-11",
    "quad": "hit"
   },
   {
@@ -145,12 +161,12 @@
     {
      "src": "App 營收",
      "name": "神魔之塔",
-     "how": "爬升 74 名到第 11"
+     "how": "爬升 72 名到第 13"
     }
    ],
    "talk": [],
    "y": 1.0,
-   "news7": 11,
+   "news7": 16,
    "news_p7": 8,
    "news_capped": false,
    "social": {
@@ -158,10 +174,118 @@
     "Dcard": 0
    },
    "mentions": {},
-   "x": 0.75,
-   "talk_trend": "flat",
+   "x": 0.83,
+   "talk_trend": "up",
    "days": 4,
    "first": "2026-12-03",
+   "quad": "hit"
+  },
+  {
+   "name": "哥吉拉-0.0",
+   "q": "哥吉拉 0.0",
+   "cat": "影視",
+   "do": [
+    {
+     "src": "電影票房",
+     "name": "哥吉拉-0.0",
+     "how": "本週票房第 3（854 萬）"
+    }
+   ],
+   "talk": [],
+   "y": 0.79,
+   "news7": 24,
+   "news_p7": 14,
+   "news_capped": false,
+   "social": {
+    "Threads": 106.8,
+    "Dcard": 0
+   },
+   "mentions": {},
+   "x": 1.0,
+   "talk_trend": "up",
+   "days": 7,
+   "first": "2026-11-17",
+   "quad": "hit"
+  },
+  {
+   "name": "DIOR",
+   "q": "DIOR",
+   "cat": "品牌商品",
+   "do": [
+    {
+     "src": "Spotify",
+     "name": "DIOR 大穎 - 欲落未落",
+     "how": "升 5 名到第 17"
+    },
+    {
+     "src": "KKBOX",
+     "name": "DIOR 大穎 - 我以為我們會結婚",
+     "how": "第 2 名"
+    }
+   ],
+   "talk": [
+    {
+     "src": "時尚媒體",
+     "title": "Dior 2027早秋大秀美甲亮點一次看！冰白珠光金色法式、復古波點圓徽，秀場同款色號與日常做法解析"
+    }
+   ],
+   "y": 0.82,
+   "news7": 55,
+   "news_p7": 39,
+   "news_capped": false,
+   "mentions": {
+    "時尚媒體": 1
+   },
+   "x": 0.97,
+   "talk_trend": "flat",
+   "days": 3,
+   "first": "2026-11-30",
+   "quad": "hit"
+  },
+  {
+   "name": "我們的藍調時光",
+   "q": "我們的藍調時光 影集",
+   "cat": "影視",
+   "do": [
+    {
+     "src": "Netflix 影集",
+     "name": "Our Blues",
+     "how": "上榜第 1 週、第 1 名"
+    }
+   ],
+   "talk": [],
+   "y": 1.0,
+   "news7": 30,
+   "news_p7": 14,
+   "news_capped": false,
+   "mentions": {},
+   "x": 0.75,
+   "talk_trend": "up",
+   "days": 2,
+   "first": "2026-12-09",
+   "quad": "hit"
+  },
+  {
+   "name": "YouTube",
+   "q": "YouTube",
+   "cat": "App",
+   "do": [
+    {
+     "src": "App 營收",
+     "name": "YouTube",
+     "how": "第 2 名"
+    }
+   ],
+   "talk": [],
+   "y": 0.7,
+   "news7": 96,
+   "news_p7": 4,
+   "news_capped": true,
+   "mentions": {},
+   "x": 0.99,
+   "talk_trend": "up",
+   "days": 4,
+   "first": "2026-12-04",
    "quad": "hit"
   },
   {
@@ -177,9 +301,9 @@
    ],
    "talk": [],
    "y": 0.68,
-   "news7": 64,
-   "news_p7": 29,
-   "news_capped": false,
+   "news7": 57,
+   "news_p7": 38,
+   "news_capped": true,
    "social": {
     "Threads": 101.2
    },
@@ -188,6 +312,29 @@
    "talk_trend": "up",
    "days": 3,
    "first": "2026-12-08",
+   "quad": "hit"
+  },
+  {
+   "name": "五月天",
+   "q": "五月天",
+   "cat": "音樂",
+   "do": [
+    {
+     "src": "YouTube 熱門",
+     "name": "女也 2：Herstory 2 with Mayday｜A-Lin [ 後來的我們 Here, After, Us ] ",
+     "how": "7 天內上架、發燒第 3"
+    }
+   ],
+   "talk": [],
+   "y": 0.72,
+   "news7": 57,
+   "news_p7": 43,
+   "news_capped": true,
+   "mentions": {},
+   "x": 0.88,
+   "talk_trend": "flat",
+   "days": 2,
+   "first": "2026-11-20",
    "quad": "hit"
   },
   {
@@ -201,50 +348,26 @@
      "how": "7 天內上架、發燒第 7"
     }
    ],
-   "talk": [],
+   "talk": [
+    {
+     "src": "新聞焦點",
+     "title": "周子瑜身旁「黑框正妹」爆紅！　宛如AI逆襲女主角"
+    }
+   ],
    "y": 0.56,
-   "news7": 97,
-   "news_p7": 3,
+   "news7": 98,
+   "news_p7": 2,
    "news_capped": true,
    "social": {
     "Threads": 288
    },
-   "mentions": {},
+   "mentions": {
+    "新聞焦點": 1
+   },
    "x": 1.0,
    "talk_trend": "up",
    "days": 6,
    "first": "2026-12-02",
-   "quad": "hit"
-  },
-  {
-   "name": "DIOR",
-   "q": "DIOR",
-   "cat": "品牌商品",
-   "do": [
-    {
-     "src": "Spotify",
-     "name": "DIOR 大穎 我以為我們會結婚 (w/ 郭家瑋)",
-     "how": "在榜上第 17 名（沒有在爬）"
-    }
-   ],
-   "talk": [
-    {
-     "src": "時尚媒體",
-     "title": "《Just Makeup 2》「巴黎新人」是誰？曾替EJAE畫Dior看秀妝，一頂髮網讓鄭瑄茉眼眶泛紅！"
-    }
-   ],
-   "y": 0.5,
-   "static": true,
-   "news7": 55,
-   "news_p7": 42,
-   "news_capped": true,
-   "mentions": {
-    "時尚媒體": 1
-   },
-   "x": 0.97,
-   "talk_trend": "flat",
-   "days": 3,
-   "first": "2026-11-30",
    "quad": "hit"
   },
   {
@@ -255,28 +378,28 @@
    "talk": [
     {
      "src": "PTT",
-     "title": "[新聞] 快訊／黃仁勳再赴國會前夕 川普坦言「支"
+     "title": "[新聞] Anthropic CEO點名黃仁勳、祖克柏「不懂A"
+    },
+    {
+     "src": "PTT",
+     "title": "[新聞] 黃仁勳閉門聽證仍難平眾怒！美議員直言「"
     },
     {
      "src": "新聞焦點",
-     "title": "〈美股盤後〉黃仁勳國會致歉、AI融資警報響 道瓊狂瀉逾1580點 台積ADR摔近5%"
-    },
-    {
-     "src": "新聞焦點",
-     "title": "黃仁勳閉門聽證仍難平眾怒！美議員直言「不該再當輝達執行長」"
+     "title": "閱讀輝達執行長黃仁勳向國會的聲明 內容概述輝達商業模式的重大轉變"
     }
    ],
    "y": 0.0,
-   "news7": 63,
-   "news_p7": 37,
+   "news7": 62,
+   "news_p7": 38,
    "news_capped": true,
    "social": {
     "Threads": 23.6,
     "Dcard": 29
    },
    "mentions": {
-    "PTT": 1,
-    "新聞焦點": 2
+    "PTT": 2,
+    "新聞焦點": 1
    },
    "x": 1.0,
    "talk_trend": "up",
@@ -285,172 +408,61 @@
    "quad": "talk"
   },
   {
-   "name": "TOYOTA",
-   "q": "TOYOTA 漲價",
+   "name": "Tesla",
+   "q": "Tesla 特斯拉",
    "cat": "品牌商品",
-   "do": [],
-   "talk": [
-    {
-     "src": "PTT",
-     "title": "[新聞] 撐不住了！TOYOTA汽車明年將全面漲價"
-    },
-    {
-     "src": "PTT",
-     "title": "[新聞] TOYOTA汽車漲價漲定了 中華汽車、現代汽"
-    }
-   ],
-   "y": 0.0,
-   "news7": 30,
-   "news_p7": 0,
-   "news_capped": false,
-   "social": {
-    "Threads": 95.6
-   },
-   "mentions": {
-    "PTT": 2
-   },
-   "x": 1.0,
-   "talk_trend": "up",
-   "days": 3,
-   "first": "2026-12-09",
-   "quad": "talk"
-  },
-  {
-   "name": "Nissan Qashqai",
-   "q": "Nissan Qashqai",
-   "cat": "品牌商品",
-   "do": [],
-   "talk": [
-    {
-     "src": "PTT",
-     "title": "[情報] Nissan Qashqai預售價單一規格125.9萬"
-    }
-   ],
-   "y": 0.0,
-   "news7": 28,
-   "news_p7": 4,
-   "news_capped": false,
-   "social": {
-    "Threads": 78
-   },
-   "mentions": {
-    "PTT": 1
-   },
-   "x": 1.0,
-   "talk_trend": "up",
-   "days": 3,
-   "first": "2026-12-09",
-   "quad": "talk"
-  },
-  {
-   "name": "聖誕交換禮物",
-   "q": "聖誕交換禮物",
-   "cat": "生活習慣",
    "do": [],
    "talk": [
     {
      "src": "Mobile01",
-     "title": "想要買「 iFLYTEK AINOTE 2 AI會議記錄本」來當聖誕禮物，有用過的前輩能分享真實心得嗎？"
-    },
+     "title": "TESLA 特斯拉 Model 3 音響升級"
+    }
+   ],
+   "y": 0.0,
+   "news7": 85,
+   "news_p7": 3,
+   "news_capped": false,
+   "mentions": {
+    "Mobile01": 1
+   },
+   "x": 1.0,
+   "talk_trend": "up",
+   "days": 3,
+   "first": "2026-11-18",
+   "quad": "talk"
+  },
+  {
+   "name": "聖誕交換禮物",
+   "q": "聖誕禮物 推薦",
+   "cat": "生活習慣",
+   "do": [],
+   "talk": [
     {
      "src": "Dcard 美妝",
      "title": "聖誕禮盒（3 則）"
     }
    ],
    "y": 0.0,
-   "news7": 25,
-   "news_p7": 23,
+   "news7": 37,
+   "news_p7": 24,
    "news_capped": false,
    "mentions": {
-    "Mobile01": 1,
     "Dcard 美妝": 1
    },
-   "x": 0.91,
-   "talk_trend": "flat",
+   "x": 0.89,
+   "talk_trend": "up",
    "days": 3,
    "first": "2026-12-06",
    "quad": "talk"
-  },
-  {
-   "name": "精選春節禮盒",
-   "q": "春節禮盒",
-   "cat": "品牌商品",
-   "do": [],
-   "talk": [
-    {
-     "src": "Mobile01",
-     "title": "小潘鳳梨酥裸裝和單包裝買哪個好?"
-    }
-   ],
-   "y": 0.0,
-   "news7": 33,
-   "news_p7": 15,
-   "news_capped": false,
-   "mentions": {
-    "Mobile01": 1
-   },
-   "x": 0.87,
-   "talk_trend": "up",
-   "days": 3,
-   "first": "2026-11-30",
-   "quad": "talk"
-  },
-  {
-   "name": "Panasonic",
-   "q": "Panasonic 建材展",
-   "cat": "品牌商品",
-   "do": [],
-   "talk": [
-    {
-     "src": "Mobile01",
-     "title": "【採訪】Panasonic 進軍 2026 台北建材展！日製廚具、整體衛浴到智慧門窗一次看"
-    }
-   ],
-   "y": 0.0,
-   "news7": 6,
-   "news_p7": 3,
-   "news_capped": false,
-   "mentions": {
-    "Mobile01": 1
-   },
-   "x": 0.52,
-   "talk_trend": "up",
-   "days": 1,
-   "first": "2026-11-20",
-   "quad": "talk"
-  },
-  {
-   "name": "草莓季甜點",
-   "q": "草莓季甜點",
-   "cat": "飲食",
-   "do": [],
-   "talk": [
-    {
-     "src": "時尚媒體",
-     "title": "12月吃什麼｜米其林二星侯布雄跨年饗宴、NO CODE TAIPEI當季菜單、臺北嘉佩樂法芙娜午茶、承繼「冬日之金」栗子甜點、草莓季開跑！"
-    }
-   ],
-   "y": 0.0,
-   "news7": 2,
-   "news_p7": 4,
-   "news_capped": false,
-   "mentions": {
-    "時尚媒體": 1
-   },
-   "x": 0.34,
-   "talk_trend": "down",
-   "days": 2,
-   "first": "2026-12-08",
-   "quad": "low"
   }
  ],
  "quads": {
   "quiet": 0,
-  "hit": 9,
+  "hit": 12,
   "new": 0,
   "hype": 0,
-  "talk": 6,
-  "low": 1
+  "talk": 3,
+  "low": 0
  },
  "src_do": [
   "App 下載",
@@ -477,5 +489,5 @@
  "hist_days": 30,
  "model": "gemini-3.5-flash-lite",
  "errs": [],
- "updatedAt": "2026-12-10T23:45:12Z"
+ "updatedAt": "2026-12-11T05:48:40Z"
 }
