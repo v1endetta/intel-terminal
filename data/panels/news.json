@@ -76,6 +76,20 @@
  "intl": [
   {
    "source": "Guardian",
+   "title": "Healey orders petrol retailers making extra profits due to Iran war to drop prices",
+   "url": "https://www.theguardian.com/business/2026/dec/11/john-healey-orders-petrol-retailers-making-extra-profits-due-to-iran-war-to-drop-prices",
+   "at": "2026-12-11T18:00:11Z",
+   "sec": "Business"
+  },
+  {
+   "source": "Guardian",
+   "title": "William the Conqueror’s thigh bone to be unearthed for his 1,000th birthday",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/11/william-conqueror-thigh-bone-unearthed-1000th-birthday",
+   "at": "2026-12-11T17:51:37Z",
+   "sec": "World news"
+  },
+  {
+   "source": "Guardian",
    "title": "B&Q, Wickes and Travis Perkins websites shut in apparent cyber-attack",
    "url": "https://www.theguardian.com/business/2026/dec/11/bq-wickes-travis-perkins-websites-cyber-attack-hack",
    "at": "2026-12-11T17:36:59Z",
@@ -93,13 +107,6 @@
    "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
    "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-11T17:03:26Z"
-  },
-  {
-   "source": "Guardian",
-   "title": "William the Conqueror’s thigh bone to be unearthed for his 1,000th birthday",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/11/william-conqueror-thigh-bone-unearthed-1000th-birthday",
-   "at": "2026-12-11T16:51:51Z",
-   "sec": "World news"
   },
   {
    "source": "Guardian",
@@ -147,13 +154,6 @@
    "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
    "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-11T14:22:47Z"
-  },
-  {
-   "source": "Guardian",
-   "title": "‘Disgraceful’: Thames Water has spent £438m on fighting temporary nationalisation",
-   "url": "https://www.theguardian.com/business/2026/dec/11/thames-water-fighting-temporary-nationalisation-legal-fees",
-   "at": "2026-12-11T13:58:52Z",
-   "sec": "Business"
   }
  ],
  "groups": [
@@ -295,9 +295,9 @@
     4,
     7,
     12,
-    40,
-    49,
-    72,
+    39,
+    50,
+    71,
     0
    ],
    "days7": [
@@ -394,12 +394,12 @@
     }
    ],
    "daily7": [
-    2,
+    3,
     9,
     11,
-    34,
-    50,
-    70,
+    36,
+    49,
+    67,
     1
    ],
    "days7": [
@@ -448,9 +448,9 @@
     3,
     8,
     12,
-    27,
-    18,
-    15,
+    25,
+    19,
+    13,
     0
    ],
    "days7": [
@@ -901,6 +901,8 @@
    }
   ]
  },
- "errs": [],
- "updatedAt": "2026-12-11T17:46:17Z"
+ "errs": [
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
+ ],
+ "updatedAt": "2026-12-11T18:03:29Z"
 }
