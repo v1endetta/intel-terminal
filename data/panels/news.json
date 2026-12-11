@@ -75,24 +75,31 @@
  ],
  "intl": [
   {
-   "source": "BBC",
-   "title": "Car bomb kills Ukrainian general in centre of Kyiv",
-   "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-11T13:16:33Z"
-  },
-  {
    "source": "Guardian",
    "title": "Senior Ukrainian general killed in Kyiv car explosion, say sources – Europe live",
    "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
-   "at": "2026-12-11T13:06:06Z",
+   "at": "2026-12-11T13:37:24Z",
    "sec": "World news"
   },
   {
    "source": "Guardian",
    "title": "UK economy stagnated in October despite AI growth boost; oil price hits lowest since Augus",
    "url": "https://www.theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates",
-   "at": "2026-12-11T13:02:47Z",
+   "at": "2026-12-11T13:34:27Z",
    "sec": "Business"
+  },
+  {
+   "source": "BBC",
+   "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
+   "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-11T13:33:39Z"
+  },
+  {
+   "source": "Guardian",
+   "title": "French journalist accused of making up visit to North Korea for new book ",
+   "url": "https://www.theguardian.com/world/2026/dec/11/french-journalist-anne-isabelle-tollet-north-korea-book-pyongyang-marathon",
+   "at": "2026-12-11T13:29:19Z",
+   "sec": "World news"
   },
   {
    "source": "Guardian",
@@ -147,12 +154,6 @@
    "url": "https://www.theguardian.com/business/2026/dec/11/bae-systems-wins-deal-with-raf-weeks-after-revealing-job-cut-plans",
    "at": "2026-12-11T08:53:06Z",
    "sec": "Business"
-  },
-  {
-   "source": "BBC",
-   "title": "Eritreans flee to the mountains as military call-up intensifies",
-   "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-11T08:02:42Z"
   }
  ],
  "groups": [
@@ -650,9 +651,9 @@
    "daily7": [
     4,
     12,
-    9,
+    10,
     42,
-    29,
+    30,
     52,
     27
    ],
@@ -802,7 +803,7 @@
     "hot": true
    },
    {
-    "term": "品牌升級",
+    "term": "首階段品",
     "n": 5,
     "src": 4,
     "sources": [
@@ -915,6 +916,8 @@
    }
   ]
  },
- "errs": [],
- "updatedAt": "2026-12-11T13:21:26Z"
+ "errs": [
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
+ ],
+ "updatedAt": "2026-12-11T13:42:28Z"
 }
