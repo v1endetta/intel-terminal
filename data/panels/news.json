@@ -75,6 +75,12 @@
  ],
  "intl": [
   {
+   "source": "BBC",
+   "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+   "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-11T17:03:26Z"
+  },
+  {
    "source": "Guardian",
    "title": "Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed in Kyiv - Europ",
    "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
@@ -148,12 +154,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/11/uk-urgently-investigating-claims-passport-details-royals-world-leaders-exposed",
    "at": "2026-12-11T12:46:46Z",
    "sec": "World news"
-  },
-  {
-   "source": "BBC",
-   "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
-   "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-11T12:32:25Z"
   }
  ],
  "groups": [
@@ -294,9 +294,9 @@
    "daily7": [
     4,
     7,
-    13,
+    12,
     39,
-    52,
+    51,
     72,
     0
    ],
@@ -394,13 +394,13 @@
     }
    ],
    "daily7": [
-    3,
-    10,
-    10,
-    32,
-    55,
-    67,
-    0
+    2,
+    9,
+    11,
+    34,
+    50,
+    70,
+    1
    ],
    "days7": [
     "2026-12-06",
@@ -437,10 +437,10 @@
      "kw": "半導體 出口管制 OR 晶片法案"
     },
     {
-     "source": "Rti 中央廣播電臺",
-     "title": "中共10機艦船台海周邊活動 國軍嚴密監控應處",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB0Y1BPSkt5bnpCQUdMUzk1MG84cTUtVnVzMlZHbFdWZC1JUURXVmFGMURBcFlPb1JfNl9tajBLZTJXd1J5cDdZWlJlbTlualUxZjZKRkVoSUw?oc=5",
-     "at": "2026-12-11T01:50:25Z",
+     "source": "TVBS新聞",
+     "title": "共機2架次、共艦6艘擾台！24小時偵獲10機艦船 國軍嚴密監控",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0tYS1tTzBVUUJTMmlEVkV5T3ZUeG1remc5cy1udUFUdG1WT0hnemRsVWZPT0syMGRTa0VVLVR0aEJuMmdVRWZuOV90QkU5SkY0Mlk4?oc=5",
+     "at": "2026-12-11T04:06:00Z",
      "kw": "台海 OR 共機 OR 軍演"
     }
    ],
@@ -450,7 +450,7 @@
     12,
     27,
     18,
-    14,
+    15,
     0
    ],
    "days7": [
@@ -498,10 +498,10 @@
    "daily7": [
     2,
     0,
-    1,
+    0,
     3,
-    2,
-    8,
+    3,
+    6,
     0
    ],
    "days7": [
@@ -907,6 +907,8 @@
    }
   ]
  },
- "errs": [],
- "updatedAt": "2026-12-11T16:40:35Z"
+ "errs": [
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
+ ],
+ "updatedAt": "2026-12-11T17:03:30Z"
 }
