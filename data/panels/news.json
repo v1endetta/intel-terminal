@@ -75,6 +75,13 @@
  ],
  "intl": [
   {
+   "source": "Guardian",
+   "title": "Israeli strikes kill 10 in Gaza on Eisenkot’s first day as PM",
+   "url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
+   "at": "2026-12-11T21:41:24Z",
+   "sec": "World news"
+  },
+  {
    "source": "BBC",
    "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
    "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
@@ -147,13 +154,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
    "at": "2026-12-11T15:48:47Z",
    "sec": "World news"
-  },
-  {
-   "source": "Guardian",
-   "title": "Price of supermarket Christmas dinner slashed to £1 as chains accused of ‘race to bottom’",
-   "url": "https://www.theguardian.com/business/2026/dec/11/uk-supermarket-christmas-dinner-price-cost-turkey-aldi",
-   "at": "2026-12-11T15:18:39Z",
-   "sec": "Business"
   }
  ],
  "groups": [
@@ -907,7 +907,7 @@
   ]
  },
  "errs": [
-  "gdelt: RuntimeError: gdelt empty"
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
  ],
- "updatedAt": "2026-12-11T21:38:29Z"
+ "updatedAt": "2026-12-11T21:57:58Z"
 }
