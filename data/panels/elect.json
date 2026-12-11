@@ -62,14 +62,14 @@
       182,
       184,
       143,
-      124,
-      73
+      125,
+      116
      ],
-     "n14": 2336,
+     "n14": 2380,
      "topics": [
       [
        "產業／AI 科技",
-       60
+       65
       ],
       [
        "補助／發錢",
@@ -81,7 +81,7 @@
       ],
       [
        "教育／青年",
-       26
+       28
       ]
      ]
     }
@@ -557,9 +557,9 @@
       18,
       5,
       33,
-      8
+      16
      ],
-     "n14": 585,
+     "n14": 593,
      "topics": [
       [
        "補助／發錢",
@@ -627,7 +627,7 @@
  "wind": [
   {
    "topic": "補助／發錢",
-   "score": 2.35,
+   "score": 2.34,
    "cities": [
     "台中",
     "台北",
@@ -639,7 +639,7 @@
   },
   {
    "topic": "產業／AI 科技",
-   "score": 0.85,
+   "score": 0.86,
    "cities": [
     "台北",
     "台南",
@@ -658,7 +658,7 @@
   },
   {
    "topic": "長照／高齡",
-   "score": 0.4,
+   "score": 0.39,
    "cities": [
     "台北",
     "新北"
@@ -710,7 +710,10 @@
   "2026-12-11"
  ],
  "pollsAt": "2026-10-11",
- "errs": [],
+ "errs": [
+  "新聞 何欣純: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%E4%BD%95%E6%AC%A3%E7%B4%94%22&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
+  "新聞 陳亭妃: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%E9%99%B3%E4%BA%AD%E5%A6%83%22&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant"
+ ],
  "src": "Polymarket 公開報價（只看不押）＋ 情報站收進來的新聞與 PTT 標題 ＋ 手動整理民調",
- "updatedAt": "2026-12-11T08:13:46Z"
+ "updatedAt": "2026-12-11T08:54:09Z"
 }
