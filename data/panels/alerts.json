@@ -1,6 +1,19 @@
 {
  "alerts": [
   {
+   "id": "CWA-Weather_extremely-rain_202612120735001",
+   "cat": "降雨",
+   "lvl": 2,
+   "area": [
+    "宜蘭縣"
+   ],
+   "text": "東北季風影響，今(12)日宜蘭地區有局部大雨發生的機率，請注意瞬間大雨。",
+   "src": "中央氣象署",
+   "at": "2026-12-11T23:35:58Z",
+   "exp": "2026-12-12T23:00:00+08:00",
+   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_RAIN/fifows_extremely-rain_202612120735.cap"
+  },
+  {
    "id": "CWA-Weather_strong-wind_202612120424001",
    "cat": "強風",
    "lvl": 2,
@@ -107,12 +120,12 @@
    "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_WIND/fifows_strong-wind_202612111025.cap"
   }
  ],
- "n_total": 4,
+ "n_total": 5,
  "stopwork": {
   "items": [],
   "none": true,
-  "updated": "2026/12/12 07:29:16"
+  "updated": "2026/12/12 07:47:15"
  },
  "errs": [],
- "updatedAt": "2026-12-11T23:27:53Z"
+ "updatedAt": "2026-12-11T23:50:28Z"
 }
