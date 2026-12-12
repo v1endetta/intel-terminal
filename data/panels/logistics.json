@@ -1,6 +1,169 @@
 {
- "fbx": [],
- "storms": [],
+ "drewry": {
+  "lanes": [
+   {
+    "from": "Shanghai",
+    "to": "Rotterdam",
+    "chg": 6.0,
+    "v": 4244.0,
+    "name": "上海→鹿特丹"
+   },
+   {
+    "from": "Shanghai",
+    "to": "Genoa",
+    "chg": 4.0,
+    "v": 5793.0,
+    "name": "上海→熱那亞"
+   },
+   {
+    "from": "Shanghai",
+    "to": "Los Angeles",
+    "chg": -3.0,
+    "v": 6523.0,
+    "name": "上海→洛杉磯"
+   },
+   {
+    "from": "Shanghai",
+    "to": "New York",
+    "chg": 0.0,
+    "v": null,
+    "name": "上海→紐約"
+   }
+  ],
+  "wci": {
+   "name": "Drewry WCI",
+   "value": 4358.0,
+   "unit": "USD/40ft",
+   "date": "10 Dec 2026",
+   "chg_pct": 1.0,
+   "chg_label": "週%",
+   "spark": [
+    4468.0,
+    4434.0,
+    4351.0,
+    4485.0,
+    4585.0,
+    4429.0,
+    4389.0,
+    4305.0,
+    4176.0,
+    4032.0,
+    4308.0,
+    4358.0
+   ]
+  }
+ },
+ "fbx": [
+  {
+   "code": "FBX",
+   "name": "全球綜合",
+   "chg": 1.61
+  },
+  {
+   "code": "FBX01",
+   "name": "中國→美西",
+   "chg": -2.93
+  },
+  {
+   "code": "FBX02",
+   "name": "美西→中國",
+   "chg": -6.2
+  },
+  {
+   "code": "FBX03",
+   "name": "中國→美東",
+   "chg": -1.97
+  },
+  {
+   "code": "FBX04",
+   "name": "美東→中國",
+   "chg": 1.34
+  },
+  {
+   "code": "FBX11",
+   "name": "中國→北歐",
+   "chg": 9.32
+  },
+  {
+   "code": "FBX12",
+   "name": "北歐→中國",
+   "chg": -3.55
+  },
+  {
+   "code": "FBX13",
+   "name": "中國→地中海",
+   "chg": 5.5
+  },
+  {
+   "code": "FBX14",
+   "name": "地中海→中國",
+   "chg": 79.81
+  },
+  {
+   "code": "FBX21",
+   "name": "美東→北歐",
+   "chg": -11.28
+  },
+  {
+   "code": "FBX22",
+   "name": "北歐→美東",
+   "chg": -0.56
+  },
+  {
+   "code": "FBX24",
+   "name": "北歐→南美東",
+   "chg": -13.37
+  },
+  {
+   "code": "FBX26",
+   "name": "北歐→南美西",
+   "chg": -0.29
+  }
+ ],
+ "storms": [
+  {
+   "name": "BERTRAND",
+   "level": "Green",
+   "ll": [
+    72.3,
+    -12.0
+   ],
+   "from": "2026-12-03T06:00",
+   "to": "2026-12-12T06:00",
+   "sev": "Intense Tropical Cyclone (maximum wind speed of 243 km/h)",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=40&eventtype=TC",
+   "near": [],
+   "id": "1001353-40"
+  },
+  {
+   "name": "SEVEN",
+   "level": "Green",
+   "ll": [
+    -171.1,
+    -7.7
+   ],
+   "from": "2026-12-11T18:00",
+   "to": "2026-12-11T18:00",
+   "sev": "Tropical Storm (maximum wind speed of 148 km/h)",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1001356&episodeid=1&eventtype=TC",
+   "near": [],
+   "id": "1001356-1"
+  },
+  {
+   "name": "KAANI",
+   "level": "Green",
+   "ll": [
+    72.8,
+    2.1
+   ],
+   "from": "2026-12-08T06:00",
+   "to": "2026-12-11T00:00",
+   "sev": "Tropical Storm (maximum wind speed of 120 km/h)",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1001355&episodeid=12&eventtype=TC",
+   "near": [],
+   "id": "1001355-12"
+  }
+ ],
  "ports": [
   {
    "name": "上海洋山",
@@ -457,11 +620,7 @@
   }
  ],
  "threat": [],
- "errs": [
-  "Drewry: HTTPError: 429 Client Error:  for url: https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry",
-  "FBX：頁面格式變了，沒抓到數字",
-  "GDACS: ReadTimeout: HTTPSConnectionPool(host='www.gdacs.org', port=443): Read timed out. (read timeout=40)"
- ],
+ "errs": [],
  "src": "Drewry World Container Index（分航線）、Freightos FBX（只顯示變動，不顯示報價）、GDACS 全球熱帶氣旋（歐盟 JRC）、FreightWaves／Supply Chain Dive／The Loadstar",
- "updatedAt": "2026-12-12T07:37:34Z"
+ "updatedAt": "2026-12-12T08:41:38Z"
 }
