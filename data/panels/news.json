@@ -75,6 +75,13 @@
  ],
  "intl": [
   {
+   "source": "Guardian",
+   "title": "Burnham hopes to confront Putin over Ukraine at G20 summit",
+   "url": "https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit",
+   "at": "2026-12-13T20:00:12Z",
+   "sec": "World news"
+  },
+  {
    "source": "BBC",
    "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
    "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
@@ -147,13 +154,6 @@
    "title": "Is the US economy struggling or booming? Depends on your subway stop",
    "url": "https://www.theguardian.com/business/2026/dec/13/economy-k-shaped-income-inequality",
    "at": "2026-12-13T12:00:05Z",
-   "sec": "Business"
-  },
-  {
-   "source": "Guardian",
-   "title": "Burnham must be bold on debt relief to rebuild Labour’s shattered credibility on developme",
-   "url": "https://www.theguardian.com/business/2026/dec/13/burnham-must-be-bold-on-debt-relief-to-rebuild-labour-shattered-credibility-on-development",
-   "at": "2026-12-13T11:57:03Z",
    "sec": "Business"
   }
  ],
@@ -347,7 +347,7 @@
     1,
     10,
     6,
-    5,
+    4,
     2,
     3,
     1
@@ -447,7 +447,7 @@
    ],
    "daily7": [
     8,
-    21,
+    19,
     13,
     15,
     17,
@@ -519,10 +519,10 @@
    "name": "資訊安全",
    "items": [
     {
-     "source": "UDN",
-     "title": "美堵AI漏洞、汰換設備 IPC廠搶資安財",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ZUUlabVRacl9Yb0dGMzdMTS0tbVRDZDlpM0dqdFNEeTVPWlVjX1JEMF9OekFWSFo4R3pkWmNvQVFPbnh1OFdiaDhwRW1zQzlf0gFWQVVfeXFMT01wZFdaRW5xdkNaYS1DVk5IdF90UFdPSjFZVTItWk5wanNwM1dqTktHRWJLM2I5ckNmbVlIc3pSMElYNTk3NS0taU03Z3k5bEFjVV9weGc?oc=5",
-     "at": "2026-12-13T18:01:45Z",
+     "source": "工商時報",
+     "title": "資安院示警AI駭攻加速來襲- 日報",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XT0FBc2hnbFRHSUpJd1lkYVJnelpvNTZodUZGR1VZb0l6Z2F5UjFPdUpKQnh4aVB1ZFV3ekxzQlFET2pWLWEtVFFwVVg0bF8tVV9VS3BtUjNvREpiUWNF?oc=5",
+     "at": "2026-12-13T19:00:00Z",
      "kw": "資安 OR 駭客 OR 勒索軟體 OR 個資外洩"
     },
     {
@@ -550,10 +550,10 @@
    "daily7": [
     5,
     13,
-    25,
-    33,
+    21,
+    32,
     59,
-    68,
+    72,
     10
    ],
    "days7": [
@@ -729,11 +729,10 @@
   "hot": [
    {
     "term": "OpenAI",
-    "n": 5,
+    "n": 4,
     "src": 4,
     "sources": [
      "Anthropic",
-     "Grenade 手榴彈",
      "OpenAI 論壇",
      "PTT",
      "TechNews 科技新"
@@ -764,9 +763,9 @@
     "n": 3,
     "src": 3,
     "sources": [
-     "UDN",
      "Yahoo股市",
-     "iThome"
+     "iThome",
+     "工商時報"
     ],
     "sample": {
      "title": "安碁資訊擴大資安檢測布局，推出AI紅隊安全評估與AI輔助進階紅隊演練服務",
@@ -775,11 +774,24 @@
     "hot": true
    },
    {
-    "term": "Astra",
+    "term": "G20",
     "n": 3,
     "src": 2,
     "sources": [
-     "Grenade 手榴彈",
+     "Guardian",
+     "公視"
+    ],
+    "sample": {
+     "title": "G20峰會將在邁阿密登場 加拿大、印度搶先CEPA談判",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBEdmM3SlR5eEFqTTNleE15azVIOTd5OTBlQ1Y2bmpWclRGYXhtTWFxbl9lbGE2N3c5YW9ZUGFwUkFWTmVzaHVKSEJCaXNMMTA?oc=5"
+    },
+    "hot": false
+   },
+   {
+    "term": "Astra",
+    "n": 2,
+    "src": 2,
+    "sources": [
      "PTT",
      "TechNews 科技新"
     ],
@@ -790,22 +802,7 @@
     "hot": false
    },
    {
-    "term": "GPT",
-    "n": 3,
-    "src": 2,
-    "sources": [
-     "Grenade 手榴彈",
-     "OpenAI 論壇",
-     "TechNews 科技新"
-    ],
-    "sample": {
-     "title": "OpenAI 發布 GPT-6.3 Astra，緊追 Anthropic 搶攻自主 AI 市場",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MOUhfdzl0OXVia3pLQkhjS2N6T3hlLUl2d1EzbnQ2MnFxTHZZTDR1blpuQnpHckJtQXFJdi1mNG8xUTlyWE96Zk84ZHVyWHVxTVlmYXZyazJCVExRbE5wX1dadzZURFExR2c?oc=5"
-    },
-    "hot": false
-   },
-   {
-    "term": "行動方案",
+    "term": "慧國家行",
     "n": 2,
     "src": 2,
     "sources": [
@@ -819,7 +816,7 @@
     "hot": false
    },
    {
-    "term": "鹿港天后",
+    "term": "子配天宮",
     "n": 2,
     "src": 2,
     "sources": [
@@ -847,16 +844,16 @@
     "hot": false
    },
    {
-    "term": "G20",
+    "term": "GPT",
     "n": 2,
     "src": 2,
     "sources": [
-     "Guardian",
-     "公視"
+     "OpenAI 論壇",
+     "TechNews 科技新"
     ],
     "sample": {
-     "title": "G20峰會將在邁阿密登場 加拿大、印度搶先CEPA談判",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBEdmM3SlR5eEFqTTNleE15azVIOTd5OTBlQ1Y2bmpWclRGYXhtTWFxbl9lbGE2N3c5YW9ZUGFwUkFWTmVzaHVKSEJCaXNMMTA?oc=5"
+     "title": "OpenAI 發布 GPT-6.3 Astra，緊追 Anthropic 搶攻自主 AI 市場",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MOUhfdzl0OXVia3pLQkhjS2N6T3hlLUl2d1EzbnQ2MnFxTHZZTDR1blpuQnpHckJtQXFJdi1mNG8xUTlyWE96Zk84ZHVyWHVxTVlmYXZyazJCVExRbE5wX1dadzZURFExR2c?oc=5"
     },
     "hot": false
    },
@@ -877,7 +874,7 @@
   ]
  },
  "errs": [
-  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
+  "gdelt: RuntimeError: gdelt empty"
  ],
- "updatedAt": "2026-12-13T19:52:07Z"
+ "updatedAt": "2026-12-13T20:16:10Z"
 }
