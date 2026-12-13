@@ -1,10 +1,79 @@
 {
  "label": "排行（做）× 討論（說）",
- "line": "這幾天台灣消費者聚焦於串影視娛樂新榜單、AI 工具與晶片話題，同時關注電商優惠、車市與音樂作品的動態。",
+ "line": "這幾天台灣消費者聚焦於院線電影票房熱潮、大型演唱會與音樂劇活動、AI應用工具討論以及網購平台的優惠促銷活動。",
  "topics": [
   {
+   "name": "飢餓遊戲：黎明收割",
+   "q": "飢餓遊戲 黎明收割",
+   "cat": "影視",
+   "do": [
+    {
+     "src": "電影票房",
+     "name": "飢餓遊戲：黎明收割",
+     "how": "本週票房第 1（1796 萬）"
+    }
+   ],
+   "talk": [],
+   "y": 0.95,
+   "news7": 18,
+   "news_p7": 34,
+   "news_capped": false,
+   "social": {
+    "Threads": 96,
+    "Dcard": 1
+   },
+   "mentions": {},
+   "x": 0.98,
+   "talk_trend": "down",
+   "days": 7,
+   "first": "2026-12-01",
+   "quad": "hit"
+  },
+  {
+   "name": "Muse from Meta",
+   "q": "Muse from Meta",
+   "cat": "App",
+   "do": [
+    {
+     "src": "App 下載",
+     "name": "Muse from Meta",
+     "how": "新進榜第 1 名"
+    },
+    {
+     "src": "App 下載",
+     "name": "Muse：AI 個人助理",
+     "how": "新進榜第 14 名"
+    }
+   ],
+   "talk": [
+    {
+     "src": "Mobile01",
+     "title": "你也在用muse嗎？ 太厲害了！"
+    },
+    {
+     "src": "Mobile01",
+     "title": "有人也玩muse嗎？"
+    }
+   ],
+   "y": 0.9,
+   "news7": 37,
+   "news_p7": 2,
+   "news_capped": false,
+   "social": {
+    "Dcard": 4
+   },
+   "mentions": {
+    "Mobile01": 2
+   },
+   "x": 1.0,
+   "talk_trend": "up",
+   "days": 3,
+   "first": "2026-12-11",
+   "quad": "hit"
+  },
+  {
    "name": "A-Lin",
-   "q": "A-Lin 陽光女子合唱團",
+   "q": "A-Lin",
    "cat": "音樂",
    "do": [
     {
@@ -25,68 +94,22 @@
    ],
    "talk": [],
    "y": 0.92,
-   "news7": 39,
-   "news_p7": 2,
-   "news_capped": false,
+   "news7": 53,
+   "news_p7": 47,
+   "news_capped": true,
    "social": {
     "Dcard": 4
    },
    "mentions": {},
-   "x": 0.91,
-   "talk_trend": "up",
+   "x": 0.97,
+   "talk_trend": "flat",
    "days": 5,
    "first": "2026-12-09",
    "quad": "hit"
   },
   {
-   "name": "Netflix",
-   "q": "Netflix 影集 榜單",
-   "cat": "影視",
-   "do": [
-    {
-     "src": "Netflix 影集",
-     "name": "Our Blues",
-     "how": "上榜第 1 週、第 1 名"
-    },
-    {
-     "src": "Netflix 影集",
-     "name": "Fool Night",
-     "how": "上榜第 2 週、第 2 名"
-    },
-    {
-     "src": "Netflix 影集",
-     "name": "River of No Return",
-     "how": "上榜第 2 週、第 3 名"
-    },
-    {
-     "src": "Netflix 影集",
-     "name": "The Story Untold",
-     "how": "上榜第 1 週、第 7 名"
-    },
-    {
-     "src": "Netflix 電影",
-     "name": "Spider-Man: Brand New Day",
-     "how": "上榜第 2 週、第 1 名"
-    }
-   ],
-   "talk": [],
-   "y": 1.0,
-   "news7": 7,
-   "news_p7": 5,
-   "news_capped": false,
-   "social": {
-    "Dcard": 30
-   },
-   "mentions": {},
-   "x": 0.68,
-   "talk_trend": "flat",
-   "days": 2,
-   "first": "2026-11-19",
-   "quad": "hit"
-  },
-  {
    "name": "ChatGPT",
-   "q": "ChatGPT 應用 台灣",
+   "q": "ChatGPT",
    "cat": "App",
    "do": [
     {
@@ -95,304 +118,93 @@
      "how": "第 1 名"
     }
    ],
-   "talk": [
-    {
-     "src": "PTT",
-     "title": "[新聞] Anthropic執行長批黃仁勳、祖克伯不懂AI"
-    }
-   ],
+   "talk": [],
    "y": 0.75,
-   "news7": 32,
-   "news_p7": 9,
-   "news_capped": false,
-   "mentions": {
-    "PTT": 1
-   },
-   "x": 0.86,
+   "news7": 71,
+   "news_p7": 29,
+   "news_capped": true,
+   "mentions": {},
+   "x": 0.93,
    "talk_trend": "up",
    "days": 7,
    "first": "2026-11-14",
    "quad": "hit"
   },
   {
-   "name": "五月天",
-   "q": "五月天 女也",
-   "cat": "音樂",
+   "name": "蝦皮購物",
+   "q": "蝦皮 雙12",
+   "cat": "品牌商品",
    "do": [
     {
-     "src": "YouTube 熱門",
-     "name": "女也 2：Herstory 2 with Mayday｜A-Lin [ 後來的我們 Here, After, Us ] ",
-     "how": "7 天內上架、發燒第 1"
+     "src": "App 下載",
+     "name": "蝦皮購物 | 花得更少買得更好",
+     "how": "在榜上第 25 名（沒有在爬）"
     }
    ],
-   "talk": [],
-   "y": 0.8,
-   "news7": 30,
-   "news_p7": 0,
-   "news_capped": false,
-   "mentions": {},
-   "x": 0.75,
-   "talk_trend": "up",
-   "days": 2,
-   "first": "2026-11-20",
-   "quad": "hit"
-  },
-  {
-   "name": "韋禮安",
-   "q": "韋禮安",
-   "cat": "音樂",
-   "do": [
-    {
-     "src": "KKBOX",
-     "name": "韋禮安 (WeiBird) 如果可以 - 電影\"月老\"主題曲",
-     "how": "在榜上第 20 名（沒有在爬）"
-    }
-   ],
-   "talk": [],
-   "y": 0.5,
-   "static": true,
-   "news7": 34,
-   "news_p7": 61,
-   "news_capped": true,
-   "mentions": {},
-   "x": 0.77,
-   "talk_trend": "down",
-   "days": 2,
-   "first": "2026-12-04",
-   "quad": "hit"
-  },
-  {
-   "name": "DIOR",
-   "q": "DIOR 大穎",
-   "cat": "音樂",
-   "do": [
-    {
-     "src": "KKBOX",
-     "name": "DIOR 大穎 - 我以為我們會結婚",
-     "how": "第 2 名"
-    }
-   ],
-   "talk": [],
-   "y": 0.7,
-   "news7": 7,
-   "news_p7": 3,
-   "news_capped": false,
-   "mentions": {},
-   "x": 0.45,
-   "talk_trend": "up",
-   "days": 3,
-   "first": "2026-11-30",
-   "quad": "new"
-  },
-  {
-   "name": "徐佳瑩",
-   "q": "徐佳瑩",
-   "cat": "音樂",
-   "do": [],
-   "talk": [],
-   "y": 0.0,
-   "news7": 42,
-   "news_p7": 55,
-   "news_capped": true,
-   "mentions": {},
-   "x": 0.82,
-   "talk_trend": "flat",
-   "days": 3,
-   "first": "2026-12-08",
-   "quad": "hype"
-  },
-  {
-   "name": "神魔之塔",
-   "q": "神魔之塔",
-   "cat": "遊戲",
-   "do": [],
-   "talk": [],
-   "y": 0.0,
-   "news7": 12,
-   "news_p7": 6,
-   "news_capped": false,
-   "social": {
-    "Threads": 12.9
-   },
-   "mentions": {},
-   "x": 0.73,
-   "talk_trend": "up",
-   "days": 6,
-   "first": "2026-12-03",
-   "quad": "hype"
-  },
-  {
-   "name": "天堂M",
-   "q": "天堂M",
-   "cat": "遊戲",
-   "do": [],
-   "talk": [],
-   "y": 0.0,
-   "news7": 15,
-   "news_p7": 10,
-   "news_capped": false,
-   "mentions": {},
-   "x": 0.6,
-   "talk_trend": "up",
-   "days": 2,
-   "first": "2026-12-03",
-   "quad": "hype"
-  },
-  {
-   "name": "黃仁勳",
-   "q": "黃仁勳 輝達 晶片",
-   "cat": "人物",
-   "do": [],
    "talk": [
     {
      "src": "PTT",
-     "title": "[新聞] Anthropic執行長批黃仁勳、祖克伯不懂AI"
+     "title": "[情報] 蝦皮12.12優惠整理"
     },
     {
      "src": "PTT",
-     "title": "Re: [新聞] 黃仁勳宣布輝達轉型　海外雲端設備「只租"
+     "title": "[集中] 蝦皮 12月 上半月"
     },
     {
      "src": "PTT",
-     "title": "[新聞] 輝達改採晶片租賃模式　營收轉型同時面臨"
+     "title": "[討論] 有人成功使用蝦皮1.2折券結帳嗎？"
     },
     {
-     "src": "新聞焦點",
-     "title": "外媒爆黃仁勳醜聞打亂美中AI會談內幕！白宮鬆口川習四會難有新進展"
-    },
-    {
-     "src": "新聞焦點",
-     "title": "輝達 10-Q 點名有台廠涉嫌違規 張忠謀指出台灣缺電……本周不可不知的五件財經大事"
+     "src": "Dcard 網購",
+     "title": "蝦皮雙12（14 則）"
     }
    ],
-   "y": 0.0,
-   "news7": 91,
-   "news_p7": 9,
-   "news_capped": true,
+   "y": 0.5,
+   "static": true,
+   "news7": 24,
+   "news_p7": 0,
+   "news_capped": false,
    "mentions": {
     "PTT": 3,
-    "新聞焦點": 2
+    "Dcard 網購": 1
    },
    "x": 1.0,
    "talk_trend": "up",
-   "days": 6,
-   "first": "2026-11-14",
-   "quad": "talk"
+   "days": 1,
+   "first": "2026-12-13",
+   "quad": "hit"
   },
   {
-   "name": "周子瑜",
-   "q": "周子瑜",
-   "cat": "人物",
-   "do": [],
+   "name": "哥吉拉-0.0",
+   "q": "哥吉拉 0.0",
+   "cat": "影視",
+   "do": [
+    {
+     "src": "電影票房",
+     "name": "哥吉拉-0.0",
+     "how": "本週票房第 3（854 萬）"
+    }
+   ],
    "talk": [],
-   "y": 0.0,
-   "news7": 75,
-   "news_p7": 25,
-   "news_capped": true,
+   "y": 0.79,
+   "news7": 21,
+   "news_p7": 16,
+   "news_capped": false,
+   "social": {
+    "Threads": 0.3,
+    "Dcard": 0
+   },
    "mentions": {},
-   "x": 0.94,
-   "talk_trend": "up",
-   "days": 5,
-   "first": "2026-12-02",
-   "quad": "talk"
-  },
-  {
-   "name": "UNIQLO",
-   "q": "UNIQLO 始源 同款",
-   "cat": "品牌商品",
-   "do": [],
-   "talk": [
-    {
-     "src": "時尚媒體",
-     "title": "台北蚤之市重磅回歸！本週「逛街情報」總整理：Uniqlo 始源同款、潮流選品Neuf Neuf 登陸中山！"
-    }
-   ],
-   "y": 0.0,
-   "news7": 36,
-   "news_p7": 0,
-   "news_capped": false,
-   "mentions": {
-    "時尚媒體": 1
-   },
-   "x": 0.88,
-   "talk_trend": "up",
-   "days": 3,
-   "first": "2026-12-04",
-   "quad": "talk"
-  },
-  {
-   "name": "台北蚤之市",
-   "q": "台北蚤之市 2026",
-   "cat": "活動",
-   "do": [],
-   "talk": [
-    {
-     "src": "時尚媒體",
-     "title": "台北蚤之市重磅回歸！本週「逛街情報」總整理：Uniqlo 始源同款、潮流選品Neuf Neuf 登陸中山！"
-    }
-   ],
-   "y": 0.0,
-   "news7": 25,
-   "news_p7": 2,
-   "news_capped": false,
-   "mentions": {
-    "時尚媒體": 1
-   },
-   "x": 0.81,
-   "talk_trend": "up",
-   "days": 3,
-   "first": "2026-12-08",
-   "quad": "talk"
-  },
-  {
-   "name": "精選春節禮盒",
-   "q": "春節 禮盒 推薦 2027",
-   "cat": "品牌商品",
-   "do": [],
-   "talk": [],
-   "y": 0.0,
-   "news7": 18,
-   "news_p7": 12,
-   "news_capped": false,
-   "mentions": {},
-   "x": 0.64,
-   "talk_trend": "up",
-   "days": 2,
-   "first": "2026-11-30",
-   "quad": "talk"
-  },
-  {
-   "name": "微星顯示卡",
-   "q": "微星 顯示卡 價格",
-   "cat": "品牌商品",
-   "do": [],
-   "talk": [
-    {
-     "src": "Mobile01",
-     "title": "5萬內預算電腦菜單這樣組可以嗎？~謝謝大家"
-    },
-    {
-     "src": "Mobile01",
-     "title": "華碩品牌套裝機，裡面各項組件也沒有一定用華碩自家的東西。"
-    }
-   ],
-   "y": 0.0,
-   "news7": 5,
-   "news_p7": 1,
-   "news_capped": false,
-   "mentions": {
-    "Mobile01": 2
-   },
-   "x": 0.59,
-   "talk_trend": "up",
-   "days": 2,
-   "first": "2026-12-11",
-   "quad": "talk"
+   "x": 0.69,
+   "talk_trend": "flat",
+   "days": 7,
+   "first": "2026-11-17",
+   "quad": "hit"
   },
   {
    "name": "百老匯芝加哥",
-   "q": "百老匯 芝加哥 音樂劇 台北",
-   "cat": "活動",
+   "q": "百老匯 芝加哥 音樂劇",
+   "cat": "影視",
    "do": [],
    "talk": [
     {
@@ -401,176 +213,167 @@
     }
    ],
    "y": 0.0,
-   "news7": 8,
+   "news7": 14,
    "news_p7": 0,
    "news_capped": false,
    "mentions": {
     "時尚媒體": 1
    },
-   "x": 0.58,
+   "x": 0.69,
    "talk_trend": "up",
    "days": 2,
    "first": "2026-12-11",
-   "quad": "talk"
+   "quad": "hype"
   },
   {
-   "name": "聖誕交換禮物",
-   "q": "聖誕交換禮物 推薦",
-   "cat": "生活習慣",
-   "do": [],
-   "talk": [],
-   "y": 0.0,
-   "news7": 10,
-   "news_p7": 20,
-   "news_capped": false,
-   "mentions": {},
-   "x": 0.52,
-   "talk_trend": "down",
-   "days": 2,
-   "first": "2026-12-06",
-   "quad": "talk"
-  },
-  {
-   "name": "楓之谷M",
-   "q": "楓之谷M",
-   "cat": "遊戲",
-   "do": [
-    {
-     "src": "App 營收",
-     "name": "楓之谷M - 奇幻冒險MMORPG",
-     "how": "在榜上第 16 名（沒有在爬）"
-    }
-   ],
-   "talk": [],
-   "y": 0.5,
-   "static": true,
-   "news7": 3,
-   "news_p7": 3,
-   "news_capped": false,
-   "mentions": {},
-   "x": 0.3,
-   "talk_trend": "flat",
-   "days": 2,
-   "first": "2026-12-05",
-   "quad": "low"
-  },
-  {
-   "name": "草莓季甜點",
-   "q": "草莓季 甜點 推薦",
-   "cat": "飲食",
+   "name": "Stray Kids",
+   "q": "Stray Kids 台北大巨蛋",
+   "cat": "活動",
    "do": [],
    "talk": [
     {
-     "src": "Mobile01",
-     "title": "假日的好吃下午茶甜點~氣炸南瓜布丁"
+     "src": "新聞焦點",
+     "title": "Stray Kids演唱會入場時間？12/12大巨蛋開唱，禁帶物品、周邊販售與交通整理"
     }
    ],
    "y": 0.0,
-   "news7": 5,
-   "news_p7": 5,
+   "news7": 85,
+   "news_p7": 15,
+   "news_capped": true,
+   "mentions": {
+    "新聞焦點": 1
+   },
+   "x": 1.0,
+   "talk_trend": "up",
+   "days": 3,
+   "first": "2026-12-11",
+   "quad": "talk"
+  },
+  {
+   "name": "輝達",
+   "q": "黃仁勳 輝達",
+   "cat": "品牌商品",
+   "do": [],
+   "talk": [
+    {
+     "src": "PTT",
+     "title": "[標的] NVDA輝達未來商業模式參考台積？"
+    },
+    {
+     "src": "PTT",
+     "title": "Re: [新聞] 黃仁勳宣布輝達轉型　海外雲端設備「只租"
+    },
+    {
+     "src": "PTT",
+     "title": "[新聞] Anthropic執行長批黃仁勳、祖克伯不懂AI"
+    },
+    {
+     "src": "PTT",
+     "title": "[新聞] 輝達改採晶片租賃模式　營收轉型同時面臨"
+    },
+    {
+     "src": "PTT",
+     "title": "[新聞] 輝達調查燒向川普政府！國會追查盧特尼克"
+    }
+   ],
+   "y": 0.0,
+   "news7": 90,
+   "news_p7": 10,
+   "news_capped": true,
+   "mentions": {
+    "PTT": 5,
+    "新聞焦點": 2
+   },
+   "x": 1.0,
+   "talk_trend": "up",
+   "days": 1,
+   "first": "2026-12-13",
+   "quad": "talk"
+  },
+  {
+   "name": "全聯",
+   "q": "全聯 洋芋片",
+   "cat": "品牌商品",
+   "do": [],
+   "talk": [
+    {
+     "src": "PTT",
+     "title": "[情報] 全聯 蚵仔煎洋芋片 3包67元 ( ~12/17)"
+    }
+   ],
+   "y": 0.0,
+   "news7": 9,
+   "news_p7": 4,
    "news_capped": false,
    "mentions": {
-    "Mobile01": 1
+    "PTT": 1
    },
-   "x": 0.49,
-   "talk_trend": "flat",
-   "days": 2,
-   "first": "2026-12-08",
-   "quad": "low"
-  },
-  {
-   "name": "瑪莉珍鞋",
-   "q": "瑪莉珍鞋 穿搭",
-   "cat": "品牌商品",
-   "do": [],
-   "talk": [],
-   "y": 0.0,
-   "news7": 6,
-   "news_p7": 4,
-   "news_capped": false,
-   "mentions": {},
-   "x": 0.42,
+   "x": 0.6,
    "talk_trend": "up",
-   "days": 2,
-   "first": "2026-12-08",
-   "quad": "low"
+   "days": 1,
+   "first": "2026-11-24",
+   "quad": "talk"
   },
   {
-   "name": "咖啡機",
-   "q": "咖啡機 推薦 PTT",
-   "cat": "品牌商品",
+   "name": "超慢跑",
+   "q": "超慢跑 減脂",
+   "cat": "生活習慣",
    "do": [],
-   "talk": [],
+   "talk": [
+    {
+     "src": "時尚媒體",
+     "title": "超慢跑每天30分鐘會瘦嗎？跑多久才有效？專家全解答，再教你「1件事」減脂更高效"
+    },
+    {
+     "src": "時尚媒體",
+     "title": "超慢跑要「腳掌先落地」還是「腳跟先落地」？專家揭正確跑法「1關鍵」才護膝"
+    }
+   ],
    "y": 0.0,
-   "news7": 3,
-   "news_p7": 0,
+   "news7": 4,
+   "news_p7": 6,
    "news_capped": false,
-   "mentions": {},
-   "x": 0.3,
-   "talk_trend": "up",
-   "days": 2,
-   "first": "2026-12-11",
-   "quad": "low"
-  },
-  {
-   "name": "洗碗機",
-   "q": "洗碗機 推薦 比較",
-   "cat": "品牌商品",
-   "do": [],
-   "talk": [],
-   "y": 0.0,
-   "news7": 2,
-   "news_p7": 4,
-   "news_capped": false,
-   "mentions": {},
-   "x": 0.24,
+   "mentions": {
+    "時尚媒體": 2
+   },
+   "x": 0.55,
    "talk_trend": "down",
-   "days": 2,
-   "first": "2026-12-01",
-   "quad": "low"
+   "days": 1,
+   "first": "2026-12-13",
+   "quad": "talk"
   },
   {
-   "name": "Owala",
-   "q": "Owala 水壺 評價",
-   "cat": "品牌商品",
+   "name": "法式美甲",
+   "q": "法式美甲 推薦",
+   "cat": "生活習慣",
    "do": [],
-   "talk": [],
+   "talk": [
+    {
+     "src": "時尚媒體",
+     "title": "2026美甲推薦「冰霜法式美甲」！銀白貓眼、冰藍鏡面，18款美甲範本一看"
+    }
+   ],
    "y": 0.0,
-   "news7": 1,
-   "news_p7": 0,
+   "news7": 7,
+   "news_p7": 3,
    "news_capped": false,
-   "mentions": {},
-   "x": 0.15,
-   "talk_trend": "flat",
-   "days": 2,
-   "first": "2026-12-08",
-   "quad": "low"
-  },
-  {
-   "name": "洗地機",
-   "q": "洗地機 推薦 PTT",
-   "cat": "品牌商品",
-   "do": [],
-   "talk": [],
-   "y": 0.0,
-   "news7": 0,
-   "news_p7": 1,
-   "news_capped": false,
-   "mentions": {},
-   "x": 0.0,
-   "talk_trend": "flat",
-   "days": 2,
-   "first": "2026-12-01",
-   "quad": "low"
+   "mentions": {
+    "時尚媒體": 1
+   },
+   "x": 0.55,
+   "talk_trend": "up",
+   "days": 1,
+   "first": "2026-12-13",
+   "quad": "talk"
   }
  ],
  "quads": {
   "quiet": 0,
-  "hit": 5,
-  "new": 1,
-  "hype": 3,
-  "talk": 8,
-  "low": 7
+  "hit": 6,
+  "new": 0,
+  "hype": 1,
+  "talk": 5,
+  "low": 0
  },
  "src_do": [
   "App 下載",
@@ -587,6 +390,7 @@
   "Dcard 穿搭",
   "Dcard 網購",
   "Dcard 美妝",
+  "LINE TODAY",
   "Mobile01",
   "PTT",
   "新聞焦點",
@@ -597,5 +401,5 @@
  "hist_days": 30,
  "model": "gemini-3.5-flash-lite",
  "errs": [],
- "updatedAt": "2026-12-13T01:46:12Z"
+ "updatedAt": "2026-12-13T07:53:42Z"
 }
