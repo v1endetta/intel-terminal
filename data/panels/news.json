@@ -291,10 +291,10 @@
    "daily7": [
     7,
     11,
-    17,
+    20,
     37,
     61,
-    40,
+    39,
     13
    ],
    "days7": [
@@ -548,7 +548,7 @@
     4,
     12,
     25,
-    34,
+    35,
     69,
     67
    ],
@@ -649,10 +649,10 @@
     6,
     27,
     20,
-    38,
+    39,
     23,
     9,
-    13
+    15
    ],
    "days7": [
     "2026-12-07",
@@ -685,7 +685,7 @@
     0.964,
     1.24
    ],
-   "at": "2026-12-13T08:37:34Z"
+   "at": "2026-12-13T09:20:33Z"
   },
   "wiki": {
    "zh": [
@@ -806,6 +806,21 @@
     "hot": true
    },
    {
+    "term": "管制",
+    "n": 3,
+    "src": 3,
+    "sources": [
+     "PTT",
+     "股市報價& 財經新聞",
+     "鉅亨網"
+    ],
+    "sample": {
+     "title": "SK Hynix槓桿ETF崩盤引發亞洲監管機構全面收緊管制 作者 Investing.com - Investing.c",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sOHlWVmlLVHI1TXV3aFd5dzVVdi1PelJiOURnc2o4OWpVa2FOdzFBSC1PaVJ6amhqcC1kdEFENy1Rc0ZyOVZULV8xSnpBZTZlRjR2dWU4Y0xheEREQU9FSVFtbk5fVjBLMXp2d19CY3M?oc=5"
+    },
+    "hot": true
+   },
+   {
     "term": "台海",
     "n": 3,
     "src": 3,
@@ -836,12 +851,13 @@
     "hot": true
    },
    {
-    "term": "階段",
+    "term": "頻傳",
     "n": 3,
     "src": 2,
     "sources": [
      "中央社",
-     "經濟日報"
+     "經濟日報",
+     "自由評論網"
     ],
     "sample": {
      "title": "英國資安事件頻傳　核能所稱已控制並分階段復原",
@@ -850,13 +866,12 @@
     "hot": false
    },
    {
-    "term": "頻傳",
+    "term": "階段",
     "n": 3,
     "src": 2,
     "sources": [
      "中央社",
-     "經濟日報",
-     "自由評論網"
+     "經濟日報"
     ],
     "sample": {
      "title": "英國資安事件頻傳　核能所稱已控制並分階段復原",
@@ -878,25 +893,9 @@
      "url": "https://www.cna.com.tw/news/ait/202612130086.aspx"
     },
     "hot": false
-   },
-   {
-    "term": "Serbian",
-    "n": 2,
-    "src": 2,
-    "sources": [
-     "BBC",
-     "Guardian"
-    ],
-    "sample": {
-     "title": "Huge blast at Serbian explosives factory kills at least 11 p",
-     "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area"
-    },
-    "hot": false
    }
   ]
  },
- "errs": [
-  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
- ],
- "updatedAt": "2026-12-13T09:03:09Z"
+ "errs": [],
+ "updatedAt": "2026-12-13T09:20:33Z"
 }
