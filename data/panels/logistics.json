@@ -53,74 +53,37 @@
    ]
   }
  },
- "fbx": [
+ "fbx": [],
+ "storms": [
   {
-   "code": "FBX",
-   "name": "全球綜合",
-   "chg": 1.61
+   "name": "BERTRAND",
+   "level": "Green",
+   "ll": [
+    67.55,
+    -17.05
+   ],
+   "from": "2026-12-03T06:00",
+   "to": "2026-12-14T12:00",
+   "sev": "Intense Tropical Cyclone (maximum wind speed of 243 km/h)",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=49&eventtype=TC",
+   "near": [],
+   "id": "1001353-49"
   },
   {
-   "code": "FBX01",
-   "name": "中國→美西",
-   "chg": -2.93
-  },
-  {
-   "code": "FBX02",
-   "name": "美西→中國",
-   "chg": -6.2
-  },
-  {
-   "code": "FBX03",
-   "name": "中國→美東",
-   "chg": -1.97
-  },
-  {
-   "code": "FBX04",
-   "name": "美東→中國",
-   "chg": 1.34
-  },
-  {
-   "code": "FBX11",
-   "name": "中國→北歐",
-   "chg": 9.32
-  },
-  {
-   "code": "FBX12",
-   "name": "北歐→中國",
-   "chg": -3.55
-  },
-  {
-   "code": "FBX13",
-   "name": "中國→地中海",
-   "chg": 5.5
-  },
-  {
-   "code": "FBX14",
-   "name": "地中海→中國",
-   "chg": 79.81
-  },
-  {
-   "code": "FBX21",
-   "name": "美東→北歐",
-   "chg": -11.28
-  },
-  {
-   "code": "FBX22",
-   "name": "北歐→美東",
-   "chg": -0.56
-  },
-  {
-   "code": "FBX24",
-   "name": "北歐→南美東",
-   "chg": -13.37
-  },
-  {
-   "code": "FBX26",
-   "name": "北歐→南美西",
-   "chg": -0.29
+   "name": "YANI",
+   "level": "Green",
+   "ll": [
+    -165.4,
+    -10.5
+   ],
+   "from": "2026-12-11T18:00",
+   "to": "2026-12-14T06:00",
+   "sev": "Hurricane/Typhoon > 74 mph (maximum wind speed of 157 km/h)",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1001356&episodeid=6&eventtype=TC",
+   "near": [],
+   "id": "1001356-6"
   }
  ],
- "storms": [],
  "ports": [
   {
    "name": "上海洋山",
@@ -384,6 +347,14 @@
  ],
  "news": [
   {
+   "source": "The Loadstar",
+   "title": "Box capacity injection next year will likely lead to more blanked sailings",
+   "url": "https://theloadstar.com/box-capacity-injection-next-year-will-likely-lead-to-more-blanked-sailings/",
+   "at": "2026-12-14T21:14:48+08:00",
+   "hot": true,
+   "zh": "明年貨櫃運力大增，恐將導致更多航班取消"
+  },
+  {
    "source": "FreightWaves",
    "title": "Estes tests Optym linehaul software that finds routes humans reject",
    "url": "https://www.freightwaves.com/news/estes-tests-optym-linehaul-software",
@@ -566,20 +537,12 @@
    "at": "2026-12-11T22:53:11+08:00",
    "hot": false,
    "zh": "第48週鐵路貨運量攀升7.7%，由多式聯運的雙位數成長帶動"
-  },
-  {
-   "source": "FreightWaves",
-   "title": "ILWU Local 26 watchmen ratify new contract at LA-Long Beach ports",
-   "url": "https://www.freightwaves.com/news/ilwu-local-26-watchmen-ratify-new-contract-at-la-long-beach-ports-with-reported-198k-average-pay",
-   "at": "2026-12-11T22:15:16+08:00",
-   "hot": true,
-   "zh": "洛杉磯與長堤港ILWU第26分會保全人員表決通過新合約"
   }
  ],
  "threat": [],
  "errs": [
-  "GDACS: HTTPError: 400 Client Error: Bad Request for url: https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=TC&alertlevel=Green%3BOrange%3BRed"
+  "FBX：頁面格式變了，沒抓到數字"
  ],
  "src": "Drewry World Container Index（分航線）、Freightos FBX（只顯示變動，不顯示報價）、GDACS 全球熱帶氣旋（歐盟 JRC）、FreightWaves／Supply Chain Dive／The Loadstar",
- "updatedAt": "2026-12-14T12:34:00Z"
+ "updatedAt": "2026-12-14T13:42:29Z"
 }
