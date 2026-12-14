@@ -1,7 +1,30 @@
 {
  "label": "排行（做）× 討論（說）",
- "line": "這幾天台灣消費者的注意力集中在熱門電影票房、強檔影集追看、串流音樂新作以及車市與名人動態上。",
+ "line": "這幾天台灣消費者聚焦於演唱會搶票、熱門電影票房續作、AI應用話題與年末節慶生活風格選品。",
  "topics": [
+  {
+   "name": "Netflix",
+   "q": "Netflix",
+   "cat": "影視",
+   "do": [
+    {
+     "src": "Netflix 影集",
+     "name": "Our Blues",
+     "how": "上榜第 1 週、第 1 名"
+    }
+   ],
+   "talk": [],
+   "y": 1.0,
+   "news7": 95,
+   "news_p7": 5,
+   "news_capped": true,
+   "mentions": {},
+   "x": 0.99,
+   "talk_trend": "up",
+   "days": 2,
+   "first": "2026-11-19",
+   "quad": "hit"
+  },
   {
    "name": "飢餓遊戲：黎明收割",
    "q": "飢餓遊戲 黎明收割",
@@ -10,13 +33,13 @@
     {
      "src": "電影票房",
      "name": "飢餓遊戲：黎明收割",
-     "how": "本週票房第 1（1796 萬）"
+     "how": "本週票房第 2（1287 萬）"
     }
    ],
    "talk": [],
-   "y": 0.95,
-   "news7": 34,
-   "news_p7": 25,
+   "y": 0.87,
+   "news7": 32,
+   "news_p7": 26,
    "news_capped": false,
    "social": {
     "Threads": 72,
@@ -27,6 +50,33 @@
    "talk_trend": "flat",
    "days": 7,
    "first": "2026-12-01",
+   "quad": "hit"
+  },
+  {
+   "name": "A-Lin",
+   "q": "A-Lin",
+   "cat": "人物",
+   "do": [
+    {
+     "src": "YouTube 熱門",
+     "name": "女也 2：Herstory 2 with Mayday｜A-Lin [ 後來的我們 Here, After, Us ] ",
+     "how": "7 天內上架、發燒第 1"
+    }
+   ],
+   "talk": [],
+   "y": 0.8,
+   "news7": 64,
+   "news_p7": 36,
+   "news_capped": true,
+   "social": {
+    "Threads": 0.3,
+    "Dcard": 3
+   },
+   "mentions": {},
+   "x": 1.0,
+   "talk_trend": "up",
+   "days": 7,
+   "first": "2026-12-09",
    "quad": "hit"
   },
   {
@@ -43,7 +93,7 @@
    "talk": [],
    "y": 0.9,
    "news7": 37,
-   "news_p7": 1,
+   "news_p7": 2,
    "news_capped": false,
    "social": {
     "Threads": 0,
@@ -52,13 +102,13 @@
    "mentions": {},
    "x": 0.89,
    "talk_trend": "up",
-   "days": 3,
+   "days": 4,
    "first": "2026-12-11",
    "quad": "hit"
   },
   {
    "name": "ChatGPT",
-   "q": "ChatGPT App",
+   "q": "ChatGPT",
    "cat": "App",
    "do": [
     {
@@ -69,9 +119,9 @@
    ],
    "talk": [],
    "y": 0.75,
-   "news7": 35,
-   "news_p7": 9,
-   "news_capped": false,
+   "news7": 74,
+   "news_p7": 26,
+   "news_capped": true,
    "social": {
     "Threads": 96,
     "Dcard": 30
@@ -80,80 +130,23 @@
    "x": 1.0,
    "talk_trend": "up",
    "days": 7,
-   "first": "2026-11-15",
-   "quad": "hit"
-  },
-  {
-   "name": "我們的藍調時光",
-   "q": "我們的藍調時光 影集",
-   "cat": "影視",
-   "do": [
-    {
-     "src": "Netflix 影集",
-     "name": "Our Blues",
-     "how": "上榜第 1 週、第 1 名"
-    }
-   ],
-   "talk": [],
-   "y": 1.0,
-   "news7": 28,
-   "news_p7": 18,
-   "news_capped": false,
-   "mentions": {},
-   "x": 0.73,
-   "talk_trend": "up",
-   "days": 3,
-   "first": "2026-12-09",
-   "quad": "hit"
-  },
-  {
-   "name": "A-Lin",
-   "q": "A-Lin 跨年 演唱會",
-   "cat": "人物",
-   "do": [
-    {
-     "src": "YouTube 熱門",
-     "name": "女也 2：Herstory 2 with Mayday｜A-Lin [ 後來的我們 Here, After, Us ] ",
-     "how": "7 天內上架、發燒第 1"
-    }
-   ],
-   "talk": [
-    {
-     "src": "時尚媒體",
-     "title": "2027台北跨年攻略！A-Lin、YENA、5566等9組卡司，101煙火360秒、演唱會時間與亮點一次看"
-    }
-   ],
-   "y": 0.8,
-   "news7": 24,
-   "news_p7": 29,
-   "news_capped": false,
-   "social": {
-    "Threads": 0.3,
-    "Dcard": 3
-   },
-   "mentions": {
-    "時尚媒體": 1
-   },
-   "x": 0.91,
-   "talk_trend": "flat",
-   "days": 6,
-   "first": "2026-12-09",
+   "first": "2026-11-16",
    "quad": "hit"
   },
   {
    "name": "哥吉拉-0.0",
-   "q": "哥吉拉 0.0",
+   "q": "哥吉拉-0.0",
    "cat": "影視",
    "do": [
     {
      "src": "電影票房",
      "name": "哥吉拉-0.0",
-     "how": "本週票房第 3（854 萬）"
+     "how": "本週票房第 3（716 萬）"
     }
    ],
    "talk": [],
    "y": 0.79,
-   "news7": 18,
+   "news7": 22,
    "news_p7": 17,
    "news_capped": false,
    "social": {
@@ -161,30 +154,40 @@
     "Dcard": 0
    },
    "mentions": {},
-   "x": 0.91,
+   "x": 0.95,
    "talk_trend": "flat",
    "days": 7,
    "first": "2026-11-17",
    "quad": "hit"
   },
   {
-   "name": "五月天",
-   "q": "女也 2 Herstory 2 with Mayday",
-   "cat": "音樂",
+   "name": "蔡依林",
+   "q": "蔡依林 演唱會",
+   "cat": "人物",
    "do": [
     {
      "src": "YouTube 熱門",
-     "name": "女也 2：Herstory 2 with Mayday｜A-Lin [ 後來的我們 Here, After, Us ] ",
-     "how": "7 天內上架、發燒第 1"
+     "name": "JOLIN 蔡依林 X JJ LIN 林俊傑｜修煉愛情 Practice Love Official Live Vide",
+     "how": "7 天內上架、發燒第 5"
     }
    ],
-   "talk": [],
-   "y": 0.8,
-   "news7": 40,
-   "news_p7": 0,
-   "news_capped": false,
-   "mentions": {},
-   "x": 0.81,
+   "talk": [
+    {
+     "src": "新聞焦點",
+     "title": "蔡依林演唱會開搶爆災情主辦公布重新釋票時間- 娛樂"
+    }
+   ],
+   "y": 0.64,
+   "news7": 90,
+   "news_p7": 10,
+   "news_capped": true,
+   "social": {
+    "Threads": 96
+   },
+   "mentions": {
+    "新聞焦點": 1
+   },
+   "x": 1.0,
    "talk_trend": "up",
    "days": 2,
    "first": "2026-11-20",
@@ -192,86 +195,158 @@
   },
   {
    "name": "沙丘3",
-   "q": "沙丘 第三部",
+   "q": "沙丘3",
    "cat": "影視",
    "do": [
     {
      "src": "Google 熱搜",
      "name": "沙丘3",
-     "how": "搜尋 200+"
+     "how": "搜尋 500+"
     }
    ],
-   "talk": [
-    {
-     "src": "時尚媒體",
-     "title": "《沙丘:第三部》時尚戰場太激烈！Zendaya、Anya穿上多套古董神作，異星時尚紅毯造型一次看"
-    }
-   ],
+   "talk": [],
    "y": 0.6,
-   "news7": 53,
-   "news_p7": 47,
+   "news7": 71,
+   "news_p7": 29,
    "news_capped": true,
    "social": {
     "Threads": 51
    },
-   "mentions": {
-    "時尚媒體": 1
-   },
+   "mentions": {},
    "x": 1.0,
-   "talk_trend": "flat",
-   "days": 3,
+   "talk_trend": "up",
+   "days": 4,
    "first": "2026-12-11",
    "quad": "hit"
   },
   {
-   "name": "DIOR",
-   "q": "DIOR",
+   "name": "咖啡機",
+   "q": "咖啡機",
    "cat": "品牌商品",
    "do": [
     {
-     "src": "Spotify",
-     "name": "DIOR 大穎 欲落未落",
-     "how": "在榜上第 20 名（沒有在爬）"
+     "src": "Google 熱搜",
+     "name": "全家 咖啡",
+     "how": "搜尋 200+"
     }
    ],
    "talk": [],
-   "y": 0.5,
-   "static": true,
-   "news7": 64,
-   "news_p7": 36,
-   "news_capped": true,
+   "y": 0.6,
+   "news7": 23,
+   "news_p7": 15,
+   "news_capped": false,
    "mentions": {},
-   "x": 0.91,
+   "x": 0.69,
    "talk_trend": "up",
    "days": 2,
-   "first": "2026-11-30",
+   "first": "2026-12-11",
    "quad": "hit"
   },
   {
-   "name": "蔡依林",
-   "q": "蔡依林 林俊傑 修煉愛情",
-   "cat": "人物",
+   "name": "複仇者聯盟",
+   "q": "複仇者聯盟5",
+   "cat": "影視",
    "do": [
     {
-     "src": "YouTube 熱門",
-     "name": "JOLIN 蔡依林 X JJ LIN 林俊傑｜修煉愛情 Practice Love Official Live Vide",
-     "how": "7 天內上架、發燒第 7"
+     "src": "Google 熱搜",
+     "name": "復仇者聯盟5",
+     "how": "搜尋 200+"
     }
    ],
    "talk": [],
-   "y": 0.56,
-   "news7": 1,
+   "y": 0.6,
+   "news7": 5,
    "news_p7": 0,
+   "news_capped": false,
+   "mentions": {},
+   "x": 0.39,
+   "talk_trend": "up",
+   "days": 1,
+   "first": "2026-12-15",
+   "quad": "new"
+  },
+  {
+   "name": "輝達",
+   "q": "輝達 黃仁勳",
+   "cat": "品牌商品",
+   "do": [],
+   "talk": [
+    {
+     "src": "新聞焦點",
+     "title": "輝達商業模式重大轉變！黃仁勳宣布海外區域雲端只租不賣 股民憂折舊全算NV頭上"
+    },
+    {
+     "src": "新聞焦點",
+     "title": "產能塞爆到後年！「這2檔」大啖輝達、博通商機 目標價衝900元"
+    }
+   ],
+   "y": 0.0,
+   "news7": 88,
+   "news_p7": 12,
+   "news_capped": true,
+   "mentions": {
+    "新聞焦點": 2
+   },
+   "x": 1.0,
+   "talk_trend": "up",
+   "days": 2,
+   "first": "2026-12-13",
+   "quad": "talk"
+  },
+  {
+   "name": "黃仁勳",
+   "q": "黃仁勳",
+   "cat": "人物",
+   "do": [],
+   "talk": [
+    {
+     "src": "新聞焦點",
+     "title": "輝達商業模式重大轉變！黃仁勳宣布海外區域雲端只租不賣 股民憂折舊全算NV頭上"
+    }
+   ],
+   "y": 0.0,
+   "news7": 82,
+   "news_p7": 18,
+   "news_capped": true,
+   "mentions": {
+    "新聞焦點": 1
+   },
+   "x": 1.0,
+   "talk_trend": "up",
+   "days": 5,
+   "first": "2026-11-16",
+   "quad": "talk"
+  },
+  {
+   "name": "蝦皮購物",
+   "q": "蝦皮購物",
+   "cat": "品牌商品",
+   "do": [],
+   "talk": [
+    {
+     "src": "PTT",
+     "title": "[討論] 有人成功使用蝦皮1.2折券結帳嗎？"
+    },
+    {
+     "src": "PTT",
+     "title": "[情報] 蝦皮直營 GTA6 1720元"
+    }
+   ],
+   "y": 0.0,
+   "news7": 33,
+   "news_p7": 6,
    "news_capped": false,
    "social": {
     "Threads": 96
    },
-   "mentions": {},
-   "x": 0.45,
-   "talk_trend": "flat",
-   "days": 1,
-   "first": "2026-11-20",
-   "quad": "new"
+   "mentions": {
+    "PTT": 2
+   },
+   "x": 1.0,
+   "talk_trend": "up",
+   "days": 2,
+   "first": "2026-12-13",
+   "quad": "talk"
   },
   {
    "name": "UNIQLO",
@@ -291,105 +366,91 @@
    "quad": "talk"
   },
   {
-   "name": "Subaru E-Outback",
-   "q": "Subaru E-Outback",
-   "cat": "品牌商品",
+   "name": "台北蚤之市",
+   "q": "台北蚤之市",
+   "cat": "活動",
    "do": [],
-   "talk": [
-    {
-     "src": "Mobile01",
-     "title": "E-Outback VVIP搶先試駕"
-    }
-   ],
+   "talk": [],
    "y": 0.0,
-   "news7": 41,
-   "news_p7": 2,
+   "news7": 21,
+   "news_p7": 3,
    "news_capped": false,
-   "mentions": {
-    "Mobile01": 1
-   },
-   "x": 0.91,
+   "mentions": {},
+   "x": 0.67,
    "talk_trend": "up",
    "days": 2,
-   "first": "2026-12-11",
+   "first": "2026-12-08",
    "quad": "talk"
   },
   {
-   "name": "Nissan Qashqai",
-   "q": "Nissan Skyline",
-   "cat": "品牌商品",
+   "name": "超慢跑",
+   "q": "超慢跑",
+   "cat": "生活習慣",
    "do": [],
    "talk": [
     {
-     "src": "Mobile01",
-     "title": "【海外新訊】Nissan 新一代 Skyline 現身，搭載 3.0 升 V6 雙渦輪引擎並可選配 6MT！"
+     "src": "時尚媒體",
+     "title": "不做深蹲也能練臀腿！專家分享五個替代動作，打造緊實下半身"
     }
    ],
    "y": 0.0,
-   "news7": 36,
+   "news7": 5,
    "news_p7": 7,
    "news_capped": false,
    "mentions": {
-    "Mobile01": 1
-   },
-   "x": 0.88,
-   "talk_trend": "up",
-   "days": 3,
-   "first": "2026-12-09",
-   "quad": "talk"
-  },
-  {
-   "name": "昆凌",
-   "q": "昆凌 華固碧湖天 賣房",
-   "cat": "人物",
-   "do": [],
-   "talk": [
-    {
-     "src": "新聞焦點",
-     "title": "豪宅收回不給王子住…昆凌真賣了！6800萬賣「華固碧湖天」賺1985萬"
-    }
-   ],
-   "y": 0.0,
-   "news7": 5,
-   "news_p7": 0,
-   "news_capped": false,
-   "mentions": {
-    "新聞焦點": 1
+    "時尚媒體": 1
    },
    "x": 0.49,
-   "talk_trend": "up",
-   "days": 1,
-   "first": "2026-12-14",
+   "talk_trend": "flat",
+   "days": 2,
+   "first": "2026-12-13",
    "quad": "low"
   },
   {
-   "name": "Toyota",
-   "q": "Toyota Innova Hycross",
+   "name": "Owala",
+   "q": "Owala 水壺",
    "cat": "品牌商品",
+   "do": [],
+   "talk": [],
+   "y": 0.0,
+   "news7": 6,
+   "news_p7": 3,
+   "news_capped": false,
+   "mentions": {},
+   "x": 0.42,
+   "talk_trend": "up",
+   "days": 1,
+   "first": "2026-12-08",
+   "quad": "low"
+  },
+  {
+   "name": "草莓季甜點",
+   "q": "草莓季甜點",
+   "cat": "飲食",
    "do": [],
    "talk": [
     {
      "src": "Mobile01",
-     "title": "休旅與MPV混合體！印度規格Toyota Innova Hycross改款發表"
+     "title": "現做芋頭餅酥脆綿密！蛋奶素可食的炸物下午茶推薦"
     }
    ],
    "y": 0.0,
-   "news7": 5,
+   "news7": 2,
    "news_p7": 2,
    "news_capped": false,
    "mentions": {
     "Mobile01": 1
    },
-   "x": 0.49,
-   "talk_trend": "up",
-   "days": 2,
-   "first": "2026-11-19",
+   "x": 0.34,
+   "talk_trend": "flat",
+   "days": 1,
+   "first": "2026-12-08",
    "quad": "low"
   },
   {
    "name": "全台捐血贈品",
-   "q": "全台捐血贈品",
-   "cat": "生活習慣",
+   "q": "捐血贈品",
+   "cat": "活動",
    "do": [],
    "talk": [
     {
@@ -406,7 +467,7 @@
    },
    "x": 0.1,
    "talk_trend": "flat",
-   "days": 1,
+   "days": 2,
    "first": "2026-12-14",
    "quad": "low"
   }
@@ -416,8 +477,8 @@
   "hit": 9,
   "new": 1,
   "hype": 0,
-  "talk": 3,
-  "low": 3
+  "talk": 5,
+  "low": 4
  },
  "src_do": [
   "App 下載",
@@ -444,5 +505,5 @@
  "hist_days": 30,
  "model": "gemini-3.5-flash-lite",
  "errs": [],
- "updatedAt": "2026-12-14T14:34:34Z"
+ "updatedAt": "2026-12-14T20:37:26Z"
 }
