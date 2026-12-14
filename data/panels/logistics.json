@@ -120,36 +120,7 @@
    "chg": -0.29
   }
  ],
- "storms": [
-  {
-   "name": "BERTRAND",
-   "level": "Green",
-   "ll": [
-    67.83,
-    -14.6
-   ],
-   "from": "2026-12-03T06:00",
-   "to": "2026-12-13T18:00",
-   "sev": "Intense Tropical Cyclone (maximum wind speed of 243 km/h)",
-   "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=46&eventtype=TC",
-   "near": [],
-   "id": "1001353-46"
-  },
-  {
-   "name": "YANI",
-   "level": "Green",
-   "ll": [
-    -165.8,
-    -10.1
-   ],
-   "from": "2026-12-11T18:00",
-   "to": "2026-12-13T18:00",
-   "sev": "Hurricane/Typhoon > 74 mph (maximum wind speed of 148 km/h)",
-   "url": "https://www.gdacs.org/report.aspx?eventid=1001356&episodeid=5&eventtype=TC",
-   "near": [],
-   "id": "1001356-5"
-  }
- ],
+ "storms": [],
  "ports": [
   {
    "name": "上海洋山",
@@ -414,6 +385,14 @@
  "news": [
   {
    "source": "The Loadstar",
+   "title": "What to do when a buyer asks to pay in stablecoins",
+   "url": "https://theloadstar.com/what-to-do-when-a-buyer-asks-to-pay-in-stablecoins/",
+   "at": "2026-12-14T08:01:47+08:00",
+   "hot": false,
+   "zh": "當買家要求用穩定幣付款時該怎麼做"
+  },
+  {
+   "source": "The Loadstar",
    "title": "News in Brief Podcast | Week 49 | AI advantages and air cargo factors",
    "url": "https://theloadstar.com/news-in-brief-podcast-week-49-ai-advantages-and-air-cargo-factors/",
    "at": "2026-12-14T01:00:34+08:00",
@@ -595,18 +574,12 @@
    "at": "2026-12-11T19:25:08+08:00",
    "hot": false,
    "zh": "船商大举增产，新船下水潮涌现"
-  },
-  {
-   "source": "The Loadstar",
-   "title": "NYK Line top brass ‘not bracing for a slump’ – industry discipline rules",
-   "url": "https://theloadstar.com/nyk-line-top-brass-not-bracing-for-a-slump-industry-discipline-rules/",
-   "at": "2026-12-11T17:48:44+08:00",
-   "hot": false,
-   "zh": "日本郵船高層「未剉咧等景氣衰退」——產業紀律主導一切"
   }
  ],
  "threat": [],
- "errs": [],
+ "errs": [
+  "GDACS: ReadTimeout: HTTPSConnectionPool(host='www.gdacs.org', port=443): Read timed out. (read timeout=40)"
+ ],
  "src": "Drewry World Container Index（分航線）、Freightos FBX（只顯示變動，不顯示報價）、GDACS 全球熱帶氣旋（歐盟 JRC）、FreightWaves／Supply Chain Dive／The Loadstar",
- "updatedAt": "2026-12-13T23:05:15Z"
+ "updatedAt": "2026-12-14T00:14:48Z"
 }
