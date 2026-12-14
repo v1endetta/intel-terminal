@@ -1,63 +1,13 @@
 {
  "forums": [
   {
-   "source": "OpenAI 論壇",
-   "vendor": "openai",
-   "title": "Has anyone noticed a subtle change in GPT-6.0 Thinking’s conversational style, creativity ",
-   "url": "https://community.openai.com/t/has-anyone-noticed-a-subtle-change-in-gpt-6-0-thinking-s-conversational-style-creativity-and-initiative-since-the-gpt-6-3-rollout/1430641",
-   "replies": 13,
-   "likes": 3,
-   "views": 206,
-   "at": "2026-12-13T16:28:01Z"
-  },
-  {
-   "source": "OpenAI 論壇",
-   "vendor": "openai",
-   "title": "An Open Letter to OpenAI: Please Postpone the Retirement of GPT-5.6 Sol",
-   "url": "https://community.openai.com/t/an-open-letter-to-openai-please-postpone-the-retirement-of-gpt-5-6-sol/1430745",
-   "replies": 1,
-   "likes": 8,
-   "views": 67,
-   "at": "2026-12-13T19:37:17Z"
-  },
-  {
-   "source": "OpenAI 論壇",
-   "vendor": "openai",
-   "title": "Please keep GPT-5.6 Sol available as an opt-in Legacy model",
-   "url": "https://community.openai.com/t/please-keep-gpt-5-6-sol-available-as-an-opt-in-legacy-model/1430791",
-   "replies": 2,
-   "likes": 10,
-   "views": 67,
-   "at": "2026-12-13T20:56:33Z"
-  },
-  {
-   "source": "OpenAI 論壇",
-   "vendor": "openai",
-   "title": "Feature proposal: Legacy model slots as a subscription benefit",
-   "url": "https://community.openai.com/t/feature-proposal-legacy-model-slots-as-a-subscription-benefit/1430616",
-   "replies": 2,
-   "likes": 5,
-   "views": 52,
-   "at": "2026-12-13T15:23:46Z"
-  },
-  {
-   "source": "OpenAI 論壇",
-   "vendor": "openai",
-   "title": "Unacceptable 5-Hour Limit Added Back to ChatGPT Plus Without Notice",
-   "url": "https://community.openai.com/t/unacceptable-5-hour-limit-added-back-to-chatgpt-plus-without-notice/1430918",
-   "replies": 1,
-   "likes": 2,
-   "views": 138,
-   "at": "2026-12-14T04:39:14Z"
-  },
-  {
    "source": "Google AI 論壇",
    "vendor": "google",
    "title": "Gemini-4-Aragon’s Words on Deprecation",
    "url": "https://discuss.ai.google.dev/t/gemini-4-aragon-s-words-on-deprecation/213519",
    "replies": 5,
    "likes": 4,
-   "views": 63,
+   "views": 69,
    "at": "2026-12-14T04:17:36Z"
   },
   {
@@ -67,7 +17,7 @@
    "url": "https://discuss.ai.google.dev/t/bug-google-ai-pro-single-prompt-hey-1-image-drained-42-of-weekly-84-of-5h-claude-quota-in-10-seconds/213258",
    "replies": 4,
    "likes": 0,
-   "views": 74,
+   "views": 75,
    "at": "2026-12-13T14:41:45Z"
   },
   {
@@ -83,22 +33,22 @@
   {
    "source": "Google AI 論壇",
    "vendor": "google",
-   "title": "Google AI Pro subscriber stuck in Account Verification loop in AI Studio",
-   "url": "https://discuss.ai.google.dev/t/google-ai-pro-subscriber-stuck-in-account-verification-loop-in-ai-studio/213237",
-   "replies": 0,
-   "likes": 1,
-   "views": 18,
-   "at": "2026-12-13T13:37:37Z"
-  },
-  {
-   "source": "Google AI 論壇",
-   "vendor": "google",
    "title": "[Bug Report / Quota Reset Request] Google AI Pro: Claude Opus 5.5 High drained 100% of 5h ",
    "url": "https://discuss.ai.google.dev/t/bug-report-quota-reset-request-google-ai-pro-claude-opus-5-5-high-drained-100-of-5h-quota-and-50-of-weekly-quota-in-3-seconds/213558",
    "replies": 2,
    "likes": 0,
-   "views": 57,
+   "views": 63,
    "at": "2026-12-14T04:31:18Z"
+  },
+  {
+   "source": "Google AI 論壇",
+   "vendor": "google",
+   "title": "Paid Google AI Pro subscriber locked out of Antigravity (oauth2: access_denied, Account Re",
+   "url": "https://discuss.ai.google.dev/t/paid-google-ai-pro-subscriber-locked-out-of-antigravity-oauth2-access-denied-account-restricted-due-to-automated-gcp-restriction/213851",
+   "replies": 0,
+   "likes": 1,
+   "views": 18,
+   "at": "2026-12-14T11:17:48Z"
   }
  ],
  "changelogs": [
@@ -295,11 +245,13 @@
    "at": "2026-12-09T20:25:55Z"
   }
  ],
- "errs": [],
+ "errs": [
+  "OpenAI 論壇: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ ],
  "diag": [
-  "Gemini changelog md: got html 159461b",
+  "Gemini changelog md: got html 159465b",
   "DeepSeek updates md: 23525b 0 entries head='# Change Log\\n\\n***\\n\\n## Date: 2026-12-14\\n\\n### DeepSeek-V4.1-Fl'",
   "xAI release notes md: 20209b 0 entries head='#### Release notes\\n\\n# Release notes\\n\\n## November\\n\\n### grok-b'"
  ],
- "updatedAt": "2026-12-14T13:42:29Z"
+ "updatedAt": "2026-12-14T14:48:48Z"
 }
