@@ -53,37 +53,74 @@
    ]
   }
  },
- "fbx": [],
- "storms": [
+ "fbx": [
   {
-   "name": "BERTRAND",
-   "level": "Green",
-   "ll": [
-    67.55,
-    -17.05
-   ],
-   "from": "2026-12-03T06:00",
-   "to": "2026-12-14T12:00",
-   "sev": "Intense Tropical Cyclone (maximum wind speed of 243 km/h)",
-   "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=49&eventtype=TC",
-   "near": [],
-   "id": "1001353-49"
+   "code": "FBX",
+   "name": "全球綜合",
+   "chg": 1.61
   },
   {
-   "name": "YANI",
-   "level": "Green",
-   "ll": [
-    -165.4,
-    -10.5
-   ],
-   "from": "2026-12-11T18:00",
-   "to": "2026-12-14T06:00",
-   "sev": "Hurricane/Typhoon > 74 mph (maximum wind speed of 157 km/h)",
-   "url": "https://www.gdacs.org/report.aspx?eventid=1001356&episodeid=6&eventtype=TC",
-   "near": [],
-   "id": "1001356-6"
+   "code": "FBX01",
+   "name": "中國→美西",
+   "chg": -2.93
+  },
+  {
+   "code": "FBX02",
+   "name": "美西→中國",
+   "chg": -6.2
+  },
+  {
+   "code": "FBX03",
+   "name": "中國→美東",
+   "chg": -1.97
+  },
+  {
+   "code": "FBX04",
+   "name": "美東→中國",
+   "chg": 1.34
+  },
+  {
+   "code": "FBX11",
+   "name": "中國→北歐",
+   "chg": 9.32
+  },
+  {
+   "code": "FBX12",
+   "name": "北歐→中國",
+   "chg": -3.55
+  },
+  {
+   "code": "FBX13",
+   "name": "中國→地中海",
+   "chg": 5.5
+  },
+  {
+   "code": "FBX14",
+   "name": "地中海→中國",
+   "chg": 79.81
+  },
+  {
+   "code": "FBX21",
+   "name": "美東→北歐",
+   "chg": -11.28
+  },
+  {
+   "code": "FBX22",
+   "name": "北歐→美東",
+   "chg": -0.56
+  },
+  {
+   "code": "FBX24",
+   "name": "北歐→南美東",
+   "chg": -13.37
+  },
+  {
+   "code": "FBX26",
+   "name": "北歐→南美西",
+   "chg": -0.29
   }
  ],
+ "storms": [],
  "ports": [
   {
    "name": "上海洋山",
@@ -347,6 +384,22 @@
  ],
  "news": [
   {
+   "source": "Supply Chain Dive",
+   "title": "Manufacturers’ Q4 outlook improves, but cost pressures remain",
+   "url": "https://www.supplychaindive.com/news/manufacturers-q4-outlook-improves-but-cost-pressures-remain/876803/",
+   "at": "2026-12-14T23:03:00+08:00",
+   "hot": false,
+   "zh": "製造業第4季展望改善，但成本壓力仍在"
+  },
+  {
+   "source": "FreightWaves",
+   "title": "Airline cargo agent AGI to pay $1.8M for wage theft, OSHA violations",
+   "url": "https://www.freightwaves.com/news/airline-cargo-agent-agi-to-pay-1-8m-for-wage-theft-osha-violations",
+   "at": "2026-12-14T22:54:50+08:00",
+   "hot": false,
+   "zh": "航空貨運代理商AGI因涉嫌剝奪工資與違反職業安全，將支付180萬美元罰款"
+  },
+  {
    "source": "FreightWaves",
    "title": "US shut out of Panama Canal’s $2.6B container terminals plan",
    "url": "https://www.freightwaves.com/news/us-shut-out-of-panama-canals-2-6b-terminals-plan",
@@ -521,28 +574,12 @@
    "at": "2026-12-11T23:48:49+08:00",
    "hot": false,
    "zh": "Passport Global在母公司協助下將收購英國電商貨運商"
-  },
-  {
-   "source": "FreightWaves",
-   "title": "US-Mexico trade surges 33% to record $103.7B in October",
-   "url": "https://www.freightwaves.com/news/us-mexico-trade-surges-33-to-record-103-7b-in-october",
-   "at": "2026-12-11T23:45:19+08:00",
-   "hot": true,
-   "zh": "美墨貿易10月激增33%至創紀錄的1,037億美元"
-  },
-  {
-   "source": "FreightWaves",
-   "title": "Global container volumes hit record 17.89M TEUs in October, up 5.5% for the year",
-   "url": "https://www.freightwaves.com/news/global-container-volumes-hit-record-17-89m-teus-in-october-up-5-5-for-the-year",
-   "at": "2026-12-11T23:30:27+08:00",
-   "hot": false,
-   "zh": "全球貨櫃量10月達創紀錄的1,789萬TEU，全年成長5.5%"
   }
  ],
  "threat": [],
  "errs": [
-  "FBX：頁面格式變了，沒抓到數字"
+  "GDACS: ReadTimeout: HTTPSConnectionPool(host='www.gdacs.org', port=443): Read timed out. (read timeout=40)"
  ],
  "src": "Drewry World Container Index（分航線）、Freightos FBX（只顯示變動，不顯示報價）、GDACS 全球熱帶氣旋（歐盟 JRC）、FreightWaves／Supply Chain Dive／The Loadstar",
- "updatedAt": "2026-12-14T14:48:48Z"
+ "updatedAt": "2026-12-14T15:50:06Z"
 }
