@@ -120,36 +120,7 @@
    "chg": -0.29
   }
  ],
- "storms": [
-  {
-   "name": "BERTRAND",
-   "level": "Green",
-   "ll": [
-    67.53,
-    -16.05
-   ],
-   "from": "2026-12-03T06:00",
-   "to": "2026-12-14T06:00",
-   "sev": "Intense Tropical Cyclone (maximum wind speed of 243 km/h)",
-   "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=48&eventtype=TC",
-   "near": [],
-   "id": "1001353-48"
-  },
-  {
-   "name": "YANI",
-   "level": "Green",
-   "ll": [
-    -165.4,
-    -10.5
-   ],
-   "from": "2026-12-11T18:00",
-   "to": "2026-12-14T06:00",
-   "sev": "Hurricane/Typhoon > 74 mph (maximum wind speed of 157 km/h)",
-   "url": "https://www.gdacs.org/report.aspx?eventid=1001356&episodeid=6&eventtype=TC",
-   "near": [],
-   "id": "1001356-6"
-  }
- ],
+ "storms": [],
  "ports": [
   {
    "name": "上海洋山",
@@ -413,6 +384,14 @@
  ],
  "news": [
   {
+   "source": "The Loadstar",
+   "title": "Freighters do the heavy lifting, but narrowbodies gain on transatlantic",
+   "url": "https://theloadstar.com/freighters-do-the-heavy-lifting-but-narrowbodies-gain-on-transatlantic/",
+   "at": "2026-12-14T19:20:20+08:00",
+   "hot": false,
+   "zh": "廣體貨機扛重 狹體機攻大西洋航線"
+  },
+  {
    "source": "Supply Chain Dive",
    "title": "High visibility. Minimal disruption. New pilot shows promise for supply chains.",
    "url": "https://www.supplychaindive.com/spons/high-visibility-minimal-disruption-new-pilot-shows-promise-for-supply-cha/876522/",
@@ -595,18 +574,12 @@
    "at": "2026-12-11T19:54:18+08:00",
    "hot": true,
    "zh": "卡车司机怒火升高，Transnet力拼开普敦港周一恢复营运"
-  },
-  {
-   "source": "The Loadstar",
-   "title": "Demand the greatest threat to airlines serving Asia-Europe in 2027",
-   "url": "https://theloadstar.com/demand-the-greatest-threat-to-airlines-serving-asia-europe-in-2027/",
-   "at": "2026-12-11T19:43:11+08:00",
-   "hot": false,
-   "zh": "需求恐成2027年亚欧航线航空公司的最大威胁"
   }
  ],
  "threat": [],
- "errs": [],
+ "errs": [
+  "GDACS: ReadTimeout: HTTPSConnectionPool(host='www.gdacs.org', port=443): Read timed out. (read timeout=40)"
+ ],
  "src": "Drewry World Container Index（分航線）、Freightos FBX（只顯示變動，不顯示報價）、GDACS 全球熱帶氣旋（歐盟 JRC）、FreightWaves／Supply Chain Dive／The Loadstar",
- "updatedAt": "2026-12-14T10:10:47Z"
+ "updatedAt": "2026-12-14T11:22:05Z"
 }
