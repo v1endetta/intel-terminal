@@ -76,17 +76,24 @@
  "intl": [
   {
    "source": "Guardian",
-   "title": "EU split over Russian tourism ban – Europe live",
-   "url": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates",
-   "at": "2026-12-14T14:33:33Z",
+   "title": "Putin to address G20 by video link but will not speak about Ukraine – latest updates",
+   "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
+   "at": "2026-12-14T14:58:11Z",
    "sec": "World news"
   },
   {
    "source": "Guardian",
-   "title": "Putin to address G20 by video link but will not speak about Ukraine – latest updates",
-   "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
-   "at": "2026-12-14T14:24:52Z",
+   "title": "EU split over Russian tourism ban – Europe live",
+   "url": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates",
+   "at": "2026-12-14T14:49:22Z",
    "sec": "World news"
+  },
+  {
+   "source": "Guardian",
+   "title": "Investment platform AJ Bell hit by cyber-attack – business live",
+   "url": "https://www.theguardian.com/business/live/2026/dec/14/bp-exits-north-sea-deal-meta-outages-facebook-instagram-whatsapp-latest-news-updates",
+   "at": "2026-12-14T14:40:51Z",
+   "sec": "Business"
   },
   {
    "source": "BBC",
@@ -113,13 +120,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks",
    "at": "2026-12-14T14:07:45Z",
    "sec": "World news"
-  },
-  {
-   "source": "Guardian",
-   "title": "Investment platform AJ Bell hit by cyber-attack – business live",
-   "url": "https://www.theguardian.com/business/live/2026/dec/14/bp-exits-north-sea-deal-meta-outages-facebook-instagram-whatsapp-latest-news-updates",
-   "at": "2026-12-14T14:00:54Z",
-   "sec": "Business"
   },
   {
    "source": "Guardian",
@@ -729,15 +729,14 @@
   "hot": [
    {
     "term": "Anthropic",
-    "n": 6,
-    "src": 6,
+    "n": 5,
+    "src": 5,
     "sources": [
      "Anthropic",
      "INSIDE",
      "PTT",
      "加密城市CryptoCi",
-     "經濟日報",
-     "鉅亨網"
+     "經濟日報"
     ],
     "sample": {
      "title": "Anthropic 執行長：旗下沒有任何 AI 模型危險到不宜發布 | 國際焦點 | 國際",
@@ -809,7 +808,7 @@
     "hot": true
    },
    {
-    "term": "協會啟動",
+    "term": "會啟動團",
     "n": 3,
     "src": 3,
     "sources": [
@@ -886,7 +885,7 @@
   ]
  },
  "errs": [
-  "gdelt: RuntimeError: gdelt empty"
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
  ],
- "updatedAt": "2026-12-14T14:34:34Z"
+ "updatedAt": "2026-12-14T14:56:11Z"
 }
