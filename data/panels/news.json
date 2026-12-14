@@ -76,6 +76,13 @@
  "intl": [
   {
    "source": "Guardian",
+   "title": " Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88",
+   "url": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88",
+   "at": "2026-12-14T01:24:02Z",
+   "sec": "World news"
+  },
+  {
+   "source": "Guardian",
    "title": "Ukraine war briefing: Zelenskyy warns G20 leaders against welcoming Putin back into the fo",
    "url": "https://www.theguardian.com/world/2026/dec/14/ukraine-war-briefing-zelenskyy-warns-g20-leaders-against-welcoming-putin-back-into-the-fold",
    "at": "2026-12-14T00:38:30Z",
@@ -144,13 +151,6 @@
    "title": "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosives factory – as i",
    "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
    "at": "2026-12-13T15:59:39Z",
-   "sec": "World news"
-  },
-  {
-   "source": "Guardian",
-   "title": "Benjamin Netanyahu endorses violent, racist Israeli anti-government protest ",
-   "url": "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest",
-   "at": "2026-12-13T15:54:54Z",
    "sec": "World news"
   }
  ],
@@ -650,10 +650,10 @@
     30,
     14,
     34,
-    28,
+    27,
     8,
-    21,
-    6
+    22,
+    7
    ],
    "days7": [
     "2026-12-08",
@@ -817,6 +817,20 @@
     "hot": true
    },
    {
+    "term": "G20",
+    "n": 4,
+    "src": 2,
+    "sources": [
+     "Guardian",
+     "中央社"
+    ],
+    "sample": {
+     "title": "白宮：越南將取消多項美農工產品關稅　預計G20場邊簽協議",
+     "url": "https://www.cna.com.tw/news/aopl/202612140005.aspx"
+    },
+    "hot": false
+   },
+   {
     "term": "Serbia",
     "n": 3,
     "src": 2,
@@ -846,20 +860,6 @@
     "hot": false
    },
    {
-    "term": "G20",
-    "n": 3,
-    "src": 2,
-    "sources": [
-     "Guardian",
-     "中央社"
-    ],
-    "sample": {
-     "title": "白宮：越南將取消多項美農工產品關稅　預計G20場邊簽協議",
-     "url": "https://www.cna.com.tw/news/aopl/202612140005.aspx"
-    },
-    "hot": false
-   },
-   {
     "term": "Anthropic",
     "n": 2,
     "src": 2,
@@ -876,7 +876,7 @@
   ]
  },
  "errs": [
-  "gdelt: RuntimeError: gdelt empty"
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
  ],
- "updatedAt": "2026-12-14T01:19:53Z"
+ "updatedAt": "2026-12-14T01:40:23Z"
 }
