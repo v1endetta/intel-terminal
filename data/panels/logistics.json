@@ -120,7 +120,36 @@
    "chg": -0.29
   }
  ],
- "storms": [],
+ "storms": [
+  {
+   "name": "BERTRAND",
+   "level": "Green",
+   "ll": [
+    67.37,
+    -17.86
+   ],
+   "from": "2026-12-03T06:00",
+   "to": "2026-12-14T18:00",
+   "sev": "Tropical Cyclone (maximum wind speed of 243 km/h)",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=50&eventtype=TC",
+   "near": [],
+   "id": "1001353-50"
+  },
+  {
+   "name": "YANI",
+   "level": "Green",
+   "ll": [
+    -165.4,
+    -10.5
+   ],
+   "from": "2026-12-11T18:00",
+   "to": "2026-12-14T06:00",
+   "sev": "Hurricane/Typhoon > 74 mph (maximum wind speed of 157 km/h)",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1001356&episodeid=6&eventtype=TC",
+   "near": [],
+   "id": "1001356-6"
+  }
+ ],
  "ports": [
   {
    "name": "上海洋山",
@@ -385,6 +414,14 @@
  "news": [
   {
    "source": "FreightWaves",
+   "title": "Kodiak launches first driverless highway service with IKEA",
+   "url": "https://www.freightwaves.com/news/kodiak-ikea-driverless-highway-launch",
+   "at": "2026-12-15T06:01:19+08:00",
+   "hot": false,
+   "zh": "柯迪亞克（Kodiak）攜手 IKEA 推出首個無人駕駛高速公路物流服務"
+  },
+  {
+   "source": "FreightWaves",
    "title": "Boeing wins tentative 777-8 order from Uzbekistan’s My Freighter",
    "url": "https://www.freightwaves.com/news/boeing-wins-tentative-777-8-order-from-uzbekistans-my-freighter",
    "at": "2026-12-15T05:10:18+08:00",
@@ -480,14 +517,6 @@
    "zh": "德國將依據赫伯羅德修正後的報價，為新齊姆提供國家擔保"
   },
   {
-   "source": "FreightWaves",
-   "title": "Can Freight Brokers Survive Another Nuclear Verdict?",
-   "url": "https://www.freightwaves.com/news/can-freight-brokers-survive-another-nuclear-verdict",
-   "at": "2026-12-15T00:01:29+08:00",
-   "hot": false,
-   "zh": "貨運經紀商能挺過另一次天價懲罰性判決嗎？"
-  },
-  {
    "source": "Supply Chain Dive",
    "title": "Manufacturers’ Q4 outlook improves, but cost pressures remain",
    "url": "https://www.supplychaindive.com/news/manufacturers-q4-outlook-improves-but-cost-pressures-remain/876803/",
@@ -577,9 +606,7 @@
   }
  ],
  "threat": [],
- "errs": [
-  "GDACS: ReadTimeout: HTTPSConnectionPool(host='www.gdacs.org', port=443): Read timed out. (read timeout=40)"
- ],
+ "errs": [],
  "src": "Drewry World Container Index（分航線）、Freightos FBX（只顯示變動，不顯示報價）、GDACS 全球熱帶氣旋（歐盟 JRC）、FreightWaves／Supply Chain Dive／The Loadstar",
- "updatedAt": "2026-12-14T21:17:40Z"
+ "updatedAt": "2026-12-14T22:23:02Z"
 }
