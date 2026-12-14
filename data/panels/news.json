@@ -75,17 +75,17 @@
  ],
  "intl": [
   {
+   "source": "BBC",
+   "title": "39 dead in earthquake in north-west China - state media",
+   "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-14T02:39:43Z"
+  },
+  {
    "source": "Guardian",
    "title": "Woolworths suffers $180m hit after cyber-attack as supermarket warns of further losses ",
    "url": "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses",
    "at": "2026-12-14T02:23:11Z",
    "sec": "Business"
-  },
-  {
-   "source": "BBC",
-   "title": "16 dead in earthquake in north-west China - state media",
-   "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-14T02:22:57Z"
   },
   {
    "source": "Guardian",
@@ -648,10 +648,10 @@
     29,
     15,
     30,
-    26,
+    27,
     8,
     23,
-    15
+    16
    ],
    "days7": [
     "2026-12-08",
@@ -883,7 +883,7 @@
   ]
  },
  "errs": [
-  "gdelt: RuntimeError: gdelt empty"
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
  ],
- "updatedAt": "2026-12-14T02:37:07Z"
+ "updatedAt": "2026-12-14T02:54:38Z"
 }
