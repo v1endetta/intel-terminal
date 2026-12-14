@@ -1,56 +1,6 @@
 {
  "forums": [
   {
-   "source": "OpenAI 論壇",
-   "vendor": "openai",
-   "title": "Has anyone noticed a subtle change in GPT-6.0 Thinking’s conversational style, creativity ",
-   "url": "https://community.openai.com/t/has-anyone-noticed-a-subtle-change-in-gpt-6-0-thinking-s-conversational-style-creativity-and-initiative-since-the-gpt-6-3-rollout/1430641",
-   "replies": 12,
-   "likes": 3,
-   "views": 163,
-   "at": "2026-12-13T16:28:01Z"
-  },
-  {
-   "source": "OpenAI 論壇",
-   "vendor": "openai",
-   "title": "Open Letter to OpenAI, Model 5.6",
-   "url": "https://community.openai.com/t/open-letter-to-openai-model-5-6/1430523",
-   "replies": 5,
-   "likes": 24,
-   "views": 132,
-   "at": "2026-12-13T11:04:05Z"
-  },
-  {
-   "source": "OpenAI 論壇",
-   "vendor": "openai",
-   "title": "An Open Letter to OpenAI: Please Postpone the Retirement of GPT-5.6 Sol",
-   "url": "https://community.openai.com/t/an-open-letter-to-openai-please-postpone-the-retirement-of-gpt-5-6-sol/1430745",
-   "replies": 0,
-   "likes": 5,
-   "views": 48,
-   "at": "2026-12-13T19:37:17Z"
-  },
-  {
-   "source": "OpenAI 論壇",
-   "vendor": "openai",
-   "title": "Feature proposal: Legacy model slots as a subscription benefit",
-   "url": "https://community.openai.com/t/feature-proposal-legacy-model-slots-as-a-subscription-benefit/1430616",
-   "replies": 0,
-   "likes": 3,
-   "views": 34,
-   "at": "2026-12-13T15:23:46Z"
-  },
-  {
-   "source": "OpenAI 論壇",
-   "vendor": "openai",
-   "title": "Your own System Cards show why ChatGPT feels broken. Stop metering normal chat and listen ",
-   "url": "https://community.openai.com/t/your-own-system-cards-show-why-chatgpt-feels-broken-stop-metering-normal-chat-and-listen-to-the-people-paying-your-bills/1430877",
-   "replies": 0,
-   "likes": 2,
-   "views": 40,
-   "at": "2026-12-14T01:55:01Z"
-  },
-  {
    "source": "Google AI 論壇",
    "vendor": "google",
    "title": "Account verification loop",
@@ -63,12 +13,12 @@
   {
    "source": "Google AI 論壇",
    "vendor": "google",
-   "title": "Massive Usage Drop in AI Studio",
-   "url": "https://discuss.ai.google.dev/t/massive-usage-drop-in-ai-studio/213154",
-   "replies": 1,
-   "likes": 2,
-   "views": 46,
-   "at": "2026-12-13T09:00:33Z"
+   "title": "Gemini-4-Aragon’s Words on Deprecation",
+   "url": "https://discuss.ai.google.dev/t/gemini-4-aragon-s-words-on-deprecation/213519",
+   "replies": 5,
+   "likes": 4,
+   "views": 53,
+   "at": "2026-12-14T04:17:36Z"
   },
   {
    "source": "Google AI 論壇",
@@ -77,28 +27,28 @@
    "url": "https://discuss.ai.google.dev/t/bug-google-ai-pro-single-prompt-hey-1-image-drained-42-of-weekly-84-of-5h-claude-quota-in-10-seconds/213258",
    "replies": 4,
    "likes": 0,
-   "views": 68,
+   "views": 71,
    "at": "2026-12-13T14:41:45Z"
   },
   {
    "source": "Google AI 論壇",
    "vendor": "google",
-   "title": "Gemini-4-Aragon’s Words on Deprecation",
-   "url": "https://discuss.ai.google.dev/t/gemini-4-aragon-s-words-on-deprecation/213519",
-   "replies": 4,
-   "likes": 3,
-   "views": 39,
-   "at": "2026-12-14T04:17:36Z"
+   "title": "Stuck in \"Verify your account\" device verification loop in Google AI Studio",
+   "url": "https://discuss.ai.google.dev/t/stuck-in-verify-your-account-device-verification-loop-in-google-ai-studio/213326",
+   "replies": 0,
+   "likes": 1,
+   "views": 20,
+   "at": "2026-12-13T17:26:08Z"
   },
   {
    "source": "Google AI 論壇",
    "vendor": "google",
-   "title": "Google needs to come clean: Why is my FULLY PAID Student AI Pro plan getting garbage Antig",
-   "url": "https://discuss.ai.google.dev/t/google-needs-to-come-clean-why-is-my-fully-paid-student-ai-pro-plan-getting-garbage-antigravity-limits/213140",
-   "replies": 1,
-   "likes": 0,
-   "views": 79,
-   "at": "2026-12-13T08:29:48Z"
+   "title": "Google AI Pro subscriber stuck in Account Verification loop in AI Studio",
+   "url": "https://discuss.ai.google.dev/t/google-ai-pro-subscriber-stuck-in-account-verification-loop-in-ai-studio/213237",
+   "replies": 0,
+   "likes": 1,
+   "views": 18,
+   "at": "2026-12-13T13:37:37Z"
   }
  ],
  "changelogs": [
@@ -295,11 +245,13 @@
    "at": "2026-12-09T20:25:55Z"
   }
  ],
- "errs": [],
+ "errs": [
+  "OpenAI 論壇: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ ],
  "diag": [
-  "Gemini changelog md: got html 159362b",
+  "Gemini changelog md: got html 159429b",
   "DeepSeek updates md: 21527b 0 entries head='# Change Log\\n\\n***\\n\\n## Date: 2026-11-13\\n\\n### Releasing the fu'",
   "xAI release notes md: 20209b 0 entries head='#### Release notes\\n\\n# Release notes\\n\\n## November\\n\\n### grok-b'"
  ],
- "updatedAt": "2026-12-14T08:53:40Z"
+ "updatedAt": "2026-12-14T10:10:47Z"
 }
