@@ -53,103 +53,8 @@
    ]
   }
  },
- "fbx": [
-  {
-   "code": "FBX",
-   "name": "全球綜合",
-   "chg": 1.61
-  },
-  {
-   "code": "FBX01",
-   "name": "中國→美西",
-   "chg": -2.93
-  },
-  {
-   "code": "FBX02",
-   "name": "美西→中國",
-   "chg": -6.2
-  },
-  {
-   "code": "FBX03",
-   "name": "中國→美東",
-   "chg": -1.97
-  },
-  {
-   "code": "FBX04",
-   "name": "美東→中國",
-   "chg": 1.34
-  },
-  {
-   "code": "FBX11",
-   "name": "中國→北歐",
-   "chg": 9.32
-  },
-  {
-   "code": "FBX12",
-   "name": "北歐→中國",
-   "chg": -3.55
-  },
-  {
-   "code": "FBX13",
-   "name": "中國→地中海",
-   "chg": 5.5
-  },
-  {
-   "code": "FBX14",
-   "name": "地中海→中國",
-   "chg": 79.81
-  },
-  {
-   "code": "FBX21",
-   "name": "美東→北歐",
-   "chg": -11.28
-  },
-  {
-   "code": "FBX22",
-   "name": "北歐→美東",
-   "chg": -0.56
-  },
-  {
-   "code": "FBX24",
-   "name": "北歐→南美東",
-   "chg": -13.37
-  },
-  {
-   "code": "FBX26",
-   "name": "北歐→南美西",
-   "chg": -0.29
-  }
- ],
- "storms": [
-  {
-   "name": "BERTRAND",
-   "level": "Green",
-   "ll": [
-    67.63,
-    -19.9
-   ],
-   "from": "2026-12-03T06:00",
-   "to": "2026-12-15T06:00",
-   "sev": "Tropical Cyclone (maximum wind speed of 243 km/h)",
-   "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=52&eventtype=TC",
-   "near": [],
-   "id": "1001353-52"
-  },
-  {
-   "name": "YANI",
-   "level": "Green",
-   "ll": [
-    -165.8,
-    -11.3
-   ],
-   "from": "2026-12-11T18:00",
-   "to": "2026-12-15T06:00",
-   "sev": "Hurricane/Typhoon > 74 mph (maximum wind speed of 157 km/h)",
-   "url": "https://www.gdacs.org/report.aspx?eventid=1001356&episodeid=8&eventtype=TC",
-   "near": [],
-   "id": "1001356-8"
-  }
- ],
+ "fbx": [],
+ "storms": [],
  "ports": [
   {
    "name": "上海洋山",
@@ -414,6 +319,14 @@
  "news": [
   {
    "source": "The Loadstar",
+   "title": "Contracts 2027: shippers need to weigh the price of unreliable shipping",
+   "url": "https://theloadstar.com/contracts-2027-shippers-need-to-weigh-the-price-of-unreliable-shipping/",
+   "at": "2026-12-15T19:53:53+08:00",
+   "hot": true,
+   "zh": "2027年合約：貨主得衡量不穩定航運的代價"
+  },
+  {
+   "source": "The Loadstar",
    "title": "Röhlig Logistics brings together ‘digital and technology teams under cargonerds’",
    "url": "https://theloadstar.com/rohlig-logistics-brings-together-digital-and-technology-teams-under-cargonerds/",
    "at": "2026-12-15T15:53:56+08:00",
@@ -518,11 +431,11 @@
   },
   {
    "source": "The Loadstar",
-   "title": "Germany to provide state guarantee to New Zim under Hapag’s revised offer",
+   "title": "Germany promises state guarantee to New Zim in Hapag’s revised offer",
    "url": "https://theloadstar.com/germany-to-provide-state-guarantee-to-new-zim-under-hapags-revised-offer/",
    "at": "2026-12-15T00:38:13+08:00",
    "hot": false,
-   "zh": "德國將依據赫伯羅德修正後的報價，為新齊姆提供國家擔保"
+   "zh": "德國同意針對赫鼎聯運修正案中的新齊姆提供國家擔保"
   },
   {
    "source": "Supply Chain Dive",
@@ -595,18 +508,13 @@
    "at": "2026-12-14T18:00:00+08:00",
    "hot": true,
    "zh": "高能見度、低干擾，供應鏈新試點計畫展現成效"
-  },
-  {
-   "source": "The Loadstar",
-   "title": "What to do when a buyer asks to pay in stablecoins",
-   "url": "https://theloadstar.com/what-to-do-when-a-buyer-asks-to-pay-in-stablecoins/",
-   "at": "2026-12-14T08:01:47+08:00",
-   "hot": false,
-   "zh": "當買家要求用穩定幣付款時該怎麼做"
   }
  ],
  "threat": [],
- "errs": [],
+ "errs": [
+  "FBX：頁面格式變了，沒抓到數字",
+  "GDACS: ReadTimeout: HTTPSConnectionPool(host='www.gdacs.org', port=443): Read timed out. (read timeout=40)"
+ ],
  "src": "Drewry World Container Index（分航線）、Freightos FBX（只顯示變動，不顯示報價）、GDACS 全球熱帶氣旋（歐盟 JRC）、FreightWaves／Supply Chain Dive／The Loadstar",
- "updatedAt": "2026-12-15T10:43:55Z"
+ "updatedAt": "2026-12-15T12:01:18Z"
 }
