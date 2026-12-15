@@ -1367,6 +1367,18 @@
    "routine": false
   },
   {
+   "code": "1414",
+   "name": "東和",
+   "mk": "上市",
+   "date": "2026-12-16",
+   "time": "14:00",
+   "place": "臺南市麻豆區埤頭里工業路227號",
+   "summary": "公司營運概況說明",
+   "ind": "紡織纖維",
+   "cons": true,
+   "routine": false
+  },
+  {
    "code": "1789",
    "name": "神隆",
    "mk": "上市",
@@ -1446,6 +1458,18 @@
    "time": "14:30",
    "place": "線上法說會",
    "summary": "本公司受邀參加群益金鼎證券舉辦之線上法人說明會，說明本公司財務及業務相關資訊。",
+   "ind": "生技醫療業",
+   "cons": true,
+   "routine": true
+  },
+  {
+   "code": "4127",
+   "name": "天良",
+   "mk": "上櫃",
+   "date": "2026-12-16",
+   "time": "14:30",
+   "place": "線上法說會",
+   "summary": "本公司受邀參加華南永昌證券所舉辦之「線上法人說明會」，說明營運概況。",
    "ind": "生技醫療業",
    "cons": true,
    "routine": true
@@ -1581,18 +1605,6 @@
    "ind": "電子通路業",
    "cons": false,
    "routine": true
-  },
-  {
-   "code": "2724",
-   "name": "藝舍-KY",
-   "mk": "上櫃",
-   "date": "2026-12-16",
-   "time": "15:00",
-   "place": "https://cathay.webex.co…",
-   "summary": "(1)本公司受邀參加國泰綜合證券舉辦之線上法人說明會，說明本公司營運概況。 (2)活動諮詢：國泰綜合證券 杜副理，電話：02-7712-3961，E-mail：leo.du@cathaysec.com.tw。",
-   "ind": "其他",
-   "cons": false,
-   "routine": false
   },
   {
    "code": "3093",
@@ -1891,6 +1903,18 @@
    "place": "線上座談會",
    "summary": "本公司受邀參加第一金證券舉辦之線上座談會，說明本公司營運概況。",
    "ind": "半導體業",
+   "cons": false,
+   "routine": true
+  },
+  {
+   "code": "3066",
+   "name": "李洲",
+   "mk": "上櫃",
+   "date": "2026-12-17",
+   "time": "14:00",
+   "place": "線上法說會",
+   "summary": "本公司受邀參加群益金鼎證券舉辦之線上法說會",
+   "ind": "光電業",
    "cons": false,
    "routine": true
   },
@@ -2253,34 +2277,12 @@
    "ind": "電子零組件業",
    "cons": false,
    "routine": true
-  },
-  {
-   "code": "3708",
-   "name": "上緯投控",
-   "mk": "上市",
-   "date": "2026-12-21",
-   "time": "14:00",
-   "place": "台北市中正區重慶南路一段2號12F (台開金融…",
-   "summary": "主要向投資人說明本公司營運概況、財務、業務狀況及未來展望",
-   "ind": "綠能環保",
-   "cons": false,
-   "routine": false
-  },
-  {
-   "code": "3213",
-   "name": "茂訊",
-   "mk": "上櫃",
-   "date": "2026-12-21",
-   "time": "14:00",
-   "place": "Webex線上會議",
-   "summary": "本公司受國票綜合證券邀請，參加WEBEX線上法人說明會",
-   "ind": "電腦及週邊設備業",
-   "cons": false,
-   "routine": true
   }
  ],
- "conf_n": 141,
+ "conf_n": 143,
  "src": "證交所／櫃買中心 OpenAPI（公開申購、申請上市櫃、經營權及營業範圍異動專區）＋ 公開資訊觀測站 法人說明會一覽表",
- "errs": [],
- "updatedAt": "2026-12-14T21:00:43Z"
+ "errs": [
+  "法說會上市1月: ReadTimeout: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Read timed out. (read timeout=60)"
+ ],
+ "updatedAt": "2026-12-15T03:03:38Z"
 }
