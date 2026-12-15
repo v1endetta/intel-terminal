@@ -1,28 +1,39 @@
 {
  "label": "排行（做）× 討論（說）",
- "line": "這幾天台灣消費者聚焦於演唱會搶票、熱門電影票房續作、AI應用話題與年末節慶生活風格選品。",
+ "line": "這幾天台灣消費者聚焦於AI應用工具、熱門影視票房新作與年末交換禮物採購潮流。",
  "topics": [
   {
-   "name": "Netflix",
-   "q": "Netflix",
-   "cat": "影視",
+   "name": "Muse from Meta",
+   "q": "Muse from Meta",
+   "cat": "App",
    "do": [
     {
-     "src": "Netflix 影集",
-     "name": "Our Blues",
-     "how": "上榜第 1 週、第 1 名"
+     "src": "App 下載",
+     "name": "Muse from Meta",
+     "how": "新進榜第 1 名"
     }
    ],
-   "talk": [],
-   "y": 1.0,
-   "news7": 95,
-   "news_p7": 5,
-   "news_capped": true,
-   "mentions": {},
-   "x": 0.99,
+   "talk": [
+    {
+     "src": "時尚媒體",
+     "title": "Google正面迎戰Meta Muse！「Gemini Agent」登場：功能、使用方式一次看"
+    }
+   ],
+   "y": 0.9,
+   "news7": 38,
+   "news_p7": 2,
+   "news_capped": false,
+   "social": {
+    "Threads": 0,
+    "Dcard": 4
+   },
+   "mentions": {
+    "時尚媒體": 1
+   },
+   "x": 1.0,
    "talk_trend": "up",
-   "days": 2,
-   "first": "2026-11-19",
+   "days": 4,
+   "first": "2026-12-11",
    "quad": "hit"
   },
   {
@@ -38,8 +49,8 @@
    ],
    "talk": [],
    "y": 0.87,
-   "news7": 32,
-   "news_p7": 26,
+   "news7": 28,
+   "news_p7": 27,
    "news_capped": false,
    "social": {
     "Threads": 72,
@@ -54,8 +65,8 @@
   },
   {
    "name": "A-Lin",
-   "q": "A-Lin",
-   "cat": "人物",
+   "q": "A-Lin 五月天 後來的我們",
+   "cat": "音樂",
    "do": [
     {
      "src": "YouTube 熱門",
@@ -65,45 +76,18 @@
    ],
    "talk": [],
    "y": 0.8,
-   "news7": 64,
-   "news_p7": 36,
-   "news_capped": true,
+   "news7": 53,
+   "news_p7": 0,
+   "news_capped": false,
    "social": {
     "Threads": 0.3,
     "Dcard": 3
    },
    "mentions": {},
-   "x": 1.0,
+   "x": 0.97,
    "talk_trend": "up",
    "days": 7,
    "first": "2026-12-09",
-   "quad": "hit"
-  },
-  {
-   "name": "Muse from Meta",
-   "q": "Muse from Meta",
-   "cat": "App",
-   "do": [
-    {
-     "src": "App 下載",
-     "name": "Muse from Meta",
-     "how": "新進榜第 1 名"
-    }
-   ],
-   "talk": [],
-   "y": 0.9,
-   "news7": 37,
-   "news_p7": 2,
-   "news_capped": false,
-   "social": {
-    "Threads": 0,
-    "Dcard": 4
-   },
-   "mentions": {},
-   "x": 0.89,
-   "talk_trend": "up",
-   "days": 4,
-   "first": "2026-12-11",
    "quad": "hit"
   },
   {
@@ -119,8 +103,8 @@
    ],
    "talk": [],
    "y": 0.75,
-   "news7": 74,
-   "news_p7": 26,
+   "news7": 75,
+   "news_p7": 25,
    "news_capped": true,
    "social": {
     "Threads": 96,
@@ -134,8 +118,31 @@
    "quad": "hit"
   },
   {
+   "name": "我們的藍調時光",
+   "q": "我們的藍調時光 影集",
+   "cat": "影視",
+   "do": [
+    {
+     "src": "Netflix 影集",
+     "name": "Our Blues",
+     "how": "上榜第 1 週、第 1 名"
+    }
+   ],
+   "talk": [],
+   "y": 1.0,
+   "news7": 26,
+   "news_p7": 20,
+   "news_capped": false,
+   "mentions": {},
+   "x": 0.72,
+   "talk_trend": "flat",
+   "days": 4,
+   "first": "2026-12-09",
+   "quad": "hit"
+  },
+  {
    "name": "哥吉拉-0.0",
-   "q": "哥吉拉-0.0",
+   "q": "哥吉拉 0.0",
    "cat": "影視",
    "do": [
     {
@@ -146,24 +153,48 @@
    ],
    "talk": [],
    "y": 0.79,
-   "news7": 22,
-   "news_p7": 17,
+   "news7": 16,
+   "news_p7": 18,
    "news_capped": false,
    "social": {
     "Threads": 59.1,
     "Dcard": 0
    },
    "mentions": {},
-   "x": 0.95,
+   "x": 0.88,
    "talk_trend": "flat",
    "days": 7,
    "first": "2026-11-17",
    "quad": "hit"
   },
   {
+   "name": "神魔之塔",
+   "q": "神魔之塔",
+   "cat": "遊戲",
+   "do": [
+    {
+     "src": "App 營收",
+     "name": "神魔之塔",
+     "how": "在榜上第 23 名（沒有在爬）"
+    }
+   ],
+   "talk": [],
+   "y": 0.5,
+   "static": true,
+   "news7": 13,
+   "news_p7": 6,
+   "news_capped": false,
+   "mentions": {},
+   "x": 0.57,
+   "talk_trend": "up",
+   "days": 5,
+   "first": "2026-12-03",
+   "quad": "hit"
+  },
+  {
    "name": "蔡依林",
-   "q": "蔡依林 演唱會",
-   "cat": "人物",
+   "q": "蔡依林 林俊傑 修煉愛情",
+   "cat": "音樂",
    "do": [
     {
      "src": "YouTube 熱門",
@@ -171,240 +202,146 @@
      "how": "7 天內上架、發燒第 5"
     }
    ],
-   "talk": [
-    {
-     "src": "新聞焦點",
-     "title": "蔡依林演唱會開搶爆災情主辦公布重新釋票時間- 娛樂"
-    }
-   ],
+   "talk": [],
    "y": 0.64,
-   "news7": 90,
-   "news_p7": 10,
-   "news_capped": true,
+   "news7": 1,
+   "news_p7": 0,
+   "news_capped": false,
    "social": {
     "Threads": 96
    },
-   "mentions": {
-    "新聞焦點": 1
-   },
-   "x": 1.0,
-   "talk_trend": "up",
+   "mentions": {},
+   "x": 0.45,
+   "talk_trend": "flat",
    "days": 2,
    "first": "2026-11-20",
-   "quad": "hit"
+   "quad": "new"
   },
   {
    "name": "沙丘3",
    "q": "沙丘3",
    "cat": "影視",
-   "do": [
+   "do": [],
+   "talk": [
     {
-     "src": "Google 熱搜",
-     "name": "沙丘3",
-     "how": "搜尋 500+"
+     "src": "時尚媒體",
+     "title": "《沙丘3》觀影前必看｜從複習《沙丘1》《沙丘2》，看懂沙丘宇宙脈絡與救世主權力代價"
     }
    ],
-   "talk": [],
-   "y": 0.6,
+   "y": 0.0,
    "news7": 71,
    "news_p7": 29,
    "news_capped": true,
    "social": {
     "Threads": 51
    },
-   "mentions": {},
+   "mentions": {
+    "時尚媒體": 1
+   },
    "x": 1.0,
    "talk_trend": "up",
    "days": 4,
    "first": "2026-12-11",
-   "quad": "hit"
-  },
-  {
-   "name": "咖啡機",
-   "q": "咖啡機",
-   "cat": "品牌商品",
-   "do": [
-    {
-     "src": "Google 熱搜",
-     "name": "全家 咖啡",
-     "how": "搜尋 200+"
-    }
-   ],
-   "talk": [],
-   "y": 0.6,
-   "news7": 23,
-   "news_p7": 15,
-   "news_capped": false,
-   "mentions": {},
-   "x": 0.69,
-   "talk_trend": "up",
-   "days": 2,
-   "first": "2026-12-11",
-   "quad": "hit"
-  },
-  {
-   "name": "複仇者聯盟",
-   "q": "複仇者聯盟5",
-   "cat": "影視",
-   "do": [
-    {
-     "src": "Google 熱搜",
-     "name": "復仇者聯盟5",
-     "how": "搜尋 200+"
-    }
-   ],
-   "talk": [],
-   "y": 0.6,
-   "news7": 5,
-   "news_p7": 0,
-   "news_capped": false,
-   "mentions": {},
-   "x": 0.39,
-   "talk_trend": "up",
-   "days": 1,
-   "first": "2026-12-15",
-   "quad": "new"
-  },
-  {
-   "name": "輝達",
-   "q": "輝達 黃仁勳",
-   "cat": "品牌商品",
-   "do": [],
-   "talk": [
-    {
-     "src": "新聞焦點",
-     "title": "輝達商業模式重大轉變！黃仁勳宣布海外區域雲端只租不賣 股民憂折舊全算NV頭上"
-    },
-    {
-     "src": "新聞焦點",
-     "title": "產能塞爆到後年！「這2檔」大啖輝達、博通商機 目標價衝900元"
-    }
-   ],
-   "y": 0.0,
-   "news7": 88,
-   "news_p7": 12,
-   "news_capped": true,
-   "mentions": {
-    "新聞焦點": 2
-   },
-   "x": 1.0,
-   "talk_trend": "up",
-   "days": 2,
-   "first": "2026-12-13",
-   "quad": "talk"
-  },
-  {
-   "name": "黃仁勳",
-   "q": "黃仁勳",
-   "cat": "人物",
-   "do": [],
-   "talk": [
-    {
-     "src": "新聞焦點",
-     "title": "輝達商業模式重大轉變！黃仁勳宣布海外區域雲端只租不賣 股民憂折舊全算NV頭上"
-    }
-   ],
-   "y": 0.0,
-   "news7": 82,
-   "news_p7": 18,
-   "news_capped": true,
-   "mentions": {
-    "新聞焦點": 1
-   },
-   "x": 1.0,
-   "talk_trend": "up",
-   "days": 5,
-   "first": "2026-11-16",
-   "quad": "talk"
+   "quad": "hype"
   },
   {
    "name": "蝦皮購物",
-   "q": "蝦皮購物",
+   "q": "蝦皮 1.2折券",
    "cat": "品牌商品",
    "do": [],
    "talk": [
     {
      "src": "PTT",
      "title": "[討論] 有人成功使用蝦皮1.2折券結帳嗎？"
-    },
-    {
-     "src": "PTT",
-     "title": "[情報] 蝦皮直營 GTA6 1720元"
     }
    ],
    "y": 0.0,
-   "news7": 33,
-   "news_p7": 6,
+   "news7": 2,
+   "news_p7": 0,
    "news_capped": false,
    "social": {
     "Threads": 96
    },
    "mentions": {
-    "PTT": 2
+    "PTT": 1
    },
-   "x": 1.0,
-   "talk_trend": "up",
+   "x": 0.64,
+   "talk_trend": "flat",
    "days": 2,
    "first": "2026-12-13",
    "quad": "talk"
   },
   {
-   "name": "UNIQLO",
-   "q": "UNIQLO",
+   "name": "精選春節禮盒",
+   "q": "春節禮盒 推薦",
    "cat": "品牌商品",
    "do": [],
-   "talk": [],
+   "talk": [
+    {
+     "src": "時尚媒體",
+     "title": "聖誕交換禮物怎麼送不踩雷？9 大收禮人格年末送禮指南！從療癒吊飾、復古家具到話題甜點一次挑齊"
+    }
+   ],
    "y": 0.0,
-   "news7": 69,
-   "news_p7": 31,
-   "news_capped": true,
-   "mentions": {},
-   "x": 0.92,
+   "news7": 8,
+   "news_p7": 6,
+   "news_capped": false,
+   "social": {
+    "Threads": 0
+   },
+   "mentions": {
+    "時尚媒體": 1
+   },
+   "x": 0.58,
+   "talk_trend": "flat",
+   "days": 2,
+   "first": "2026-11-30",
+   "quad": "talk"
+  },
+  {
+   "name": "UNIQLO",
+   "q": "UNIQLO 外套 寬褲",
+   "cat": "品牌商品",
+   "do": [],
+   "talk": [
+    {
+     "src": "Dcard 穿搭",
+     "title": "外套（3 則）"
+    },
+    {
+     "src": "Dcard 穿搭",
+     "title": "寬褲（3 則）"
+    }
+   ],
+   "y": 0.0,
+   "news7": 4,
+   "news_p7": 2,
+   "news_capped": false,
+   "mentions": {
+    "Dcard 穿搭": 2
+   },
+   "x": 0.55,
    "talk_trend": "up",
    "days": 3,
    "first": "2026-12-04",
    "quad": "talk"
   },
   {
-   "name": "台北蚤之市",
-   "q": "台北蚤之市",
-   "cat": "活動",
+   "name": "咖啡機",
+   "q": "咖啡機 推薦",
+   "cat": "品牌商品",
    "do": [],
    "talk": [],
    "y": 0.0,
-   "news7": 21,
-   "news_p7": 3,
+   "news7": 11,
+   "news_p7": 9,
    "news_capped": false,
    "mentions": {},
-   "x": 0.67,
-   "talk_trend": "up",
-   "days": 2,
-   "first": "2026-12-08",
-   "quad": "talk"
-  },
-  {
-   "name": "超慢跑",
-   "q": "超慢跑",
-   "cat": "生活習慣",
-   "do": [],
-   "talk": [
-    {
-     "src": "時尚媒體",
-     "title": "不做深蹲也能練臀腿！專家分享五個替代動作，打造緊實下半身"
-    }
-   ],
-   "y": 0.0,
-   "news7": 5,
-   "news_p7": 7,
-   "news_capped": false,
-   "mentions": {
-    "時尚媒體": 1
-   },
-   "x": 0.49,
+   "x": 0.54,
    "talk_trend": "flat",
    "days": 2,
-   "first": "2026-12-13",
-   "quad": "low"
+   "first": "2026-12-11",
+   "quad": "talk"
   },
   {
    "name": "Owala",
@@ -413,43 +350,73 @@
    "do": [],
    "talk": [],
    "y": 0.0,
-   "news7": 6,
-   "news_p7": 3,
+   "news7": 5,
+   "news_p7": 4,
    "news_capped": false,
    "mentions": {},
-   "x": 0.42,
-   "talk_trend": "up",
-   "days": 1,
-   "first": "2026-12-08",
-   "quad": "low"
-  },
-  {
-   "name": "草莓季甜點",
-   "q": "草莓季甜點",
-   "cat": "飲食",
-   "do": [],
-   "talk": [
-    {
-     "src": "Mobile01",
-     "title": "現做芋頭餅酥脆綿密！蛋奶素可食的炸物下午茶推薦"
-    }
-   ],
-   "y": 0.0,
-   "news7": 2,
-   "news_p7": 2,
-   "news_capped": false,
-   "mentions": {
-    "Mobile01": 1
-   },
-   "x": 0.34,
+   "x": 0.39,
    "talk_trend": "flat",
    "days": 1,
    "first": "2026-12-08",
    "quad": "low"
   },
   {
+   "name": "超慢跑",
+   "q": "超慢跑",
+   "cat": "生活習慣",
+   "do": [],
+   "talk": [],
+   "y": 0.0,
+   "news7": 5,
+   "news_p7": 7,
+   "news_capped": false,
+   "mentions": {},
+   "x": 0.39,
+   "talk_trend": "flat",
+   "days": 2,
+   "first": "2026-12-13",
+   "quad": "low"
+  },
+  {
+   "name": "楓之谷M",
+   "q": "楓之谷M",
+   "cat": "遊戲",
+   "do": [],
+   "talk": [],
+   "y": 0.0,
+   "news7": 3,
+   "news_p7": 2,
+   "news_capped": false,
+   "social": {
+    "Threads": 0
+   },
+   "mentions": {},
+   "x": 0.3,
+   "talk_trend": "up",
+   "days": 1,
+   "first": "2026-12-05",
+   "quad": "low"
+  },
+  {
+   "name": "洗碗機",
+   "q": "洗碗機 推薦",
+   "cat": "品牌商品",
+   "do": [],
+   "talk": [],
+   "y": 0.0,
+   "news7": 3,
+   "news_p7": 6,
+   "news_capped": false,
+   "mentions": {},
+   "x": 0.3,
+   "talk_trend": "down",
+   "days": 2,
+   "first": "2026-12-01",
+   "quad": "low"
+  },
+  {
    "name": "全台捐血贈品",
-   "q": "捐血贈品",
+   "q": "全台捐血贈品",
    "cat": "活動",
    "do": [],
    "talk": [
@@ -474,11 +441,11 @@
  ],
  "quads": {
   "quiet": 0,
-  "hit": 9,
+  "hit": 7,
   "new": 1,
-  "hype": 0,
-  "talk": 5,
-  "low": 4
+  "hype": 1,
+  "talk": 4,
+  "low": 5
  },
  "src_do": [
   "App 下載",
@@ -505,5 +472,5 @@
  "hist_days": 30,
  "model": "gemini-3.5-flash-lite",
  "errs": [],
- "updatedAt": "2026-12-14T20:37:26Z"
+ "updatedAt": "2026-12-15T02:41:28Z"
 }
