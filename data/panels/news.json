@@ -75,10 +75,16 @@
  ],
  "intl": [
   {
+   "source": "BBC",
+   "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+   "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-15T18:12:59Z"
+  },
+  {
    "source": "Guardian",
    "title": "Trump tells world leaders US rejects AI ‘over-regulation’ as second day of G20 focuses on ",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
-   "at": "2026-12-15T17:52:34Z",
+   "at": "2026-12-15T18:01:50Z",
    "sec": "World news"
   },
   {
@@ -87,12 +93,6 @@
    "url": "https://www.theguardian.com/business/2026/dec/15/south-east-waters-funding-flop-makes-it-clear-burnham-must-define-public-control",
    "at": "2026-12-15T17:52:19Z",
    "sec": "Business"
-  },
-  {
-   "source": "BBC",
-   "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-   "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-15T17:45:32Z"
   },
   {
    "source": "Guardian",
@@ -116,7 +116,7 @@
   },
   {
    "source": "Guardian",
-   "title": "New Israeli foreign minister says settler violence in West Bank ‘brings shame on us’",
+   "title": "New Israeli foreign minister promises to crack down on militant Israeli extremists",
    "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
    "at": "2026-12-15T17:13:39Z",
    "sec": "World news"
@@ -873,21 +873,6 @@
     "hot": true
    },
    {
-    "term": "誠品",
-    "n": 3,
-    "src": 3,
-    "sources": [
-     "GirlStyle 女生",
-     "Yahoo新聞",
-     "東森新聞"
-    ],
-    "sample": {
-     "title": "台灣「誠品生活」插旗福岡天神！2027年秋開幕成九州首店，同步進軍大阪難波",
-     "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQRHNwcEFsbGwtR1h4UnA1dXJHVHZ4a3Nud0wtUTgwb2FsTlFtbmRlSXBFcS1qdDNWa1VUckVTeHZwUEdKWGZBSDNHM1VIVXUyUFpyRlR0RkI1Nk9aQlIwWHJaa2ppd3M4WDI1OGExX1VJcGZ1TWFNTXF1SUFaYXJpVExjZnVBY2NiMGktTmxCeHRqcGhHbzBTSjdGMnNaQW82RHNndW1qanlfV25QNmFtUUtNVG8tamNXVEE3QjNROWtQenB2NUVMYUVGMVRSYzg2ellmNlNXRGJheEZlZjRtbXhQZ2dUMzJ3UFlHakNuaURuRjFhY2k5Qks2SThtb3piNkdGMTlzTlZHYUNLUVVsVnpYTi1QTzdTZmdDc2NjQjl0V1o1d05TWVlBM1F1NTFzeG44UWtRczJXb3VoZ3I5Vi1xYXBHUk1WbDZGeElNZG9zLU0?oc=5"
-    },
-    "hot": true
-   },
-   {
     "term": "Google",
     "n": 3,
     "src": 2,
@@ -901,11 +886,25 @@
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRXJ6V3I5Y0VkMHFYaW5PMUp1ZDFvUEhfbC10dG55R2wxNWFFbW4zdWxiNy1WUVNXVUZPNGl2OWNmZmV3MGJPVERHaWR0NkdTRzhLd09YQVNhSFAtNUI5aWJBZlFkV2J2WjlHNVdmQk1wUmJQZ2t4eHVybVZYX3BCQg?oc=5"
     },
     "hot": false
+   },
+   {
+    "term": "Trump",
+    "n": 3,
+    "src": 2,
+    "sources": [
+     "BBC",
+     "Guardian"
+    ],
+    "sample": {
+     "title": "Trump agrees to answer questions under oath in BBC defamatio",
+     "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss"
+    },
+    "hot": false
    }
   ]
  },
  "errs": [
   "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
  ],
- "updatedAt": "2026-12-15T17:56:55Z"
+ "updatedAt": "2026-12-15T18:14:01Z"
 }
