@@ -54,7 +54,36 @@
   }
  },
  "fbx": [],
- "storms": [],
+ "storms": [
+  {
+   "name": "BERTRAND",
+   "level": "Green",
+   "ll": [
+    67.63,
+    -19.9
+   ],
+   "from": "2026-12-03T06:00",
+   "to": "2026-12-15T06:00",
+   "sev": "Tropical Cyclone (maximum wind speed of 243 km/h)",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=52&eventtype=TC",
+   "near": [],
+   "id": "1001353-52"
+  },
+  {
+   "name": "YANI",
+   "level": "Green",
+   "ll": [
+    -165.8,
+    -11.3
+   ],
+   "from": "2026-12-11T18:00",
+   "to": "2026-12-15T06:00",
+   "sev": "Hurricane/Typhoon > 74 mph (maximum wind speed of 157 km/h)",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1001356&episodeid=8&eventtype=TC",
+   "near": [],
+   "id": "1001356-8"
+  }
+ ],
  "ports": [
   {
    "name": "上海洋山",
@@ -319,6 +348,14 @@
  "news": [
   {
    "source": "The Loadstar",
+   "title": "Premier Alliance unveils 2027 network, while Gemini teases changes",
+   "url": "https://theloadstar.com/premier-alliance-unveils-2027-network-while-gemini-teases-changes/",
+   "at": "2026-12-15T21:25:27+08:00",
+   "hot": false,
+   "zh": "Premier Alliance 公布 2027 年航線網路，Gemini 預告將有變動"
+  },
+  {
+   "source": "The Loadstar",
    "title": "Call for rules on charges as Australian stevedores rake in record profits",
    "url": "https://theloadstar.com/call-for-rules-on-charges-as-australian-stevedores-rake-in-record-profits/",
    "at": "2026-12-15T21:04:10+08:00",
@@ -494,14 +531,6 @@
    "zh": "明年貨櫃運力大增，恐將導致更多航班取消"
   },
   {
-   "source": "The Loadstar",
-   "title": "Won’t get fooled again – why 2027’s rate slide isn’t what you think",
-   "url": "https://theloadstar.com/wont-get-fooled-again-why-2027s-rate-slide-isnt-what-you-think/",
-   "at": "2026-12-14T20:24:12+08:00",
-   "hot": true,
-   "zh": "不會再被騙一次——為什麼 2027 年的運費下滑跟你想的不一樣"
-  },
-  {
    "source": "Supply Chain Dive",
    "title": "High visibility. Minimal disruption. New pilot shows promise for supply chains.",
    "url": "https://www.supplychaindive.com/spons/high-visibility-minimal-disruption-new-pilot-shows-promise-for-supply-cha/876522/",
@@ -512,9 +541,8 @@
  ],
  "threat": [],
  "errs": [
-  "FBX：頁面格式變了，沒抓到數字",
-  "GDACS: ReadTimeout: HTTPSConnectionPool(host='www.gdacs.org', port=443): Read timed out. (read timeout=40)"
+  "FBX：頁面格式變了，沒抓到數字"
  ],
  "src": "Drewry World Container Index（分航線）、Freightos FBX（只顯示變動，不顯示報價）、GDACS 全球熱帶氣旋（歐盟 JRC）、FreightWaves／Supply Chain Dive／The Loadstar",
- "updatedAt": "2026-12-15T13:09:23Z"
+ "updatedAt": "2026-12-15T14:10:57Z"
 }
