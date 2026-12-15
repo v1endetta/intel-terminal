@@ -120,36 +120,7 @@
    "chg": -0.29
   }
  ],
- "storms": [
-  {
-   "name": "BERTRAND",
-   "level": "Green",
-   "ll": [
-    67.63,
-    -19.9
-   ],
-   "from": "2026-12-03T06:00",
-   "to": "2026-12-15T06:00",
-   "sev": "Tropical Cyclone (maximum wind speed of 243 km/h)",
-   "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=52&eventtype=TC",
-   "near": [],
-   "id": "1001353-52"
-  },
-  {
-   "name": "YANI",
-   "level": "Green",
-   "ll": [
-    -165.5,
-    -10.9
-   ],
-   "from": "2026-12-11T18:00",
-   "to": "2026-12-14T18:00",
-   "sev": "Hurricane/Typhoon > 74 mph (maximum wind speed of 157 km/h)",
-   "url": "https://www.gdacs.org/report.aspx?eventid=1001356&episodeid=7&eventtype=TC",
-   "near": [],
-   "id": "1001356-7"
-  }
- ],
+ "storms": [],
  "ports": [
   {
    "name": "上海洋山",
@@ -413,6 +384,14 @@
  ],
  "news": [
   {
+   "source": "The Loadstar",
+   "title": "Röhlig Logistics brings together ‘digital and technology teams under cargonerds’",
+   "url": "https://theloadstar.com/rohlig-logistics-brings-together-digital-and-technology-teams-under-cargonerds/",
+   "at": "2026-12-15T15:53:56+08:00",
+   "hot": false,
+   "zh": "德rologis物流將「數位與科技團隊整合至cargonerds旗下」"
+  },
+  {
    "source": "FreightWaves",
    "title": "Deputies recover $4.2M in stolen rail cargo, sheriff links four arrested to Sinaloa Cartel",
    "url": "https://www.freightwaves.com/news/deputies-recover-4-2m-in-stolen-rail-cargo-sheriff-links-four-arrested-to-sinaloa-cartel",
@@ -595,18 +574,12 @@
    "at": "2026-12-14T08:01:47+08:00",
    "hot": false,
    "zh": "當買家要求用穩定幣付款時該怎麼做"
-  },
-  {
-   "source": "The Loadstar",
-   "title": "News in Brief Podcast | Week 49 | AI advantages and air cargo factors",
-   "url": "https://theloadstar.com/news-in-brief-podcast-week-49-ai-advantages-and-air-cargo-factors/",
-   "at": "2026-12-14T01:00:34+08:00",
-   "hot": false,
-   "zh": "快訊 Podcast ｜ 第 49 週 ｜ AI 優勢與空運因素"
   }
  ],
  "threat": [],
- "errs": [],
+ "errs": [
+  "GDACS: HTTPError: 400 Client Error: Bad Request for url: https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=TC&alertlevel=Green%3BOrange%3BRed"
+ ],
  "src": "Drewry World Container Index（分航線）、Freightos FBX（只顯示變動，不顯示報價）、GDACS 全球熱帶氣旋（歐盟 JRC）、FreightWaves／Supply Chain Dive／The Loadstar",
- "updatedAt": "2026-12-15T07:09:26Z"
+ "updatedAt": "2026-12-15T08:22:23Z"
 }
