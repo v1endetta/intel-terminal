@@ -1,6 +1,23 @@
 {
  "alerts": [
   {
+   "id": "CWA-Weather_strong-wind_202612160424001",
+   "cat": "強風",
+   "lvl": 2,
+   "area": [
+    "桃園市",
+    "臺中市",
+    "屏東縣",
+    "澎湖縣",
+    "連江縣"
+   ],
+   "text": "東北風偏強，16日晨至16日晚上桃園市、臺中市、屏東縣、澎湖縣、連江縣局部地區有平均風6級以上或陣風8級以上發生的機率(黃色燈號)，請注意。",
+   "src": "中央氣象署",
+   "at": "2026-12-15T20:24:58Z",
+   "exp": "2026-12-16T23:00:00+08:00",
+   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_WIND/fifows_strong-wind_202612160424.cap"
+  },
+  {
    "id": "CWA-Weather_strong-wind_202612152227001",
    "cat": "強風",
    "lvl": 2,
@@ -62,12 +79,12 @@
    "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_WIND/fifows_strong-wind_202612151027.cap"
   }
  ],
- "n_total": 3,
+ "n_total": 4,
  "stopwork": {
   "items": [],
   "none": true,
-  "updated": "2026/12/16 04:16:16"
+  "updated": "2026/12/16 04:34:15"
  },
  "errs": [],
- "updatedAt": "2026-12-15T20:18:08Z"
+ "updatedAt": "2026-12-15T20:31:44Z"
 }
