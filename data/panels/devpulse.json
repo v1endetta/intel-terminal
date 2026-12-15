@@ -7,18 +7,8 @@
    "url": "https://community.openai.com/t/the-server-ip-address-for-prism-openai-com-could-not-be-found/1431665",
    "replies": 21,
    "likes": 28,
-   "views": 534,
+   "views": 567,
    "at": "2026-12-15T07:21:32Z"
-  },
-  {
-   "source": "OpenAI 論壇",
-   "vendor": "openai",
-   "title": "No notice, no choice for paying users: keep GPT-5.6 Sol for Plus and Pro — Nessun avviso, ",
-   "url": "https://community.openai.com/t/no-notice-no-choice-for-paying-users-keep-gpt-5-6-sol-for-plus-and-pro-nessun-avviso-nessuna-scelta-per-chi-paga-tenete-gpt-5-6-sol-per-plus-e-pro/1431341",
-   "replies": 11,
-   "likes": 3,
-   "views": 100,
-   "at": "2026-12-14T20:22:47Z"
   },
   {
    "source": "OpenAI 論壇",
@@ -27,7 +17,7 @@
    "url": "https://community.openai.com/t/prism-openai-com-returns-err-connection-closed-before-jan-1-2027-shutdown-early-takedown-or-outage/1431747",
    "replies": 0,
    "likes": 6,
-   "views": 574,
+   "views": 617,
    "at": "2026-12-15T09:47:33Z"
   },
   {
@@ -37,8 +27,18 @@
    "url": "https://community.openai.com/t/18-mode-for-chatgpt-users/1431393",
    "replies": 4,
    "likes": 17,
-   "views": 108,
+   "views": 109,
    "at": "2026-12-14T21:49:36Z"
+  },
+  {
+   "source": "OpenAI 論壇",
+   "vendor": "openai",
+   "title": "Proposal: Test a Paid 6-Month GPT-5.6 Sol Continuity Pilot Before Retirement",
+   "url": "https://community.openai.com/t/proposal-test-a-paid-6-month-gpt-5-6-sol-continuity-pilot-before-retirement/1431422",
+   "replies": 4,
+   "likes": 16,
+   "views": 104,
+   "at": "2026-12-14T22:34:16Z"
   },
   {
    "source": "OpenAI 論壇",
@@ -46,8 +46,8 @@
    "title": "The Chat and Work Merger Is a Downgrade — Subscribers Deserve Transparency and Separate Us",
    "url": "https://community.openai.com/t/the-chat-and-work-merger-is-a-downgrade-subscribers-deserve-transparency-and-separate-usage-allowances/1431451",
    "replies": 1,
-   "likes": 7,
-   "views": 112,
+   "likes": 9,
+   "views": 116,
    "at": "2026-12-14T23:29:06Z"
   },
   {
@@ -57,7 +57,7 @@
    "url": "https://discuss.ai.google.dev/t/google-fi-postpaid-billing-lag-allows-bulk-google-one-ai-ultra-provisioning-for-antigravity-quota-farming-at-the-expense-of-paying-subscribers/214124",
    "replies": 0,
    "likes": 1,
-   "views": 2488,
+   "views": 2515,
    "at": "2026-12-15T01:40:38Z"
   },
   {
@@ -67,18 +67,8 @@
    "url": "https://discuss.ai.google.dev/t/removing-gemini-4-argon-today-destroys-a-critical-accessibility-and-cognitive-tool-for-neurodivergent-users-audhd/214079",
    "replies": 0,
    "likes": 3,
-   "views": 61,
+   "views": 62,
    "at": "2026-12-15T00:43:15Z"
-  },
-  {
-   "source": "Google AI 論壇",
-   "vendor": "google",
-   "title": "Request to Keep Gemini 4 Argon (gemini-4-argon) Available in Google AI Studio Past Dec 15,",
-   "url": "https://discuss.ai.google.dev/t/request-to-keep-gemini-4-argon-gemini-4-argon-available-in-google-ai-studio-past-dec-15-2026/214044",
-   "replies": 4,
-   "likes": 8,
-   "views": 150,
-   "at": "2026-12-14T20:22:12Z"
   },
   {
    "source": "Google AI 論壇",
@@ -87,7 +77,7 @@
    "url": "https://discuss.ai.google.dev/t/bug-abnormal-weekly-quota-drain-dropped-to-13-after-1-prompt-post-reset-google-ai-pro-v2-40-1/214288",
    "replies": 0,
    "likes": 2,
-   "views": 29,
+   "views": 30,
    "at": "2026-12-15T10:33:00Z"
   },
   {
@@ -99,6 +89,16 @@
    "likes": 2,
    "views": 33,
    "at": "2026-12-15T05:03:37Z"
+  },
+  {
+   "source": "Google AI 論壇",
+   "vendor": "google",
+   "title": "The compute math doesn't add up: Removing Gemini 4 Argon from AI Studio is actively increa",
+   "url": "https://discuss.ai.google.dev/t/the-compute-math-doesnt-add-up-removing-gemini-4-argon-from-ai-studio-is-actively-increasing-your-server-load/214463",
+   "replies": 1,
+   "likes": 3,
+   "views": 10,
+   "at": "2026-12-15T20:28:10Z"
   }
  ],
  "changelogs": [
@@ -141,6 +141,15 @@
   {
    "source": "Claude release notes",
    "vendor": "anthropic",
+   "date": "December 16, 2026",
+   "kind": null,
+   "title": "API tracing now covers the advisor tool’s calls to its model.",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "at": "2026-12-16T00:00:00Z"
+  },
+  {
+   "source": "Claude release notes",
+   "vendor": "anthropic",
    "date": "December 15, 2026",
    "kind": null,
    "title": "The Claude API has started to reject more calls from Claude Managed Agents cloud sandboxes with limited network access, such as calls with a",
@@ -164,15 +173,6 @@
    "title": "The Compliance API can delete projects in the new projects experience and their files.",
    "url": "https://platform.claude.com/docs/en/release-notes/overview",
    "at": "2026-12-11T00:00:00Z"
-  },
-  {
-   "source": "Claude release notes",
-   "vendor": "anthropic",
-   "date": "December 10, 2026",
-   "kind": null,
-   "title": "You can now use the Admin API to manage the project tags that classify your Claude Enterprise organization’s usage and cost.",
-   "url": "https://platform.claude.com/docs/en/release-notes/overview",
-   "at": "2026-12-10T00:00:00Z"
   },
   {
    "source": "Gemini changelog",
@@ -297,9 +297,9 @@
  ],
  "errs": [],
  "diag": [
-  "Gemini changelog md: got html 159503b",
+  "Gemini changelog md: got html 160178b",
   "DeepSeek updates md: 23712b 0 entries head='# Change Log\\n\\n***\\n\\n## Date: 2026-12-14\\n\\n### DeepSeek-V4.1-Fl'",
   "xAI release notes md: 20389b 0 entries head='#### Release notes\\n\\n# Release notes\\n\\n## December\\n\\n### Ramp l'"
  ],
- "updatedAt": "2026-12-15T20:31:44Z"
+ "updatedAt": "2026-12-15T21:44:04Z"
 }
