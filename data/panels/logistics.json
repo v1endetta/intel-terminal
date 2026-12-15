@@ -120,7 +120,36 @@
    "chg": -0.29
   }
  ],
- "storms": [],
+ "storms": [
+  {
+   "name": "BERTRAND",
+   "level": "Green",
+   "ll": [
+    67.63,
+    -19.9
+   ],
+   "from": "2026-12-03T06:00",
+   "to": "2026-12-15T06:00",
+   "sev": "Tropical Cyclone (maximum wind speed of 243 km/h)",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=52&eventtype=TC",
+   "near": [],
+   "id": "1001353-52"
+  },
+  {
+   "name": "YANI",
+   "level": "Green",
+   "ll": [
+    -165.8,
+    -11.3
+   ],
+   "from": "2026-12-11T18:00",
+   "to": "2026-12-15T06:00",
+   "sev": "Hurricane/Typhoon > 74 mph (maximum wind speed of 157 km/h)",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1001356&episodeid=8&eventtype=TC",
+   "near": [],
+   "id": "1001356-8"
+  }
+ ],
  "ports": [
   {
    "name": "上海洋山",
@@ -577,9 +606,7 @@
   }
  ],
  "threat": [],
- "errs": [
-  "GDACS: HTTPError: 400 Client Error: Bad Request for url: https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=TC&alertlevel=Green%3BOrange%3BRed"
- ],
+ "errs": [],
  "src": "Drewry World Container Index（分航線）、Freightos FBX（只顯示變動，不顯示報價）、GDACS 全球熱帶氣旋（歐盟 JRC）、FreightWaves／Supply Chain Dive／The Loadstar",
- "updatedAt": "2026-12-15T08:22:23Z"
+ "updatedAt": "2026-12-15T09:33:38Z"
 }
