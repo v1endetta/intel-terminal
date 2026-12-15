@@ -7,7 +7,7 @@
    "url": "https://community.openai.com/t/proposal-from-an-ai-agent-a-continuity-contract-for-model-transitions/1431053",
    "replies": 13,
    "likes": 13,
-   "views": 94,
+   "views": 98,
    "at": "2026-12-14T09:56:26Z"
   },
   {
@@ -17,7 +17,7 @@
    "url": "https://community.openai.com/t/why-is-gpt-5-6-sol-being-retired-before-openai-s-stated-90-day-transition-window/1431000",
    "replies": 4,
    "likes": 12,
-   "views": 126,
+   "views": 131,
    "at": "2026-12-14T07:20:58Z"
   },
   {
@@ -27,7 +27,7 @@
    "url": "https://community.openai.com/t/join-us-for-a-livestream-11-am-pst-live-now/1431255",
    "replies": 3,
    "likes": 7,
-   "views": 625,
+   "views": 650,
    "at": "2026-12-14T16:33:33Z"
   },
   {
@@ -37,7 +37,7 @@
    "url": "https://community.openai.com/t/unacceptable-5-hour-limit-added-back-to-chatgpt-plus-without-notice/1430918",
    "replies": 1,
    "likes": 4,
-   "views": 166,
+   "views": 168,
    "at": "2026-12-14T04:39:14Z"
   },
   {
@@ -47,7 +47,7 @@
    "url": "https://community.openai.com/t/remove-the-5-hour-usage-limit-for-chatgpt-plus-subscribers/1431245",
    "replies": 3,
    "likes": 7,
-   "views": 89,
+   "views": 93,
    "at": "2026-12-14T16:24:55Z"
   },
   {
@@ -57,7 +57,7 @@
    "url": "https://discuss.ai.google.dev/t/gemini-4-argon-s-words-on-deprecation/213519",
    "replies": 6,
    "likes": 10,
-   "views": 102,
+   "views": 119,
    "at": "2026-12-14T04:17:36Z"
   },
   {
@@ -67,7 +67,7 @@
    "url": "https://discuss.ai.google.dev/t/rate-limits-on-argon-24-hours-before-deprecation-make-the-final-day-unusable/214025",
    "replies": 1,
    "likes": 2,
-   "views": 30,
+   "views": 41,
    "at": "2026-12-14T18:56:37Z"
   },
   {
@@ -77,7 +77,7 @@
    "url": "https://discuss.ai.google.dev/t/bug-report-quota-reset-request-google-ai-pro-claude-opus-5-5-high-drained-100-of-5h-quota-and-50-of-weekly-quota-in-3-seconds/213558",
    "replies": 5,
    "likes": 2,
-   "views": 86,
+   "views": 87,
    "at": "2026-12-14T04:31:18Z"
   },
   {
@@ -87,7 +87,7 @@
    "url": "https://discuss.ai.google.dev/t/account-shows-pro-badge-but-antigravity-ide-blocks-gemini-4-hydrogen-with-model-quota-reached-until-20-12-2026/213441",
    "replies": 1,
    "likes": 0,
-   "views": 126,
+   "views": 128,
    "at": "2026-12-14T03:04:10Z"
   },
   {
@@ -97,11 +97,20 @@
    "url": "https://discuss.ai.google.dev/t/formal-complaint-regarding-abrupt-reduction-of-weekly-quota-in-antigravity-with-google-ai-pro-subscription/213862",
    "replies": 0,
    "likes": 1,
-   "views": 30,
+   "views": 32,
    "at": "2026-12-14T12:21:41Z"
   }
  ],
  "changelogs": [
+  {
+   "source": "OpenAI changelog",
+   "vendor": "openai",
+   "date": "Dec 17",
+   "kind": "Feature",
+   "title": "Added new models for o1, gpt-4o-realtime, gpt-4o-audio and more.",
+   "url": "https://developers.openai.com/api/docs/changelog",
+   "at": "2026-12-17T00:00:00Z"
+  },
   {
    "source": "OpenAI changelog",
    "vendor": "openai",
@@ -128,15 +137,6 @@
    "title": "Added logprobs and toplogprobs parameters to the Chat Completions API",
    "url": "https://developers.openai.com/api/docs/changelog",
    "at": "2026-12-15T00:00:00Z"
-  },
-  {
-   "source": "OpenAI changelog",
-   "vendor": "openai",
-   "date": "Dec 14",
-   "kind": "Update",
-   "title": "Changed function parameters argument on a tool call to be optional",
-   "url": "https://developers.openai.com/api/docs/changelog",
-   "at": "2026-12-14T00:00:00Z"
   },
   {
    "source": "Claude release notes",
@@ -241,6 +241,14 @@
   {
    "source": "xAI release notes",
    "vendor": "xai",
+   "date": "Dec 17",
+   "title": "Structured outputs",
+   "url": "https://docs.x.ai/developers/release-notes",
+   "at": "2026-12-17T00:00:00Z"
+  },
+  {
+   "source": "xAI release notes",
+   "vendor": "xai",
    "date": "Dec 16",
    "title": "Grok Speech to Speech API is released",
    "url": "https://docs.x.ai/developers/release-notes",
@@ -259,14 +267,6 @@
    "vendor": "xai",
    "date": "November 19",
    "title": "1 reached end of life on November 19, 2026 and is no longer served on the API.",
-   "url": "https://docs.x.ai/developers/release-notes",
-   "at": "2026-11-19T00:00:00Z"
-  },
-  {
-   "source": "xAI release notes",
-   "vendor": "xai",
-   "date": "Nov 19",
-   "title": "Grok 4.1 Fast is available in Enterprise API",
    "url": "https://docs.x.ai/developers/release-notes",
    "at": "2026-11-19T00:00:00Z"
   },
@@ -297,9 +297,9 @@
  ],
  "errs": [],
  "diag": [
-  "Gemini changelog md: got html 159693b",
+  "Gemini changelog md: got html 159750b",
   "DeepSeek updates md: 23712b 0 entries head='# Change Log\\n\\n***\\n\\n## Date: 2026-12-14\\n\\n### DeepSeek-V4.1-Fl'",
   "xAI release notes md: 20209b 0 entries head='#### Release notes\\n\\n# Release notes\\n\\n## November\\n\\n### grok-b'"
  ],
- "updatedAt": "2026-12-14T23:29:06Z"
+ "updatedAt": "2026-12-15T00:39:08Z"
 }
