@@ -1,6 +1,6 @@
 {
  "label": "排行（做）× 討論（說）",
- "line": "台灣消費者近期聚焦 AI 工具與熱門影視新作，同時積極搜尋聖誕節慶禮盒與車款資訊。",
+ "line": "這幾天台灣消費者的注意力高度聚焦在熱門影視新作、強檔AI工具與車市優惠等生活風格話題。",
  "topics": [
   {
    "name": "飢餓遊戲：黎明收割",
@@ -10,16 +10,16 @@
     {
      "src": "電影票房",
      "name": "飢餓遊戲：黎明收割",
-     "how": "本週票房第 2（1287 萬）"
+     "how": "本週票房第 2（35 萬）"
     }
    ],
    "talk": [],
    "y": 0.87,
-   "news7": 30,
-   "news_p7": 18,
+   "news7": 32,
+   "news_p7": 20,
    "news_capped": false,
    "social": {
-    "Threads": 44.7,
+    "Threads": 72,
     "Dcard": 1
    },
    "mentions": {},
@@ -30,35 +30,8 @@
    "quad": "hit"
   },
   {
-   "name": "Muse from Meta",
-   "q": "Muse from Meta",
-   "cat": "App",
-   "do": [
-    {
-     "src": "App 下載",
-     "name": "Muse from Meta",
-     "how": "新進榜第 1 名"
-    }
-   ],
-   "talk": [],
-   "y": 0.9,
-   "news7": 38,
-   "news_p7": 3,
-   "news_capped": false,
-   "social": {
-    "Threads": 0,
-    "Dcard": 4
-   },
-   "mentions": {},
-   "x": 0.9,
-   "talk_trend": "up",
-   "days": 5,
-   "first": "2026-12-11",
-   "quad": "hit"
-  },
-  {
    "name": "A-Lin",
-   "q": "A-Lin 後來的我們",
+   "q": "A-Lin",
    "cat": "音樂",
    "do": [
     {
@@ -69,16 +42,16 @@
    ],
    "talk": [],
    "y": 0.8,
-   "news7": 44,
-   "news_p7": 10,
-   "news_capped": false,
+   "news7": 49,
+   "news_p7": 51,
+   "news_capped": true,
    "social": {
-    "Threads": 19.9,
-    "Dcard": 3
+    "Threads": 96,
+    "Dcard": 2
    },
    "mentions": {},
    "x": 1.0,
-   "talk_trend": "up",
+   "talk_trend": "flat",
    "days": 7,
    "first": "2026-12-09",
    "quad": "hit"
@@ -94,7 +67,16 @@
      "how": "第 1 名"
     }
    ],
-   "talk": [],
+   "talk": [
+    {
+     "src": "PTT",
+     "title": "[新聞] Anthropic執行長坦言「不理解AI如何運作"
+    },
+    {
+     "src": "時尚媒體",
+     "title": "ChatGPT最新功能「Skydive」有多厲害？日常繁瑣工作都能代勞！"
+    }
+   ],
    "y": 0.75,
    "news7": 89,
    "news_p7": 11,
@@ -103,91 +85,50 @@
     "Threads": 72,
     "Dcard": 30
    },
-   "mentions": {},
+   "mentions": {
+    "PTT": 1,
+    "時尚媒體": 1
+   },
    "x": 1.0,
    "talk_trend": "up",
    "days": 7,
-   "first": "2026-11-17",
+   "first": "2026-11-18",
    "quad": "hit"
   },
   {
    "name": "白銀之城",
-   "q": "白銀之城 手遊",
+   "q": "白銀之城",
    "cat": "遊戲",
    "do": [
     {
      "src": "App 營收",
      "name": "白銀之城",
-     "how": "新進榜第 18 名"
+     "how": "在榜上第 22 名（沒有在爬）"
     }
    ],
    "talk": [
     {
      "src": "新聞焦點",
-     "title": "中國實況主狂農6小時測《白銀之城》無課福利！遭投訴「商譽侵權」停播7天"
+     "title": "《白銀之城》凌晨3點台灣實況主集體開台引發討論 Twitch空投別錯過"
     }
    ],
-   "y": 0.9,
-   "news7": 21,
-   "news_p7": 1,
+   "y": 0.5,
+   "static": true,
+   "news7": 45,
+   "news_p7": 6,
    "news_capped": false,
+   "social": {
+    "Threads": 96,
+    "Dcard": 3
+   },
    "mentions": {
     "新聞焦點": 1
    },
-   "x": 0.77,
+   "x": 1.0,
    "talk_trend": "up",
-   "days": 1,
+   "days": 2,
    "first": "2026-12-16",
    "quad": "hit"
-  },
-  {
-   "name": "哥吉拉-0.0",
-   "q": "哥吉拉-0.0",
-   "cat": "影視",
-   "do": [
-    {
-     "src": "電影票房",
-     "name": "哥吉拉-0.0",
-     "how": "本週票房第 3（716 萬）"
-    }
-   ],
-   "talk": [],
-   "y": 0.79,
-   "news7": 13,
-   "news_p7": 23,
-   "news_capped": false,
-   "social": {
-    "Threads": 0.1
-   },
-   "mentions": {},
-   "x": 0.58,
-   "talk_trend": "down",
-   "days": 7,
-   "first": "2026-11-17",
-   "quad": "hit"
-  },
-  {
-   "name": "我們的藍調時光",
-   "q": "Our Blues Netflix",
-   "cat": "影視",
-   "do": [
-    {
-     "src": "Netflix 影集",
-     "name": "Our Blues",
-     "how": "上榜第 2 週、第 1 名"
-    }
-   ],
-   "talk": [],
-   "y": 1.0,
-   "news7": 3,
-   "news_p7": 7,
-   "news_capped": false,
-   "mentions": {},
-   "x": 0.3,
-   "talk_trend": "down",
-   "days": 4,
-   "first": "2026-12-09",
-   "quad": "new"
   },
   {
    "name": "蔡依林林俊傑",
@@ -206,21 +147,25 @@
    "news_p7": 0,
    "news_capped": false,
    "social": {
-    "Threads": 14.5
+    "Threads": 0
    },
    "mentions": {},
-   "x": 0.33,
+   "x": 0.15,
    "talk_trend": "flat",
-   "days": 1,
+   "days": 2,
    "first": "2026-12-16",
    "quad": "new"
   },
   {
-   "name": "復仇者聯盟：末日崛起",
+   "name": "復仇者聯盟",
    "q": "復仇者聯盟 末日崛起",
    "cat": "影視",
    "do": [],
    "talk": [
+    {
+     "src": "PTT",
+     "title": "[討論] 漫威老粉進來給分數（復聯5雷）"
+    },
     {
      "src": "Mobile01",
      "title": "【影評】 《復仇者聯盟：末日之戰》五大看點｜三大電影宇宙漫威超級英雄再度集結！"
@@ -228,182 +173,132 @@
     {
      "src": "新聞焦點",
      "title": "《復仇者聯盟：末日崛起》片長多久？國外首波評價，5大電影亮點一次看"
-    },
-    {
-     "src": "時尚媒體",
-     "title": "《復仇者聯盟：末日崛起》別怕看不懂：三個地球是什麼、多重宇宙如何連結 ⋯⋯ 8 大重點必掌握！"
     }
    ],
    "y": 0.0,
    "news7": 98,
    "news_p7": 2,
    "news_capped": true,
-   "mentions": {
-    "Mobile01": 1,
-    "新聞焦點": 1,
-    "時尚媒體": 1
-   },
-   "x": 1.0,
-   "talk_trend": "up",
-   "days": 1,
-   "first": "2026-12-16",
-   "quad": "hype"
-  },
-  {
-   "name": "沙丘3",
-   "q": "沙丘3",
-   "cat": "影視",
-   "do": [],
-   "talk": [
-    {
-     "src": "時尚媒體",
-     "title": "《沙丘3》最完整沙蟲騎乘指南！沙蟲為什麼是弗瑞曼人的代步工具？又要怎麼「上下車」？"
-    }
-   ],
-   "y": 0.0,
-   "news7": 72,
-   "news_p7": 28,
-   "news_capped": true,
-   "mentions": {
-    "時尚媒體": 1
-   },
-   "x": 1.0,
-   "talk_trend": "up",
-   "days": 4,
-   "first": "2026-12-11",
-   "quad": "hype"
-  },
-  {
-   "name": "黃仁勳",
-   "q": "黃仁勳",
-   "cat": "人物",
-   "do": [],
-   "talk": [
-    {
-     "src": "PTT",
-     "title": "[新聞] 眾議員大轉彎 籲支持輝達、讚黃仁勳是貝"
-    },
-    {
-     "src": "PTT",
-     "title": "Re: [新聞] 紐時爆料黃仁勳婚外情+2！在台灣有性關係"
-    },
-    {
-     "src": "新聞焦點",
-     "title": "黃仁勳偷吃再爆震撼彈！傳認了與台灣女子「有鬼」"
-    }
-   ],
-   "y": 0.0,
-   "news7": 81,
-   "news_p7": 19,
-   "news_capped": true,
    "social": {
     "Threads": 96
    },
    "mentions": {
-    "PTT": 2,
+    "PTT": 1,
+    "Mobile01": 1,
     "新聞焦點": 1
    },
    "x": 1.0,
    "talk_trend": "up",
    "days": 4,
-   "first": "2026-11-17",
-   "quad": "talk"
+   "first": "2026-11-24",
+   "quad": "hype"
   },
   {
-   "name": "Subaru E-Outback",
-   "q": "Subaru E-Outback",
+   "name": "TOYOTA",
+   "q": "TOYOTA",
    "cat": "品牌商品",
    "do": [],
    "talk": [
     {
      "src": "Mobile01",
-     "title": "【影音試駕】Subaru E-Outback，老車迷會懂，這台才對味！"
+     "title": "確定要在115/12/31以前買TOYOTA CC，有意者私訊我"
+    },
+    {
+     "src": "Mobile01",
+     "title": "相隔三年重返日本市場！Toyota 宣布從美國肯塔基廠逆輸入第 11 代 Camry"
+    },
+    {
+     "src": "Mobile01",
+     "title": "中古 Toyota RAV4 油電車折舊率驚人！開 6 年仍有近 8 成車價"
     }
    ],
    "y": 0.0,
-   "news7": 46,
-   "news_p7": 1,
-   "news_capped": false,
+   "news7": 51,
+   "news_p7": 49,
+   "news_capped": true,
    "mentions": {
-    "Mobile01": 1
+    "Mobile01": 3
    },
-   "x": 0.94,
+   "x": 1.0,
+   "talk_trend": "flat",
+   "days": 1,
+   "first": "2026-12-09",
+   "quad": "talk"
+  },
+  {
+   "name": "UNIQLO",
+   "q": "UNIQLO",
+   "cat": "品牌商品",
+   "do": [],
+   "talk": [],
+   "y": 0.0,
+   "news7": 68,
+   "news_p7": 32,
+   "news_capped": true,
+   "mentions": {},
+   "x": 0.92,
    "talk_trend": "up",
    "days": 3,
-   "first": "2026-12-11",
+   "first": "2026-12-04",
    "quad": "talk"
   },
   {
-   "name": "Dyson空氣清淨機",
-   "q": "Dyson HushJet BP10",
-   "cat": "品牌商品",
+   "name": "精選春節禮盒",
+   "q": "春節禮盒",
+   "cat": "飲食",
    "do": [],
-   "talk": [
-    {
-     "src": "Mobile01",
-     "title": "Dyson HushJet™ 航空噴射空氣清淨機 BP10 開箱實測｜超大機身搭配強勁氣流，淨化與循環一次搞定"
-    }
-   ],
+   "talk": [],
    "y": 0.0,
-   "news7": 16,
-   "news_p7": 0,
+   "news7": 29,
+   "news_p7": 24,
    "news_capped": false,
-   "mentions": {
-    "Mobile01": 1
-   },
-   "x": 0.72,
-   "talk_trend": "up",
-   "days": 2,
-   "first": "2026-12-15",
+   "mentions": {},
+   "x": 0.74,
+   "talk_trend": "flat",
+   "days": 1,
+   "first": "2026-11-30",
    "quad": "talk"
   },
   {
    "name": "聖誕甜點禮盒",
-   "q": "聖誕甜點禮盒 推薦",
+   "q": "聖誕甜點禮盒",
    "cat": "飲食",
    "do": [],
    "talk": [
     {
-     "src": "時尚媒體",
-     "title": "2026聖誕甜點禮盒推薦！GODIVA巧克力、國王派、Venchi聖誕倒數月曆送禮清單一次看"
+     "src": "Dcard 美妝",
+     "title": "聖誕禮盒（1 則）"
     }
    ],
    "y": 0.0,
-   "news7": 7,
-   "news_p7": 3,
+   "news7": 5,
+   "news_p7": 4,
    "news_capped": false,
    "mentions": {
-    "時尚媒體": 1
+    "Dcard 美妝": 1
    },
-   "x": 0.55,
-   "talk_trend": "up",
-   "days": 1,
+   "x": 0.49,
+   "talk_trend": "flat",
+   "days": 2,
    "first": "2026-12-16",
-   "quad": "talk"
+   "quad": "low"
   },
   {
-   "name": "國王派",
-   "q": "國王派 節慶",
-   "cat": "飲食",
+   "name": "超慢跑",
+   "q": "超慢跑",
+   "cat": "生活習慣",
    "do": [],
-   "talk": [
-    {
-     "src": "時尚媒體",
-     "title": "聖誕跨年為何要吃國王派？藏瓷偶、吃國王派要躲桌子下？一文看懂法式節慶甜點由來"
-    }
-   ],
+   "talk": [],
    "y": 0.0,
-   "news7": 6,
-   "news_p7": 0,
+   "news7": 7,
+   "news_p7": 5,
    "news_capped": false,
-   "mentions": {
-    "時尚媒體": 1
-   },
-   "x": 0.52,
-   "talk_trend": "up",
-   "days": 1,
-   "first": "2026-12-16",
-   "quad": "talk"
+   "mentions": {},
+   "x": 0.45,
+   "talk_trend": "flat",
+   "days": 3,
+   "first": "2026-12-13",
+   "quad": "low"
   },
   {
    "name": "全台捐血贈品",
@@ -425,18 +320,18 @@
    },
    "x": 0.1,
    "talk_trend": "flat",
-   "days": 3,
+   "days": 4,
    "first": "2026-12-14",
    "quad": "low"
   }
  ],
  "quads": {
   "quiet": 0,
-  "hit": 6,
-  "new": 2,
-  "hype": 2,
-  "talk": 5,
-  "low": 1
+  "hit": 4,
+  "new": 1,
+  "hype": 1,
+  "talk": 3,
+  "low": 3
  },
  "src_do": [
   "App 下載",
@@ -459,9 +354,9 @@
   "時尚媒體",
   "社群（Threads・Dcard・IG）"
  ],
- "social_at": "2026-12-15",
+ "social_at": "2026-12-16",
  "hist_days": 30,
- "model": "gemini-3.1-flash-lite",
+ "model": "gemini-3.5-flash-lite",
  "errs": [],
- "updatedAt": "2026-12-16T10:13:31Z"
+ "updatedAt": "2026-12-16T16:17:19Z"
 }
