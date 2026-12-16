@@ -1,15 +1,6 @@
 {
  "items": [
   {
-   "source": "HF",
-   "title": "模型更新 deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "at": "2026-12-14T15:00:11Z",
-   "vendor": "deepseek",
-   "detect": true,
-   "launch": true
-  },
-  {
    "source": "Anthropic",
    "title": "Announcements",
    "url": "https://www.anthropic.com/news/announcements",
@@ -133,6 +124,14 @@
    "launch": false
   },
   {
+   "source": "Google AI",
+   "title": "How scientists really use AI, according to new data",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+   "at": "2026-12-15T15:00:00Z",
+   "vendor": "google",
+   "launch": false
+  },
+  {
    "source": "DeepSeek",
    "vendor": "deepseek",
    "date": "2026-12-14",
@@ -170,6 +169,9 @@
    "launch": false
   }
  ],
- "errs": [],
- "updatedAt": "2026-12-16T18:37:57Z"
+ "errs": [
+  "hf deepseek-ai: HTTPError: 429 Client Error: Too Many Requests for url: https://huggingface.co/api/models?author=deepseek-ai&sort=lastModified&direction=-1&limit=3",
+  "hf xai-org: HTTPError: 429 Client Error: Too Many Requests for url: https://huggingface.co/api/models?author=xai-org&sort=lastModified&direction=-1&limit=3"
+ ],
+ "updatedAt": "2026-12-16T18:59:35Z"
 }
