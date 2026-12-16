@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "source": "HF",
+   "title": "模型更新 deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "at": "2026-12-14T15:00:11Z",
+   "vendor": "deepseek",
+   "detect": true,
+   "launch": true
+  },
+  {
    "source": "Anthropic",
    "title": "Announcements",
    "url": "https://www.anthropic.com/news/announcements",
@@ -26,6 +35,14 @@
    "official": true,
    "vendor": "xai",
    "launch": true
+  },
+  {
+   "source": "TechCrunch",
+   "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+   "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+   "at": "2026-12-16T19:13:34Z",
+   "vendor": "",
+   "launch": false
   },
   {
    "source": "TechCrunch",
@@ -76,14 +93,6 @@
    "launch": false
   },
   {
-   "source": "TechCrunch",
-   "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-   "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-   "at": "2026-12-15T23:35:00Z",
-   "vendor": "openai",
-   "launch": false
-  },
-  {
    "source": "Gemini",
    "title": "Gemini Decision 2: A frontier decision model",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
@@ -120,14 +129,6 @@
    "title": "How Gemini 4 is helping scientists accelerate their research",
    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
    "at": "2026-12-15T17:30:00Z",
-   "vendor": "google",
-   "launch": false
-  },
-  {
-   "source": "Google AI",
-   "title": "How scientists really use AI, according to new data",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-   "at": "2026-12-15T15:00:00Z",
    "vendor": "google",
    "launch": false
   },
@@ -169,9 +170,6 @@
    "launch": false
   }
  ],
- "errs": [
-  "hf deepseek-ai: HTTPError: 429 Client Error: Too Many Requests for url: https://huggingface.co/api/models?author=deepseek-ai&sort=lastModified&direction=-1&limit=3",
-  "hf xai-org: HTTPError: 429 Client Error: Too Many Requests for url: https://huggingface.co/api/models?author=xai-org&sort=lastModified&direction=-1&limit=3"
- ],
- "updatedAt": "2026-12-16T18:59:35Z"
+ "errs": [],
+ "updatedAt": "2026-12-16T19:25:42Z"
 }
