@@ -75,6 +75,13 @@
  ],
  "intl": [
   {
+   "source": "Guardian",
+   "title": "Israel ‘inadvertently’ kills two UN peacekeepers in strike in southern Syria",
+   "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
+   "at": "2026-12-16T16:58:54Z",
+   "sec": "World news"
+  },
+  {
    "source": "BBC",
    "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
    "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
@@ -143,16 +150,9 @@
   },
   {
    "source": "BBC",
-   "title": "France's National Rally rejects call not to attend Auschwitz survivor tribute",
+   "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
    "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-16T14:21:56Z"
-  },
-  {
-   "source": "Guardian",
-   "title": "Tesco to test delivering groceries to shoppers’ homes by drone",
-   "url": "https://www.theguardian.com/business/2026/dec/16/tesco-drone-delivery-test",
-   "at": "2026-12-16T14:08:37Z",
-   "sec": "Business"
   }
  ],
  "groups": [
@@ -815,7 +815,22 @@
     "hot": true
    },
    {
-    "term": "Meta",
+    "term": "Google",
+    "n": 4,
+    "src": 3,
+    "sources": [
+     "Google AI 論壇",
+     "HN",
+     "動區動趨"
+    ],
+    "sample": {
+     "title": "美國四州聯手告 OpenAI、Anthropic、Google 等 AI 巨頭！求法院暫停高風險 AI 訓練與發布",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdEFZWG90UE5lMHV0ZzBLc2FjUGJReWVqV1hHOXlSd05DTm13SVlYOUhJOUxpbURTUV8wSkl0YlVHNXNXTW9jU1VWZUxOOUZ3LXg4YUdka0tzTjJWSXJmRVA3QWpJS2pady1nWTVVV3NnOTZ0VXJMbkw1MGFPY2xVTFpxYkZTWndqVXltalhDdw?oc=5"
+    },
+    "hot": true
+   },
+   {
+    "term": "META",
     "n": 4,
     "src": 3,
     "sources": [
@@ -888,26 +903,11 @@
      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSnU4Q2htSWIzSnJwYkZCdE92QUFfMHQyaWlYU3pwazFyd3Vta3VySmc1amU1RHltZDJMcXduLUd1c245REozNlJsRE1adHFuY1ZrdEs1MmVIZmxSWm1pcllyM3FveEdoSzdMMzBvZmtiZHpiLVNVd2V0TUZtaGdhN0swVQ?oc=5"
     },
     "hot": true
-   },
-   {
-    "term": "愛馬仕",
-    "n": 3,
-    "src": 3,
-    "sources": [
-     "Marie Claire",
-     "VERSE雜誌",
-     "Vogue Taiwan"
-    ],
-    "sample": {
-     "title": "愛馬仕2026年度藝術家櫥窗！台灣藝術家鄭農軒以《夢的浮標》描繪港都風景",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jMldGd1FsMWp2WTh3WFJzMXd0b2x2LTY3V2Q5NFpEQkZFcjVhemJpWUtlWV9YZFJsRjNCcW1HdERzX0d2UVRJUUpBRU9aWko2MHNmZUNoaTVyb3JCTTB3RENCbzJVbzB0cnlRbk1uSlgtdw?oc=5"
-    },
-    "hot": true
    }
   ]
  },
  "errs": [
   "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
  ],
- "updatedAt": "2026-12-16T16:58:53Z"
+ "updatedAt": "2026-12-16T17:21:16Z"
 }
