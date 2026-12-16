@@ -1,33 +1,153 @@
 {
- "fbx": [],
+ "drewry": {
+  "lanes": [
+   {
+    "from": "Shanghai",
+    "to": "Rotterdam",
+    "chg": 6.0,
+    "v": 4244.0,
+    "name": "上海→鹿特丹"
+   },
+   {
+    "from": "Shanghai",
+    "to": "Genoa",
+    "chg": 4.0,
+    "v": 5793.0,
+    "name": "上海→熱那亞"
+   },
+   {
+    "from": "Shanghai",
+    "to": "Los Angeles",
+    "chg": -3.0,
+    "v": 6523.0,
+    "name": "上海→洛杉磯"
+   },
+   {
+    "from": "Shanghai",
+    "to": "New York",
+    "chg": 0.0,
+    "v": null,
+    "name": "上海→紐約"
+   }
+  ],
+  "wci": {
+   "name": "Drewry WCI",
+   "value": 4358.0,
+   "unit": "USD/40ft",
+   "date": "10 Dec 2026",
+   "chg_pct": 1.0,
+   "chg_label": "週%",
+   "spark": [
+    4468.0,
+    4434.0,
+    4351.0,
+    4485.0,
+    4585.0,
+    4429.0,
+    4389.0,
+    4305.0,
+    4176.0,
+    4032.0,
+    4308.0,
+    4358.0
+   ]
+  }
+ },
+ "fbx": [
+  {
+   "code": "FBX",
+   "name": "全球綜合",
+   "chg": 1.61
+  },
+  {
+   "code": "FBX01",
+   "name": "中國→美西",
+   "chg": -2.93
+  },
+  {
+   "code": "FBX02",
+   "name": "美西→中國",
+   "chg": -6.2
+  },
+  {
+   "code": "FBX03",
+   "name": "中國→美東",
+   "chg": -1.97
+  },
+  {
+   "code": "FBX04",
+   "name": "美東→中國",
+   "chg": 1.34
+  },
+  {
+   "code": "FBX11",
+   "name": "中國→北歐",
+   "chg": 9.32
+  },
+  {
+   "code": "FBX12",
+   "name": "北歐→中國",
+   "chg": -3.55
+  },
+  {
+   "code": "FBX13",
+   "name": "中國→地中海",
+   "chg": 5.5
+  },
+  {
+   "code": "FBX14",
+   "name": "地中海→中國",
+   "chg": 79.81
+  },
+  {
+   "code": "FBX21",
+   "name": "美東→北歐",
+   "chg": -11.28
+  },
+  {
+   "code": "FBX22",
+   "name": "北歐→美東",
+   "chg": -0.56
+  },
+  {
+   "code": "FBX24",
+   "name": "北歐→南美東",
+   "chg": -13.37
+  },
+  {
+   "code": "FBX26",
+   "name": "北歐→南美西",
+   "chg": -0.29
+  }
+ ],
  "storms": [
   {
    "name": "BERTRAND",
    "level": "Green",
    "ll": [
-    67.65,
-    -21.58
+    67.92,
+    -21.4
    ],
    "from": "2026-12-03T06:00",
-   "to": "2026-12-16T00:00",
-   "sev": "Moderate Tropical Storm (maximum wind speed of 243 km/h)",
-   "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=55&eventtype=TC",
+   "to": "2026-12-16T06:00",
+   "sev": "Post-tropical Depression (maximum wind speed of 243 km/h)",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=56&eventtype=TC",
    "near": [],
-   "id": "1001353-55"
+   "id": "1001353-56"
   },
   {
    "name": "YANI",
    "level": "Green",
    "ll": [
-    -165.5,
-    -11.8
+    -165.2,
+    -11.4
    ],
    "from": "2026-12-11T18:00",
-   "to": "2026-12-15T18:00",
-   "sev": "Hurricane/Typhoon > 74 mph (maximum wind speed of 157 km/h)",
-   "url": "https://www.gdacs.org/report.aspx?eventid=1001356&episodeid=9&eventtype=TC",
+   "to": "2026-12-16T06:00",
+   "sev": "Tropical Storm (maximum wind speed of 157 km/h)",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1001356&episodeid=10&eventtype=TC",
    "near": [],
-   "id": "1001356-9"
+   "id": "1001356-10"
   }
  ],
  "ports": [
@@ -293,6 +413,22 @@
  ],
  "news": [
   {
+   "source": "The Loadstar",
+   "title": "Freight Company: Bill Driegert’s $20m bet that a broker isn’t a broker",
+   "url": "https://theloadstar.com/freight-company-bill-driegerts-20m-bet-that-a-broker-isnt-a-broker/",
+   "at": "2026-12-16T15:36:29+08:00",
+   "hot": false,
+   "zh": "貨運公司：比爾・德里格特砸 2000 萬美元賭貨運承攬商不只是承攬商"
+  },
+  {
+   "source": "The Loadstar",
+   "title": "M&A radar: Trimble, OTR Solutions…",
+   "url": "https://theloadstar.com/ma-radar-trimble-otr-solutions/",
+   "at": "2026-12-16T14:39:48+08:00",
+   "hot": false,
+   "zh": "併購雷達：Trimble、OTR Solutions…"
+  },
+  {
    "source": "FreightWaves",
    "title": "California police recover more than $200M in stolen NVIDIA chips, arrest two",
    "url": "https://www.freightwaves.com/news/california-police-recover-more-than-200m-in-stolen-nvidia-chips-arrest-two",
@@ -467,29 +603,10 @@
    "at": "2026-12-15T20:31:00+08:00",
    "hot": true,
    "zh": "美國與越南、印度完成關稅協議談判"
-  },
-  {
-   "source": "The Loadstar",
-   "title": "Bottlenecks fuel surge in freight rates across ex-Asia lanes",
-   "url": "https://theloadstar.com/bottlenecks-fuel-surge-in-freight-rates-across-ex-asia-lanes/",
-   "at": "2026-12-15T20:25:14+08:00",
-   "hot": true,
-   "zh": "物流瓶頸導致亞洲出發航線運價飆漲"
-  },
-  {
-   "source": "The Loadstar",
-   "title": "EXCLUSIVE: The Ceva Logistics reorg – here’s the latest update",
-   "url": "https://theloadstar.com/exclusive-the-ceva-logistics-reorg-heres-the-latest-update/",
-   "at": "2026-12-15T20:05:12+08:00",
-   "hot": false,
-   "zh": "獨家：Ceva Logistics 組織重整最新進度"
   }
  ],
  "threat": [],
- "errs": [
-  "Drewry: HTTPError: 429 Client Error:  for url: https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry",
-  "FBX：頁面格式變了，沒抓到數字"
- ],
+ "errs": [],
  "src": "Drewry World Container Index（分航線）、Freightos FBX（只顯示變動，不顯示報價）、GDACS 全球熱帶氣旋（歐盟 JRC）、FreightWaves／Supply Chain Dive／The Loadstar",
- "updatedAt": "2026-12-16T06:37:50Z"
+ "updatedAt": "2026-12-16T07:52:10Z"
 }
