@@ -120,7 +120,36 @@
    "chg": -0.29
   }
  ],
- "storms": [],
+ "storms": [
+  {
+   "name": "YANI",
+   "level": "Green",
+   "ll": [
+    -165.7,
+    -10.5
+   ],
+   "from": "2026-12-11T18:00",
+   "to": "2026-12-16T18:00",
+   "sev": "Tropical Storm (maximum wind speed of 157 km/h)",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1001356&episodeid=11&eventtype=TC",
+   "near": [],
+   "id": "1001356-11"
+  },
+  {
+   "name": "BERTRAND",
+   "level": "Green",
+   "ll": [
+    67.92,
+    -21.4
+   ],
+   "from": "2026-12-03T06:00",
+   "to": "2026-12-16T06:00",
+   "sev": "Post-tropical Depression (maximum wind speed of 243 km/h)",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=56&eventtype=TC",
+   "near": [],
+   "id": "1001353-56"
+  }
+ ],
  "ports": [
   {
    "name": "上海洋山",
@@ -384,6 +413,54 @@
  ],
  "news": [
   {
+   "source": "FreightWaves",
+   "title": "LA Import Surge in December Could Stretch Peak Into Q1",
+   "url": "https://www.freightwaves.com/news/la-import-surge-in-december-could-stretch-peak-into-q1",
+   "at": "2026-12-17T05:57:50+08:00",
+   "hot": false,
+   "zh": "洛杉磯港12月進口暴增，旺季恐延續至第一季"
+  },
+  {
+   "source": "FreightWaves",
+   "title": "Why Daily Weather Forecasts Are Failing Truckers",
+   "url": "https://www.freightwaves.com/news/why-daily-weather-forecasts-are-failing-truckers",
+   "at": "2026-12-17T05:57:06+08:00",
+   "hot": false,
+   "zh": "為什麼每日氣象預報對卡車司機不管用"
+  },
+  {
+   "source": "FreightWaves",
+   "title": "Railcar Shortage Ahead? 200,000 Old Cars Face Replacement",
+   "url": "https://www.freightwaves.com/news/railcar-shortage-ahead-200000-old-cars-face-replacement",
+   "at": "2026-12-17T05:55:46+08:00",
+   "hot": true,
+   "zh": ""
+  },
+  {
+   "source": "FreightWaves",
+   "title": "Amazon showdown in NYC: online retailer sticks to exit threat",
+   "url": "https://www.freightwaves.com/news/amazon-showdown-in-nyc-online-retailer-sticks-to-exit-threat",
+   "at": "2026-12-17T05:32:18+08:00",
+   "hot": false,
+   "zh": "亞馬遜紐約對決：網購巨頭堅持撤出威脅"
+  },
+  {
+   "source": "Supply Chain Dive",
+   "title": "UniUni halts US pickups in thick of peak season",
+   "url": "https://www.supplychaindive.com/news/uniuni-halts-us-pickups-in-thick-of-peak-season/886110/",
+   "at": "2026-12-17T05:30:22+08:00",
+   "hot": false,
+   "zh": "UniUni在旺季高峰暫停美國收件"
+  },
+  {
+   "source": "FreightWaves",
+   "title": "UniUni halts US parcel pickups as Christmas delivery deadline looms",
+   "url": "https://www.freightwaves.com/news/uniuni-halts-us-parcel-pickups-as-christmas-delivery-deadline-looms",
+   "at": "2026-12-17T05:26:18+08:00",
+   "hot": false,
+   "zh": "耶誕配送期限逼近，UniUni暫停美國包裹收件"
+  },
+  {
    "source": "Supply Chain Dive",
    "title": "Air cargo spot rates spike 32% YoY in November",
    "url": "https://www.supplychaindive.com/news/air-cargo-spot-rates-spike-32-yoy-in-november/885939/",
@@ -480,30 +557,6 @@
    "zh": "聯邦快遞與阿特拉斯航空將助越南航空發展航空貨運業務"
   },
   {
-   "source": "FreightWaves",
-   "title": "Orderful launches MCP server to bring EDI data to customers’ AI assistants",
-   "url": "https://www.freightwaves.com/news/orderful-mcp-server-ai-assistants-edi",
-   "at": "2026-12-16T22:41:55+08:00",
-   "hot": false,
-   "zh": "Orderful 推出 MCP 伺服器，將 EDI 數據整合進客戶的 AI 助理"
-  },
-  {
-   "source": "FreightWaves",
-   "title": "Maersk and Hapag-Lloyd overhaul Gemini ocean network as on-time reliability collapses",
-   "url": "https://www.freightwaves.com/news/maersk-and-hapag-lloyd-overhaul-gemini-ocean-network-as-on-time-reliability-collapses",
-   "at": "2026-12-16T22:35:13+08:00",
-   "hot": false,
-   "zh": "因準點率崩盤，馬士基與赫伯羅特大改 Gemini 海運網路"
-  },
-  {
-   "source": "FreightWaves",
-   "title": "US Postal Service rejects trucking safety recommendations after watchdog audit",
-   "url": "https://www.freightwaves.com/news/us-postal-service-rejects-trucking-safety-recommendations-after-watchdog-audit",
-   "at": "2026-12-16T22:18:56+08:00",
-   "hot": false,
-   "zh": "監管機構審查後，美國郵政署拒絕採納卡車運輸安全建議"
-  },
-  {
    "source": "The Loadstar",
    "title": "Gemini 2027 strategy cuts port calls to hit reliability target",
    "url": "https://theloadstar.com/gemini-2027-strategy-cuts-port-calls-to-hit-reliability-target/",
@@ -512,28 +565,12 @@
    "zh": "Gemini 2027戰略減少停靠港口以達成準點率目標"
   },
   {
-   "source": "FreightWaves",
-   "title": "Feds arrest four in alleged $3.4M cargo theft scheme involving $10K demand",
-   "url": "https://www.freightwaves.com/news/feds-arrest-four-in-alleged-3-4m-cargo-theft-scheme-involving-10k-demand",
-   "at": "2026-12-16T21:23:45+08:00",
-   "hot": false,
-   "zh": "聯邦探員逮捕4人，涉嫌340萬美元貨物竊盜案並勒索1萬美元"
-  },
-  {
    "source": "The Loadstar",
    "title": "US cargo giants eye Vietnam’s booming AI exports as local airlines play catch-up",
    "url": "https://theloadstar.com/us-cargo-giants-eye-vietnams-booming-ai-exports-as-local-airlines-play-catch-up/",
    "at": "2026-12-16T20:34:35+08:00",
    "hot": false,
    "zh": "美國貨運巨頭看好越南蓬勃發展的AI出口，當地航空公司正急起直追"
-  },
-  {
-   "source": "FreightWaves",
-   "title": "Slip Robotics raises $60M to fill trailers without forklifts",
-   "url": "https://www.freightwaves.com/news/slip-robotics-60m-series-c-trailer-loading",
-   "at": "2026-12-16T20:30:00+08:00",
-   "hot": false,
-   "zh": "Slip Robotics募資6000萬美元，推出無須堆高機就能裝載拖車的技術"
   },
   {
    "source": "The Loadstar",
@@ -566,20 +603,10 @@
    "at": "2026-12-16T20:07:40+08:00",
    "hot": false,
    "zh": "小包裹稅成法國貨運機場的致命打擊"
-  },
-  {
-   "source": "The Loadstar",
-   "title": "South Korea to fund more Northern Sea Route box ship trials",
-   "url": "https://theloadstar.com/south-korea-to-fund-more-northern-sea-route-box-ship-trials/",
-   "at": "2026-12-16T19:49:02+08:00",
-   "hot": false,
-   "zh": "南韓將資助更多北海航道貨櫃船試航"
   }
  ],
  "threat": [],
- "errs": [
-  "GDACS: ReadTimeout: HTTPSConnectionPool(host='www.gdacs.org', port=443): Read timed out. (read timeout=40)"
- ],
+ "errs": [],
  "src": "Drewry World Container Index（分航線）、Freightos FBX（只顯示變動，不顯示報價）、GDACS 全球熱帶氣旋（歐盟 JRC）、FreightWaves／Supply Chain Dive／The Loadstar",
- "updatedAt": "2026-12-16T21:18:39Z"
+ "updatedAt": "2026-12-16T22:31:00Z"
 }
