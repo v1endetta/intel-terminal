@@ -1,125 +1,5 @@
 {
- "drewry": {
-  "lanes": [
-   {
-    "from": "Shanghai",
-    "to": "Rotterdam",
-    "chg": 6.0,
-    "v": 4244.0,
-    "name": "上海→鹿特丹"
-   },
-   {
-    "from": "Shanghai",
-    "to": "Genoa",
-    "chg": 4.0,
-    "v": 5793.0,
-    "name": "上海→熱那亞"
-   },
-   {
-    "from": "Shanghai",
-    "to": "Los Angeles",
-    "chg": -3.0,
-    "v": 6523.0,
-    "name": "上海→洛杉磯"
-   },
-   {
-    "from": "Shanghai",
-    "to": "New York",
-    "chg": 0.0,
-    "v": null,
-    "name": "上海→紐約"
-   }
-  ],
-  "wci": {
-   "name": "Drewry WCI",
-   "value": 4358.0,
-   "unit": "USD/40ft",
-   "date": "10 Dec 2026",
-   "chg_pct": 1.0,
-   "chg_label": "週%",
-   "spark": [
-    4468.0,
-    4434.0,
-    4351.0,
-    4485.0,
-    4585.0,
-    4429.0,
-    4389.0,
-    4305.0,
-    4176.0,
-    4032.0,
-    4308.0,
-    4358.0
-   ]
-  }
- },
- "fbx": [
-  {
-   "code": "FBX",
-   "name": "全球綜合",
-   "chg": 1.61
-  },
-  {
-   "code": "FBX01",
-   "name": "中國→美西",
-   "chg": -2.93
-  },
-  {
-   "code": "FBX02",
-   "name": "美西→中國",
-   "chg": -6.2
-  },
-  {
-   "code": "FBX03",
-   "name": "中國→美東",
-   "chg": -1.97
-  },
-  {
-   "code": "FBX04",
-   "name": "美東→中國",
-   "chg": 1.34
-  },
-  {
-   "code": "FBX11",
-   "name": "中國→北歐",
-   "chg": 9.32
-  },
-  {
-   "code": "FBX12",
-   "name": "北歐→中國",
-   "chg": -3.55
-  },
-  {
-   "code": "FBX13",
-   "name": "中國→地中海",
-   "chg": 5.5
-  },
-  {
-   "code": "FBX14",
-   "name": "地中海→中國",
-   "chg": 79.81
-  },
-  {
-   "code": "FBX21",
-   "name": "美東→北歐",
-   "chg": -11.28
-  },
-  {
-   "code": "FBX22",
-   "name": "北歐→美東",
-   "chg": -0.56
-  },
-  {
-   "code": "FBX24",
-   "name": "北歐→南美東",
-   "chg": -13.37
-  },
-  {
-   "code": "FBX26",
-   "name": "北歐→南美西",
-   "chg": -0.29
-  }
- ],
+ "fbx": [],
  "storms": [
   {
    "name": "BERTRAND",
@@ -606,7 +486,10 @@
   }
  ],
  "threat": [],
- "errs": [],
+ "errs": [
+  "Drewry: HTTPError: 429 Client Error:  for url: https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry",
+  "FBX：頁面格式變了，沒抓到數字"
+ ],
  "src": "Drewry World Container Index（分航線）、Freightos FBX（只顯示變動，不顯示報價）、GDACS 全球熱帶氣旋（歐盟 JRC）、FreightWaves／Supply Chain Dive／The Loadstar",
- "updatedAt": "2026-12-16T01:04:36Z"
+ "updatedAt": "2026-12-16T02:07:20Z"
 }
