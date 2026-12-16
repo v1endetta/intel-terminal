@@ -1,35 +1,126 @@
 {
- "fbx": [],
- "storms": [
+ "drewry": {
+  "lanes": [
+   {
+    "from": "Shanghai",
+    "to": "Rotterdam",
+    "chg": 6.0,
+    "v": 4244.0,
+    "name": "上海→鹿特丹"
+   },
+   {
+    "from": "Shanghai",
+    "to": "Genoa",
+    "chg": 4.0,
+    "v": 5793.0,
+    "name": "上海→熱那亞"
+   },
+   {
+    "from": "Shanghai",
+    "to": "Los Angeles",
+    "chg": -3.0,
+    "v": 6523.0,
+    "name": "上海→洛杉磯"
+   },
+   {
+    "from": "Shanghai",
+    "to": "New York",
+    "chg": 0.0,
+    "v": null,
+    "name": "上海→紐約"
+   }
+  ],
+  "wci": {
+   "name": "Drewry WCI",
+   "value": 4358.0,
+   "unit": "USD/40ft",
+   "date": "10 Dec 2026",
+   "chg_pct": 1.0,
+   "chg_label": "週%",
+   "spark": [
+    4468.0,
+    4434.0,
+    4351.0,
+    4485.0,
+    4585.0,
+    4429.0,
+    4389.0,
+    4305.0,
+    4176.0,
+    4032.0,
+    4308.0,
+    4358.0
+   ]
+  }
+ },
+ "fbx": [
   {
-   "name": "BERTRAND",
-   "level": "Green",
-   "ll": [
-    67.92,
-    -21.4
-   ],
-   "from": "2026-12-03T06:00",
-   "to": "2026-12-16T06:00",
-   "sev": "Post-tropical Depression (maximum wind speed of 243 km/h)",
-   "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=56&eventtype=TC",
-   "near": [],
-   "id": "1001353-56"
+   "code": "FBX",
+   "name": "全球綜合",
+   "chg": 1.61
   },
   {
-   "name": "YANI",
-   "level": "Green",
-   "ll": [
-    -165.2,
-    -11.4
-   ],
-   "from": "2026-12-11T18:00",
-   "to": "2026-12-16T06:00",
-   "sev": "Tropical Storm (maximum wind speed of 157 km/h)",
-   "url": "https://www.gdacs.org/report.aspx?eventid=1001356&episodeid=10&eventtype=TC",
-   "near": [],
-   "id": "1001356-10"
+   "code": "FBX01",
+   "name": "中國→美西",
+   "chg": -2.93
+  },
+  {
+   "code": "FBX02",
+   "name": "美西→中國",
+   "chg": -6.2
+  },
+  {
+   "code": "FBX03",
+   "name": "中國→美東",
+   "chg": -1.97
+  },
+  {
+   "code": "FBX04",
+   "name": "美東→中國",
+   "chg": 1.34
+  },
+  {
+   "code": "FBX11",
+   "name": "中國→北歐",
+   "chg": 9.32
+  },
+  {
+   "code": "FBX12",
+   "name": "北歐→中國",
+   "chg": -3.55
+  },
+  {
+   "code": "FBX13",
+   "name": "中國→地中海",
+   "chg": 5.5
+  },
+  {
+   "code": "FBX14",
+   "name": "地中海→中國",
+   "chg": 79.81
+  },
+  {
+   "code": "FBX21",
+   "name": "美東→北歐",
+   "chg": -11.28
+  },
+  {
+   "code": "FBX22",
+   "name": "北歐→美東",
+   "chg": -0.56
+  },
+  {
+   "code": "FBX24",
+   "name": "北歐→南美東",
+   "chg": -13.37
+  },
+  {
+   "code": "FBX26",
+   "name": "北歐→南美西",
+   "chg": -0.29
   }
  ],
+ "storms": [],
  "ports": [
   {
    "name": "上海洋山",
@@ -293,6 +384,14 @@
  ],
  "news": [
   {
+   "source": "FreightWaves",
+   "title": "Dana, PACCAR form axle joint venture for Kenworth, Peterbilt",
+   "url": "https://www.freightwaves.com/news/dana-paccar-axle-joint-venture",
+   "at": "2026-12-17T00:25:30+08:00",
+   "hot": false,
+   "zh": "德納與佩卡合資成立車軸公司，供應肯沃與彼得比爾特"
+  },
+  {
    "source": "Supply Chain Dive",
    "title": "Stellantis reveals plans to periodically idle 11 North America plants in Q1",
    "url": "https://www.supplychaindive.com/news/stellantis-reveals-plans-to-periodically-idle-11-north-america-plants-in-q1/886016/",
@@ -475,21 +574,12 @@
    "at": "2026-12-16T05:48:13+08:00",
    "hot": false,
    "zh": "煞車失靈、爆胎與假證照：卡車違規安全事件激增"
-  },
-  {
-   "source": "FreightWaves",
-   "title": "FMCSA revokes 10 ELDs, gives truckers 60 days to comply",
-   "url": "https://www.freightwaves.com/news/fmcsa-revokes-10-elds-gives-truckers-60-days-to-comply",
-   "at": "2026-12-16T04:09:36+08:00",
-   "hot": false,
-   "zh": "聯邦汽車運輸安全管理局撤銷10款電子伐木記錄器，給予卡車司機60天緩衝期合規"
   }
  ],
  "threat": [],
  "errs": [
-  "Drewry: HTTPError: 429 Client Error:  for url: https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry",
-  "FBX：頁面格式變了，沒抓到數字"
+  "GDACS: ReadTimeout: HTTPSConnectionPool(host='www.gdacs.org', port=443): Read timed out. (read timeout=40)"
  ],
  "src": "Drewry World Container Index（分航線）、Freightos FBX（只顯示變動，不顯示報價）、GDACS 全球熱帶氣旋（歐盟 JRC）、FreightWaves／Supply Chain Dive／The Loadstar",
- "updatedAt": "2026-12-16T16:04:07Z"
+ "updatedAt": "2026-12-16T17:08:34Z"
 }
