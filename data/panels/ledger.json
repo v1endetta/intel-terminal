@@ -63,10 +63,10 @@
   "veg_revert": {
    "cat": "生活成本",
    "desc": "兩週內漲超過 20% 的菜，再兩週會回落",
-   "open": 5,
-   "done": 12,
-   "hits": 5,
-   "brier": 0.293,
+   "open": 1,
+   "done": 16,
+   "hits": 9,
+   "brier": 0.284,
    "bt_n": 184,
    "bt_rate": 0.51
   },
@@ -428,50 +428,6 @@
    "rev": "r2"
   },
   {
-   "id": "2026-11-29-veg_revert-74",
-   "made": "2026-11-29",
-   "rule": "veg_revert",
-   "subject": "白蘿蔔",
-   "text": "白蘿蔔（18.9 元）兩週後會比現在便宜",
-   "prob": 0.49,
-   "due": "2026-12-11",
-   "status": "open",
-   "base": 18.9
-  },
-  {
-   "id": "2026-11-29-veg_revert-75",
-   "made": "2026-11-29",
-   "rule": "veg_revert",
-   "subject": "空心菜",
-   "text": "空心菜（77.6 元）兩週後會比現在便宜",
-   "prob": 0.49,
-   "due": "2026-12-11",
-   "status": "open",
-   "base": 77.6
-  },
-  {
-   "id": "2026-11-29-veg_revert-76",
-   "made": "2026-11-29",
-   "rule": "veg_revert",
-   "subject": "大白菜",
-   "text": "大白菜（27.6 元）兩週後會比現在便宜",
-   "prob": 0.49,
-   "due": "2026-12-11",
-   "status": "open",
-   "base": 27.6
-  },
-  {
-   "id": "2026-11-29-veg_revert-77",
-   "made": "2026-11-29",
-   "rule": "veg_revert",
-   "subject": "絲瓜",
-   "text": "絲瓜（58.2 元）兩週後會比現在便宜",
-   "prob": 0.49,
-   "due": "2026-12-11",
-   "status": "open",
-   "base": 58.2
-  },
-  {
    "id": "2026-12-06-veg_revert-83",
    "made": "2026-12-06",
    "rule": "veg_revert",
@@ -646,9 +602,107 @@
    "op": "<",
    "target": 5,
    "rev": "r2"
+  },
+  {
+   "id": "2026-10-17-thesis-38",
+   "made": "2026-10-17",
+   "rule": "thesis",
+   "subject": "t1",
+   "text": "【AI 資本支出到 2027 上半年不收手】雲端五大 2027 年第 1 季資本支出年增仍高於 20%",
+   "prob": 0.65,
+   "due": "2027-03-31",
+   "status": "open",
+   "metric": "ai_capex_yoy",
+   "op": ">",
+   "target": 20,
+   "rev": "r2"
+  },
+  {
+   "id": "2026-11-08-wiki_abroad-64",
+   "made": "2026-11-08",
+   "rule": "wiki_abroad",
+   "subject": "古著",
+   "text": "「古著」國外先熱，台灣到 2027/04 也會轉熱",
+   "prob": 0.54,
+   "due": "2027-04",
+   "status": "open"
+  },
+  {
+   "id": "2026-10-11-chain_gap-25",
+   "made": "2026-10-11",
+   "rule": "chain_gap",
+   "subject": "毛孩",
+   "text": "「毛孩」相關新店到 2027/04 年增高於現在（-11%），供給會跟上",
+   "prob": 0.5,
+   "due": "2027-04-11",
+   "status": "open",
+   "base": -11
+  },
+  {
+   "id": "2026-10-11-chain_gap-26",
+   "made": "2026-10-11",
+   "rule": "chain_gap",
+   "subject": "睡眠",
+   "text": "「睡眠」相關新店到 2027/04 年增高於現在（-13%），供給會跟上",
+   "prob": 0.5,
+   "due": "2027-04-11",
+   "status": "open",
+   "base": -13
   }
  ],
  "recent": [
+  {
+   "id": "2026-11-29-veg_revert-74",
+   "made": "2026-11-29",
+   "rule": "veg_revert",
+   "subject": "白蘿蔔",
+   "text": "白蘿蔔（18.9 元）兩週後會比現在便宜",
+   "prob": 0.49,
+   "due": "2026-12-11",
+   "status": "hit",
+   "base": 18.9,
+   "actual": "18.9 → 11.3 元/公斤",
+   "resolved": "2026-12-17"
+  },
+  {
+   "id": "2026-11-29-veg_revert-75",
+   "made": "2026-11-29",
+   "rule": "veg_revert",
+   "subject": "空心菜",
+   "text": "空心菜（77.6 元）兩週後會比現在便宜",
+   "prob": 0.49,
+   "due": "2026-12-11",
+   "status": "hit",
+   "base": 77.6,
+   "actual": "77.6 → 33.2 元/公斤",
+   "resolved": "2026-12-17"
+  },
+  {
+   "id": "2026-11-29-veg_revert-76",
+   "made": "2026-11-29",
+   "rule": "veg_revert",
+   "subject": "大白菜",
+   "text": "大白菜（27.6 元）兩週後會比現在便宜",
+   "prob": 0.49,
+   "due": "2026-12-11",
+   "status": "hit",
+   "base": 27.6,
+   "actual": "27.6 → 19.7 元/公斤",
+   "resolved": "2026-12-17"
+  },
+  {
+   "id": "2026-11-29-veg_revert-77",
+   "made": "2026-11-29",
+   "rule": "veg_revert",
+   "subject": "絲瓜",
+   "text": "絲瓜（58.2 元）兩週後會比現在便宜",
+   "prob": 0.49,
+   "due": "2026-12-11",
+   "status": "hit",
+   "base": 58.2,
+   "actual": "58.2 → 29.6 元/公斤",
+   "resolved": "2026-12-17"
+  },
   {
    "id": "2026-12-13-elect_fav-89",
    "made": "2026-12-13",
@@ -760,68 +814,12 @@
    "slug": "taichung-mayor-election-winner-20260813125857400",
    "actual": "當選：Ho Hsin-chun",
    "resolved": "2026-12-06"
-  },
-  {
-   "id": "2026-12-06-elect_fav-87",
-   "made": "2026-12-06",
-   "rule": "elect_fav",
-   "subject": "台南",
-   "text": "台南市長：陳亭妃 當選",
-   "prob": 1.0,
-   "due": "2026-11-29",
-   "status": "hit",
-   "en": "Chen Ting-fei",
-   "slug": "tainan-mayor-election-winner-20260813125857500",
-   "actual": "當選：Chen Ting-fei",
-   "resolved": "2026-12-06"
-  },
-  {
-   "id": "2026-12-06-elect_fav-88",
-   "made": "2026-12-06",
-   "rule": "elect_fav",
-   "subject": "高雄",
-   "text": "高雄市長：賴瑞隆 當選",
-   "prob": 1.0,
-   "due": "2026-11-29",
-   "status": "hit",
-   "en": "Lai Jui-lung",
-   "slug": "kaohsiung-mayor-election-winner-20260813125857600",
-   "actual": "當選：Lai Jui-lung",
-   "resolved": "2026-12-06"
-  },
-  {
-   "id": "2026-10-11-elect_fav-20",
-   "made": "2026-10-11",
-   "rule": "elect_fav",
-   "subject": "台北",
-   "text": "台北市長：蔣萬安 當選",
-   "prob": 0.68,
-   "due": "2026-11-29",
-   "status": "hit",
-   "en": "Chiang Wan-an",
-   "slug": "taipei-mayor-election-winner-20260813125857100",
-   "actual": "當選：Chiang Wan-an",
-   "resolved": "2026-11-29"
-  },
-  {
-   "id": "2026-10-11-elect_fav-21",
-   "made": "2026-10-11",
-   "rule": "elect_fav",
-   "subject": "新北",
-   "text": "新北市長：李四川 當選",
-   "prob": 0.54,
-   "due": "2026-11-29",
-   "status": "hit",
-   "en": "Lee Shu-chuan",
-   "slug": "new-taipei-mayor-election-winner-20260813125857200",
-   "actual": "當選：Lee Shu-chuan",
-   "resolved": "2026-11-29"
   }
  ],
- "n_open": 63,
- "n_done": 31,
- "n_hit": 22,
+ "n_open": 59,
+ "n_done": 35,
+ "n_hit": 26,
  "gen_at": "2026-12-13",
  "bt_at": "2026-12-14",
- "updatedAt": "2026-12-17T02:49:58Z"
+ "updatedAt": "2026-12-17T02:57:59Z"
 }
