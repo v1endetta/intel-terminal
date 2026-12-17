@@ -76,17 +76,24 @@
  "intl": [
   {
    "source": "Guardian",
+   "title": "Australia cyber-attack live updates: Labor tells Australians to ‘shop normally’ as Woolwor",
+   "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
+   "at": "2026-12-17T00:41:26Z",
+   "sec": "Business"
+  },
+  {
+   "source": "Guardian",
+   "title": "Australia’s unemployment rate drops to 4.8%, reversing recent run of job losses ",
+   "url": "https://www.theguardian.com/business/2026/dec/17/australia-unemployment-rate-figures-december-economy-jobs-interest-rates-cost-of-living",
+   "at": "2026-12-17T00:36:27Z",
+   "sec": "Business"
+  },
+  {
+   "source": "Guardian",
    "title": "Blair wished to do business with Putin despite Chechen casualties, archives reveal",
    "url": "https://www.theguardian.com/world/2026/dec/17/blair-putin-files-chechen-casualties-national-archives",
    "at": "2026-12-17T00:01:58Z",
    "sec": "World news"
-  },
-  {
-   "source": "Guardian",
-   "title": "Australia cyber-attack live updates: Labor tells Australians to ‘shop normally’ as Woolwor",
-   "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
-   "at": "2026-12-16T23:43:47Z",
-   "sec": "Business"
   },
   {
    "source": "BBC",
@@ -96,7 +103,7 @@
   },
   {
    "source": "Guardian",
-   "title": "UN faces leadership vacuum as security council deadlock exposes divisions ",
+   "title": "UN likely to appoint first caretaker secretary general in 65 years as security council rem",
    "url": "https://www.theguardian.com/world/2026/dec/16/prospect-of-leaderless-un-exposes-deep-divisions-and-protracted-procedures",
    "at": "2026-12-16T21:41:46Z",
    "sec": "World news"
@@ -146,13 +153,6 @@
    "title": "FCA chair backs chief executive after shock cancellation of £9.1bn compensation scheme",
    "url": "https://www.theguardian.com/business/2026/dec/16/fca-chair-backs-chief-executive-data-error-leads-to-shock-cancellation-of-91bn-compensation-scheme",
    "at": "2026-12-16T18:34:15Z",
-   "sec": "Business"
-  },
-  {
-   "source": "Guardian",
-   "title": "Evri faces fraud investigation over alleged underpayment of drivers",
-   "url": "https://www.theguardian.com/business/2026/dec/16/two-arrests-leeds-serious-fraud-office-investigates-courier-firm-evri",
-   "at": "2026-12-16T17:57:08Z",
    "sec": "Business"
   }
  ],
@@ -343,7 +343,7 @@
     }
    ],
    "daily7": [
-    4,
+    3,
     2,
     3,
     9,
@@ -552,8 +552,8 @@
     6,
     7,
     24,
-    89,
-    63
+    86,
+    67
    ],
    "days7": [
     "2026-12-11",
@@ -650,7 +650,7 @@
    ],
    "daily7": [
     6,
-    5,
+    4,
     5,
     33,
     29,
@@ -750,6 +750,24 @@
   },
   "hot": [
    {
+    "term": "Anthropic",
+    "n": 6,
+    "src": 6,
+    "sources": [
+     "Anthropic",
+     "BigGo 財經",
+     "PTT",
+     "TechCrunch",
+     "The Next Web",
+     "Unite.AI"
+    ],
+    "sample": {
+     "title": "Anthropic推出「Sign in with Claude」，可用Claude帳號登入外部服務、擴大外掛串接",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4wZVRWZ1RqQXVJaFhzejlDcVZucW44UndlZkstTFhRcjBfU0FQMVlZaW9MOXBTYVhHdkJ0b19wdjdfVjk2MGlzMmI0MXd0VGVENWJwcHpoNmpJUFExUTlUREQ5cHp3SW01WWVZMWlzOTVpUk92dnpqeTVn?oc=5"
+    },
+    "hot": true
+   },
+   {
     "term": "Gemini",
     "n": 6,
     "src": 5,
@@ -767,30 +785,14 @@
     "hot": true
    },
    {
-    "term": "Anthropic",
+    "term": "OpenAI",
     "n": 5,
     "src": 5,
     "sources": [
      "Anthropic",
-     "BigGo 財經",
-     "PTT",
-     "The Next Web",
-     "Unite.AI"
-    ],
-    "sample": {
-     "title": "Anthropic推出「Sign in with Claude」，可用Claude帳號登入外部服務、擴大外掛串接",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4wZVRWZ1RqQXVJaFhzejlDcVZucW44UndlZkstTFhRcjBfU0FQMVlZaW9MOXBTYVhHdkJ0b19wdjdfVjk2MGlzMmI0MXd0VGVENWJwcHpoNmpJUFExUTlUREQ5cHp3SW01WWVZMWlzOTVpUk92dnpqeTVn?oc=5"
-    },
-    "hot": true
-   },
-   {
-    "term": "OpenAI",
-    "n": 4,
-    "src": 4,
-    "sources": [
-     "Anthropic",
      "HN",
      "PTT",
+     "TechCrunch",
      "unwire.pro"
     ],
     "sample": {
@@ -911,6 +913,8 @@
    }
   ]
  },
- "errs": [],
- "updatedAt": "2026-12-17T00:20:24Z"
+ "errs": [
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
+ ],
+ "updatedAt": "2026-12-17T00:42:40Z"
 }
