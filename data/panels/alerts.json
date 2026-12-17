@@ -1,6 +1,19 @@
 {
  "alerts": [
   {
+   "id": "CWA-Weather_extremely-rain_202612171131001",
+   "cat": "降雨",
+   "lvl": 2,
+   "area": [
+    "基隆市"
+   ],
+   "text": "東北季風影響，今(17)日基隆北海岸有局部大雨發生的機率，請注意坍方及落石。",
+   "src": "中央氣象署",
+   "at": "2026-12-17T03:31:41Z",
+   "exp": "2026-12-17T23:00:00+08:00",
+   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_RAIN/fifows_extremely-rain_202612171131.cap"
+  },
+  {
    "id": "CWA-Weather_strong-wind_202612171028001",
    "cat": "強風",
    "lvl": 2,
@@ -24,19 +37,6 @@
    "at": "2026-12-17T02:28:10Z",
    "exp": "2026-12-18T23:00:00+08:00",
    "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_WIND/fifows_strong-wind_202612171028.cap"
-  },
-  {
-   "id": "CWA-Weather_extremely-rain_202612170456001",
-   "cat": "降雨",
-   "lvl": 2,
-   "area": [
-    "基隆市"
-   ],
-   "text": "東北季風影響，今(17)日基隆北海岸有局部大雨發生的機率，請注意坍方及落石。",
-   "src": "中央氣象署",
-   "at": "2026-12-16T20:56:52Z",
-   "exp": "2026-12-17T12:00:00+08:00",
-   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_RAIN/fifows_extremely-rain_202612170456.cap"
   },
   {
    "id": "CWA-Weather_strong-wind_202612170434001",
@@ -120,8 +120,8 @@
  "stopwork": {
   "items": [],
   "none": true,
-  "updated": "2026/12/17 11:14:15"
+  "updated": "2026/12/17 11:35:15"
  },
  "errs": [],
- "updatedAt": "2026-12-17T03:19:54Z"
+ "updatedAt": "2026-12-17T03:37:52Z"
 }
