@@ -75,10 +75,16 @@
  ],
  "intl": [
   {
+   "source": "BBC",
+   "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+   "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-17T01:00:52Z"
+  },
+  {
    "source": "Guardian",
    "title": "Australia cyber-attack live updates: Labor tells Australians to ‘shop normally’ as Woolwor",
    "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
-   "at": "2026-12-17T00:41:26Z",
+   "at": "2026-12-17T00:59:29Z",
    "sec": "Business"
   },
   {
@@ -114,12 +120,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
    "at": "2026-12-16T20:48:09Z",
    "sec": "World news"
-  },
-  {
-   "source": "BBC",
-   "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-   "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-16T20:46:34Z"
   },
   {
    "source": "Guardian",
@@ -298,7 +298,7 @@
     20,
     67,
     67,
-    15
+    18
    ],
    "days7": [
     "2026-12-11",
@@ -448,7 +448,7 @@
     1,
     7,
     9,
-    27,
+    26,
     20,
     45,
     7
@@ -651,11 +651,11 @@
    "daily7": [
     6,
     4,
-    5,
-    33,
+    4,
+    35,
     29,
     36,
-    5
+    6
    ],
    "days7": [
     "2026-12-11",
@@ -818,7 +818,7 @@
     "hot": true
    },
    {
-    "term": "台積電",
+    "term": "ADR",
     "n": 4,
     "src": 4,
     "sources": [
@@ -834,7 +834,7 @@
     "hot": true
    },
    {
-    "term": "ADR",
+    "term": "台積電",
     "n": 4,
     "src": 4,
     "sources": [
@@ -882,21 +882,6 @@
     "hot": true
    },
    {
-    "term": "Google",
-    "n": 4,
-    "src": 3,
-    "sources": [
-     "HN",
-     "TechCrunch",
-     "流動日報"
-    ],
-    "sample": {
-     "title": "Google DeepMind 發布 Gemini Titanium 漏洞挖掘測試達 92.2%",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9TV3RJSnpaNWpnU2xPQzJxOHZZeExoQUxRSU95UzdZTnZ5LTl2SnFfNG9jUHR4bDlLNW81Z3B4aFhsdG14NEloazdfNjA3RC00NHh4dTdCNzBpaGptdzRDVFhSVG5sLXBYUXdyZ3FWVTBwLTk0X3dFUXFfZw?oc=5"
-    },
-    "hot": true
-   },
-   {
     "term": "輝達",
     "n": 4,
     "src": 3,
@@ -910,11 +895,26 @@
      "url": "https://www.cna.com.tw/news/aopl/202612170012.aspx"
     },
     "hot": true
+   },
+   {
+    "term": "Gemini Titanium",
+    "n": 3,
+    "src": 3,
+    "sources": [
+     "Google AI",
+     "HN",
+     "流動日報"
+    ],
+    "sample": {
+     "title": "Google DeepMind 發布 Gemini Titanium 漏洞挖掘測試達 92.2%",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9TV3RJSnpaNWpnU2xPQzJxOHZZeExoQUxRSU95UzdZTnZ5LTl2SnFfNG9jUHR4bDlLNW81Z3B4aFhsdG14NEloazdfNjA3RC00NHh4dTdCNzBpaGptdzRDVFhSVG5sLXBYUXdyZ3FWVTBwLTk0X3dFUXFfZw?oc=5"
+    },
+    "hot": true
    }
   ]
  },
  "errs": [
   "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
  ],
- "updatedAt": "2026-12-17T00:42:40Z"
+ "updatedAt": "2026-12-17T01:08:24Z"
 }
