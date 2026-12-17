@@ -1,6 +1,28 @@
 {
  "alerts": [
   {
+   "id": "CWA-Weather_strong-wind_202612172259001",
+   "cat": "強風",
+   "lvl": 2,
+   "area": [
+    "桃園市",
+    "苗栗縣",
+    "臺中市",
+    "彰化縣",
+    "雲林縣",
+    "嘉義縣",
+    "臺南市",
+    "屏東縣",
+    "澎湖縣",
+    "連江縣"
+   ],
+   "text": "東北風偏強，17日晚上至18日晚上綠島、桃園市、苗栗縣、臺中市、彰化縣、雲林縣、嘉義縣、臺南市、屏東縣、澎湖縣、連江縣局部地區有平均風6級以上或陣風8級以上發生的機率(黃色燈號)，請注意。",
+   "src": "中央氣象署",
+   "at": "2026-12-17T14:59:33Z",
+   "exp": "2026-12-18T23:00:00+08:00",
+   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_WIND/fifows_strong-wind_202612172259.cap"
+  },
+  {
    "id": "CWA-Weather_extremely-rain_202612171736001",
    "cat": "降雨",
    "lvl": 2,
@@ -53,19 +75,6 @@
    "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_WIND/fifows_strong-wind_202612171628.cap"
   },
   {
-   "id": "CWA-Weather_extremely-rain_202612171131001",
-   "cat": "降雨",
-   "lvl": 2,
-   "area": [
-    "基隆市"
-   ],
-   "text": "東北季風影響，今(17)日基隆北海岸有局部大雨發生的機率，請注意坍方及落石。",
-   "src": "中央氣象署",
-   "at": "2026-12-17T03:31:41Z",
-   "exp": "2026-12-17T23:00:00+08:00",
-   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_RAIN/fifows_extremely-rain_202612171131.cap"
-  },
-  {
    "id": "CWA-Weather_strong-wind_202612171028001",
    "cat": "強風",
    "lvl": 2,
@@ -89,91 +98,14 @@
    "at": "2026-12-17T02:28:10Z",
    "exp": "2026-12-18T23:00:00+08:00",
    "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_WIND/fifows_strong-wind_202612171028.cap"
-  },
-  {
-   "id": "CWA-Weather_strong-wind_202612170434001",
-   "cat": "強風",
-   "lvl": 2,
-   "area": [
-    "桃園市",
-    "苗栗縣",
-    "臺中市",
-    "彰化縣",
-    "屏東縣",
-    "澎湖縣",
-    "連江縣"
-   ],
-   "text": "東北風偏強，17日晨至晚上桃園市、苗栗縣、臺中市、彰化縣、屏東縣、澎湖縣、連江縣局部地區有平均風6級以上或陣風8級以上發生的機率(黃色燈號)，請注意。",
-   "src": "中央氣象署",
-   "at": "2026-12-16T20:34:04Z",
-   "exp": "2026-12-17T23:00:00+08:00",
-   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_WIND/fifows_strong-wind_202612170434.cap"
-  },
-  {
-   "id": "CWA-Weather_strong-wind_202612162242001",
-   "cat": "強風",
-   "lvl": 2,
-   "area": [
-    "桃園市",
-    "苗栗縣",
-    "臺中市",
-    "彰化縣",
-    "屏東縣",
-    "澎湖縣",
-    "連江縣"
-   ],
-   "text": "東北風增強，16日晚上至17日晚上桃園市、苗栗縣、臺中市、彰化縣、屏東縣、澎湖縣、連江縣局部地區有平均風6級以上或陣風8級以上發生的機率(黃色燈號)，請注意。",
-   "src": "中央氣象署",
-   "at": "2026-12-16T14:42:44Z",
-   "exp": "2026-12-17T23:00:00+08:00",
-   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_WIND/fifows_strong-wind_202612162242.cap"
-  },
-  {
-   "id": "CWA-Weather_strong-wind_202612161625001",
-   "cat": "強風",
-   "lvl": 2,
-   "area": [
-    "桃園市",
-    "苗栗縣",
-    "臺中市",
-    "彰化縣",
-    "屏東縣",
-    "澎湖縣",
-    "連江縣"
-   ],
-   "text": "東北風增強，16日下午至17日晚上桃園市、苗栗縣、臺中市、彰化縣、屏東縣、澎湖縣、連江縣局部地區有平均風6級以上或陣風8級以上發生的機率(黃色燈號)，請注意。",
-   "src": "中央氣象署",
-   "at": "2026-12-16T08:25:53Z",
-   "exp": "2026-12-17T23:00:00+08:00",
-   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_WIND/fifows_strong-wind_202612161625.cap"
-  },
-  {
-   "id": "CWA-Weather_strong-wind_202612161033001",
-   "cat": "強風",
-   "lvl": 2,
-   "area": [
-    "桃園市",
-    "新竹縣",
-    "苗栗縣",
-    "臺中市",
-    "彰化縣",
-    "屏東縣",
-    "澎湖縣",
-    "連江縣"
-   ],
-   "text": "風力偏強，16日上午至17日晚上桃園市、新竹縣、苗栗縣、臺中市、彰化縣、屏東縣、澎湖縣、連江縣局部地區有平均風6級以上或陣風8級以上發生的機率(黃色燈號)，請注意。",
-   "src": "中央氣象署",
-   "at": "2026-12-16T02:33:05Z",
-   "exp": "2026-12-17T23:00:00+08:00",
-   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_WIND/fifows_strong-wind_202612161033.cap"
   }
  ],
- "n_total": 9,
+ "n_total": 5,
  "stopwork": {
   "items": [],
   "none": true,
-  "updated": "2026/12/17 22:41:15"
+  "updated": "2026/12/17 23:02:15"
  },
  "errs": [],
- "updatedAt": "2026-12-17T14:52:03Z"
+ "updatedAt": "2026-12-17T15:08:55Z"
 }
