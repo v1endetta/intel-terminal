@@ -1,11 +1,11 @@
 {
  "label": "排行（做）× 討論（說）",
- "line": "台灣消費者近期聚焦漫威新片話題、跨年活動規劃及聖誕節慶消費，同時對AI應用與數位金融服務保持高度關注。",
+ "line": "這幾天台灣消費者的目光主要聚焦在熱門串流影集、話題音樂作品與科技新品的動態上。",
  "topics": [
   {
    "name": "蔡依林",
-   "q": "蔡依林 林俊傑",
-   "cat": "人物",
+   "q": "蔡依林 林俊傑 修煉愛情",
+   "cat": "音樂",
    "do": [
     {
      "src": "YouTube 熱門",
@@ -15,16 +15,17 @@
    ],
    "talk": [],
    "y": 0.68,
-   "news7": 3,
-   "news_p7": 1,
+   "news7": 1,
+   "news_p7": 0,
    "news_capped": false,
    "social": {
-    "Threads": 0
+    "Threads": 5.2,
+    "Dcard": 12
    },
    "mentions": {},
-   "x": 0.3,
-   "talk_trend": "up",
-   "days": 3,
+   "x": 0.44,
+   "talk_trend": "flat",
+   "days": 4,
    "first": "2026-11-20",
    "quad": "quiet"
   },
@@ -41,11 +42,12 @@
    ],
    "talk": [],
    "y": 1.0,
-   "news7": 91,
-   "news_p7": 9,
+   "news7": 89,
+   "news_p7": 11,
    "news_capped": true,
    "social": {
-    "Threads": 72
+    "Threads": 96,
+    "Dcard": 8
    },
    "mentions": {},
    "x": 1.0,
@@ -67,11 +69,11 @@
    ],
    "talk": [],
    "y": 0.87,
-   "news7": 31,
-   "news_p7": 23,
+   "news7": 30,
+   "news_p7": 25,
    "news_capped": false,
    "social": {
-    "Threads": 72,
+    "Threads": 66.4,
     "Dcard": 1
    },
    "mentions": {},
@@ -83,7 +85,7 @@
   },
   {
    "name": "ChatGPT",
-   "q": "ChatGPT",
+   "q": "ChatGPT 應用程式",
    "cat": "App",
    "do": [
     {
@@ -94,18 +96,18 @@
    ],
    "talk": [],
    "y": 0.75,
-   "news7": 71,
-   "news_p7": 29,
-   "news_capped": true,
+   "news7": 27,
+   "news_p7": 8,
+   "news_capped": false,
    "social": {
-    "Threads": 72,
+    "Threads": 120,
     "Dcard": 30
    },
    "mentions": {},
    "x": 1.0,
    "talk_trend": "up",
    "days": 7,
-   "first": "2026-11-18",
+   "first": "2026-11-19",
    "quad": "hit"
   },
   {
@@ -121,112 +123,23 @@
    ],
    "talk": [],
    "y": 0.75,
-   "news7": 27,
-   "news_p7": 13,
+   "news7": 24,
+   "news_p7": 15,
    "news_capped": false,
    "social": {
-    "Threads": 0.1,
-    "Dcard": 4
+    "Threads": 0,
+    "Dcard": 1
    },
    "mentions": {},
-   "x": 0.83,
+   "x": 0.74,
    "talk_trend": "up",
    "days": 6,
    "first": "2026-12-11",
    "quad": "hit"
   },
   {
-   "name": "A-Lin",
-   "q": "A-Lin 台北跨年",
-   "cat": "人物",
-   "do": [
-    {
-     "src": "KKBOX",
-     "name": "A-Lin 花見",
-     "how": "在榜上第 5 名（沒有在爬）"
-    }
-   ],
-   "talk": [
-    {
-     "src": "時尚媒體",
-     "title": "2027台北跨年攻略！A-Lin、YENA、5566等9組卡司，101煙火360秒、演唱會時間、交通與續攤一次看"
-    }
-   ],
-   "y": 0.5,
-   "static": true,
-   "news7": 14,
-   "news_p7": 16,
-   "news_capped": false,
-   "social": {
-    "Threads": 96,
-    "Dcard": 2
-   },
-   "mentions": {
-    "時尚媒體": 1
-   },
-   "x": 0.99,
-   "talk_trend": "flat",
-   "days": 7,
-   "first": "2026-12-09",
-   "quad": "hit"
-  },
-  {
-   "name": "肯德基紙包雞",
-   "q": "肯德基 紙包雞",
-   "cat": "飲食",
-   "do": [
-    {
-     "src": "Google 熱搜",
-     "name": "肯德基紙包雞",
-     "how": "搜尋 1000+"
-    }
-   ],
-   "talk": [],
-   "y": 0.6,
-   "news7": 30,
-   "news_p7": 2,
-   "news_capped": false,
-   "mentions": {},
-   "x": 0.75,
-   "talk_trend": "up",
-   "days": 1,
-   "first": "2026-12-17",
-   "quad": "hit"
-  },
-  {
-   "name": "DIOR",
-   "q": "DIOR 聖誕",
-   "cat": "品牌商品",
-   "do": [
-    {
-     "src": "Spotify",
-     "name": "DIOR 大穎 欲落未落",
-     "how": "在榜上第 21 名（沒有在爬）"
-    }
-   ],
-   "talk": [
-    {
-     "src": "時尚媒體",
-     "title": "梵克雅寶聖誕獻禮！LINE貼圖免費下載、微風信義旗艦店外牆夢幻變身"
-    }
-   ],
-   "y": 0.5,
-   "static": true,
-   "news7": 22,
-   "news_p7": 19,
-   "news_capped": false,
-   "mentions": {
-    "時尚媒體": 1
-   },
-   "x": 0.78,
-   "talk_trend": "flat",
-   "days": 3,
-   "first": "2026-11-30",
-   "quad": "hit"
-  },
-  {
    "name": "五月天",
-   "q": "五月天 棠棣賦",
+   "q": "五月天 阿信 棠棣賦",
    "cat": "音樂",
    "do": [
     {
@@ -237,206 +150,140 @@
    ],
    "talk": [],
    "y": 0.93,
-   "news7": 2,
-   "news_p7": 6,
+   "news7": 1,
+   "news_p7": 7,
    "news_capped": false,
+   "social": {
+    "Threads": 96
+   },
    "mentions": {},
-   "x": 0.24,
+   "x": 0.45,
    "talk_trend": "down",
-   "days": 2,
+   "days": 3,
    "first": "2026-11-20",
    "quad": "new"
   },
   {
+   "name": "A-Lin",
+   "q": "A-Lin 李佳薇 甲乙丙丁",
+   "cat": "音樂",
+   "do": [
+    {
+     "src": "Spotify",
+     "name": "Jess Lee - 甲乙丙丁 - 你我怎么两清",
+     "how": "第 2 名"
+    },
+    {
+     "src": "KKBOX",
+     "name": "李佳薇 (Jess Lee) - 甲乙丙丁Strangers - 你我怎麼兩清",
+     "how": "第 1 名"
+    }
+   ],
+   "talk": [],
+   "y": 0.87,
+   "news7": 0,
+   "news_p7": 1,
+   "news_capped": false,
+   "social": {
+    "Threads": 96
+   },
+   "mentions": {},
+   "x": 0.3,
+   "talk_trend": "flat",
+   "days": 7,
+   "first": "2026-12-09",
+   "quad": "new"
+  },
+  {
    "name": "威秀影城",
-   "q": "威秀影城 訂票",
-   "cat": "活動",
+   "q": "威秀影城 訂票App",
+   "cat": "品牌商品",
    "do": [
     {
      "src": "App 下載",
      "name": "威秀影城訂票App",
-     "how": "爬升 28 名到第 3"
+     "how": "爬升 26 名到第 5"
     }
    ],
    "talk": [],
-   "y": 0.73,
-   "news7": 5,
-   "news_p7": 3,
+   "y": 0.71,
+   "news7": 0,
+   "news_p7": 0,
    "news_capped": false,
+   "social": {
+    "Threads": 72
+   },
    "mentions": {},
-   "x": 0.39,
-   "talk_trend": "up",
-   "days": 1,
+   "x": 0.28,
+   "talk_trend": "flat",
+   "days": 2,
    "first": "2026-12-17",
    "quad": "new"
   },
   {
-   "name": "復仇者聯盟：末日崛起",
-   "q": "復仇者聯盟 末日崛起",
-   "cat": "影視",
+   "name": "黃仁勳",
+   "q": "黃仁勳 輝達 晶片",
+   "cat": "人物",
    "do": [],
    "talk": [
     {
-     "src": "時尚媒體",
-     "title": "看《復仇者聯盟：末日崛起》前要惡補什麼？掌握「這5部」關鍵電影無痛入坑，不必花時間重溫38部漫威！"
+     "src": "新聞焦點",
+     "title": "不滿晶片輸中管制！黃仁勳傳簡訊抱怨1.3兆生意飛了 盧特尼克全抖出"
     },
     {
-     "src": "時尚媒體",
-     "title": "《復仇者聯盟：末日崛起》片尾彩蛋解析！限定放映版本才有「紅浩克」、致敬X教授與鋼鐵人伏筆"
+     "src": "新聞焦點",
+     "title": "黃仁勳身家蒸發3.37兆！輝達股價慘遭腰斬 富豪榜跌至第18"
     },
     {
-     "src": "時尚媒體",
-     "title": "《復仇者聯盟：末日崛起》拍攝地在這裡！從溫莎大公園到中東沙漠，你發現幾個地方？"
+     "src": "新聞焦點",
+     "title": "黃仁勳婚外情組聯合國！議員批「他非常好色」 能否續任有1關鍵 | 國際要聞 | 全球"
     }
    ],
    "y": 0.0,
-   "news7": 100,
-   "news_p7": 0,
+   "news7": 86,
+   "news_p7": 14,
    "news_capped": true,
-   "social": {
-    "Threads": 96
-   },
    "mentions": {
-    "時尚媒體": 3
+    "新聞焦點": 3
    },
    "x": 1.0,
    "talk_trend": "up",
-   "days": 2,
-   "first": "2026-12-16",
-   "quad": "hype"
+   "days": 3,
+   "first": "2026-11-19",
+   "quad": "talk"
   },
   {
    "name": "台北跨年",
-   "q": "台北跨年 演唱會",
+   "q": "彰化跨年 告五人",
    "cat": "活動",
    "do": [],
    "talk": [
     {
      "src": "時尚媒體",
-     "title": "2027台北跨年攻略！A-Lin、YENA、5566等9組卡司，101煙火360秒、演唱會時間、交通與續攤一次看"
+     "title": "2027彰化跨年攻略！告五人12/19壓軸開唱，480秒煙火、米飛兔燈季及兩場演唱會卡司地點一次看"
     }
    ],
    "y": 0.0,
-   "news7": 27,
-   "news_p7": 11,
+   "news7": 2,
+   "news_p7": 1,
    "news_capped": false,
    "mentions": {
     "時尚媒體": 1
    },
-   "x": 0.82,
-   "talk_trend": "up",
-   "days": 1,
+   "x": 0.34,
+   "talk_trend": "flat",
+   "days": 2,
    "first": "2026-12-17",
-   "quad": "talk"
-  },
-  {
-   "name": "聖誕甜點禮盒",
-   "q": "聖誕禮盒 交換禮物",
-   "cat": "品牌商品",
-   "do": [],
-   "talk": [
-    {
-     "src": "Dcard 美妝",
-     "title": "交換禮物（1 則）"
-    },
-    {
-     "src": "Dcard 美妝",
-     "title": "聖誕禮盒（1 則）"
-    }
-   ],
-   "y": 0.0,
-   "news7": 5,
-   "news_p7": 4,
-   "news_capped": false,
-   "mentions": {
-    "Dcard 美妝": 2
-   },
-   "x": 0.59,
-   "talk_trend": "flat",
-   "days": 2,
-   "first": "2026-12-16",
-   "quad": "talk"
-  },
-  {
-   "name": "超慢跑",
-   "q": "超慢跑 運動",
-   "cat": "生活習慣",
-   "do": [],
-   "talk": [
-    {
-     "src": "Mobile01",
-     "title": "買台登山走步機～BGYM DD05扶手版，陪我產後認真運動"
-    }
-   ],
-   "y": 0.0,
-   "news7": 8,
-   "news_p7": 4,
-   "news_capped": false,
-   "mentions": {
-    "Mobile01": 1
-   },
-   "x": 0.58,
-   "talk_trend": "up",
-   "days": 3,
-   "first": "2026-12-13",
-   "quad": "talk"
-  },
-  {
-   "name": "蝦皮購物",
-   "q": "蝦皮購物 退貨",
-   "cat": "App",
-   "do": [],
-   "talk": [
-    {
-     "src": "Dcard 網購",
-     "title": "蝦皮退貨（1 則）"
-    }
-   ],
-   "y": 0.0,
-   "news7": 3,
-   "news_p7": 3,
-   "news_capped": false,
-   "mentions": {
-    "Dcard 網購": 1
-   },
-   "x": 0.4,
-   "talk_trend": "flat",
-   "days": 2,
-   "first": "2026-12-13",
-   "quad": "low"
-  },
-  {
-   "name": "全台捐血贈品",
-   "q": "全台捐血贈品",
-   "cat": "活動",
-   "do": [],
-   "talk": [
-    {
-     "src": "PTT",
-     "title": "[情報] 2026年全台捐血贈品"
-    }
-   ],
-   "y": 0.0,
-   "news7": 0,
-   "news_p7": 0,
-   "news_capped": false,
-   "mentions": {
-    "PTT": 1
-   },
-   "x": 0.1,
-   "talk_trend": "flat",
-   "days": 4,
-   "first": "2026-12-14",
    "quad": "low"
   }
  ],
  "quads": {
   "quiet": 1,
-  "hit": 7,
-  "new": 2,
-  "hype": 1,
-  "talk": 3,
-  "low": 2
+  "hit": 4,
+  "new": 3,
+  "hype": 0,
+  "talk": 1,
+  "low": 1
  },
  "src_do": [
   "App 下載",
@@ -450,7 +297,6 @@
   "電影票房"
  ],
  "src_talk": [
-  "Dcard 穿搭",
   "Dcard 網購",
   "Dcard 美妝",
   "Mobile01",
@@ -459,9 +305,9 @@
   "時尚媒體",
   "社群（Threads・Dcard・IG）"
  ],
- "social_at": "2026-12-16",
+ "social_at": "2026-12-17",
  "hist_days": 30,
- "model": "gemini-3.1-flash-lite",
+ "model": "gemini-3.5-flash-lite",
  "errs": [],
- "updatedAt": "2026-12-17T10:43:52Z"
+ "updatedAt": "2026-12-17T16:53:49Z"
 }
