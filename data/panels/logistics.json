@@ -120,7 +120,36 @@
    "chg": -0.29
   }
  ],
- "storms": [],
+ "storms": [
+  {
+   "name": "YANI",
+   "level": "Green",
+   "ll": [
+    -165.7,
+    -10.5
+   ],
+   "from": "2026-12-11T18:00",
+   "to": "2026-12-16T18:00",
+   "sev": "Tropical Storm (maximum wind speed of 157 km/h)",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1001356&episodeid=11&eventtype=TC",
+   "near": [],
+   "id": "1001356-11"
+  },
+  {
+   "name": "BERTRAND",
+   "level": "Green",
+   "ll": [
+    67.92,
+    -21.4
+   ],
+   "from": "2026-12-03T06:00",
+   "to": "2026-12-16T06:00",
+   "sev": "Post-tropical Depression (maximum wind speed of 243 km/h)",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=56&eventtype=TC",
+   "near": [],
+   "id": "1001353-56"
+  }
+ ],
  "ports": [
   {
    "name": "上海洋山",
@@ -384,6 +413,22 @@
  ],
  "news": [
   {
+   "source": "FreightWaves",
+   "title": "8 trucking, logistics firms file for bankruptcy ahead of holidays",
+   "url": "https://www.freightwaves.com/news/8-trucking-logistics-firms-file-for-bankruptcy-ahead-of-holidays",
+   "at": "2026-12-17T22:20:00+08:00",
+   "hot": false,
+   "zh": "8家貨運與物流公司選前密集宣佈破產"
+  },
+  {
+   "source": "FreightWaves",
+   "title": "EXCLUSIVE: “Conflict of interest” in Panama terminal bidding, says former FMC chief",
+   "url": "https://www.freightwaves.com/news/exclusive-conflict-of-interest-in-panama-terminal-bidding-says-former-fmc-chief",
+   "at": "2026-12-17T21:31:00+08:00",
+   "hot": true,
+   "zh": "獨家：前FMC負責人稱巴拿馬碼頭競標有「利益衝突」"
+  },
+  {
    "source": "The Loadstar",
    "title": "Mixed reception to EU green light for heavier and longer trucks",
    "url": "https://theloadstar.com/mixed-reception-to-eu-green-light-for-heavier-and-longer-trucks/",
@@ -544,22 +589,6 @@
    "zh": "2026 SONAR年度回顧"
   },
   {
-   "source": "FreightWaves",
-   "title": "Florida truck broker sentenced to prison for $1M no-show USPS jobs",
-   "url": "https://www.freightwaves.com/news/florida-truck-broker-sentenced-to-prison-for-1m-no-show-usps-jobs",
-   "at": "2026-12-17T03:10:30+08:00",
-   "hot": false,
-   "zh": "佛州貨運經紀商因百萬美元USPS幽靈工作案遭判刑"
-  },
-  {
-   "source": "FreightWaves",
-   "title": "Samsara expands driver competition to Mexico, Canada, the U.K. in 2027",
-   "url": "https://www.freightwaves.com/news/samsara-expands-driver-competition-to-mexico-canada-the-u-k-in-2027",
-   "at": "2026-12-17T03:09:54+08:00",
-   "hot": true,
-   "zh": "Samsara將於2027年把駕駛競賽擴展至墨西哥、加拿大與英國"
-  },
-  {
    "source": "Supply Chain Dive",
    "title": "Stellantis reveals plans to periodically idle 11 North America plants in Q1",
    "url": "https://www.supplychaindive.com/news/stellantis-reveals-plans-to-periodically-idle-11-north-america-plants-in-q1/886016/",
@@ -577,9 +606,7 @@
   }
  ],
  "threat": [],
- "errs": [
-  "GDACS: ReadTimeout: HTTPSConnectionPool(host='www.gdacs.org', port=443): Read timed out. (read timeout=40)"
- ],
+ "errs": [],
  "src": "Drewry World Container Index（分航線）、Freightos FBX（只顯示變動，不顯示報價）、GDACS 全球熱帶氣旋（歐盟 JRC）、FreightWaves／Supply Chain Dive／The Loadstar",
- "updatedAt": "2026-12-17T13:14:30Z"
+ "updatedAt": "2026-12-17T14:23:08Z"
 }
