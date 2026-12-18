@@ -76,9 +76,21 @@
  "intl": [
   {
    "source": "BBC",
+   "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+   "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-18T20:23:54Z"
+  },
+  {
+   "source": "BBC",
    "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
    "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-18T19:57:35Z"
+  },
+  {
+   "source": "BBC",
+   "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+   "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-18T19:55:02Z"
   },
   {
    "source": "Guardian",
@@ -139,20 +151,6 @@
    "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
    "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-18T16:24:32Z"
-  },
-  {
-   "source": "Guardian",
-   "title": "Christmas ‘panic weekend’ shopping expected to hit record £3.6bn in UK",
-   "url": "https://www.theguardian.com/business/2026/dec/18/christmas-panic-weekend-shopping-sales-uk",
-   "at": "2026-12-18T16:07:13Z",
-   "sec": "Business"
-  },
-  {
-   "source": "Guardian",
-   "title": "Vinted investigates fraudulent ad that directed app users to scam website",
-   "url": "https://www.theguardian.com/business/2026/dec/18/vinted-investigation-fraudulent-ad-scam-website",
-   "at": "2026-12-18T16:00:11Z",
-   "sec": "Business"
   }
  ],
  "groups": [
@@ -745,15 +743,14 @@
    },
    {
     "term": "OpenAI",
-    "n": 6,
-    "src": 6,
+    "n": 5,
+    "src": 5,
     "sources": [
      "Anthropic",
      "CMoney投資網誌",
      "HN",
      "TechCrunch",
-     "動區動趨",
-     "流動日報"
+     "動區動趨"
     ],
     "sample": {
      "title": "OpenAI 推出 GPT-Live-1.2！ChatGPT 語音能邊聽邊說邊看，即時影片與螢幕共享上線",
@@ -811,22 +808,6 @@
     "hot": true
    },
    {
-    "term": "ChatGPT",
-    "n": 4,
-    "src": 4,
-    "sources": [
-     "OpenAI 論壇",
-     "TechCrunch",
-     "動區動趨",
-     "流動日報"
-    ],
-    "sample": {
-     "title": "OpenAI 推出 GPT-Live-1.2！ChatGPT 語音能邊聽邊說邊看，即時影片與螢幕共享上線",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSWZ0T0R1dFIxY3VfWGl2cnNBVHFIcVcyNUxibXU1YUpGR21mS0hCNWJpbnFBTkJjQ2RuQUxMLThHencwaUs0SkVNajk2cFBneUE5WEZMeElTenZDSkV0OHNNek1ydkdPUTNvY2J6b3RZMVNsbTlqZFhvT2F5OXpLQlRROU1uT0ZQZ3lIRA?oc=5"
-    },
-    "hot": true
-   },
-   {
     "term": "Hydrogen",
     "n": 3,
     "src": 3,
@@ -838,6 +819,21 @@
     "sample": {
      "title": "Google 推出新模型 Gemini Helium！預設思考追平 Hydrogen 最高分，並成為新 Gemini a",
      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9NdlowV0NpWnB2aVprUTRhLVVLdXF5ZmJjbElTVktCSUNDaE9xOEZ4YmxZZ3JQcjF1c2JPLUdraWswbkxYdUtUMXdGc29TR1hRR2NXWXpSVHVrZmxGQk1wRGZ3Ukd6d0FlZlFkUy1remQ0TFhaMlRFZg?oc=5"
+    },
+    "hot": true
+   },
+   {
+    "term": "ChatGPT",
+    "n": 3,
+    "src": 3,
+    "sources": [
+     "OpenAI 論壇",
+     "TechCrunch",
+     "動區動趨"
+    ],
+    "sample": {
+     "title": "OpenAI 推出 GPT-Live-1.2！ChatGPT 語音能邊聽邊說邊看，即時影片與螢幕共享上線",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSWZ0T0R1dFIxY3VfWGl2cnNBVHFIcVcyNUxibXU1YUpGR21mS0hCNWJpbnFBTkJjQ2RuQUxMLThHencwaUs0SkVNajk2cFBneUE5WEZMeElTenZDSkV0OHNNek1ydkdPUTNvY2J6b3RZMVNsbTlqZFhvT2F5OXpLQlRROU1uT0ZQZ3lIRA?oc=5"
     },
     "hot": true
    },
@@ -889,7 +885,7 @@
   ]
  },
  "errs": [
-  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
+  "gdelt: RuntimeError: gdelt empty"
  ],
- "updatedAt": "2026-12-18T20:12:56Z"
+ "updatedAt": "2026-12-18T20:33:29Z"
 }
