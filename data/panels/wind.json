@@ -1,121 +1,48 @@
 {
  "label": "排行（做）× 討論（說）",
- "line": "這幾天台灣消費者聚焦於演唱會搶票、影音串流新作以及年末節慶與保暖消費話題。",
+ "line": "這幾天台灣消費者的注意力高度集中在熱門演唱會門票搶購、強檔影視續集討論、科技財經話題及連鎖餐飲優惠。",
  "topics": [
   {
-   "name": "輝達",
-   "q": "輝達 股價",
-   "cat": "品牌商品",
-   "do": [
-    {
-     "src": "App 營收",
-     "name": "ChatGPT",
-     "how": "第 1 名"
-    },
-    {
-     "src": "Google 熱搜",
-     "name": "nvda",
-     "how": "搜尋 500+"
-    }
-   ],
-   "talk": [
-    {
-     "src": "新聞焦點",
-     "title": "美股早盤／美光財報盤後開獎！美股四指齊揚「費半噴5%」 輝達強彈8%、夜盤同步收復3萬9"
-    },
-    {
-     "src": "新聞焦點",
-     "title": "黃仁勳身家蒸發逾3兆！輝達股價腰斬 全球富豪排名跌至第18"
-    }
-   ],
-   "y": 0.87,
-   "news7": 91,
-   "news_p7": 9,
-   "news_capped": true,
-   "mentions": {
-    "新聞焦點": 2
-   },
-   "x": 1.0,
-   "talk_trend": "up",
-   "days": 3,
-   "first": "2026-12-13",
-   "quad": "hit"
-  },
-  {
-   "name": "飢餓遊戲：黎明收割",
-   "q": "飢餓遊戲 黎明收割",
-   "cat": "影視",
-   "do": [
-    {
-     "src": "電影票房",
-     "name": "飢餓遊戲：黎明收割",
-     "how": "本週票房第 2（35 萬）"
-    }
-   ],
-   "talk": [],
-   "y": 0.87,
-   "news7": 31,
-   "news_p7": 23,
-   "news_capped": false,
-   "social": {
-    "Threads": 66.4,
-    "Dcard": 1
-   },
-   "mentions": {},
-   "x": 1.0,
-   "talk_trend": "flat",
-   "days": 7,
-   "first": "2026-12-01",
-   "quad": "hit"
-  },
-  {
-   "name": "ChatGPT",
-   "q": "ChatGPT",
-   "cat": "App",
-   "do": [
-    {
-     "src": "App 營收",
-     "name": "ChatGPT",
-     "how": "第 1 名"
-    }
-   ],
-   "talk": [],
-   "y": 0.75,
-   "news7": 64,
-   "news_p7": 36,
-   "news_capped": true,
-   "social": {
-    "Threads": 120,
-    "Dcard": 30
-   },
-   "mentions": {},
-   "x": 1.0,
-   "talk_trend": "up",
-   "days": 7,
-   "first": "2026-11-19",
-   "quad": "hit"
-  },
-  {
-   "name": "我們的藍調時光",
-   "q": "我們的藍調時光 Netflix",
+   "name": "Netflix",
+   "q": "Netflix 影集 榜",
    "cat": "影視",
    "do": [
     {
      "src": "Netflix 影集",
      "name": "Our Blues",
      "how": "上榜第 2 週、第 1 名"
+    },
+    {
+     "src": "Netflix 影集",
+     "name": "Gift",
+     "how": "上榜第 1 週、第 2 名"
+    },
+    {
+     "src": "Netflix 影集",
+     "name": "Tantara",
+     "how": "上榜第 1 週、第 3 名"
+    },
+    {
+     "src": "Netflix 影集",
+     "name": "Special Ops: Lioness",
+     "how": "上榜第 1 週、第 8 名"
+    },
+    {
+     "src": "Netflix 電影",
+     "name": "V",
+     "how": "上榜第 2 週、第 1 名"
     }
    ],
    "talk": [],
    "y": 1.0,
-   "social": {
-    "Threads": 96,
-    "Dcard": 8
-   },
+   "news7": 27,
+   "news_p7": 11,
+   "news_capped": false,
    "mentions": {},
-   "x": 0.7,
-   "days": 5,
-   "first": "2026-12-09",
+   "x": 0.72,
+   "talk_trend": "up",
+   "days": 2,
+   "first": "2026-11-19",
    "quad": "hit"
   },
   {
@@ -131,8 +58,8 @@
    ],
    "talk": [],
    "y": 0.7,
-   "news7": 64,
-   "news_p7": 36,
+   "news7": 62,
+   "news_p7": 38,
    "news_capped": true,
    "social": {
     "Threads": 72
@@ -146,30 +73,25 @@
   },
   {
    "name": "蔡依林",
-   "q": "蔡依林 遠大售票",
+   "q": "蔡依林 門票",
    "cat": "人物",
    "do": [
     {
      "src": "YouTube 熱門",
      "name": "JOLIN 蔡依林 X JJ LIN 林俊傑｜修煉愛情 Practice Love Official Live Vide",
      "how": "7 天內上架、發燒第 4"
-    },
-    {
-     "src": "YouTube 熱門",
-     "name": "你比女生還漂亮!!【#小姐不熙娣】#shorts",
-     "how": "7 天內上架、發燒第 6"
     }
    ],
    "talk": [
     {
      "src": "新聞焦點",
-     "title": "搶到蔡依林演唱會竟「付款失敗」！遠大售票道歉了 補償方式曝光"
+     "title": "搶到蔡依林門票卻付款失敗！遠大售票認了交易異常 補償方案曝光"
     }
    ],
    "y": 0.68,
-   "news7": 66,
-   "news_p7": 9,
-   "news_capped": false,
+   "news7": 89,
+   "news_p7": 11,
+   "news_capped": true,
    "social": {
     "Threads": 5.2,
     "Dcard": 12
@@ -184,102 +106,113 @@
    "quad": "hit"
   },
   {
-   "name": "肯德基紙包雞",
-   "q": "肯德基 PK雙饗卡",
-   "cat": "飲食",
+   "name": "五月天",
+   "q": "五月天 電影",
+   "cat": "影視",
    "do": [
     {
-     "src": "App 下載",
-     "name": "PK雙饗卡-必勝客x肯德基KFC 行動會員卡",
-     "how": "爬升 51 名到第 7"
+     "src": "Google 熱搜",
+     "name": "五月天電影",
+     "how": "搜尋 100+"
     }
    ],
    "talk": [],
-   "y": 0.96,
-   "news7": 15,
-   "news_p7": 11,
+   "y": 0.6,
+   "news7": 27,
+   "news_p7": 28,
    "news_capped": false,
    "social": {
-    "Threads": 0
+    "Threads": 96
    },
    "mentions": {},
-   "x": 0.6,
+   "x": 1.0,
+   "talk_trend": "flat",
+   "days": 3,
+   "first": "2026-11-20",
+   "quad": "hit"
+  },
+  {
+   "name": "威秀影城",
+   "q": "威秀影城 訂票",
+   "cat": "影視",
+   "do": [
+    {
+     "src": "App 下載",
+     "name": "威秀影城訂票App",
+     "how": "爬升 32 名到第 4"
+    },
+    {
+     "src": "Google 熱搜",
+     "name": "秀泰影城",
+     "how": "搜尋 500+"
+    }
+   ],
+   "talk": [],
+   "y": 0.89,
+   "news7": 5,
+   "news_p7": 4,
+   "news_capped": false,
+   "social": {
+    "Threads": 72
+   },
+   "mentions": {},
+   "x": 0.67,
    "talk_trend": "flat",
    "days": 2,
    "first": "2026-12-17",
    "quad": "hit"
   },
   {
-   "name": "五月天",
-   "q": "五月天 棠棣賦",
-   "cat": "音樂",
+   "name": "星巴克買一送一",
+   "q": "星巴克 買一送一",
+   "cat": "飲食",
    "do": [
     {
-     "src": "KKBOX",
-     "name": "五月天 阿信 (Ashin) - 棠棣賦 - 電視劇《兩京十五日》主題曲/片頭曲",
-     "how": "升 4 名到第 3"
+     "src": "Google 熱搜",
+     "name": "星巴克買一送一",
+     "how": "搜尋 200+"
     }
    ],
-   "talk": [],
-   "y": 0.93,
-   "social": {
-    "Threads": 96
+   "talk": [
+    {
+     "src": "PTT",
+     "title": "[情報] 「限量15萬杯免費中熱拿」愛．Sharing聖"
+    }
+   ],
+   "y": 0.6,
+   "news7": 38,
+   "news_p7": 20,
+   "news_capped": false,
+   "mentions": {
+    "PTT": 1
    },
-   "mentions": {},
-   "x": 0.6,
-   "days": 3,
-   "first": "2026-11-20",
-   "quad": "hit"
-  },
-  {
-   "name": "張惠妹",
-   "q": "張惠妹",
-   "cat": "人物",
-   "do": [
-    {
-     "src": "KKBOX",
-     "name": "aMEI張惠妹 不情之請",
-     "how": "在榜上第 4 名（沒有在爬）"
-    }
-   ],
-   "talk": [],
-   "y": 0.5,
-   "static": true,
-   "news7": 99,
-   "news_p7": 1,
-   "news_capped": true,
-   "mentions": {},
-   "x": 1.0,
+   "x": 0.9,
    "talk_trend": "up",
-   "days": 2,
-   "first": "2026-12-15",
+   "days": 1,
+   "first": "2026-12-18",
    "quad": "hit"
   },
   {
-   "name": "Muse from Meta",
-   "q": "Muse from Meta",
+   "name": "ChatGPT",
+   "q": "ChatGPT",
    "cat": "App",
    "do": [
     {
-     "src": "App 下載",
-     "name": "Muse from Meta",
+     "src": "App 營收",
+     "name": "ChatGPT",
      "how": "第 1 名"
     }
    ],
    "talk": [],
    "y": 0.75,
-   "news7": 24,
-   "news_p7": 15,
-   "news_capped": false,
    "social": {
-    "Threads": 0,
-    "Dcard": 1
+    "Threads": 120,
+    "Dcard": 30
    },
    "mentions": {},
-   "x": 0.74,
-   "talk_trend": "up",
-   "days": 6,
-   "first": "2026-12-11",
+   "x": 0.7,
+   "days": 7,
+   "first": "2026-11-19",
    "quad": "hit"
   },
   {
@@ -296,114 +229,159 @@
    "talk": [],
    "y": 0.5,
    "static": true,
-   "news7": 21,
-   "news_p7": 79,
+   "news7": 18,
+   "news_p7": 82,
    "news_capped": true,
    "social": {
     "Threads": 96
    },
    "mentions": {},
-   "x": 0.97,
+   "x": 0.94,
    "talk_trend": "down",
    "days": 7,
    "first": "2026-12-09",
    "quad": "hit"
   },
   {
-   "name": "威秀影城",
-   "q": "威秀影城 訂票",
-   "cat": "品牌商品",
+   "name": "神魔之塔",
+   "q": "神魔之塔",
+   "cat": "遊戲",
    "do": [
     {
-     "src": "App 下載",
-     "name": "威秀影城訂票App",
-     "how": "爬升 32 名到第 4"
+     "src": "App 營收",
+     "name": "神魔之塔",
+     "how": "在榜上第 5 名（沒有在爬）"
     }
    ],
    "talk": [],
-   "y": 0.77,
-   "social": {
-    "Threads": 72
-   },
+   "y": 0.5,
+   "static": true,
+   "news7": 9,
+   "news_p7": 3,
+   "news_capped": false,
    "mentions": {},
-   "x": 0.58,
+   "x": 0.5,
+   "talk_trend": "up",
    "days": 2,
-   "first": "2026-12-17",
+   "first": "2026-12-03",
    "quad": "hit"
   },
   {
-   "name": "黃仁勳",
-   "q": "黃仁勳",
-   "cat": "人物",
+   "name": "復仇者聯盟",
+   "q": "復仇者聯盟 末日崛起",
+   "cat": "影視",
    "do": [],
    "talk": [
     {
      "src": "PTT",
-     "title": "[新聞] 黃仁勳婚外情組聯合國！議員批「他非常好"
-    },
-    {
-     "src": "PTT",
-     "title": "[新聞] 快訊／盧特尼克出席國會作證　曝黃樂夫妻"
+     "title": "[新聞]《末日崛起》跌到44%為MCU影史最低分！最"
     },
     {
      "src": "新聞焦點",
-     "title": "黃仁勳身家蒸發逾3兆！輝達股價腰斬 全球富豪排名跌至第18"
+     "title": "《復仇者聯盟5》結局影迷崩潰！羅素兄弟早知會被罵 揭續集走向 | 電影 | 娛樂"
+    },
+    {
+     "src": "時尚媒體",
+     "title": "復仇者聯盟6《秘密戰爭》什麼時候上映？《末日崛起》結局後可能怎麼接？"
     }
    ],
    "y": 0.0,
-   "news7": 80,
-   "news_p7": 20,
+   "mentions": {
+    "PTT": 1,
+    "新聞焦點": 1,
+    "時尚媒體": 1
+   },
+   "x": 0.6,
+   "days": 3,
+   "first": "2026-11-24",
+   "quad": "hype"
+  },
+  {
+   "name": "輝達",
+   "q": "輝達",
+   "cat": "品牌商品",
+   "do": [],
+   "talk": [
+    {
+     "src": "PTT",
+     "title": "[新聞] 輝達「只租不賣」拆帳方案曝光 每小時先"
+    },
+    {
+     "src": "新聞焦點",
+     "title": "盧特尼克護航見效！輝達飆漲10% 市值單日增3000億美元"
+    },
+    {
+     "src": "新聞焦點",
+     "title": "美股收盤》輝達強彈近12％！道瓊飆千點 台積電ADR漲逾7％"
+    }
+   ],
+   "y": 0.0,
+   "news7": 78,
+   "news_p7": 22,
    "news_capped": true,
    "mentions": {
-    "PTT": 2,
-    "新聞焦點": 1
+    "PTT": 1,
+    "新聞焦點": 2
    },
    "x": 1.0,
    "talk_trend": "up",
    "days": 3,
-   "first": "2026-11-19",
+   "first": "2026-12-13",
    "quad": "talk"
   },
   {
    "name": "台北跨年",
-   "q": "台北跨年 演唱會",
+   "q": "台北跨年",
    "cat": "活動",
    "do": [],
-   "talk": [
-    {
-     "src": "時尚媒體",
-     "title": "2027彰化跨年攻略！告五人12/19壓軸開唱，480秒煙火、米飛兔燈季及兩場演唱會卡司地點一次看"
-    }
-   ],
+   "talk": [],
    "y": 0.0,
-   "news7": 28,
-   "news_p7": 14,
-   "news_capped": false,
-   "mentions": {
-    "時尚媒體": 1
-   },
-   "x": 0.83,
-   "talk_trend": "up",
+   "news7": 58,
+   "news_p7": 42,
+   "news_capped": true,
+   "mentions": {},
+   "x": 0.89,
+   "talk_trend": "flat",
    "days": 2,
    "first": "2026-12-17",
    "quad": "talk"
   },
   {
-   "name": "台北蚤之市",
-   "q": "台北蚤之市",
-   "cat": "活動",
+   "name": "UNIQLO",
+   "q": "UNIQLO",
+   "cat": "品牌商品",
    "do": [],
    "talk": [],
    "y": 0.0,
-   "news7": 9,
-   "news_p7": 16,
-   "news_capped": false,
+   "news7": 52,
+   "news_p7": 48,
+   "news_capped": true,
    "mentions": {},
-   "x": 0.5,
-   "talk_trend": "down",
-   "days": 2,
-   "first": "2026-12-08",
+   "x": 0.86,
+   "talk_trend": "flat",
+   "days": 3,
+   "first": "2026-12-04",
    "quad": "talk"
+  },
+  {
+   "name": "張惠妹",
+   "q": "張惠妹",
+   "cat": "人物",
+   "do": [
+    {
+     "src": "KKBOX",
+     "name": "aMEI張惠妹 不情之請",
+     "how": "在榜上第 4 名（沒有在爬）"
+    }
+   ],
+   "talk": [],
+   "y": 0.5,
+   "static": true,
+   "mentions": {},
+   "x": 0.3,
+   "days": 2,
+   "first": "2026-12-15",
+   "quad": "low"
   },
   {
    "name": "超慢跑",
@@ -413,81 +391,12 @@
    "talk": [],
    "y": 0.0,
    "news7": 8,
-   "news_p7": 5,
+   "news_p7": 4,
    "news_capped": false,
    "mentions": {},
    "x": 0.48,
    "talk_trend": "up",
    "days": 4,
-   "first": "2026-12-13",
-   "quad": "low"
-  },
-  {
-   "name": "國王派",
-   "q": "國王派 台北",
-   "cat": "飲食",
-   "do": [],
-   "talk": [],
-   "y": 0.0,
-   "news7": 6,
-   "news_p7": 1,
-   "news_capped": false,
-   "mentions": {},
-   "x": 0.42,
-   "talk_trend": "up",
-   "days": 2,
-   "first": "2026-12-16",
-   "quad": "low"
-  },
-  {
-   "name": "UNIQLO",
-   "q": "UNIQLO",
-   "cat": "品牌商品",
-   "do": [],
-   "talk": [],
-   "y": 0.0,
-   "mentions": {},
-   "x": 0.3,
-   "days": 3,
-   "first": "2026-12-04",
-   "quad": "low"
-  },
-  {
-   "name": "Dyson空氣清淨機",
-   "q": "Dyson 空氣清淨機",
-   "cat": "品牌商品",
-   "do": [],
-   "talk": [],
-   "y": 0.0,
-   "mentions": {},
-   "x": 0.3,
-   "days": 3,
-   "first": "2026-12-15",
-   "quad": "low"
-  },
-  {
-   "name": "Panettone",
-   "q": "Panettone 義大利水果麵包",
-   "cat": "飲食",
-   "do": [],
-   "talk": [],
-   "y": 0.0,
-   "mentions": {},
-   "x": 0.3,
-   "days": 2,
-   "first": "2026-12-15",
-   "quad": "low"
-  },
-  {
-   "name": "法式美甲",
-   "q": "法式美甲",
-   "cat": "生活習慣",
-   "do": [],
-   "talk": [],
-   "y": 0.0,
-   "mentions": {},
-   "x": 0.3,
-   "days": 2,
    "first": "2026-12-13",
    "quad": "low"
   },
@@ -518,11 +427,11 @@
  ],
  "quads": {
   "quiet": 0,
-  "hit": 12,
+  "hit": 9,
   "new": 0,
-  "hype": 0,
+  "hype": 1,
   "talk": 3,
-  "low": 7
+  "low": 3
  },
  "src_do": [
   "App 下載",
@@ -548,13 +457,9 @@
  "hist_days": 30,
  "model": "gemini-3.5-flash-lite",
  "errs": [
-  "威秀影城 新聞: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%E5%A8%81%E7%A7%80%E5%BD%B1%E5%9F%8E%22+%22%E8%A8%82%E7%A5%A8%22+when%3A14d",
-  "我們的藍調時光 新聞: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%E6%88%91%E5%80%91%E7%9A%84%E8%97%8D%E8%AA%BF%E6%99%82%E5%85%89%22+%22Netfl",
-  "五月天 新聞: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%E4%BA%94%E6%9C%88%E5%A4%A9%22+%22%E6%A3%A0%E6%A3%A3%E8%B3%A6%22+when%3A14d",
-  "UNIQLO 新聞: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22UNIQLO%22+when%3A14d&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
-  "Dyson空氣清淨機 新聞: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Dyson%22+%22%E7%A9%BA%E6%B0%A3%E6%B8%85%E6%B7%A8%E6%A9%9F%22+when%3A14d&hl=",
-  "Panettone 新聞: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Panettone%22+%22%E7%BE%A9%E5%A4%A7%E5%88%A9%E6%B0%B4%E6%9E%9C%E9%BA%B5%E5%8",
-  "法式美甲 新聞: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%E6%B3%95%E5%BC%8F%E7%BE%8E%E7%94%B2%22+when%3A14d&hl=zh-TW&gl=TW&ceid=TW%3"
+  "復仇者聯盟 新聞: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F%22+%22%E6%9C%AB%E6%97%A5%E5%B",
+  "ChatGPT 新聞: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22ChatGPT%22+when%3A14d&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
+  "張惠妹 新聞: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%E5%BC%B5%E6%83%A0%E5%A6%B9%22+when%3A14d&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant"
  ],
- "updatedAt": "2026-12-17T22:54:59Z"
+ "updatedAt": "2026-12-18T04:57:39Z"
 }
