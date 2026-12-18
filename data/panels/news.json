@@ -2,6 +2,12 @@
  "tw": [
   {
    "source": "中央社",
+   "title": "科技大廠AI投資消息激勵　歐股隨全球股市回彈",
+   "url": "https://www.cna.com.tw/news/afe/202612190003.aspx",
+   "at": "2026-12-18T17:32:43Z"
+  },
+  {
+   "source": "中央社",
    "title": "美光財測未滿足市場期待　早盤重挫逾10%",
    "url": "https://www.cna.com.tw/news/afe/202612190002.aspx",
    "at": "2026-12-18T16:00:35Z"
@@ -29,12 +35,6 @@
    "title": "黃國昌：民眾黨總統人選擬3月出爐　時程未與藍串通",
    "url": "https://www.cna.com.tw/news/aipl/202612180329.aspx",
    "at": "2026-12-18T13:26:46Z"
-  },
-  {
-   "source": "中央社",
-   "title": "台航創立80年布局散裝　走過航運市場起伏",
-   "url": "https://www.cna.com.tw/news/afe/202612180320.aspx",
-   "at": "2026-12-18T12:46:26Z"
   },
   {
    "source": "中央社",
@@ -75,16 +75,23 @@
  ],
  "intl": [
   {
-   "source": "BBC",
-   "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-18T18:22:59Z"
+   "source": "Guardian",
+   "title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
+   "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
+   "at": "2026-12-18T19:13:43Z",
+   "sec": "World news"
   },
   {
    "source": "BBC",
    "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
    "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-18T18:08:12Z"
+   "at": "2026-12-18T19:09:26Z"
+  },
+  {
+   "source": "BBC",
+   "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-18T18:22:59Z"
   },
   {
    "source": "Guardian",
@@ -146,12 +153,6 @@
    "title": "German states back commission to assess possible ban on far-right AfD",
    "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-18T15:51:58Z"
-  },
-  {
-   "source": "BBC",
-   "title": "US man who faced nine execution dates told by judge he can walk free from court",
-   "url": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-18T14:43:54Z"
   }
  ],
  "groups": [
@@ -650,8 +651,8 @@
     1,
     17,
     14,
-    21,
-    31,
+    22,
+    30,
     30,
     1
    ],
@@ -889,7 +890,7 @@
   ]
  },
  "errs": [
-  "gdelt: RuntimeError: gdelt empty"
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
  ],
- "updatedAt": "2026-12-18T18:59:49Z"
+ "updatedAt": "2026-12-18T19:15:05Z"
 }
