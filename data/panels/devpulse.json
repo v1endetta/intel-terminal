@@ -6,8 +6,8 @@
    "title": "ChatGPT No Longer Brings Me Joy",
    "url": "https://community.openai.com/t/chatgpt-no-longer-brings-me-joy/1439095",
    "replies": 9,
-   "likes": 61,
-   "views": 188,
+   "likes": 63,
+   "views": 200,
    "at": "2026-12-18T10:42:55Z"
   },
   {
@@ -17,8 +17,18 @@
    "url": "https://community.openai.com/t/bring-back-unlimited-reasoning-for-plus-users/1439165",
    "replies": 11,
    "likes": 33,
-   "views": 230,
+   "views": 237,
    "at": "2026-12-18T11:25:06Z"
+  },
+  {
+   "source": "OpenAI 論壇",
+   "vendor": "openai",
+   "title": "Unexpected Instant usage limits and reduced conversation capacity following December 2026 ",
+   "url": "https://community.openai.com/t/unexpected-instant-usage-limits-and-reduced-conversation-capacity-following-december-2026-update/1440020",
+   "replies": 15,
+   "likes": 21,
+   "views": 145,
+   "at": "2026-12-18T18:27:33Z"
   },
   {
    "source": "OpenAI 論壇",
@@ -27,7 +37,7 @@
    "url": "https://community.openai.com/t/chat-gpt-has-become-entirely-useless-to-me/1439386",
    "replies": 14,
    "likes": 15,
-   "views": 156,
+   "views": 167,
    "at": "2026-12-18T13:32:47Z"
   },
   {
@@ -37,18 +47,8 @@
    "url": "https://community.openai.com/t/i-ask-for-respect-for-the-entire-chatgpt-community/1437829",
    "replies": 6,
    "likes": 27,
-   "views": 175,
+   "views": 180,
    "at": "2026-12-18T00:17:26Z"
-  },
-  {
-   "source": "OpenAI 論壇",
-   "vendor": "openai",
-   "title": "OpenAI needs to listen to the community",
-   "url": "https://community.openai.com/t/openai-needs-to-listen-to-the-community/1438316",
-   "replies": 0,
-   "likes": 10,
-   "views": 143,
-   "at": "2026-12-18T03:45:36Z"
   },
   {
    "source": "Google AI 論壇",
@@ -73,21 +73,11 @@
   {
    "source": "Google AI 論壇",
    "vendor": "google",
-   "title": "Critical token leak from default Global plugins (+9,700 tokens) and context loss",
-   "url": "https://discuss.ai.google.dev/t/critical-token-leak-from-default-global-plugins-9-700-tokens-and-context-loss/215371",
-   "replies": 1,
-   "likes": 0,
-   "views": 427,
-   "at": "2026-12-17T20:49:01Z"
-  },
-  {
-   "source": "Google AI 論壇",
-   "vendor": "google",
    "title": "Severe account-specific Ultra (20x) weekly quota bug: 100% -> 1% under minimal load (A/B v",
    "url": "https://discuss.ai.google.dev/t/severe-account-specific-ultra-20x-weekly-quota-bug-100-1-under-minimal-load-a-b-verified-against-2nd-ultra-account/215388",
    "replies": 3,
    "likes": 0,
-   "views": 136,
+   "views": 140,
    "at": "2026-12-17T22:36:01Z"
   },
   {
@@ -99,6 +89,16 @@
    "likes": 2,
    "views": 50,
    "at": "2026-12-17T23:59:18Z"
+  },
+  {
+   "source": "Google AI 論壇",
+   "vendor": "google",
+   "title": "ToS clarification: one person, two own paid Google AI Ultra accounts, manual switching (no",
+   "url": "https://discuss.ai.google.dev/t/tos-clarification-one-person-two-own-paid-google-ai-ultra-accounts-manual-switching-not-concurrent/215376",
+   "replies": 1,
+   "likes": 1,
+   "views": 82,
+   "at": "2026-12-17T21:43:37Z"
   }
  ],
  "changelogs": [
@@ -134,7 +134,7 @@
    "vendor": "openai",
    "date": "Dec 18",
    "kind": "Feature",
-   "title": "Launched Admin API Key Rotations, enabling customers to programmatically rotate their admin api keys.",
+   "title": "Customers can now rotate Admin API keys programmatically.",
    "url": "https://developers.openai.com/api/docs/changelog",
    "at": "2026-12-18T00:00:00Z"
   },
@@ -143,7 +143,7 @@
    "vendor": "anthropic",
    "date": "December 18, 2026",
    "kind": null,
-   "title": "The TLS certificates for the Claude API, Claude Console, and claude.ai are changing to P-384 keys.",
+   "title": "We’ve launched images from MCP tools in beta for the MCP connector.",
    "url": "https://platform.claude.com/docs/en/release-notes/overview",
    "at": "2026-12-18T00:00:00Z"
   },
@@ -273,6 +273,14 @@
   {
    "source": "claude-code release",
    "vendor": "anthropic",
+   "date": "2026-12-18",
+   "title": "v2.1.353",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+   "at": "2026-12-18T20:34:55Z"
+  },
+  {
+   "source": "claude-code release",
+   "vendor": "anthropic",
    "date": "2026-12-17",
    "title": "v2.1.352",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
@@ -285,21 +293,13 @@
    "title": "v2.1.351",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
    "at": "2026-12-16T23:15:14Z"
-  },
-  {
-   "source": "claude-code release",
-   "vendor": "anthropic",
-   "date": "2026-12-16",
-   "title": "v2.1.350",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
-   "at": "2026-12-16T19:45:09Z"
   }
  ],
  "errs": [],
  "diag": [
-  "Gemini changelog md: got html 166772b",
+  "Gemini changelog md: got html 166753b",
   "DeepSeek updates md: 23712b 0 entries head='# Change Log\\n\\n***\\n\\n## Date: 2026-12-14\\n\\n### DeepSeek-V4.1-Fl'",
   "xAI release notes md: 20393b 0 entries head='#### Release notes\\n\\n# Release notes\\n\\n## December\\n\\n### Ramp l'"
  ],
- "updatedAt": "2026-12-18T20:12:56Z"
+ "updatedAt": "2026-12-18T21:15:07Z"
 }
