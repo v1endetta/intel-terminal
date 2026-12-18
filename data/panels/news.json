@@ -691,28 +691,28 @@
    "zh": [
     {
      "title": "復仇者聯盟：末日崛起",
-     "views": 32226,
+     "views": 28432,
      "url": "https://zh.wikipedia.org/wiki/復仇者聯盟：末日崛起"
     },
     {
-     "title": "悠長假期 (香港電視劇)",
-     "views": 12690,
-     "url": "https://zh.wikipedia.org/wiki/悠長假期_(香港電視劇)"
+     "title": "榮梓杉",
+     "views": 23478,
+     "url": "https://zh.wikipedia.org/wiki/荣梓杉"
+    },
+    {
+     "title": "唐華",
+     "views": 13145,
+     "url": "https://zh.wikipedia.org/wiki/唐華"
     },
     {
      "title": "復仇者聯盟：秘密戰爭",
-     "views": 12451,
+     "views": 12481,
      "url": "https://zh.wikipedia.org/wiki/復仇者聯盟：秘密戰爭"
     },
     {
      "title": "我們的藍調時光 (臺灣電視劇)",
-     "views": 11958,
+     "views": 11058,
      "url": "https://zh.wikipedia.org/wiki/我們的藍調時光_(臺灣電視劇)"
-    },
-    {
-     "title": "悠長假期",
-     "views": 11751,
-     "url": "https://zh.wikipedia.org/wiki/悠長假期"
     }
    ],
    "en": [
@@ -829,7 +829,7 @@
     "hot": true
    },
    {
-    "term": "ADR",
+    "term": "台積電",
     "n": 4,
     "src": 4,
     "sources": [
@@ -845,7 +845,7 @@
     "hot": true
    },
    {
-    "term": "台積電",
+    "term": "ADR",
     "n": 4,
     "src": 4,
     "sources": [
@@ -876,21 +876,6 @@
     "hot": true
    },
    {
-    "term": "美股",
-    "n": 5,
-    "src": 3,
-    "sources": [
-     "中央社",
-     "工商時報",
-     "自由財經"
-    ],
-    "sample": {
-     "title": "美股費半飆8%、台積電ADR漲7%　台股吹響續攻號角",
-     "url": "https://www.cna.com.tw/news/afe/202612180016.aspx"
-    },
-    "hot": true
-   },
-   {
     "term": "Claude Conjectures",
     "n": 4,
     "src": 3,
@@ -905,11 +890,26 @@
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdFlnSlgzeVBKUEhIMFl3X3paODJodjNqWlVadmV5cjFFUlNyRUEtN2FCY2g5WlFzT1VKd2JzRjNWZmpGV0wxUEFXekZUZWk2T0pfQkxoaEVyWjc2YUdqeC13Q3RPMTZNc3NIWm5rdWN5aTU3STZ5X1doMkZGNWFIcnBWcjdEQ2ppNUE4SGlNMnB2XzZyeTl5aDFrV256N3hNcEVVUEdiZ0pTakpaUUo4RDZoSGVGZGM?oc=5"
     },
     "hot": true
+   },
+   {
+    "term": "美股",
+    "n": 4,
+    "src": 3,
+    "sources": [
+     "中央社",
+     "工商時報",
+     "自由財經"
+    ],
+    "sample": {
+     "title": "美股費半飆8%、台積電ADR漲7%　台股吹響續攻號角",
+     "url": "https://www.cna.com.tw/news/afe/202612180016.aspx"
+    },
+    "hot": true
    }
   ]
  },
  "errs": [
-  "gdelt: ReadTimeout: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=25)"
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
  ],
- "updatedAt": "2026-12-18T02:54:02Z"
+ "updatedAt": "2026-12-18T03:12:10Z"
 }
