@@ -63,9 +63,9 @@
   "veg_revert": {
    "cat": "生活成本",
    "desc": "兩週內漲超過 20% 的菜，再兩週會回落",
-   "open": 1,
-   "done": 16,
-   "hits": 9,
+   "open": 0,
+   "done": 17,
+   "hits": 10,
    "brier": 0.284,
    "bt_n": 184,
    "bt_rate": 0.51
@@ -428,17 +428,6 @@
    "rev": "r2"
   },
   {
-   "id": "2026-12-06-veg_revert-83",
-   "made": "2026-12-06",
-   "rule": "veg_revert",
-   "subject": "小黃瓜",
-   "text": "小黃瓜（32.0 元）兩週後會比現在便宜",
-   "prob": 0.48,
-   "due": "2026-12-18",
-   "status": "open",
-   "base": 32.0
-  },
-  {
    "id": "2026-10-17-thesis-45",
    "made": "2026-10-17",
    "rule": "thesis",
@@ -648,9 +637,33 @@
    "due": "2027-04-11",
    "status": "open",
    "base": -13
+  },
+  {
+   "id": "2026-10-11-chain_gap-27",
+   "made": "2026-10-11",
+   "rule": "chain_gap",
+   "subject": "老屋翻新",
+   "text": "「老屋翻新」相關新店到 2027/04 年增高於現在（-6%），供給會跟上",
+   "prob": 0.5,
+   "due": "2027-04-11",
+   "status": "open",
+   "base": -6
   }
  ],
  "recent": [
+  {
+   "id": "2026-12-06-veg_revert-83",
+   "made": "2026-12-06",
+   "rule": "veg_revert",
+   "subject": "小黃瓜",
+   "text": "小黃瓜（32.0 元）兩週後會比現在便宜",
+   "prob": 0.48,
+   "due": "2026-12-18",
+   "status": "hit",
+   "base": 32.0,
+   "actual": "32.0 → 23.4 元/公斤",
+   "resolved": "2026-12-18"
+  },
   {
    "id": "2026-11-29-veg_revert-74",
    "made": "2026-11-29",
@@ -800,26 +813,12 @@
    "slug": "new-taipei-mayor-election-winner-20260813125857200",
    "actual": "當選：Lee Shu-chuan",
    "resolved": "2026-12-06"
-  },
-  {
-   "id": "2026-12-06-elect_fav-86",
-   "made": "2026-12-06",
-   "rule": "elect_fav",
-   "subject": "台中",
-   "text": "台中市長：何欣純 當選",
-   "prob": 1.0,
-   "due": "2026-11-29",
-   "status": "hit",
-   "en": "Ho Hsin-chun",
-   "slug": "taichung-mayor-election-winner-20260813125857400",
-   "actual": "當選：Ho Hsin-chun",
-   "resolved": "2026-12-06"
   }
  ],
- "n_open": 59,
- "n_done": 35,
- "n_hit": 26,
+ "n_open": 58,
+ "n_done": 36,
+ "n_hit": 27,
  "gen_at": "2026-12-13",
  "bt_at": "2026-12-14",
- "updatedAt": "2026-12-18T03:12:10Z"
+ "updatedAt": "2026-12-18T03:23:56Z"
 }
