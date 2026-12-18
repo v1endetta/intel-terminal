@@ -76,6 +76,12 @@
  "intl": [
   {
    "source": "BBC",
+   "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-18T21:45:15Z"
+  },
+  {
+   "source": "BBC",
    "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
    "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-18T21:18:24Z"
@@ -110,12 +116,6 @@
    "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
    "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-18T19:09:26Z"
-  },
-  {
-   "source": "BBC",
-   "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-18T18:22:59Z"
   },
   {
    "source": "Guardian",
@@ -291,11 +291,11 @@
    "daily7": [
     1,
     11,
-    47,
     46,
+    45,
     32,
     61,
-    13
+    14
    ],
    "days7": [
     "2026-12-13",
@@ -393,11 +393,11 @@
    "daily7": [
     3,
     6,
-    11,
+    10,
     22,
     37,
-    56,
-    8
+    54,
+    10
    ],
    "days7": [
     "2026-12-13",
@@ -444,10 +444,10 @@
    "daily7": [
     4,
     10,
-    19,
+    18,
     38,
     20,
-    23,
+    24,
     2
    ],
    "days7": [
@@ -467,7 +467,7 @@
      "source": "中時新聞網",
      "title": "愛馬仕高雄櫥窗換新裝- 時尚消費- 中國時報",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWYkgtQ242OU84YlVCc3hOZHZhbHNfTmxYakFsOWFFc21KaWR1RUhqM2pOT3dKSjgyU05pcUNKSXh3blFvMGVaV2hVc3UxazJIRW5UTWhOMV9mRGNUaFRQWUtFQVVUR2wwX01J?oc=5",
-     "at": "2026-12-18T20:15:00Z",
+     "at": "2026-12-18T20:15:55Z",
      "kw": "LVMH OR Kering OR Hermès OR 愛馬仕"
     },
     {
@@ -647,8 +647,8 @@
    ],
    "daily7": [
     1,
-    18,
-    14,
+    16,
+    12,
     25,
     29,
     30,
@@ -836,21 +836,6 @@
     "hot": true
    },
    {
-    "term": "愛馬仕",
-    "n": 3,
-    "src": 3,
-    "sources": [
-     "BigGo 財經",
-     "JUKSY 街星",
-     "中時新聞網"
-    ],
-    "sample": {
-     "title": "精品股慘跌23% 愛馬仕、LVMH恐寫上市最差年度紀錄",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1FUEZZcVpLbDVZdGNMNTViZ2NtNmMyMzhueGp6QVpqVmUwR0E3cGxraEQ1a2QzanhRZXRaZkowSF9ub19kMklwdWxIbFo5ZEZ3RVpNdDlUc2tzb2x2akVGaEpDLUkyOFc4V1JmR3BZVGJJOTJZWldaTG9n?oc=5"
-    },
-    "hot": true
-   },
-   {
     "term": "美光",
     "n": 3,
     "src": 3,
@@ -879,11 +864,26 @@
      "url": "https://www.cna.com.tw/news/aopl/202612180332.aspx"
     },
     "hot": true
+   },
+   {
+    "term": "打造",
+    "n": 3,
+    "src": 3,
+    "sources": [
+     "PChome Onlin",
+     "Yahoo新聞",
+     "蕃新聞"
+    ],
+    "sample": {
+     "title": "台北大同區室內設計團隊歐匠設計以空間美學與生活機能打造理想居家- 消費新聞",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeTNYLU4xajA1RmNyUkNGRDdwd21UUklyc0dCMGs2eDR5bjU3b3R6UDR2eGNyZTFvUmI5MXRTa250ckNsX3NqblZqRzNYUWlXSFlGNWhaN0s4Y3NTZlA5cVZxZWw2N2gtQWc0Z0toSnJYVVdLVWRhTTg1elhlWm5NbDdVVWdna21zcnlGZDVYYjY?oc=5"
+    },
+    "hot": true
    }
   ]
  },
  "errs": [
-  "gdelt: RuntimeError: gdelt empty"
+  "gdelt: KeyError: 'timeline'"
  ],
- "updatedAt": "2026-12-18T21:36:09Z"
+ "updatedAt": "2026-12-18T21:55:42Z"
 }
