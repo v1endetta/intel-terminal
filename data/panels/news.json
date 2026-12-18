@@ -2,6 +2,24 @@
  "tw": [
   {
    "source": "中央社",
+   "title": "美股費半飆8%、台積電ADR漲7%　台股吹響續攻號角",
+   "url": "https://www.cna.com.tw/news/afe/202612180016.aspx",
+   "at": "2026-12-17T23:58:27Z"
+  },
+  {
+   "source": "中央社",
+   "title": "AI資料中心需求強勁　美光預估第2季營收優於市場預期",
+   "url": "https://www.cna.com.tw/news/aopl/202612180014.aspx",
+   "at": "2026-12-17T22:56:20Z"
+  },
+  {
+   "source": "中央社",
+   "title": "美股延續反彈走勢　道瓊漲逾千點、那指收高4.1%",
+   "url": "https://www.cna.com.tw/news/afe/202612180011.aspx",
+   "at": "2026-12-17T21:36:12Z"
+  },
+  {
+   "source": "中央社",
    "title": "中東油輪遇襲加劇供應疑慮　國際油價續漲",
    "url": "https://www.cna.com.tw/news/afe/202612180010.aspx",
    "at": "2026-12-17T21:01:10Z"
@@ -26,27 +44,9 @@
   },
   {
    "source": "中央社",
-   "title": "拓荒數碼：陳鵬宇已非登記負責人　全力配合調查",
-   "url": "https://www.cna.com.tw/news/afe/202612170378.aspx",
-   "at": "2026-12-17T15:00:36Z"
-  },
-  {
-   "source": "中央社",
    "title": "川習4會談台灣　美國務院官員：中方引述不準確",
    "url": "https://www.cna.com.tw/news/aipl/202612170376.aspx",
    "at": "2026-12-17T14:47:29Z"
-  },
-  {
-   "source": "中央社",
-   "title": "卓榮泰：續推中正紀念堂轉型　成反思威權人權補課教室",
-   "url": "https://www.cna.com.tw/news/aipl/202612170375.aspx",
-   "at": "2026-12-17T14:46:27Z"
-  },
-  {
-   "source": "中央社",
-   "title": "三大未來攜手美琪瑪　攻戰略金屬高值化循環市場",
-   "url": "https://www.cna.com.tw/news/afe/202612170374.aspx",
-   "at": "2026-12-17T14:24:24Z"
   },
   {
    "source": "公視",
@@ -648,9 +648,9 @@
    "daily7": [
     2,
     3,
-    25,
-    28,
-    22,
+    24,
+    29,
+    21,
     40,
     5
    ],
@@ -780,22 +780,6 @@
     "hot": true
    },
    {
-    "term": "升息",
-    "n": 7,
-    "src": 4,
-    "sources": [
-     "CME Group",
-     "PTT",
-     "中央社",
-     "工商時報"
-    ],
-    "sample": {
-     "title": "歐洲央行如預期升息、英國意外按兵不動　歐股收高",
-     "url": "https://www.cna.com.tw/news/afe/202612180002.aspx"
-    },
-    "hot": true
-   },
-   {
     "term": "Claude",
     "n": 5,
     "src": 4,
@@ -813,8 +797,56 @@
     "hot": true
    },
    {
+    "term": "ADR",
+    "n": 4,
+    "src": 4,
+    "sources": [
+     "TradingView",
+     "UDN",
+     "中央社",
+     "自由財經"
+    ],
+    "sample": {
+     "title": "美股費半飆8%、台積電ADR漲7%　台股吹響續攻號角",
+     "url": "https://www.cna.com.tw/news/afe/202612180016.aspx"
+    },
+    "hot": true
+   },
+   {
+    "term": "台積電",
+    "n": 4,
+    "src": 4,
+    "sources": [
+     "TradingView",
+     "UDN",
+     "中央社",
+     "自由財經"
+    ],
+    "sample": {
+     "title": "美股費半飆8%、台積電ADR漲7%　台股吹響續攻號角",
+     "url": "https://www.cna.com.tw/news/afe/202612180016.aspx"
+    },
+    "hot": true
+   },
+   {
+    "term": "升息",
+    "n": 4,
+    "src": 4,
+    "sources": [
+     "CME Group",
+     "PTT",
+     "中央社",
+     "工商時報"
+    ],
+    "sample": {
+     "title": "歐洲央行如預期升息、英國意外按兵不動　歐股收高",
+     "url": "https://www.cna.com.tw/news/afe/202612180002.aspx"
+    },
+    "hot": true
+   },
+   {
     "term": "Google",
-    "n": 6,
+    "n": 7,
     "src": 3,
     "sources": [
      "Google AI",
@@ -859,46 +891,16 @@
     "hot": true
    },
    {
-    "term": "ADR",
-    "n": 3,
-    "src": 3,
-    "sources": [
-     "TradingView",
-     "UDN",
-     "自由財經"
-    ],
-    "sample": {
-     "title": "美股收盤》輝達強彈近12％！道瓊飆千點 台積電ADR漲逾7％",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1fZXFISXB0MlpOaTBKc2Z5bHVVS0d0aXhJVHp1aHpNZ2dJZzhyR2V5ZXBvbkR4dzRqaWNMaEdsZUI2ZnNzNkpKWEhrVFBpSjh1eWdFempFenN3WGxDQnNn0gFkQVVfeXFMTndSYnNTQzlwNjBTY0x4RGpVQ0pLMTdBeTB3TjV0dUVNN3pSSm9MR1Y1cllBQ29SOENLSlJtdWwtOE5MNERZOGFVNHJjekJxUnBVRkRBcVdMX25CRkdreTNvYVpUbA?oc=5"
-    },
-    "hot": true
-   },
-   {
-    "term": "台積電",
-    "n": 3,
-    "src": 3,
-    "sources": [
-     "TradingView",
-     "UDN",
-     "自由財經"
-    ],
-    "sample": {
-     "title": "美股收盤》輝達強彈近12％！道瓊飆千點 台積電ADR漲逾7％",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1fZXFISXB0MlpOaTBKc2Z5bHVVS0d0aXhJVHp1aHpNZ2dJZzhyR2V5ZXBvbkR4dzRqaWNMaEdsZUI2ZnNzNkpKWEhrVFBpSjh1eWdFempFenN3WGxDQnNn0gFkQVVfeXFMTndSYnNTQzlwNjBTY0x4RGpVQ0pLMTdBeTB3TjV0dUVNN3pSSm9MR1Y1cllBQ29SOENLSlJtdWwtOE5MNERZOGFVNHJjekJxUnBVRkRBcVdMX25CRkdreTNvYVpUbA?oc=5"
-    },
-    "hot": true
-   },
-   {
-    "term": "央行",
-    "n": 5,
+    "term": "美股",
+    "n": 4,
     "src": 2,
     "sources": [
-     "PTT",
-     "中央社"
+     "中央社",
+     "自由財經"
     ],
     "sample": {
-     "title": "歐洲央行如預期升息、英國意外按兵不動　歐股收高",
-     "url": "https://www.cna.com.tw/news/afe/202612180002.aspx"
+     "title": "美股費半飆8%、台積電ADR漲7%　台股吹響續攻號角",
+     "url": "https://www.cna.com.tw/news/afe/202612180016.aspx"
     },
     "hot": false
    }
@@ -907,5 +909,5 @@
  "errs": [
   "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
  ],
- "updatedAt": "2026-12-17T23:57:22Z"
+ "updatedAt": "2026-12-18T00:18:15Z"
 }
