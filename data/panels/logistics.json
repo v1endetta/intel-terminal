@@ -114,36 +114,7 @@
    "chg": -0.29
   }
  ],
- "storms": [
-  {
-   "name": "YANI",
-   "level": "Green",
-   "ll": [
-    -165.7,
-    -10.5
-   ],
-   "from": "2026-12-11T18:00",
-   "to": "2026-12-16T18:00",
-   "sev": "Tropical Storm (maximum wind speed of 157 km/h)",
-   "url": "https://www.gdacs.org/report.aspx?eventid=1001356&episodeid=11&eventtype=TC",
-   "near": [],
-   "id": "1001356-11"
-  },
-  {
-   "name": "BERTRAND",
-   "level": "Green",
-   "ll": [
-    67.92,
-    -21.4
-   ],
-   "from": "2026-12-03T06:00",
-   "to": "2026-12-16T06:00",
-   "sev": "Post-tropical Depression (maximum wind speed of 243 km/h)",
-   "url": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=56&eventtype=TC",
-   "near": [],
-   "id": "1001353-56"
-  }
- ],
+ "storms": [],
  "ports": [
   {
    "name": "上海洋山",
@@ -407,6 +378,14 @@
  ],
  "news": [
   {
+   "source": "FreightWaves",
+   "title": "Amazon-directed Delivery Act OK’d in NYC; rocky implementation road",
+   "url": "https://www.freightwaves.com/news/amazon-directed-delivery-act-okd-in-nyc-rocky-implementation-road",
+   "at": "2026-12-18T10:19:31+08:00",
+   "hot": false,
+   "zh": "紐約市通過「亞馬遜直送法案」，上路恐面臨挑戰"
+  },
+  {
    "source": "Supply Chain Dive",
    "title": "New York City passes bill tightening oversight on Amazon delivery model",
    "url": "https://www.supplychaindive.com/news/new-york-city-passes-bill-tightening-oversight-on-amazon-delivery-model/886050/",
@@ -567,14 +546,6 @@
    "zh": "三大假期重疊恐引發新年空運產能吃緊"
   },
   {
-   "source": "FreightWaves",
-   "title": "Schiff Blocks The Dalilah Law, A Bill To Pull Commercial Licenses From Drivers In The Country Illegally",
-   "url": "https://www.freightwaves.com/news/schiff-blocks-the-dalilah-law-a-bill-to-pull-commercial-licenses-from-drivers-in-the-country-illegally",
-   "at": "2026-12-17T20:15:00+08:00",
-   "hot": false,
-   "zh": "希夫擋下「達莉拉法案」，該法擬取消非法滯留司機的商用駕照"
-  },
-  {
    "source": "The Loadstar",
    "title": "US brokers feeling the heat from nuclear liability verdicts",
    "url": "https://theloadstar.com/us-brokers-feeling-the-heat-from-nuclear-liability-verdicts/",
@@ -600,7 +571,9 @@
   }
  ],
  "threat": [],
- "errs": [],
+ "errs": [
+  "GDACS: ReadTimeout: HTTPSConnectionPool(host='www.gdacs.org', port=443): Read timed out. (read timeout=40)"
+ ],
  "src": "Drewry World Container Index（分航線）、Freightos FBX（只顯示變動，不顯示報價）、GDACS 全球熱帶氣旋（歐盟 JRC）、FreightWaves／Supply Chain Dive／The Loadstar",
- "updatedAt": "2026-12-18T01:19:30Z"
+ "updatedAt": "2026-12-18T02:27:22Z"
 }
