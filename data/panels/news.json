@@ -76,6 +76,26 @@
  "intl": [
   {
    "source": "Guardian",
+   "title": "Ukraine war briefing: Russia to roll out more AI on battlefield, Putin says",
+   "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-war-briefing-russia-ai-battlefield-new-submarines-bombers",
+   "at": "2026-12-18T00:46:17Z",
+   "sec": "World news"
+  },
+  {
+   "source": "Guardian",
+   "title": "US to ban Chinese car sales until at least 2042 if Trump signs bill into law ",
+   "url": "https://www.theguardian.com/world/2026/dec/18/us-to-ban-chinese-car-sales-2042-trump-bill-connected-vehicle-security-act",
+   "at": "2026-12-18T00:44:03Z",
+   "sec": "World news"
+  },
+  {
+   "source": "BBC",
+   "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+   "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-18T00:32:48Z"
+  },
+  {
+   "source": "Guardian",
    "title": "Coles urges Christmas grocery shopping be done by Monday amid fears over already stretched",
    "url": "https://www.theguardian.com/business/2026/dec/18/coles-urges-christmas-grocery-shopping-by-monday-stretched-supply-lines-woolworths-cyber-attacks",
    "at": "2026-12-18T00:18:36Z",
@@ -131,26 +151,6 @@
    "title": "Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO ",
    "url": "https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship",
    "at": "2026-12-17T16:38:44Z",
-   "sec": "World news"
-  },
-  {
-   "source": "BBC",
-   "title": "Five countries first to receive cash from UN loss and damage climate fund",
-   "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-17T16:38:34Z"
-  },
-  {
-   "source": "Guardian",
-   "title": "Bank of England leaves interest rates on hold at 4%",
-   "url": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy",
-   "at": "2026-12-17T16:19:44Z",
-   "sec": "Business"
-  },
-  {
-   "source": "Guardian",
-   "title": "Macron condemns Le Pen’s father at ceremony for Holocaust survivor",
-   "url": "https://www.theguardian.com/world/2026/dec/17/ginette-kolinka-holocaust-survivor-tribute-macron-national-rally",
-   "at": "2026-12-17T16:09:50Z",
    "sec": "World news"
   }
  ],
@@ -294,7 +294,7 @@
     2,
     9,
     62,
-    53,
+    54,
     44,
     18
    ],
@@ -445,11 +445,11 @@
    "daily7": [
     6,
     4,
+    21,
     20,
-    20,
-    38,
+    39,
     27,
-    5
+    6
    ],
    "days7": [
     "2026-12-12",
@@ -574,10 +574,10 @@
      "kw": "生技 新藥 OR 生技 募資 OR 生技 授權"
     },
     {
-     "source": "CMoney",
-     "title": "昇宏國際SH-RD外泌體頭皮精華奪美國《ELLE》最佳外泌體精華大獎- 股市爆料同學會",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JOTNBNmJTUEdwN2Y2OFNkNHAyZThLN2RTQjhYa2pJLTdwRGJ3eGtUNl9LZnlmZHAyNjBtTzljQjhVWXFiWERqc2daNE9LSkVNcmYwYUZ5Nm4?oc=5",
-     "at": "2026-12-17T04:00:07Z",
+     "source": "端傳媒Initium M",
+     "title": "當基因治療遭遇信任危機，中國罕見病患者何去何從？",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBnN2RTNTVWMGpyeTliTTFuNHE2bHRzRmwzdjRwMzE2MTJPNlVhVUFiS1VjWXVELXA5U0NoOUk0X2ZWTXB3dmdIWC1zYzRKdUliRkk0VmhYOWV5cE9jQThSZTZCS3FPR0puUDFNNGlvcFJ0dHdOY29iUmpua3A?oc=5",
+     "at": "2026-12-16T23:00:35Z",
      "kw": "細胞治療 OR 基因治療 OR 再生醫療 OR 外泌體"
     },
     {
@@ -647,13 +647,13 @@
     }
    ],
    "daily7": [
-    2,
-    3,
-    24,
+    1,
+    5,
+    21,
     29,
     21,
     40,
-    4
+    3
    ],
    "days7": [
     "2026-12-12",
@@ -831,7 +831,7 @@
    },
    {
     "term": "Google",
-    "n": 7,
+    "n": 6,
     "src": 3,
     "sources": [
      "Google AI",
@@ -907,7 +907,7 @@
   ]
  },
  "errs": [
-  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
+  "gdelt: RuntimeError: gdelt empty"
  ],
- "updatedAt": "2026-12-18T00:40:37Z"
+ "updatedAt": "2026-12-18T00:58:41Z"
 }
