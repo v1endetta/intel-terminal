@@ -114,22 +114,7 @@
    "chg": -0.29
   }
  ],
- "storms": [
-  {
-   "name": "YANI",
-   "level": "Green",
-   "ll": [
-    -165.7,
-    -10.5
-   ],
-   "from": "2026-12-11T18:00",
-   "to": "2026-12-16T18:00",
-   "sev": "Tropical Storm (maximum wind speed of 157 km/h)",
-   "url": "https://www.gdacs.org/report.aspx?eventid=1001356&episodeid=11&eventtype=TC",
-   "near": [],
-   "id": "1001356-11"
-  }
- ],
+ "storms": [],
  "ports": [
   {
    "name": "上海洋山",
@@ -393,6 +378,14 @@
  ],
  "news": [
   {
+   "source": "The Loadstar",
+   "title": "New York wants Amazon to control the parcel, not the driver",
+   "url": "https://theloadstar.com/new-york-wants-amazon-to-control-the-parcel-not-the-driver/",
+   "at": "2026-12-18T14:49:44+08:00",
+   "hot": false,
+   "zh": "紐約希望由亞馬遜掌控包裹，而不是司機"
+  },
+  {
    "source": "FreightWaves",
    "title": "Amazon-directed Delivery Act OK’d in NYC; rocky implementation road",
    "url": "https://www.freightwaves.com/news/amazon-directed-delivery-act-okd-in-nyc-rocky-implementation-road",
@@ -575,18 +568,12 @@
    "at": "2026-12-17T19:48:32+08:00",
    "hot": false,
    "zh": "分析：新以星（New Zim）財務真的能營運下去嗎？"
-  },
-  {
-   "source": "The Loadstar",
-   "title": "US sanctions can catch freight forwarders – even after screening",
-   "url": "https://theloadstar.com/us-sanctions-can-catch-freight-forwarders-even-after-screening/",
-   "at": "2026-12-17T19:19:19+08:00",
-   "hot": false,
-   "zh": "美國制裁可能連累貨代業者——即使審查過後也難逃"
   }
  ],
  "threat": [],
- "errs": [],
+ "errs": [
+  "GDACS: ReadTimeout: HTTPSConnectionPool(host='www.gdacs.org', port=443): Read timed out. (read timeout=40)"
+ ],
  "src": "Drewry World Container Index（分航線）、Freightos FBX（只顯示變動，不顯示報價）、GDACS 全球熱帶氣旋（歐盟 JRC）、FreightWaves／Supply Chain Dive／The Loadstar",
- "updatedAt": "2026-12-18T06:43:36Z"
+ "updatedAt": "2026-12-18T07:53:45Z"
 }
