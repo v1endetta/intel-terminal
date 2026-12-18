@@ -475,7 +475,7 @@
      "source": "Vogue Taiwan",
      "title": "2026年度Google熱搜10大穿搭關鍵字榜單！彎刀褲、老錢風到《愛情怎麼翻譯？》造型都上榜",
      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBMSm1hX3dUejNmMXQ5cVNTX2tPN0twNUQ4NDRXS01ubUZTRnM0dkhNQTdzR1JSbVdUSUY5Sm1IMWRIb1dVMXUybzFvMk5XSFNNYVpuNURlb0w2dl9uTFczckFwWXUxZU1oVlFZODFCYXY4SC1IbDFr?oc=5",
-     "at": "2026-12-09T04:28:24Z",
+     "at": "2026-12-09T08:00:00Z",
      "kw": "\"quiet luxury\" OR 老錢風 穿搭"
     },
     {
@@ -546,12 +546,12 @@
    ],
    "daily7": [
     10,
+    4,
     5,
-    5,
-    5,
-    22,
-    66,
-    94
+    6,
+    20,
+    58,
+    103
    ],
    "days7": [
     "2026-12-12",
@@ -815,7 +815,7 @@
     "hot": true
    },
    {
-    "term": "台積電",
+    "term": "ADR",
     "n": 4,
     "src": 4,
     "sources": [
@@ -831,7 +831,7 @@
     "hot": true
    },
    {
-    "term": "ADR",
+    "term": "台積電",
     "n": 4,
     "src": 4,
     "sources": [
@@ -909,7 +909,7 @@
   ]
  },
  "errs": [
-  "gdelt: RuntimeError: gdelt empty"
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
  ],
- "updatedAt": "2026-12-18T05:05:17Z"
+ "updatedAt": "2026-12-18T05:24:13Z"
 }
