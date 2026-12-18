@@ -114,22 +114,7 @@
    "chg": -0.29
   }
  ],
- "storms": [
-  {
-   "name": "YANI",
-   "level": "Green",
-   "ll": [
-    -165.7,
-    -10.5
-   ],
-   "from": "2026-12-11T18:00",
-   "to": "2026-12-16T18:00",
-   "sev": "Tropical Storm (maximum wind speed of 157 km/h)",
-   "url": "https://www.gdacs.org/report.aspx?eventid=1001356&episodeid=11&eventtype=TC",
-   "near": [],
-   "id": "1001356-11"
-  }
- ],
+ "storms": [],
  "ports": [
   {
    "name": "上海洋山",
@@ -394,6 +379,22 @@
  "news": [
   {
    "source": "FreightWaves",
+   "title": "Moody’s lifts PS Logistics outlook to positive on flatbed rate strength",
+   "url": "https://www.freightwaves.com/news/moodys-lifts-ps-logistics-outlook-to-positive-on-flatbed-rate-strength",
+   "at": "2026-12-19T02:46:01+08:00",
+   "hot": false,
+   "zh": "受平版拖車運費走強帶動，穆迪將PS Logistics評等展望調升至正向"
+  },
+  {
+   "source": "FreightWaves",
+   "title": "Support statements withdrawn in $85B Union Pacific-Norfolk Southern merger after STB review",
+   "url": "https://www.freightwaves.com/news/support-statements-withdrawn-in-85b-union-pacific-norfolk-southern-merger-after-stb-review",
+   "at": "2026-12-19T02:21:10+08:00",
+   "hot": false,
+   "zh": "經美國地面運輸委員會審查後，850億美元的聯合太平洋與諾福克南方鐵路合併案遭撤回支持聲明"
+  },
+  {
+   "source": "FreightWaves",
    "title": "CMA CGM in $1 billion Pier 300 Expansion at Port of Los Angeles",
    "url": "https://www.freightwaves.com/news/cma-cgm-in-1-billion-pier-300-expansion-at-port-of-los-angeles",
    "at": "2026-12-19T01:28:04+08:00",
@@ -567,26 +568,12 @@
    "at": "2026-12-18T04:20:06+08:00",
    "hot": false,
    "zh": "Sysco歷經聯邦貿易委員會8個月調查後，完成290億美元交易"
-  },
-  {
-   "source": "FreightWaves",
-   "title": "No deal at G20: US-Mexico freight braces for more trade uncertainty",
-   "url": "https://www.freightwaves.com/news/no-deal-at-g20-us-mexico-freight-braces-for-more-trade-uncertainty",
-   "at": "2026-12-18T04:19:19+08:00",
-   "hot": true,
-   "zh": "G20未達成協議：美墨貨運業剉咧等，面臨更多貿易不確定性"
-  },
-  {
-   "source": "The Loadstar",
-   "title": "Citadel: What do LLMs remember about the markets?",
-   "url": "https://theloadstar.com/citadel-what-do-llms-remember-about-the-markets/",
-   "at": "2026-12-18T02:59:29+08:00",
-   "hot": false,
-   "zh": "Citadel：大型語言模型對市場記住了什麼？"
   }
  ],
  "threat": [],
- "errs": [],
+ "errs": [
+  "GDACS: ReadTimeout: HTTPSConnectionPool(host='www.gdacs.org', port=443): Read timed out. (read timeout=40)"
+ ],
  "src": "Drewry World Container Index（分航線）、Freightos FBX（只顯示變動，不顯示報價）、GDACS 全球熱帶氣旋（歐盟 JRC）、FreightWaves／Supply Chain Dive／The Loadstar",
- "updatedAt": "2026-12-18T17:58:34Z"
+ "updatedAt": "2026-12-18T18:59:49Z"
 }
