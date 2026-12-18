@@ -1,10 +1,37 @@
 {
  "label": "排行（做）× 討論（說）",
- "line": "這幾天台灣消費者的注意力高度集中在熱門演唱會門票搶購、強檔影視續集討論、科技財經話題及連鎖餐飲優惠。",
+ "line": "這幾天台灣消費者的注意力主要集中在串流影音新作、熱門院線電影以及年底節慶的餐飲與禮品消費上。",
  "topics": [
   {
+   "name": "我們的藍調時光",
+   "q": "我們的藍調時光",
+   "cat": "影視",
+   "do": [
+    {
+     "src": "Netflix 影集",
+     "name": "Our Blues",
+     "how": "上榜第 2 週、第 1 名"
+    }
+   ],
+   "talk": [],
+   "y": 1.0,
+   "news7": 80,
+   "news_p7": 20,
+   "news_capped": true,
+   "social": {
+    "Threads": 96,
+    "Dcard": 8
+   },
+   "mentions": {},
+   "x": 1.0,
+   "talk_trend": "up",
+   "days": 5,
+   "first": "2026-12-09",
+   "quad": "hit"
+  },
+  {
    "name": "Netflix",
-   "q": "Netflix 影集 榜",
+   "q": "Netflix",
    "cat": "影視",
    "do": [
     {
@@ -35,13 +62,128 @@
    ],
    "talk": [],
    "y": 1.0,
-   "news7": 27,
-   "news_p7": 11,
-   "news_capped": false,
+   "news7": 95,
+   "news_p7": 5,
+   "news_capped": true,
    "mentions": {},
-   "x": 0.72,
+   "x": 0.99,
    "talk_trend": "up",
    "days": 2,
+   "first": "2026-11-19",
+   "quad": "hit"
+  },
+  {
+   "name": "飢餓遊戲：黎明收割",
+   "q": "飢餓遊戲 黎明收割",
+   "cat": "影視",
+   "do": [
+    {
+     "src": "電影票房",
+     "name": "飢餓遊戲：黎明收割",
+     "how": "本週票房第 2（35 萬）"
+    }
+   ],
+   "talk": [],
+   "y": 0.87,
+   "news7": 27,
+   "news_p7": 23,
+   "news_capped": false,
+   "social": {
+    "Threads": 66.4,
+    "Dcard": 1
+   },
+   "mentions": {},
+   "x": 1.0,
+   "talk_trend": "flat",
+   "days": 7,
+   "first": "2026-12-01",
+   "quad": "hit"
+  },
+  {
+   "name": "沙丘3",
+   "q": "沙丘3",
+   "cat": "影視",
+   "do": [
+    {
+     "src": "Netflix 電影",
+     "name": "The Lychee Road",
+     "how": "上榜第 1 週、第 4 名"
+    }
+   ],
+   "talk": [
+    {
+     "src": "新聞焦點",
+     "title": "甜茶私下常聽鄧麗君　《沙丘：第三部》爆米花指數達90%"
+    },
+    {
+     "src": "時尚媒體",
+     "title": "甜茶提摩西夏勒梅自曝「近期最愛聽鄧麗君」！親曝私房歌單掀台灣影迷共鳴"
+    }
+   ],
+   "y": 0.85,
+   "news7": 68,
+   "news_p7": 32,
+   "news_capped": true,
+   "mentions": {
+    "新聞焦點": 1,
+    "時尚媒體": 1
+   },
+   "x": 1.0,
+   "talk_trend": "up",
+   "days": 4,
+   "first": "2026-12-11",
+   "quad": "hit"
+  },
+  {
+   "name": "威秀影城",
+   "q": "威秀影城",
+   "cat": "影視",
+   "do": [
+    {
+     "src": "App 下載",
+     "name": "威秀影城訂票App",
+     "how": "爬升 33 名到第 3"
+    }
+   ],
+   "talk": [],
+   "y": 0.78,
+   "news7": 33,
+   "news_p7": 49,
+   "news_capped": false,
+   "social": {
+    "Threads": 72
+   },
+   "mentions": {},
+   "x": 1.0,
+   "talk_trend": "flat",
+   "days": 2,
+   "first": "2026-12-17",
+   "quad": "hit"
+  },
+  {
+   "name": "ChatGPT",
+   "q": "ChatGPT",
+   "cat": "App",
+   "do": [
+    {
+     "src": "App 營收",
+     "name": "ChatGPT",
+     "how": "第 1 名"
+    }
+   ],
+   "talk": [],
+   "y": 0.75,
+   "news7": 66,
+   "news_p7": 34,
+   "news_capped": true,
+   "social": {
+    "Threads": 120,
+    "Dcard": 30
+   },
+   "mentions": {},
+   "x": 1.0,
+   "talk_trend": "up",
+   "days": 7,
    "first": "2026-11-19",
    "quad": "hit"
   },
@@ -58,8 +200,8 @@
    ],
    "talk": [],
    "y": 0.7,
-   "news7": 62,
-   "news_p7": 38,
+   "news7": 63,
+   "news_p7": 37,
    "news_capped": true,
    "social": {
     "Threads": 72
@@ -72,147 +214,53 @@
    "quad": "hit"
   },
   {
-   "name": "蔡依林",
-   "q": "蔡依林 門票",
-   "cat": "人物",
-   "do": [
-    {
-     "src": "YouTube 熱門",
-     "name": "JOLIN 蔡依林 X JJ LIN 林俊傑｜修煉愛情 Practice Love Official Live Vide",
-     "how": "7 天內上架、發燒第 4"
-    }
-   ],
-   "talk": [
-    {
-     "src": "新聞焦點",
-     "title": "搶到蔡依林門票卻付款失敗！遠大售票認了交易異常 補償方案曝光"
-    }
-   ],
-   "y": 0.68,
-   "news7": 89,
-   "news_p7": 11,
-   "news_capped": true,
-   "social": {
-    "Threads": 5.2,
-    "Dcard": 12
-   },
-   "mentions": {
-    "新聞焦點": 1
-   },
-   "x": 1.0,
-   "talk_trend": "up",
-   "days": 4,
-   "first": "2026-11-20",
-   "quad": "hit"
-  },
-  {
-   "name": "五月天",
-   "q": "五月天 電影",
-   "cat": "影視",
-   "do": [
-    {
-     "src": "Google 熱搜",
-     "name": "五月天電影",
-     "how": "搜尋 100+"
-    }
-   ],
-   "talk": [],
-   "y": 0.6,
-   "news7": 27,
-   "news_p7": 28,
-   "news_capped": false,
-   "social": {
-    "Threads": 96
-   },
-   "mentions": {},
-   "x": 1.0,
-   "talk_trend": "flat",
-   "days": 3,
-   "first": "2026-11-20",
-   "quad": "hit"
-  },
-  {
-   "name": "威秀影城",
-   "q": "威秀影城 訂票",
-   "cat": "影視",
+   "name": "肯德基紙包雞",
+   "q": "肯德基 紙包雞",
+   "cat": "飲食",
    "do": [
     {
      "src": "App 下載",
-     "name": "威秀影城訂票App",
-     "how": "爬升 32 名到第 4"
-    },
-    {
-     "src": "Google 熱搜",
-     "name": "秀泰影城",
-     "how": "搜尋 500+"
+     "name": "PK雙饗卡-必勝客x肯德基KFC 行動會員卡",
+     "how": "爬升 47 名到第 11"
     }
    ],
    "talk": [],
-   "y": 0.89,
-   "news7": 5,
-   "news_p7": 4,
+   "y": 0.92,
+   "news7": 29,
+   "news_p7": 5,
    "news_capped": false,
    "social": {
-    "Threads": 72
+    "Threads": 0
    },
    "mentions": {},
-   "x": 0.67,
-   "talk_trend": "flat",
+   "x": 0.74,
+   "talk_trend": "up",
    "days": 2,
    "first": "2026-12-17",
    "quad": "hit"
   },
   {
-   "name": "星巴克買一送一",
-   "q": "星巴克 買一送一",
-   "cat": "飲食",
+   "name": "張惠妹",
+   "q": "張惠妹",
+   "cat": "音樂",
    "do": [
     {
-     "src": "Google 熱搜",
-     "name": "星巴克買一送一",
-     "how": "搜尋 200+"
-    }
-   ],
-   "talk": [
-    {
-     "src": "PTT",
-     "title": "[情報] 「限量15萬杯免費中熱拿」愛．Sharing聖"
-    }
-   ],
-   "y": 0.6,
-   "news7": 38,
-   "news_p7": 20,
-   "news_capped": false,
-   "mentions": {
-    "PTT": 1
-   },
-   "x": 0.9,
-   "talk_trend": "up",
-   "days": 1,
-   "first": "2026-12-18",
-   "quad": "hit"
-  },
-  {
-   "name": "ChatGPT",
-   "q": "ChatGPT",
-   "cat": "App",
-   "do": [
-    {
-     "src": "App 營收",
-     "name": "ChatGPT",
-     "how": "第 1 名"
+     "src": "KKBOX",
+     "name": "aMEI張惠妹 不情之請",
+     "how": "在榜上第 4 名（沒有在爬）"
     }
    ],
    "talk": [],
-   "y": 0.75,
-   "social": {
-    "Threads": 120,
-    "Dcard": 30
-   },
+   "y": 0.5,
+   "static": true,
+   "news7": 89,
+   "news_p7": 11,
+   "news_capped": true,
    "mentions": {},
-   "x": 0.7,
-   "days": 7,
-   "first": "2026-11-19",
+   "x": 0.98,
+   "talk_trend": "up",
+   "days": 2,
+   "first": "2026-12-15",
    "quad": "hit"
   },
   {
@@ -229,119 +277,117 @@
    "talk": [],
    "y": 0.5,
    "static": true,
-   "news7": 18,
-   "news_p7": 82,
+   "news7": 17,
+   "news_p7": 83,
    "news_capped": true,
    "social": {
     "Threads": 96
    },
    "mentions": {},
-   "x": 0.94,
+   "x": 0.93,
    "talk_trend": "down",
    "days": 7,
    "first": "2026-12-09",
    "quad": "hit"
   },
   {
-   "name": "神魔之塔",
-   "q": "神魔之塔",
-   "cat": "遊戲",
+   "name": "Muse from Meta",
+   "q": "Muse from Meta",
+   "cat": "App",
    "do": [
     {
-     "src": "App 營收",
-     "name": "神魔之塔",
-     "how": "在榜上第 5 名（沒有在爬）"
+     "src": "App 下載",
+     "name": "Muse from Meta",
+     "how": "第 1 名"
     }
    ],
    "talk": [],
-   "y": 0.5,
-   "static": true,
-   "news7": 9,
-   "news_p7": 3,
+   "y": 0.75,
+   "news7": 12,
+   "news_p7": 28,
    "news_capped": false,
+   "social": {
+    "Threads": 0,
+    "Dcard": 1
+   },
    "mentions": {},
-   "x": 0.5,
-   "talk_trend": "up",
-   "days": 2,
-   "first": "2026-12-03",
+   "x": 0.6,
+   "talk_trend": "down",
+   "days": 6,
+   "first": "2026-12-11",
    "quad": "hit"
   },
   {
-   "name": "復仇者聯盟",
+   "name": "蔡依林",
+   "q": "蔡依林 林俊傑",
+   "cat": "音樂",
+   "do": [
+    {
+     "src": "YouTube 熱門",
+     "name": "JOLIN 蔡依林 X JJ LIN 林俊傑｜修煉愛情 Practice Love Official Live Vide",
+     "how": "7 天內上架、發燒第 4"
+    }
+   ],
+   "talk": [],
+   "y": 0.68,
+   "news7": 2,
+   "news_p7": 3,
+   "news_capped": false,
+   "social": {
+    "Threads": 5.2,
+    "Dcard": 12
+   },
+   "mentions": {},
+   "x": 0.52,
+   "talk_trend": "down",
+   "days": 4,
+   "first": "2026-11-20",
+   "quad": "hit"
+  },
+  {
+   "name": "復仇者聯盟：末日崛起",
    "q": "復仇者聯盟 末日崛起",
    "cat": "影視",
    "do": [],
    "talk": [
     {
-     "src": "PTT",
-     "title": "[新聞]《末日崛起》跌到44%為MCU影史最低分！最"
-    },
-    {
-     "src": "新聞焦點",
-     "title": "《復仇者聯盟5》結局影迷崩潰！羅素兄弟早知會被罵 揭續集走向 | 電影 | 娛樂"
-    },
-    {
      "src": "時尚媒體",
-     "title": "復仇者聯盟6《秘密戰爭》什麼時候上映？《末日崛起》結局後可能怎麼接？"
+     "title": "《復仇者聯盟：末日崛起》片長多久？國外首波評價，5大電影亮點一次看"
     }
    ],
    "y": 0.0,
-   "mentions": {
-    "PTT": 1,
-    "新聞焦點": 1,
-    "時尚媒體": 1
-   },
-   "x": 0.6,
-   "days": 3,
-   "first": "2026-11-24",
-   "quad": "hype"
-  },
-  {
-   "name": "輝達",
-   "q": "輝達",
-   "cat": "品牌商品",
-   "do": [],
-   "talk": [
-    {
-     "src": "PTT",
-     "title": "[新聞] 輝達「只租不賣」拆帳方案曝光 每小時先"
-    },
-    {
-     "src": "新聞焦點",
-     "title": "盧特尼克護航見效！輝達飆漲10% 市值單日增3000億美元"
-    },
-    {
-     "src": "新聞焦點",
-     "title": "美股收盤》輝達強彈近12％！道瓊飆千點 台積電ADR漲逾7％"
-    }
-   ],
-   "y": 0.0,
-   "news7": 78,
-   "news_p7": 22,
+   "news7": 99,
+   "news_p7": 1,
    "news_capped": true,
    "mentions": {
-    "PTT": 1,
-    "新聞焦點": 2
+    "時尚媒體": 1
    },
    "x": 1.0,
    "talk_trend": "up",
    "days": 3,
-   "first": "2026-12-13",
-   "quad": "talk"
+   "first": "2026-12-16",
+   "quad": "hype"
   },
   {
    "name": "台北跨年",
    "q": "台北跨年",
    "cat": "活動",
    "do": [],
-   "talk": [],
+   "talk": [
+    {
+     "src": "Mobile01",
+     "title": "請益：跨年火鍋靈魂沾醬，醬油底怎麼調？"
+    }
+   ],
    "y": 0.0,
-   "news7": 58,
-   "news_p7": 42,
+   "news7": 62,
+   "news_p7": 38,
    "news_capped": true,
-   "mentions": {},
-   "x": 0.89,
-   "talk_trend": "flat",
+   "mentions": {
+    "Mobile01": 1
+   },
+   "x": 1.0,
+   "talk_trend": "up",
    "days": 2,
    "first": "2026-12-17",
    "quad": "talk"
@@ -353,40 +399,99 @@
    "do": [],
    "talk": [],
    "y": 0.0,
-   "news7": 52,
-   "news_p7": 48,
+   "news7": 46,
+   "news_p7": 54,
    "news_capped": true,
    "mentions": {},
-   "x": 0.86,
+   "x": 0.84,
    "talk_trend": "flat",
    "days": 3,
    "first": "2026-12-04",
    "quad": "talk"
   },
   {
-   "name": "張惠妹",
-   "q": "張惠妹",
-   "cat": "人物",
-   "do": [
+   "name": "星巴克買一送一",
+   "q": "星巴克 買一送一",
+   "cat": "飲食",
+   "do": [],
+   "talk": [],
+   "y": 0.0,
+   "news7": 37,
+   "news_p7": 17,
+   "news_capped": false,
+   "mentions": {},
+   "x": 0.79,
+   "talk_trend": "up",
+   "days": 1,
+   "first": "2026-12-18",
+   "quad": "talk"
+  },
+  {
+   "name": "Dyson空氣清淨機",
+   "q": "Dyson 空氣清淨機",
+   "cat": "品牌商品",
+   "do": [],
+   "talk": [],
+   "y": 0.0,
+   "news7": 31,
+   "news_p7": 4,
+   "news_capped": false,
+   "mentions": {},
+   "x": 0.75,
+   "talk_trend": "up",
+   "days": 3,
+   "first": "2026-12-15",
+   "quad": "talk"
+  },
+  {
+   "name": "聖誕甜點禮盒",
+   "q": "聖誕甜點禮盒",
+   "cat": "飲食",
+   "do": [],
+   "talk": [
     {
-     "src": "KKBOX",
-     "name": "aMEI張惠妹 不情之請",
-     "how": "在榜上第 4 名（沒有在爬）"
+     "src": "Dcard 美妝",
+     "title": "交換禮物（1 則）"
+    },
+    {
+     "src": "Dcard 美妝",
+     "title": "聖誕妝容（1 則）"
     }
    ],
-   "talk": [],
-   "y": 0.5,
-   "static": true,
-   "mentions": {},
-   "x": 0.3,
-   "days": 2,
-   "first": "2026-12-15",
-   "quad": "low"
+   "y": 0.0,
+   "news7": 3,
+   "news_p7": 6,
+   "news_capped": false,
+   "mentions": {
+    "Dcard 美妝": 2
+   },
+   "x": 0.5,
+   "talk_trend": "down",
+   "days": 3,
+   "first": "2026-12-16",
+   "quad": "talk"
   },
   {
    "name": "超慢跑",
    "q": "超慢跑",
    "cat": "生活習慣",
+   "do": [],
+   "talk": [],
+   "y": 0.0,
+   "news7": 9,
+   "news_p7": 4,
+   "news_capped": false,
+   "mentions": {},
+   "x": 0.5,
+   "talk_trend": "up",
+   "days": 4,
+   "first": "2026-12-13",
+   "quad": "talk"
+  },
+  {
+   "name": "國王派",
+   "q": "國王派",
+   "cat": "飲食",
    "do": [],
    "talk": [],
    "y": 0.0,
@@ -396,14 +501,65 @@
    "mentions": {},
    "x": 0.48,
    "talk_trend": "up",
-   "days": 4,
+   "days": 2,
+   "first": "2026-12-16",
+   "quad": "low"
+  },
+  {
+   "name": "Panettone",
+   "q": "Panettone 麵包",
+   "cat": "飲食",
+   "do": [],
+   "talk": [],
+   "y": 0.0,
+   "news7": 7,
+   "news_p7": 1,
+   "news_capped": false,
+   "mentions": {},
+   "x": 0.45,
+   "talk_trend": "up",
+   "days": 2,
+   "first": "2026-12-15",
+   "quad": "low"
+  },
+  {
+   "name": "法式美甲",
+   "q": "法式美甲",
+   "cat": "生活習慣",
+   "do": [],
+   "talk": [],
+   "y": 0.0,
+   "news7": 7,
+   "news_p7": 4,
+   "news_capped": false,
+   "mentions": {},
+   "x": 0.45,
+   "talk_trend": "up",
+   "days": 2,
    "first": "2026-12-13",
+   "quad": "low"
+  },
+  {
+   "name": "台北蚤之市",
+   "q": "台北蚤之市",
+   "cat": "活動",
+   "do": [],
+   "talk": [],
+   "y": 0.0,
+   "news7": 5,
+   "news_p7": 19,
+   "news_capped": false,
+   "mentions": {},
+   "x": 0.39,
+   "talk_trend": "down",
+   "days": 2,
+   "first": "2026-12-08",
    "quad": "low"
   },
   {
    "name": "全台捐血贈品",
    "q": "全台捐血贈品",
-   "cat": "生活習慣",
+   "cat": "活動",
    "do": [],
    "talk": [
     {
@@ -427,11 +583,11 @@
  ],
  "quads": {
   "quiet": 0,
-  "hit": 9,
+  "hit": 12,
   "new": 0,
   "hype": 1,
-  "talk": 3,
-  "low": 3
+  "talk": 6,
+  "low": 5
  },
  "src_do": [
   "App 下載",
@@ -456,10 +612,6 @@
  "social_at": "2026-12-17",
  "hist_days": 30,
  "model": "gemini-3.5-flash-lite",
- "errs": [
-  "復仇者聯盟 新聞: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F%22+%22%E6%9C%AB%E6%97%A5%E5%B",
-  "ChatGPT 新聞: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22ChatGPT%22+when%3A14d&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
-  "張惠妹 新聞: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%E5%BC%B5%E6%83%A0%E5%A6%B9%22+when%3A14d&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant"
- ],
- "updatedAt": "2026-12-18T04:57:39Z"
+ "errs": [],
+ "updatedAt": "2026-12-18T11:02:36Z"
 }
