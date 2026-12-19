@@ -1,6 +1,31 @@
 {
  "alerts": [
   {
+   "id": "cwa.gov.tw_thunderstorm_20261219174025_000",
+   "cat": "雷雨",
+   "lvl": 2,
+   "area": [],
+   "text": "115年12月19日17時40分氣象署發布大雷雨即時訊息，持續時間至18時40分；有短延時強降雨發生，並伴隨較強陣風，請慎防溪(河)水暴漲、低能見度",
+   "src": "中央氣象署",
+   "at": "2026-12-19T09:41:49Z",
+   "exp": "2026-12-19T18:40:00+08:00",
+   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/thunderstorm/cwa.gov.tw_thunderstorm_20261219174025_000.cap"
+  },
+  {
+   "id": "CWA-Weather_extremely-rain_202612191736001",
+   "cat": "降雨",
+   "lvl": 2,
+   "area": [
+    "基隆市",
+    "宜蘭縣"
+   ],
+   "text": "鋒面通過及東北季風影響，易有短延時強降雨，今(19日)晚至明(20日)上午基隆北海岸、北部山區及宜蘭地區(頭城)有局部大雨發生的機率，山區請留意坍方、落石及溪水暴漲。",
+   "src": "中央氣象署",
+   "at": "2026-12-19T09:36:42Z",
+   "exp": "2026-12-20T11:00:00+08:00",
+   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_RAIN/fifows_extremely-rain_202612191736.cap"
+  },
+  {
    "id": "CWA-Weather_strong-wind_202612191639001",
    "cat": "強風",
    "lvl": 2,
@@ -169,12 +194,12 @@
    "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_WIND/fifows_strong-wind_202612181033.cap"
   }
  ],
- "n_total": 7,
+ "n_total": 9,
  "stopwork": {
   "items": [],
   "none": true,
-  "updated": "2026/12/19 17:29:15"
+  "updated": "2026/12/19 17:50:15"
  },
  "errs": [],
- "updatedAt": "2026-12-19T09:37:25Z"
+ "updatedAt": "2026-12-19T09:56:00Z"
 }
