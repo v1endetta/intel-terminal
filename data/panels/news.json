@@ -75,6 +75,12 @@
  ],
  "intl": [
   {
+   "source": "BBC",
+   "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-19T05:13:33Z"
+  },
+  {
    "source": "Guardian",
    "title": "Europe-Russia relations are on a knife edge. Spy agencies disagree on what could happen ne",
    "url": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
@@ -131,12 +137,6 @@
    "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
    "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-18T23:54:54Z"
-  },
-  {
-   "source": "BBC",
-   "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-18T21:45:15Z"
   },
   {
    "source": "BBC",
@@ -442,11 +442,11 @@
    "daily7": [
     4,
     8,
-    17,
+    16,
     39,
     18,
-    22,
-    14
+    21,
+    15
    ],
    "days7": [
     "2026-12-13",
@@ -596,7 +596,7 @@
     1,
     6,
     5,
-    13,
+    14,
     5,
     22,
     5
@@ -644,13 +644,13 @@
     }
    ],
    "daily7": [
-    1,
+    0,
     17,
-    15,
-    22,
+    16,
+    23,
     16,
     26,
-    11
+    13
    ],
    "days7": [
     "2026-12-13",
@@ -850,6 +850,22 @@
     "hot": true
    },
    {
+    "term": "Anthropic",
+    "n": 5,
+    "src": 4,
+    "sources": [
+     "HN",
+     "PTT",
+     "TechCrunch",
+     "工商時報"
+    ],
+    "sample": {
+     "title": "美股｜四巫日大逆轉！4大指數連3紅 Anthropic暴衝近13％ 台積電ADR逆勢收黑- 國際",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE96ZDVCWHBiOEZOem1lYkdENTJaeGJ3RUJpRmdRUHZEZlM4ZWh1dlVFRFljQ2xnMzdORmgtSzR3aVlQLTdXYWNYcllMa3BCTTR1bnAwUXgxYmFXdTdwUGVv?oc=5"
+    },
+    "hot": true
+   },
+   {
     "term": "美股",
     "n": 5,
     "src": 4,
@@ -896,27 +912,11 @@
      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPTUdwbWhCTlpOVVo0SHVCeHVfQi1zMWlRV1ltbng3TFlHR3Jic0dNU3J4a0pwd0dFakx1R2tRR3JFNnAyYjZiYk9aeVpxbEhxanBXMVJ6V0MwUE5wMGJMVE9vbGtGZW9pUWxiU242SWZmQXYtY1ZTbUFiLTE4d21YWHpJd20wTUlMd1dKcWpQQzV6OFRTdDB4VElwdFFER2pVZVQzX0FUa1B5R0wwMGsxUXFvLUh2M0NVb0s4cUNveXNIVklWQUhMTHVNb2dLMkh6WlRRZGVJdHhYQm5QZEZuYXpjRUNCN2xrNW5fY1ctN2NTeUYtYTczak1KTGdGS1ZUMlJ3WDRB?oc=5"
     },
     "hot": true
-   },
-   {
-    "term": "ADR",
-    "n": 4,
-    "src": 4,
-    "sources": [
-     "Yahoo股市",
-     "太報 TaiSounds",
-     "工商時報",
-     "自由財經"
-    ],
-    "sample": {
-     "title": "美股收盤》道瓊漲逾600點連三紅！台積電ADR反跌",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9waTlab1RVR1g3U2ppR0VfV0N0Wmtya3hvMG9sVU1QNXJQSlkyMHpXYWV6LXZsaEdkZnBYejV5TzBveXphU0RSWUVWdExRQWdvVkJ4aC1DNkNGSkJPVk800gFkQVVfeXFMUFNqRTZ0YTk1d1FLZzEzTHF6eVRsWFlVajdRR0dZOHVBUi00b3I3U1U3SnRxT2RzUEM0cDFGSlh3ZFBhUmpfTkNQRmNvWDRBN2Y1LWthSlpkS3Z5WG01bTE2dldxZA?oc=5"
-    },
-    "hot": true
    }
   ]
  },
  "errs": [
   "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
  ],
- "updatedAt": "2026-12-19T05:11:10Z"
+ "updatedAt": "2026-12-19T05:32:47Z"
 }
