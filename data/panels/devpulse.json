@@ -1,63 +1,13 @@
 {
  "forums": [
   {
-   "source": "OpenAI 論壇",
-   "vendor": "openai",
-   "title": "Unexpected Instant usage limits and reduced conversation capacity following December 2026 ",
-   "url": "https://community.openai.com/t/unexpected-instant-usage-limits-and-reduced-conversation-capacity-following-december-2026-update/1440020",
-   "replies": 15,
-   "likes": 26,
-   "views": 283,
-   "at": "2026-12-18T18:27:33Z"
-  },
-  {
-   "source": "OpenAI 論壇",
-   "vendor": "openai",
-   "title": "\"Chat\"GPT has become entirely useless to me",
-   "url": "https://community.openai.com/t/chat-gpt-has-become-entirely-useless-to-me/1439386",
-   "replies": 14,
-   "likes": 18,
-   "views": 214,
-   "at": "2026-12-18T13:32:47Z"
-  },
-  {
-   "source": "OpenAI 論壇",
-   "vendor": "openai",
-   "title": "ChatGPT's token usage drains too fast",
-   "url": "https://community.openai.com/t/chatgpts-token-usage-drains-too-fast/1439624",
-   "replies": 10,
-   "likes": 16,
-   "views": 269,
-   "at": "2026-12-18T16:20:03Z"
-  },
-  {
-   "source": "OpenAI 論壇",
-   "vendor": "openai",
-   "title": "OpenAI, What Exactly Is Your Business Strategy Here? You Are Destroying the Reasons Why Pa",
-   "url": "https://community.openai.com/t/openai-what-exactly-is-your-business-strategy-here-you-are-destroying-the-reasons-why-paying-customers-choose-chatgpt/1440071",
-   "replies": 5,
-   "likes": 13,
-   "views": 147,
-   "at": "2026-12-18T19:06:17Z"
-  },
-  {
-   "source": "OpenAI 論壇",
-   "vendor": "openai",
-   "title": "DISASTER- The Chat & Work Merger Is Destroying What Made ChatGPT Great",
-   "url": "https://community.openai.com/t/disaster-the-chat-work-merger-is-destroying-what-made-chatgpt-great/1439899",
-   "replies": 1,
-   "likes": 8,
-   "views": 120,
-   "at": "2026-12-18T17:57:56Z"
-  },
-  {
    "source": "Google AI 論壇",
    "vendor": "google",
    "title": "Request: Access to Gemini 4 Carbon for Google AI Pro users in AI Studio (Argon removal bro",
    "url": "https://discuss.ai.google.dev/t/request-access-to-gemini-4-carbon-for-google-ai-pro-users-in-ai-studio-argon-removal-broke-academic-workflows/215811",
    "replies": 1,
    "likes": 3,
-   "views": 50,
+   "views": 51,
    "at": "2026-12-18T20:13:00Z"
   },
   {
@@ -67,7 +17,7 @@
    "url": "https://discuss.ai.google.dev/t/stop-the-deliberate-pro-trial-downgrade-on-paid-jio-google-ai-pro-plans-in-ai-studio-and-antigravity/215928",
    "replies": 1,
    "likes": 3,
-   "views": 31,
+   "views": 35,
    "at": "2026-12-19T07:27:35Z"
   },
   {
@@ -83,22 +33,22 @@
   {
    "source": "Google AI 論壇",
    "vendor": "google",
-   "title": "Request for Manual Review and Restoration of Google Antigravity Access (Classroom False Po",
-   "url": "https://discuss.ai.google.dev/t/request-for-manual-review-and-restoration-of-google-antigravity-access-classroom-false-positive/215962",
-   "replies": 0,
-   "likes": 1,
-   "views": 21,
-   "at": "2026-12-19T10:09:03Z"
-  },
-  {
-   "source": "Google AI 論壇",
-   "vendor": "google",
    "title": "[Showcase] agy-connector: Porting Corsen AI's Hermes Connector to agy CLI (MCP + PreToolUs",
    "url": "https://discuss.ai.google.dev/t/showcase-agy-connector-porting-corsen-ais-hermes-connector-to-agy-cli-mcp-pretooluse-hmac-scoping/215833",
    "replies": 0,
    "likes": 1,
-   "views": 22,
+   "views": 23,
    "at": "2026-12-19T00:15:14Z"
+  },
+  {
+   "source": "Google AI 論壇",
+   "vendor": "google",
+   "title": "Request for Manual Review and Restoration of Google Antigravity Access (Classroom False Po",
+   "url": "https://discuss.ai.google.dev/t/request-for-manual-review-and-restoration-of-google-antigravity-access-classroom-false-positive/215962",
+   "replies": 0,
+   "likes": 1,
+   "views": 22,
+   "at": "2026-12-19T10:09:03Z"
   }
  ],
  "changelogs": [
@@ -295,11 +245,13 @@
    "at": "2026-12-16T23:15:14Z"
   }
  ],
- "errs": [],
+ "errs": [
+  "OpenAI 論壇: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ ],
  "diag": [
-  "Gemini changelog md: got html 167287b",
+  "Gemini changelog md: got html 167273b",
   "DeepSeek updates md: 23712b 0 entries head='# Change Log\\n\\n***\\n\\n## Date: 2026-12-14\\n\\n### DeepSeek-V4.1-Fl'",
   "xAI release notes md: 20393b 0 entries head='#### Release notes\\n\\n# Release notes\\n\\n## December\\n\\n### Ramp l'"
  ],
- "updatedAt": "2026-12-19T12:34:40Z"
+ "updatedAt": "2026-12-19T13:36:38Z"
 }
