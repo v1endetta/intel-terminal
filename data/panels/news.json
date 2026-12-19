@@ -241,7 +241,7 @@
     3,
     4,
     5,
-    4,
+    3,
     1
    ],
    "days7": [
@@ -390,8 +390,8 @@
    ],
    "daily7": [
     3,
-    4,
-    8,
+    5,
+    7,
     21,
     31,
     42,
@@ -513,10 +513,10 @@
    "name": "資訊安全",
    "items": [
     {
-     "source": "鉅亨網",
-     "title": "美銀：資安股是「反向AI交易」！無論AI支出增減都有望受惠",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBZMzk3a3BpMDhGaXg2WEhNRmU0bWZKdV91ei1mbHY5cDY2alRzckZrYlNkT2tuVXhRR1BseWg0RTduV240Q2lFcXJBbHhPRlU?oc=5",
-     "at": "2026-12-19T03:40:02Z",
+     "source": "三立新聞",
+     "title": "全球都瘋資安股 台股這17檔你買對了嗎？",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5YWTVBalctQjcyZm1TNUdqeTNremJpRV9CYmJQV0pqT2YxekpYUWMwSkJRbThkWHdHYl9OeUkxMU44WWFYamhHUFFFVQ?oc=5",
+     "at": "2026-12-19T06:33:12Z",
      "kw": "資安 OR 駭客 OR 勒索軟體 OR 個資外洩"
     },
     {
@@ -544,11 +544,11 @@
    "daily7": [
     3,
     4,
-    7,
-    12,
+    6,
+    11,
     22,
-    65,
-    87
+    63,
+    90
    ],
    "days7": [
     "2026-12-13",
@@ -847,22 +847,6 @@
     "hot": true
    },
    {
-    "term": "美股",
-    "n": 5,
-    "src": 4,
-    "sources": [
-     "Yahoo股市",
-     "太報 TaiSounds",
-     "工商時報",
-     "自由財經"
-    ],
-    "sample": {
-     "title": "美股收盤》道瓊漲逾600點連三紅！台積電ADR反跌",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9waTlab1RVR1g3U2ppR0VfV0N0Wmtya3hvMG9sVU1QNXJQSlkyMHpXYWV6LXZsaEdkZnBYejV5TzBveXphU0RSWUVWdExRQWdvVkJ4aC1DNkNGSkJPVk800gFkQVVfeXFMUFNqRTZ0YTk1d1FLZzEzTHF6eVRsWFlVajdRR0dZOHVBUi00b3I3U1U3SnRxT2RzUEM0cDFGSlh3ZFBhUmpfTkNQRmNvWDRBN2Y1LWthSlpkS3Z5WG01bTE2dldxZA?oc=5"
-    },
-    "hot": true
-   },
-   {
     "term": "Gemini Helium",
     "n": 4,
     "src": 4,
@@ -909,9 +893,27 @@
      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPTUdwbWhCTlpOVVo0SHVCeHVfQi1zMWlRV1ltbng3TFlHR3Jic0dNU3J4a0pwd0dFakx1R2tRR3JFNnAyYjZiYk9aeVpxbEhxanBXMVJ6V0MwUE5wMGJMVE9vbGtGZW9pUWxiU242SWZmQXYtY1ZTbUFiLTE4d21YWHpJd20wTUlMd1dKcWpQQzV6OFRTdDB4VElwdFFER2pVZVQzX0FUa1B5R0wwMGsxUXFvLUh2M0NVb0s4cUNveXNIVklWQUhMTHVNb2dLMkh6WlRRZGVJdHhYQm5QZEZuYXpjRUNCN2xrNW5fY1ctN2NTeUYtYTczak1KTGdGS1ZUMlJ3WDRB?oc=5"
     },
     "hot": true
+   },
+   {
+    "term": "ADR",
+    "n": 4,
+    "src": 4,
+    "sources": [
+     "Yahoo股市",
+     "太報 TaiSounds",
+     "工商時報",
+     "自由財經"
+    ],
+    "sample": {
+     "title": "美股收盤》道瓊漲逾600點連三紅！台積電ADR反跌",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9waTlab1RVR1g3U2ppR0VfV0N0Wmtya3hvMG9sVU1QNXJQSlkyMHpXYWV6LXZsaEdkZnBYejV5TzBveXphU0RSWUVWdExRQWdvVkJ4aC1DNkNGSkJPVk800gFkQVVfeXFMUFNqRTZ0YTk1d1FLZzEzTHF6eVRsWFlVajdRR0dZOHVBUi00b3I3U1U3SnRxT2RzUEM0cDFGSlh3ZFBhUmpfTkNQRmNvWDRBN2Y1LWthSlpkS3Z5WG01bTE2dldxZA?oc=5"
+    },
+    "hot": true
    }
   ]
  },
- "errs": [],
- "updatedAt": "2026-12-19T06:54:57Z"
+ "errs": [
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
+ ],
+ "updatedAt": "2026-12-19T07:16:24Z"
 }
