@@ -2,9 +2,27 @@
  "tw": [
   {
    "source": "中央社",
+   "title": "轉型正義8件教案獲獎　教育部與9大學商討推在地課程",
+   "url": "https://www.cna.com.tw/news/aipl/202612190131.aspx",
+   "at": "2026-12-19T09:02:33Z"
+  },
+  {
+   "source": "中央社",
+   "title": "微軟加速導入後量子加密技術　因應AI威脅",
+   "url": "https://www.cna.com.tw/news/aopl/202612190125.aspx",
+   "at": "2026-12-19T08:40:20Z"
+  },
+  {
+   "source": "中央社",
    "title": "賴總統：推AI新十大建設　智慧醫院提升智慧國力",
    "url": "https://www.cna.com.tw/news/aipl/202612190122.aspx",
    "at": "2026-12-19T08:06:13Z"
+  },
+  {
+   "source": "中央社",
+   "title": "美增出口管制清單　專家：恐加劇零組件與伺服器代工廠出貨遞延",
+   "url": "https://www.cna.com.tw/news/afe/202612190121.aspx",
+   "at": "2026-12-19T08:01:11Z"
   },
   {
    "source": "中央社",
@@ -29,24 +47,6 @@
    "title": "蕭副總統談國安挑戰　政府每天面臨逾200萬次資安攻擊",
    "url": "https://www.cna.com.tw/news/aipl/202612190109.aspx",
    "at": "2026-12-19T07:06:44Z"
-  },
-  {
-   "source": "中央社",
-   "title": "台企遭列美國出口管制清單　經部：部分已被地檢署起訴",
-   "url": "https://www.cna.com.tw/news/afe/202612190106.aspx",
-   "at": "2026-12-19T06:52:38Z"
-  },
-  {
-   "source": "中央社",
-   "title": "美國建國250週年　學者：自由自決精神持續鼓舞各地人民",
-   "url": "https://www.cna.com.tw/news/aipl/202612190104.aspx",
-   "at": "2026-12-19T06:45:33Z"
-  },
-  {
-   "source": "中央社",
-   "title": "立委質疑促轉基金補助公平性　檔案局：公開徵件外部委員審查",
-   "url": "https://www.cna.com.tw/news/aipl/202612190097.aspx",
-   "at": "2026-12-19T06:21:18Z"
   },
   {
    "source": "公視",
@@ -647,7 +647,7 @@
     0,
     15,
     16,
-    24,
+    23,
     17,
     25,
     20
@@ -685,7 +685,7 @@
     0.673,
     2.192
    ],
-   "at": "2026-12-19T08:39:42Z"
+   "at": "2026-12-19T09:17:50Z"
   },
   "wiki": {
    "zh": [
@@ -781,6 +781,23 @@
     "hot": true
    },
    {
+    "term": "出口",
+    "n": 6,
+    "src": 5,
+    "sources": [
+     "PTT",
+     "TradingView",
+     "UDN",
+     "中央社",
+     "鉅亨網"
+    ],
+    "sample": {
+     "title": "美增出口管制清單　專家：恐加劇零組件與伺服器代工廠出貨遞延",
+     "url": "https://www.cna.com.tw/news/afe/202612190121.aspx"
+    },
+    "hot": true
+   },
+   {
     "term": "資安",
     "n": 6,
     "src": 5,
@@ -794,23 +811,6 @@
     "sample": {
      "title": "蕭副總統談國安挑戰　政府每天面臨逾200萬次資安攻擊",
      "url": "https://www.cna.com.tw/news/aipl/202612190109.aspx"
-    },
-    "hot": true
-   },
-   {
-    "term": "出口",
-    "n": 6,
-    "src": 5,
-    "sources": [
-     "PTT",
-     "TradingView",
-     "UDN",
-     "中央社",
-     "鉅亨網"
-    ],
-    "sample": {
-     "title": "台企遭列美國出口管制清單　經部：部分已被地檢署起訴",
-     "url": "https://www.cna.com.tw/news/afe/202612190106.aspx"
     },
     "hot": true
    },
@@ -893,7 +893,7 @@
     "hot": true
    },
    {
-    "term": "台積電",
+    "term": "ADR",
     "n": 3,
     "src": 3,
     "sources": [
@@ -909,8 +909,6 @@
    }
   ]
  },
- "errs": [
-  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
- ],
- "updatedAt": "2026-12-19T08:57:28Z"
+ "errs": [],
+ "updatedAt": "2026-12-19T09:17:50Z"
 }
