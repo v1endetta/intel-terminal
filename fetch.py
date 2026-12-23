@@ -10627,6 +10627,64 @@ US_SECTORS = [("XLK", "科技"), ("XLC", "通訊"), ("XLY", "非必需"), ("XLF"
            ("XLP", "必需"), ("XLE", "能源"), ("XLU", "公用"), ("XLRE", "地產"), ("XLB", "原物料")]
 
 
+SECTOR_PE_CACHE = DATA / "sector_pe_cache.json"
+_SSGA_PE = re.compile(r"Price/Earnings( Ratio FY1)?\s*</th>\s*<td[^>]*>\s*([\d.,]+)")
+FACTSET_PDF = "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_{:%m%d%y}.pdf"
+
+
+def _sector_pe():
+    """美股類股預估本益比（12/23 Vin 核准）。主資料：道富 SPDR 類股 ETF 頁面的「Price/Earnings Ratio FY1」（今年度預估獲利，每天更新）。
+    對照：FactSet 每週五 Earnings Insight PDF 的大盤未來 12 個月本益比與 5 年、10 年均值（只取大盤；類股數字印在圖片裡讀不到）。
+    兩者算法不同，數字不會一樣。p_sectors 每輪都跑，所以這裡自己快取 12 小時；單一來源失敗沿用上次。"""
+    c = {}
+    try:
+        c = json.loads(SECTOR_PE_CACHE.read_text("utf-8"))
+    except Exception:  # noqa: BLE001
+        pass
+    if time.time() - c.get("ts", 0) < 12 * 3600:
+        return c.get("out")
+    out = dict(c.get("out") or {})
+    items, errs = dict(out.get("items") or {}), []
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    for sym in [x[0] for x in US_SECTORS] + ["SPY"]:
+        try:
+            url = "https://www.ssga.com/us/en/intermediary/etfs/spdr-sp-500-etf-trust-spy" if sym == "SPY" else f"https://www.sectorspdrs.com/mainfund/{sym}"
+            v = {("fy1" if m.group(1) else "ttm"): num(m.group(2)) for m in _SSGA_PE.finditer(get(url, timeout=40).text)}
+            if not v.get("fy1") or not 2 < v["fy1"] < 120:
+                raise RuntimeError("讀不到預估本益比")
+            items[sym] = {"fy1": v["fy1"], "ttm": v.get("ttm"), "d": today}
+            hist_put("sector_pe", sym, today, v["fy1"])
+        except Exception as e:  # noqa: BLE001
+            errs.append(f"{sym}: {safe_err(e)}")
+        time.sleep(0.6)
+    out["items"] = items
+    try:
+        d = datetime.now(timezone.utc).date()
+        while d.weekday() != 4:
+            d -= timedelta(days=1)
+        fs = out.get("factset") or {}
+        for k in range(3):
+            x = d - timedelta(days=7 * k)
+            if fs.get("date") and fs["date"] >= x.isoformat():
+                break
+            r = requests.get(FACTSET_PDF.format(x), headers={"User-Agent": UA}, timeout=60)
+            if r.status_code != 200 or not r.content.startswith(b"%PDF"):
+                continue
+            import pypdf
+            t = " ".join((pg.extract_text() or "") for pg in pypdf.PdfReader(io.BytesIO(r.content)).pages[:14])
+            t = re.sub(r"(?<=\d) (?=[\d.])", "", re.sub(r"\s+", " ", t))   # pypdf 會把數字拆開（「2 2.6」）
+            m = re.search(r"forward 12-?\s?month P/E ratio (?:for the S&P 500 )?is ([\d.]+), which is (?:above|below|equal to) the 5-year average \(([\d.]+)\) (?:and|but) (?:above|below|equal to) the 10-year average \(([\d.]+)\)", t)
+            if m and 5 < float(m.group(1)) < 60:
+                out["factset"] = {"date": x.isoformat(), "pe": float(m.group(1)), "avg5": float(m.group(2)), "avg10": float(m.group(3))}
+                hist_put("sector_pe", "factset_spx", x.isoformat(), float(m.group(1)))
+                break
+    except Exception as e:  # noqa: BLE001
+        errs.append("FactSet: " + safe_err(e))
+    out["errs"] = errs[:4]
+    write_json(SECTOR_PE_CACHE, {"ts": time.time() if items else time.time() - 11 * 3600, "out": out})
+    return out
+
+
 def p_sectors():
     spy = yahoo_daily("SPY")
     items, errs = [], []
@@ -10654,8 +10712,20 @@ def p_sectors():
         ratio = [round(a / b, 4) for a, b in zip(y["closes"][-n:], p_["closes"][-n:])][-30:]
     except Exception as e:  # noqa: BLE001
         log("risk ratio", e)
+    pe = None
+    try:
+        raw = _sector_pe() or {}
+        pi = raw.get("items") or {}
+        if pi:
+            for it in items:
+                it["pe"] = (pi.get(it["sym"]) or {}).get("fy1")
+            ser = lambda k: [v for _, v in (HISTORY.get("sector_pe", {}).get(k) or [])][-60:]
+            pe = {"spy": (pi.get("SPY") or {}).get("fy1"), "asOf": max((v.get("d") or "") for v in pi.values()), "factset": raw.get("factset"),
+                  "spy_series": ser("SPY"), "errs": raw.get("errs") or []}
+    except Exception as e:  # noqa: BLE001
+        log("sector pe", e)
     return {"spy_chg_pct": spy["chg_pct"], "spy_chg5_pct": spy["chg5_pct"], "open": spy["open"], "asOf": spy["asOf"],
-            "items": items, "risk_ratio": ratio, "errs": errs[:3], "label": "Stooq 備援" if spy["source"] == "stooq" else ""}
+            "items": items, "risk_ratio": ratio, "pe": pe, "errs": errs[:3], "label": "Stooq 備援" if spy["source"] == "stooq" else ""}
 
 
 FEAR = [("^VIX", "VIX", "波動", (15, 25)), ("^VVIX", "VVIX", "波動的波動", (110, 135)),
