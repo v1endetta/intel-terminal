@@ -1,0 +1,592 @@
+{
+ "drewry": {
+  "lanes": [
+   {
+    "from": "Shanghai",
+    "to": "Genoa",
+    "chg": 15.0,
+    "v": 4869.0,
+    "name": "上海→熱那亞"
+   },
+   {
+    "from": "Shanghai",
+    "to": "Los Angeles",
+    "chg": -3.0,
+    "v": 6316.0,
+    "name": "上海→洛杉磯"
+   },
+   {
+    "from": "Shanghai",
+    "to": "New York",
+    "chg": 4.0,
+    "v": 7660.0,
+    "name": "上海→紐約"
+   }
+  ],
+  "wci": {
+   "name": "Drewry WCI",
+   "value": 4609.0,
+   "unit": "USD/40ft",
+   "date": "17 Dec 2026",
+   "chg_pct": 6.0,
+   "chg_label": "週%",
+   "spark": [
+    4468.0,
+    4434.0,
+    4351.0,
+    4485.0,
+    4585.0,
+    4429.0,
+    4389.0,
+    4305.0,
+    4176.0,
+    4032.0,
+    4308.0,
+    4358.0,
+    4609.0
+   ]
+  }
+ },
+ "fbx": [
+  {
+   "code": "FBX",
+   "name": "全球綜合",
+   "chg": 2.65
+  },
+  {
+   "code": "FBX01",
+   "name": "中國→美西",
+   "chg": 2.82
+  },
+  {
+   "code": "FBX02",
+   "name": "美西→中國",
+   "chg": 8.52
+  },
+  {
+   "code": "FBX03",
+   "name": "中國→美東",
+   "chg": 3.3
+  },
+  {
+   "code": "FBX04",
+   "name": "美東→中國",
+   "chg": -4.11
+  },
+  {
+   "code": "FBX11",
+   "name": "中國→北歐",
+   "chg": 1.05
+  },
+  {
+   "code": "FBX12",
+   "name": "北歐→中國",
+   "chg": 1.47
+  },
+  {
+   "code": "FBX13",
+   "name": "中國→地中海",
+   "chg": 4.0
+  },
+  {
+   "code": "FBX14",
+   "name": "地中海→中國",
+   "chg": 3.93
+  },
+  {
+   "code": "FBX21",
+   "name": "美東→北歐",
+   "chg": -8.82
+  },
+  {
+   "code": "FBX22",
+   "name": "北歐→美東",
+   "chg": 6.18
+  },
+  {
+   "code": "FBX24",
+   "name": "北歐→南美東",
+   "chg": -0.14
+  },
+  {
+   "code": "FBX26",
+   "name": "北歐→南美西",
+   "chg": -3.58
+  }
+ ],
+ "storms": [
+  {
+   "name": "ZITA",
+   "level": "Green",
+   "ll": [
+    -148.9,
+    -15.3
+   ],
+   "from": "2026-12-22T06:00",
+   "to": "2026-12-25T06:00",
+   "sev": "Tropical Storm (maximum wind speed of 120 km/h)",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1001357&episodeid=7&eventtype=TC",
+   "near": [],
+   "id": "1001357-7"
+  }
+ ],
+ "ports": [
+  {
+   "name": "上海洋山",
+   "ll": [
+    122.07,
+    30.62
+   ]
+  },
+  {
+   "name": "寧波舟山",
+   "ll": [
+    121.85,
+    29.93
+   ]
+  },
+  {
+   "name": "深圳",
+   "ll": [
+    114.27,
+    22.57
+   ]
+  },
+  {
+   "name": "廣州南沙",
+   "ll": [
+    113.6,
+    22.75
+   ]
+  },
+  {
+   "name": "青島",
+   "ll": [
+    120.3,
+    36.07
+   ]
+  },
+  {
+   "name": "天津",
+   "ll": [
+    117.78,
+    38.98
+   ]
+  },
+  {
+   "name": "廈門",
+   "ll": [
+    118.07,
+    24.47
+   ]
+  },
+  {
+   "name": "香港",
+   "ll": [
+    114.15,
+    22.3
+   ]
+  },
+  {
+   "name": "高雄",
+   "ll": [
+    120.28,
+    22.6
+   ]
+  },
+  {
+   "name": "基隆／台北",
+   "ll": [
+    121.74,
+    25.15
+   ]
+  },
+  {
+   "name": "台中",
+   "ll": [
+    120.5,
+    24.27
+   ]
+  },
+  {
+   "name": "釜山",
+   "ll": [
+    129.05,
+    35.08
+   ]
+  },
+  {
+   "name": "東京灣",
+   "ll": [
+    139.8,
+    35.6
+   ]
+  },
+  {
+   "name": "大阪神戶",
+   "ll": [
+    135.2,
+    34.65
+   ]
+  },
+  {
+   "name": "新加坡",
+   "ll": [
+    103.8,
+    1.26
+   ]
+  },
+  {
+   "name": "巴生",
+   "ll": [
+    101.3,
+    3.0
+   ]
+  },
+  {
+   "name": "林查班",
+   "ll": [
+    100.88,
+    13.08
+   ]
+  },
+  {
+   "name": "胡志明／蓋梅",
+   "ll": [
+    107.03,
+    10.55
+   ]
+  },
+  {
+   "name": "馬尼拉",
+   "ll": [
+    120.95,
+    14.6
+   ]
+  },
+  {
+   "name": "可倫坡",
+   "ll": [
+    79.85,
+    6.95
+   ]
+  },
+  {
+   "name": "孟買新港",
+   "ll": [
+    72.95,
+    18.95
+   ]
+  },
+  {
+   "name": "杰貝阿里",
+   "ll": [
+    55.05,
+    25.01
+   ]
+  },
+  {
+   "name": "鹿特丹",
+   "ll": [
+    4.05,
+    51.95
+   ]
+  },
+  {
+   "name": "安特衛普",
+   "ll": [
+    4.3,
+    51.28
+   ]
+  },
+  {
+   "name": "漢堡",
+   "ll": [
+    9.95,
+    53.53
+   ]
+  },
+  {
+   "name": "洛杉磯／長灘",
+   "ll": [
+    -118.25,
+    33.74
+   ]
+  },
+  {
+   "name": "奧克蘭",
+   "ll": [
+    -122.3,
+    37.8
+   ]
+  },
+  {
+   "name": "西雅圖／塔科馬",
+   "ll": [
+    -122.4,
+    47.27
+   ]
+  },
+  {
+   "name": "溫哥華",
+   "ll": [
+    -123.1,
+    49.29
+   ]
+  },
+  {
+   "name": "曼薩尼約（墨）",
+   "ll": [
+    -104.3,
+    19.07
+   ]
+  },
+  {
+   "name": "拉薩羅卡德納斯（墨）",
+   "ll": [
+    -102.18,
+    17.94
+   ]
+  },
+  {
+   "name": "韋拉克魯斯（墨）",
+   "ll": [
+    -96.13,
+    19.2
+   ]
+  },
+  {
+   "name": "休士頓",
+   "ll": [
+    -95.0,
+    29.6
+   ]
+  },
+  {
+   "name": "薩凡納",
+   "ll": [
+    -81.1,
+    32.08
+   ]
+  },
+  {
+   "name": "紐約／紐澤西",
+   "ll": [
+    -74.1,
+    40.67
+   ]
+  },
+  {
+   "name": "巴拿馬運河",
+   "ll": [
+    -79.7,
+    9.1
+   ]
+  },
+  {
+   "name": "桑托斯",
+   "ll": [
+    -46.3,
+    -23.95
+   ]
+  }
+ ],
+ "news": [
+  {
+   "source": "The Loadstar",
+   "title": "NYK Line: new CEO named",
+   "url": "https://theloadstar.com/nyk-line-new-ceo-named/",
+   "at": "2026-12-25T16:55:00+08:00",
+   "hot": false,
+   "zh": "日本郵船：任命新執行長"
+  },
+  {
+   "source": "The Loadstar",
+   "title": "Scan Global: The freight market paradox heading into 2027",
+   "url": "https://theloadstar.com/scan-global-the-freight-market-paradox-heading-into-2027/",
+   "at": "2026-12-25T16:20:37+08:00",
+   "hot": true,
+   "zh": "Scan Global：迎向2027年的貨運市場矛盾"
+  },
+  {
+   "source": "FreightWaves",
+   "title": "Anti-trafficking push by CVSA on passengers open for FMCSA comments",
+   "url": "https://www.freightwaves.com/news/anti-trafficking-push-by-cvsa-on-passengers-open-for-fmcsa-comments",
+   "at": "2026-12-24T20:00:00+08:00",
+   "hot": false,
+   "zh": "商用車安全聯盟推動客運反人口販運，開放聯管局徵求意見"
+  },
+  {
+   "source": "The Loadstar",
+   "title": "Year in Brief | The Good, The Bad and The Ugly of 2026",
+   "url": "https://theloadstar.com/year-in-brief-the-good-the-bad-and-the-ugly-of-2026/",
+   "at": "2026-12-24T18:00:06+08:00",
+   "hot": false,
+   "zh": "年度簡顧：2026年的好壞與難題"
+  },
+  {
+   "source": "The Loadstar",
+   "title": "How to keep freight moving in an outage: lessons from Expeditors",
+   "url": "https://theloadstar.com/how-to-keep-freight-moving-in-an-outage-lessons-from-expeditors/",
+   "at": "2026-12-24T17:30:18+08:00",
+   "hot": false,
+   "zh": "系統大當機如何保持貨運暢通：來自 Expeditors 的經驗教訓"
+  },
+  {
+   "source": "The Loadstar",
+   "title": "The Loadstar Christmas Quiz 2026",
+   "url": "https://theloadstar.com/the-loadstar-christmas-quiz-2026/",
+   "at": "2026-12-24T17:30:02+08:00",
+   "hot": false,
+   "zh": "2026 The Loadstar 聖誕益智問答"
+  },
+  {
+   "source": "The Loadstar",
+   "title": "The price-setters and the price-breakers: how shipping lines played the market in 2026",
+   "url": "https://theloadstar.com/the-price-setters-and-the-price-breakers-how-shipping-lines-played-the-market-in-2026/",
+   "at": "2026-12-24T17:00:50+08:00",
+   "hot": true,
+   "zh": "定價者與破價者：航商如何在 2026 年玩轉市場"
+  },
+  {
+   "source": "The Loadstar",
+   "title": "Dachser to acquire Chabas in France",
+   "url": "https://theloadstar.com/dachser-to-acquire-chabas-in-france/",
+   "at": "2026-12-24T16:10:19+08:00",
+   "hot": false,
+   "zh": "德迅將併購法國Chabas"
+  },
+  {
+   "source": "FreightWaves",
+   "title": "CloudTrucks shifts to software as ex-drivers face uncertainty",
+   "url": "https://www.freightwaves.com/news/cloudtrucks-shifts-to-software-as-ex-drivers-face-uncertainty",
+   "at": "2026-12-24T08:42:44+08:00",
+   "hot": false,
+   "zh": "CloudTrucks轉型軟體業務，前司機們面臨不確定性"
+  },
+  {
+   "source": "FreightWaves",
+   "title": "US Rail Traffic Up 11.3%: Coal and Intermodal Surprises",
+   "url": "https://www.freightwaves.com/news/us-rail-traffic-up-11-3-coal-and-intermodal-surprises",
+   "at": "2026-12-24T06:52:51+08:00",
+   "hot": false,
+   "zh": "美國鐵路貨運量大增11.3%：煤炭與複合聯運現驚喜"
+  },
+  {
+   "source": "FreightWaves",
+   "title": "NTI Hits $5.03!",
+   "url": "https://www.freightwaves.com/news/nti-hits-5-03",
+   "at": "2026-12-24T06:52:01+08:00",
+   "hot": true,
+   "zh": "全國卡車運輸指數飆破5.03美元！"
+  },
+  {
+   "source": "FreightWaves",
+   "title": "CloudTrucks Burned $142M. Now What?",
+   "url": "https://www.freightwaves.com/news/cloudtrucks-burned-142m-now-what",
+   "at": "2026-12-24T06:49:02+08:00",
+   "hot": false,
+   "zh": "CloudTrucks燒掉1.42億美元，接下來呢？"
+  },
+  {
+   "source": "Supply Chain Dive",
+   "title": "US, China extend trade truce by six months as talks continue",
+   "url": "https://www.supplychaindive.com/news/us-china-extend-trade-truce-by-six-months-as-talks-continue/886770/",
+   "at": "2026-12-24T05:19:00+08:00",
+   "hot": false,
+   "zh": "美中談判持續，貿易休兵期延長六個月"
+  },
+  {
+   "source": "Supply Chain Dive",
+   "title": "Tariffs, war and automation: A visual look at 2026 supply chains",
+   "url": "https://www.supplychaindive.com/news/tariffs-war-and-automation-a-visual-look-at-2026-supply-chains/886613/",
+   "at": "2026-12-24T02:56:00+08:00",
+   "hot": true,
+   "zh": "關稅、戰爭與自動化：圖解2026年供應鏈"
+  },
+  {
+   "source": "FreightWaves",
+   "title": "Weekly US rail traffic jumps 11.3% as coal and metals surge",
+   "url": "https://www.freightwaves.com/news/weekly-us-rail-traffic-jumps-11-3-as-coal-and-metals-surge",
+   "at": "2026-12-24T02:33:00+08:00",
+   "hot": false,
+   "zh": "美國每週鐵路運輸量大增 11.3%，因煤炭與金屬需求飆升"
+  },
+  {
+   "source": "Supply Chain Dive",
+   "title": "Union Pacific fumbles latest STB directives for Norfolk Southern merger",
+   "url": "https://www.supplychaindive.com/news/union-pacific-fumbles-latest-stb-directives-for-norfolk-southern-merger/886639/",
+   "at": "2026-12-24T02:02:00+08:00",
+   "hot": false,
+   "zh": "聯合太平洋處理諾福克南方併購案的最新STB指示出包"
+  },
+  {
+   "source": "FreightWaves",
+   "title": "Freightos shareholders reject founder’s board challenge, though each proposal drew 30%-plus support",
+   "url": "https://www.freightwaves.com/news/freightos-shareholders-reject-founders-board-challenge-though-each-proposal-drew-30-plus-support",
+   "at": "2026-12-24T00:22:18+08:00",
+   "hot": false,
+   "zh": "Freightos股東否決創辦人董事會挑戰，但各提案仍獲逾三成支持"
+  },
+  {
+   "source": "FreightWaves",
+   "title": "Carriers Are Pulling Trucks Away From Los Angeles, and Shippers Moving Freight East Are Paying for It",
+   "url": "https://www.freightwaves.com/news/carriers-are-pulling-trucks-away-from-los-angeles-and-shippers-moving-freight-east-are-paying-for-it",
+   "at": "2026-12-23T23:32:37+08:00",
+   "hot": true,
+   "zh": "航運商將卡車撤出洛杉磯，把貨物轉往東部的貨主成了冤大頭"
+  },
+  {
+   "source": "Supply Chain Dive",
+   "title": "Court paves path for $30B of additional tariff refunds",
+   "url": "https://www.supplychaindive.com/news/court-paves-path-for-30b-of-additional-tariff-refunds/886607/",
+   "at": "2026-12-23T23:29:00+08:00",
+   "hot": true,
+   "zh": "法院為額外300億美元關稅退稅鋪平道路"
+  },
+  {
+   "source": "FreightWaves",
+   "title": "Gofo steps in to rescue stranded UniUni parcels",
+   "url": "https://www.freightwaves.com/news/gofo-steps-in-to-rescue-stranded-uniuni-parcels",
+   "at": "2026-12-23T23:27:27+08:00",
+   "hot": false,
+   "zh": "Gofo出手救援滯留的UniUni快遞包裹"
+  },
+  {
+   "source": "FreightWaves",
+   "title": "Hub Group stock sinks 20% as auditor EY exits amid accounting turmoil",
+   "url": "https://www.freightwaves.com/news/hub-group-stock-sinks-20-as-auditor-ey-exits-amid-accounting-turmoil",
+   "at": "2026-12-23T23:25:00+08:00",
+   "hot": false,
+   "zh": "會計風暴中安永會計師事務所請辭，Hub Group股價暴跌20%"
+  },
+  {
+   "source": "FreightWaves",
+   "title": "LOAD BOARDS AS BROKERS",
+   "url": "https://www.freightwaves.com/news/load-boards-as-brokers",
+   "at": "2026-12-23T23:20:39+08:00",
+   "hot": false,
+   "zh": "貨運佈告欄變身經紀商"
+  },
+  {
+   "source": "Supply Chain Dive",
+   "title": "Walmart touts last-minute holiday delivery options",
+   "url": "https://www.supplychaindive.com/news/walmart-touts-last-minute-holiday-delivery-options/886548/",
+   "at": "2026-12-23T23:05:41+08:00",
+   "hot": false,
+   "zh": "沃爾瑪大推最後關頭節日配送選項"
+  },
+  {
+   "source": "FreightWaves",
+   "title": "Demand and tariff fears push Asia-US ocean container spot rates up 3% to $6,811",
+   "url": "https://www.freightwaves.com/news/demand-and-tariff-fears-push-asia-us-ocean-container-spot-rates-up-3-to-6811",
+   "at": "2026-12-23T22:34:29+08:00",
+   "hot": true,
+   "zh": "需求與關稅疑慮推升亞洲至美國海運貨櫃現貨運價上漲3%至6,811美元"
+  }
+ ],
+ "threat": [],
+ "errs": [],
+ "src": "Drewry World Container Index（分航線）、Freightos FBX（只顯示變動，不顯示報價）、GDACS 全球熱帶氣旋（歐盟 JRC）、FreightWaves／Supply Chain Dive／The Loadstar",
+ "updatedAt": "2026-12-25T14:43:40Z"
+}
