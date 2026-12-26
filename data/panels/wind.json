@@ -1,52 +1,20 @@
 {
  "label": "排行（做）× 討論（說）",
- "line": "這幾天台灣消費者的目光高度集中在跨年活動卡司、熱門影視票房以及各類串流短劇與AI應用的下載熱潮。",
+ "line": "這幾天台灣消費者的注意力集中在熱門影視票房、短劇App應用以及年末節慶相關的購物與生活話題。",
  "topics": [
-  {
-   "name": "Muse from Meta",
-   "q": "Muse from Meta",
-   "cat": "App",
-   "do": [
-    {
-     "src": "App 下載",
-     "name": "Muse from Meta",
-     "how": "第 1 名"
-    }
-   ],
-   "talk": [],
-   "y": 0.75,
-   "news7": 7,
-   "news_p7": 21,
-   "news_capped": false,
-   "social": {
-    "Threads": 0.1,
-    "Dcard": 0
-   },
-   "mentions": {},
-   "x": 0.46,
-   "talk_trend": "down",
-   "days": 7,
-   "first": "2026-12-11",
-   "quad": "quiet"
-  },
   {
    "name": "ReelShort",
    "q": "ReelShort",
    "cat": "App",
    "do": [
     {
-     "src": "App 營收",
-     "name": "ReelShort - 全網熱門短劇盡情觀賞",
-     "how": "爬升 28 名到第 52"
-    },
-    {
      "src": "App 下載",
      "name": "ReelShort - 全網熱門短劇盡情觀賞",
-     "how": "第 2 名"
+     "how": "第 3 名"
     }
    ],
    "talk": [],
-   "y": 0.85,
+   "y": 0.65,
    "news7": 0,
    "news_p7": 0,
    "news_capped": false,
@@ -57,13 +25,43 @@
    "mentions": {},
    "x": 0.0,
    "talk_trend": "flat",
-   "days": 6,
+   "days": 7,
    "first": "2026-12-21",
    "quad": "quiet"
   },
   {
+   "name": "新光三越",
+   "q": "新光三越",
+   "cat": "品牌商品",
+   "do": [
+    {
+     "src": "App 下載",
+     "name": "新光三越",
+     "how": "爬升 41 名到第 43"
+    }
+   ],
+   "talk": [
+    {
+     "src": "PTT",
+     "title": "[情報] 新光三越app拿1000點=100元"
+    }
+   ],
+   "y": 0.86,
+   "news7": 57,
+   "news_p7": 43,
+   "news_capped": true,
+   "mentions": {
+    "PTT": 1
+   },
+   "x": 0.98,
+   "talk_trend": "flat",
+   "days": 3,
+   "first": "2026-12-25",
+   "quad": "hit"
+  },
+  {
    "name": "飢餓遊戲：黎明收割",
-   "q": "飢餓遊戲 黎明收割",
+   "q": "飢餓遊戲黎明收割",
    "cat": "影視",
    "do": [
     {
@@ -74,44 +72,18 @@
    ],
    "talk": [],
    "y": 0.87,
-   "news7": 23,
-   "news_p7": 19,
+   "news7": 21,
+   "news_p7": 20,
    "news_capped": false,
    "social": {
-    "Threads": 28.6,
-    "Dcard": 2
+    "Threads": 15.4,
+    "Dcard": 1
    },
    "mentions": {},
-   "x": 0.98,
+   "x": 0.9,
    "talk_trend": "flat",
    "days": 7,
    "first": "2026-12-01",
-   "quad": "hit"
-  },
-  {
-   "name": "哥吉拉-0.0",
-   "q": "哥吉拉0.0",
-   "cat": "影視",
-   "do": [
-    {
-     "src": "電影票房",
-     "name": "哥吉拉-0.0",
-     "how": "本週票房第 3（260 萬）"
-    }
-   ],
-   "talk": [],
-   "y": 0.79,
-   "news7": 32,
-   "news_p7": 14,
-   "news_capped": false,
-   "social": {
-    "Threads": 38
-   },
-   "mentions": {},
-   "x": 1.0,
-   "talk_trend": "up",
-   "days": 6,
-   "first": "2026-11-27",
    "quad": "hit"
   },
   {
@@ -131,238 +103,126 @@
    "news_p7": 17,
    "news_capped": true,
    "social": {
-    "Threads": 37.2
+    "Threads": 42.7,
+    "Dcard": 30
    },
    "mentions": {},
    "x": 1.0,
    "talk_trend": "up",
    "days": 7,
-   "first": "2026-11-27",
+   "first": "2026-11-28",
    "quad": "hit"
   },
   {
-   "name": "UNIQLO",
-   "q": "UNIQLO TW",
-   "cat": "品牌商品",
+   "name": "哥吉拉-0.0",
+   "q": "哥吉拉 0.0",
+   "cat": "影視",
    "do": [
     {
-     "src": "App 下載",
-     "name": "UNIQLO TW",
-     "how": "爬升 42 名到第 34"
+     "src": "電影票房",
+     "name": "哥吉拉-0.0",
+     "how": "本週票房第 3（260 萬）"
     }
    ],
    "talk": [],
-   "y": 0.87,
-   "news7": 23,
-   "news_p7": 19,
+   "y": 0.79,
+   "news7": 22,
+   "news_p7": 10,
    "news_capped": false,
+   "social": {
+    "Threads": 61.1,
+    "Dcard": 0
+   },
    "mentions": {},
-   "x": 0.69,
-   "talk_trend": "flat",
-   "days": 4,
-   "first": "2026-12-04",
+   "x": 0.95,
+   "talk_trend": "up",
+   "days": 7,
+   "first": "2026-11-28",
    "quad": "hit"
   },
   {
-   "name": "A-Lin",
-   "q": "A-Lin 陽光女子合唱團",
-   "cat": "音樂",
+   "name": "Muse from Meta",
+   "q": "Muse from Meta",
+   "cat": "App",
    "do": [
     {
-     "src": "KKBOX",
-     "name": "A-Lin - 幸福在歌唱 - 電影《陽光女子合唱團》幸福版主題曲",
-     "how": "升 4 名到第 10"
+     "src": "App 營收",
+     "name": "Muse from Meta",
+     "how": "爬升 48 名到第 51"
     },
     {
-     "src": "KKBOX",
-     "name": "A-Lin - 我很瘋也可以鬧",
-     "how": "升 9 名到第 15"
+     "src": "App 下載",
+     "name": "Muse from Meta",
+     "how": "第 1 名"
     }
    ],
    "talk": [],
-   "y": 0.76,
-   "news7": 8,
-   "news_p7": 24,
+   "y": 1.0,
+   "news7": 9,
+   "news_p7": 21,
    "news_capped": false,
    "social": {
-    "Threads": 107.7
+    "Threads": 0,
+    "Dcard": 0
    },
    "mentions": {},
-   "x": 0.78,
+   "x": 0.5,
    "talk_trend": "down",
-   "days": 5,
-   "first": "2026-12-09",
+   "days": 7,
+   "first": "2026-12-11",
    "quad": "hit"
   },
   {
-   "name": "徐佳瑩",
-   "q": "徐佳瑩 跨年",
+   "name": "黃仁勳",
+   "q": "黃仁勳",
    "cat": "人物",
-   "do": [
-    {
-     "src": "KKBOX",
-     "name": "徐佳瑩 (LaLa Hsu) 百年好合",
-     "how": "在榜上第 5 名（沒有在爬）"
-    }
-   ],
+   "do": [],
    "talk": [
     {
-     "src": "時尚媒體",
-     "title": "2027台東跨年卡司太豪華！圭賢個人跨年首秀、告五人、徐佳瑩、蔡健雅7組實力派歌手，600秒煙火磅礴綻放"
+     "src": "PTT",
+     "title": "[新聞]NVIDIA 宣告成為前沿 AI 模型公司 黃仁勳"
     }
    ],
-   "y": 0.5,
-   "static": true,
-   "news7": 23,
-   "news_p7": 14,
-   "news_capped": false,
-   "social": {
-    "Threads": 30.8
-   },
+   "y": 0.0,
+   "news7": 81,
+   "news_p7": 19,
+   "news_capped": true,
    "mentions": {
-    "時尚媒體": 1
+    "PTT": 1
    },
    "x": 1.0,
    "talk_trend": "up",
-   "days": 7,
-   "first": "2026-12-08",
-   "quad": "hit"
-  },
-  {
-   "name": "台北跨年",
-   "q": "台北跨年 韓星",
-   "cat": "活動",
-   "do": [
-    {
-     "src": "Google 熱搜",
-     "name": "台中跨年",
-     "how": "搜尋 100+"
-    }
-   ],
-   "talk": [
-    {
-     "src": "時尚媒體",
-     "title": "2027全台跨年韓星卡司一次看！圭賢首登台東跨年、YENA獨家獻唱台北，10組韓星演出時間地點全整理"
-    }
-   ],
-   "y": 0.6,
-   "news7": 10,
-   "news_p7": 2,
-   "news_capped": false,
-   "mentions": {
-    "時尚媒體": 1
-   },
-   "x": 0.62,
-   "talk_trend": "up",
    "days": 2,
-   "first": "2026-12-17",
-   "quad": "hit"
+   "first": "2026-11-28",
+   "quad": "talk"
   },
   {
-   "name": "GU Taiwan",
-   "q": "GU Taiwan",
-   "cat": "品牌商品",
-   "do": [
-    {
-     "src": "App 下載",
-     "name": "GU Taiwan",
-     "how": "爬升 31 名到第 15"
-    }
-   ],
-   "talk": [],
-   "y": 0.76,
-   "news7": 4,
-   "news_p7": 2,
-   "news_capped": false,
-   "mentions": {},
-   "x": 0.35,
-   "talk_trend": "up",
-   "days": 2,
-   "first": "2026-12-21",
-   "quad": "new"
-  },
-  {
-   "name": "原神",
-   "q": "原神",
-   "cat": "遊戲",
-   "do": [],
-   "talk": [],
-   "y": 0.0,
-   "news7": 38,
-   "news_p7": 13,
-   "news_capped": false,
-   "mentions": {},
-   "x": 0.8,
-   "talk_trend": "up",
-   "days": 3,
-   "first": "2026-12-21",
-   "quad": "hype"
-  },
-  {
-   "name": "新光三越",
-   "q": "新光三越 app 點數",
+   "name": "蝦皮購物",
+   "q": "蝦皮購物",
    "cat": "品牌商品",
    "do": [],
    "talk": [
     {
      "src": "PTT",
-     "title": "[情報] 新光三越app拿1000點=100元"
+     "title": "[情報] 蝦皮12/25加碼領5蝦幣"
     }
    ],
    "y": 0.0,
-   "news7": 12,
-   "news_p7": 7,
+   "news7": 29,
+   "news_p7": 28,
    "news_capped": false,
-   "social": {
-    "Threads": 264,
-    "Dcard": 23
-   },
    "mentions": {
     "PTT": 1
    },
-   "x": 0.96,
-   "talk_trend": "up",
-   "days": 2,
-   "first": "2026-12-25",
-   "quad": "talk"
-  },
-  {
-   "name": "星巴克買一送一",
-   "q": "星巴克 買一送一",
-   "cat": "飲食",
-   "do": [],
-   "talk": [],
-   "y": 0.0,
-   "news7": 42,
-   "news_p7": 27,
-   "news_capped": false,
-   "mentions": {},
-   "x": 0.82,
-   "talk_trend": "up",
-   "days": 5,
-   "first": "2026-12-18",
-   "quad": "talk"
-  },
-  {
-   "name": "超慢跑",
-   "q": "超慢跑",
-   "cat": "生活習慣",
-   "do": [],
-   "talk": [],
-   "y": 0.0,
-   "news7": 4,
-   "news_p7": 11,
-   "news_capped": false,
-   "mentions": {},
-   "x": 0.35,
-   "talk_trend": "down",
-   "days": 4,
+   "x": 0.84,
+   "talk_trend": "flat",
+   "days": 1,
    "first": "2026-12-13",
-   "quad": "low"
+   "quad": "talk"
   },
   {
    "name": "法式美甲",
-   "q": "珍珠美甲 2027",
+   "q": "珍珠美甲",
    "cat": "生活習慣",
    "do": [],
    "talk": [
@@ -380,7 +240,7 @@
    },
    "x": 0.25,
    "talk_trend": "flat",
-   "days": 2,
+   "days": 3,
    "first": "2026-12-13",
    "quad": "low"
   },
@@ -410,12 +270,12 @@
   }
  ],
  "quads": {
-  "quiet": 2,
-  "hit": 7,
-  "new": 1,
-  "hype": 1,
+  "quiet": 1,
+  "hit": 5,
+  "new": 0,
+  "hype": 0,
   "talk": 2,
-  "low": 3
+  "low": 2
  },
  "src_do": [
   "App 下載",
@@ -429,17 +289,15 @@
   "電影票房"
  ],
  "src_talk": [
-  "Dcard 網購",
-  "Dcard 美妝",
   "Mobile01",
   "PTT",
   "新聞焦點",
   "時尚媒體",
   "社群（Threads・Dcard・IG）"
  ],
- "social_at": "2026-12-25",
+ "social_at": "2026-12-26",
  "hist_days": 30,
  "model": "gemini-3.5-flash-lite",
  "errs": [],
- "updatedAt": "2026-12-26T12:07:10Z"
+ "updatedAt": "2026-12-26T18:22:25Z"
 }
