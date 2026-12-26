@@ -122,7 +122,7 @@
   },
   {
    "source": "BBC",
-   "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+   "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
    "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-26T13:05:14Z"
   },
@@ -242,7 +242,7 @@
     2,
     2,
     6,
-    5,
+    6,
     1,
     1,
     0
@@ -394,10 +394,10 @@
    "daily7": [
     3,
     8,
+    19,
+    26,
+    27,
     20,
-    27,
-    27,
-    21,
     1
    ],
    "days7": [
@@ -448,8 +448,8 @@
     55,
     37,
     27,
-    11,
-    1
+    10,
+    2
    ],
    "days7": [
     "2026-12-21",
@@ -596,8 +596,8 @@
     }
    ],
    "daily7": [
-    3,
-    11,
+    2,
+    12,
     18,
     13,
     5,
@@ -763,6 +763,21 @@
     "hot": true
    },
    {
+    "term": "OpenAI",
+    "n": 3,
+    "src": 3,
+    "sources": [
+     "Anthropic",
+     "HN",
+     "OpenAI 論壇"
+    ],
+    "sample": {
+     "title": "Joint statement from Anthropic and OpenAI on recent advances",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+    },
+    "hot": true
+   },
+   {
     "term": "輔助",
     "n": 3,
     "src": 3,
@@ -853,20 +868,6 @@
     "hot": false
    },
    {
-    "term": "OpenAI",
-    "n": 2,
-    "src": 2,
-    "sources": [
-     "Anthropic",
-     "HN"
-    ],
-    "sample": {
-     "title": "Joint statement from Anthropic and OpenAI on recent advances",
-     "url": "https://www.anthropic.com/news/joint-statement-cryptography"
-    },
-    "hot": false
-   },
-   {
     "term": "Claude",
     "n": 2,
     "src": 2,
@@ -881,23 +882,23 @@
     "hot": false
    },
    {
-    "term": "半導體",
+    "term": "Gemini",
     "n": 2,
     "src": 2,
     "sources": [
-     "PTT",
-     "中央社"
+     "Gemini changelog",
+     "Google AI 論壇"
     ],
     "sample": {
-     "title": "捷克學者：半導體為台捷關係支柱  看好技術人才合作",
-     "url": "https://www.cna.com.tw/news/aopl/202612260156.aspx"
+     "title": "I put Gemini Live's proactive video on a pair of cheap camer",
+     "url": "https://discuss.ai.google.dev/t/i-put-gemini-lives-proactive-video-on-a-pair-of-cheap-camera-glasses/218127"
     },
     "hot": false
    }
   ]
  },
  "errs": [
-  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
+  "gdelt: HTTPError: 404 Client Error: Not Found for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
  ],
- "updatedAt": "2026-12-26T17:38:55Z"
+ "updatedAt": "2026-12-26T17:58:26Z"
 }
