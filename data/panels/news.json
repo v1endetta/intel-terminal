@@ -52,6 +52,12 @@
  "intl": [
   {
    "source": "BBC",
+   "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
+   "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-26T05:23:39Z"
+  },
+  {
+   "source": "BBC",
    "title": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city ",
    "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-26T04:59:12Z"
@@ -90,6 +96,12 @@
    "at": "2026-12-25T19:26:38Z"
   },
   {
+   "source": "BBC",
+   "title": "Harry Potter fans and critics give their verdicts on new TV show",
+   "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-25T17:42:42Z"
+  },
+  {
    "source": "Guardian",
    "title": "Feelings of empathy may be vital, but they are not necessarily rational | Letters",
    "url": "https://www.theguardian.com/world/2026/dec/25/feelings-of-empathy-may-be-vital-but-they-are-not-necessarily-rational",
@@ -114,20 +126,6 @@
    "title": "China warns of global economic chaos over US chip law",
    "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-25T14:01:20Z"
-  },
-  {
-   "source": "Guardian",
-   "title": "Why the UK property market’s ‘tale of two halves’ is expected to continue in 2027",
-   "url": "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
-   "at": "2026-12-25T13:00:53Z",
-   "sec": "Business"
-  },
-  {
-   "source": "Guardian",
-   "title": "Queen, Bowie and the Beatles: British invasion sweeps Brazil’s carnival groups",
-   "url": "https://www.theguardian.com/world/2026/dec/25/brazil-carnival-groups-british-invasion-queen-bowie-beatles-blocos",
-   "at": "2026-12-25T08:00:47Z",
-   "sec": "World news"
   }
  ],
  "groups": [
@@ -647,7 +645,7 @@
    "vol": 2.76,
    "vol_ratio": 2.13,
    "tone": 1.13,
-   "tone_at": "2026-12-26T03:35:36Z",
+   "tone_at": "2026-12-26T05:51:24Z",
    "spark": [
     1.432,
     0.964,
@@ -664,7 +662,7 @@
     1.832,
     2.76
    ],
-   "at": "2026-12-26T04:29:35Z"
+   "at": "2026-12-26T05:51:24Z"
   },
   "wiki": {
    "zh": [
@@ -739,6 +737,20 @@
     "hot": true
    },
    {
+    "term": "OpenAI",
+    "n": 3,
+    "src": 2,
+    "sources": [
+     "Anthropic",
+     "OpenAI 論壇"
+    ],
+    "sample": {
+     "title": "Joint statement from Anthropic and OpenAI on recent advances",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+    },
+    "hot": false
+   },
+   {
     "term": "Claude",
     "n": 3,
     "src": 2,
@@ -809,20 +821,6 @@
     "hot": false
    },
    {
-    "term": "OpenAI",
-    "n": 2,
-    "src": 2,
-    "sources": [
-     "Anthropic",
-     "OpenAI 論壇"
-    ],
-    "sample": {
-     "title": "Joint statement from Anthropic and OpenAI on recent advances",
-     "url": "https://www.anthropic.com/news/joint-statement-cryptography"
-    },
-    "hot": false
-   },
-   {
     "term": "Gemini",
     "n": 2,
     "src": 2,
@@ -876,5 +874,5 @@
   "kw en:OpenAI OR Anthropic OR \"Google DeepMind\" launches OR announces OR releases: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=OpenAI+OR+Anthropic+OR+%22Google+DeepMind%22+launches+OR+announces+OR+releas",
   "kw en:\"AI agent\" OR agentic launch: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22AI+agent%22+OR+agentic+launch&hl=en-US&gl=US&ceid=US%3Aen"
  ],
- "updatedAt": "2026-12-26T05:23:00Z"
+ "updatedAt": "2026-12-26T05:51:24Z"
 }
