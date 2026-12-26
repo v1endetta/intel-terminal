@@ -43,7 +43,7 @@
    "ease": "下載安裝",
    "cat": "資料與研究",
    "sig": 3,
-   "stars": 12837.0,
+   "stars": 12857.0,
    "gain": 2137.0,
    "gain_w": true,
    "first": "2026-12-21T12:52:35.932029+00:00",
@@ -179,7 +179,7 @@
    "ease": "要寫程式",
    "cat": "語言模型",
    "sig": 3,
-   "stars": 11751,
+   "stars": 11773,
    "gain": null,
    "gain_w": null,
    "first": "2026-12-04T02:41:27.253274+00:00",
@@ -196,7 +196,7 @@
    "ease": "要寫程式",
    "cat": "語言模型",
    "sig": 3,
-   "stars": 5124,
+   "stars": 5153,
    "gain": null,
    "gain_w": null,
    "first": "2026-12-14T14:56:11.049273+00:00",
@@ -264,7 +264,7 @@
    "ease": "要寫程式",
    "cat": "AI agent",
    "sig": 2,
-   "stars": 43798.0,
+   "stars": 43864.0,
    "gain": 3482.0,
    "gain_w": true,
    "first": "2026-12-19T11:18:40.879040+00:00",
@@ -298,7 +298,7 @@
    "ease": "下載安裝",
    "cat": "開發工具",
    "sig": 2,
-   "stars": 13288.0,
+   "stars": 13314.0,
    "gain": 2675.0,
    "gain_w": true,
    "first": "2026-12-21T12:52:35.932029+00:00",
@@ -477,23 +477,6 @@
    "gh": null
   },
   {
-   "name": "kalil0321/reverse-api-engineer",
-   "url": "https://github.com/kalil0321/reverse-api-engineer",
-   "src": "GitHub",
-   "zh": "能將任意網站反向工程為強型別 API 客戶端的工具",
-   "why": "自動化串接未公開 API 效率大增，加速非官方整合與爬蟲開發流程",
-   "ease": "要寫程式",
-   "cat": "開發工具",
-   "sig": 2,
-   "stars": 11975.0,
-   "gain": 1504.0,
-   "gain_w": false,
-   "first": "2026-12-22T13:12:20.432545+00:00",
-   "org": null,
-   "day": null,
-   "gh": null
-  },
-  {
    "name": "jackwener/OpenCLI",
    "url": "https://github.com/jackwener/OpenCLI",
    "src": "GitHub",
@@ -509,6 +492,23 @@
    "org": null,
    "day": null,
    "gh": null
+  },
+  {
+   "name": "kalil0321/reverse-api-engineer",
+   "url": "https://github.com/kalil0321/reverse-api-engineer",
+   "src": "GitHub",
+   "zh": "能將任意網站反向工程為強型別 API 客戶端的工具",
+   "why": "自動化串接未公開 API 效率大增，加速非官方整合與爬蟲開發流程",
+   "ease": "要寫程式",
+   "cat": "開發工具",
+   "sig": 2,
+   "stars": 12378.0,
+   "gain": 1377.0,
+   "gain_w": false,
+   "first": "2026-12-22T13:12:20.432545+00:00",
+   "org": null,
+   "day": null,
+   "gh": null
   }
  ],
  "papers": [
@@ -521,7 +521,7 @@
    "ease": null,
    "cat": "AI agent",
    "sig": null,
-   "stars": 229,
+   "stars": 231,
    "gain": null,
    "gain_w": null,
    "first": "2026-12-24T13:59:00.219334+00:00",
@@ -564,6 +564,23 @@
    "gh": ""
   },
   {
+   "name": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+   "url": "https://huggingface.co/papers/2612.41450",
+   "src": "論文",
+   "zh": "測試 AI 能不能自己寫工具來讓自己變得更聰明",
+   "why": "檢驗 AI 是否有能力自動升級測試工具，並把新能力用在其他任務上",
+   "ease": null,
+   "cat": "AI agent",
+   "sig": null,
+   "stars": 177,
+   "gain": null,
+   "gain_w": null,
+   "first": "2026-12-25T14:18:13.268178+00:00",
+   "org": "Natural and Artificial Intelligence Lab",
+   "day": "2026-12-23",
+   "gh": "https://github.com/AgentExams/RSIBench"
+  },
+  {
    "name": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
    "url": "https://huggingface.co/papers/2612.18102",
    "src": "論文",
@@ -598,6 +615,23 @@
    "gh": "https://github.com/Irisicy4/DemystifyingTWI"
   },
   {
+   "name": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+   "url": "https://huggingface.co/papers/2612.41291",
+   "src": "論文",
+   "zh": "讓 AI 聽懂需求直接做出能玩的 3D 遊戲",
+   "why": "能隨時依照玩家的新指令修改遊戲內容，不怕舊功能壞掉或改過頭",
+   "ease": null,
+   "cat": "AI agent",
+   "sig": null,
+   "stars": 140,
+   "gain": null,
+   "gain_w": null,
+   "first": "2026-12-25T14:18:13.268178+00:00",
+   "org": "3dgameagentbench",
+   "day": "2026-12-23",
+   "gh": "https://github.com/suyoumo/3DGameAgentBench"
+  },
+  {
    "name": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
    "url": "https://huggingface.co/papers/2612.23279",
    "src": "論文",
@@ -613,23 +647,6 @@
    "org": "BitmanagerAI Speech Lab",
    "day": "2026-12-13",
    "gh": "https://github.com/lab260ai/AASIST4"
-  },
-  {
-   "name": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
-   "url": "https://huggingface.co/papers/2612.41291",
-   "src": "論文",
-   "zh": "讓 AI 聽懂需求直接做出能玩的 3D 遊戲",
-   "why": "能隨時依照玩家的新指令修改遊戲內容，不怕舊功能壞掉或改過頭",
-   "ease": null,
-   "cat": "AI agent",
-   "sig": null,
-   "stars": 136,
-   "gain": null,
-   "gain_w": null,
-   "first": "2026-12-25T14:18:13.268178+00:00",
-   "org": "3dgameagentbench",
-   "day": "2026-12-23",
-   "gh": "https://github.com/suyoumo/3DGameAgentBench"
   },
   {
    "name": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
@@ -683,23 +700,6 @@
    "gh": "https://github.com/Linxi000/attention-misalignment"
   },
   {
-   "name": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-   "url": "https://huggingface.co/papers/2612.41450",
-   "src": "論文",
-   "zh": "測試 AI 能不能自己寫工具來讓自己變得更聰明",
-   "why": "檢驗 AI 是否有能力自動升級測試工具，並把新能力用在其他任務上",
-   "ease": null,
-   "cat": "AI agent",
-   "sig": null,
-   "stars": 108,
-   "gain": null,
-   "gain_w": null,
-   "first": "2026-12-25T14:18:13.268178+00:00",
-   "org": "Natural and Artificial Intelligence Lab",
-   "day": "2026-12-23",
-   "gh": "https://github.com/AgentExams/RSIBench"
-  },
-  {
    "name": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
    "url": "https://huggingface.co/papers/2612.36899",
    "src": "論文",
@@ -715,23 +715,6 @@
    "org": "alibaba",
    "day": "2026-12-21",
    "gh": "https://github.com/AMAP-ML/WorkX"
-  },
-  {
-   "name": "Parallelizing Flows for One-Pass Action Generation",
-   "url": "https://huggingface.co/papers/2612.37079",
-   "src": "論文",
-   "zh": "讓機器人動作更快，不用一直反覆修正",
-   "why": "改進機器人的思考方式，在一次計算內完成動作指令，反應更快且保持高品質",
-   "ease": null,
-   "cat": "機器人與硬體",
-   "sig": null,
-   "stars": 94,
-   "gain": null,
-   "gain_w": null,
-   "first": "2026-12-24T07:57:08.250049+00:00",
-   "org": "Tsinghua University",
-   "day": "2026-12-21",
-   "gh": "https://github.com/ky-ji/OneFlow"
   },
   {
    "name": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
@@ -751,6 +734,23 @@
    "gh": "https://github.com/MiG-NJU/MiniSkydive"
   },
   {
+   "name": "Parallelizing Flows for One-Pass Action Generation",
+   "url": "https://huggingface.co/papers/2612.37079",
+   "src": "論文",
+   "zh": "讓機器人動作更快，不用一直反覆修正",
+   "why": "改進機器人的思考方式，在一次計算內完成動作指令，反應更快且保持高品質",
+   "ease": null,
+   "cat": "機器人與硬體",
+   "sig": null,
+   "stars": 91,
+   "gain": null,
+   "gain_w": null,
+   "first": "2026-12-24T07:57:08.250049+00:00",
+   "org": "Tsinghua University",
+   "day": "2026-12-21",
+   "gh": "https://github.com/ky-ji/OneFlow"
+  },
+  {
    "name": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
    "url": "https://huggingface.co/papers/2612.28817",
    "src": "論文",
@@ -768,10 +768,10 @@
    "gh": "https://github.com/Tulirous/ARC-AGI-3D"
   }
  ],
- "n_seen": 335,
- "n_judged": 335,
- "n_papers": 334,
+ "n_seen": 341,
+ "n_judged": 341,
+ "n_papers": 330,
  "errs": [],
  "src": "GitHub Trending（每日、每週）、Hugging Face 熱門模型與 Spaces（近 14 天）、HF Daily Papers（近 7 天）；重要性由 Gemini 依對市場的意義判讀",
- "updatedAt": "2026-12-26T09:01:27Z"
+ "updatedAt": "2026-12-26T15:37:43Z"
 }
