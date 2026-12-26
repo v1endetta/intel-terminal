@@ -1,6 +1,45 @@
 {
  "alerts": [
   {
+   "id": "CWA-Weather_strong-wind_202612261028001",
+   "cat": "強風",
+   "lvl": 2,
+   "area": [
+    "新北市",
+    "桃園市",
+    "新竹市",
+    "新竹縣",
+    "苗栗縣",
+    "臺中市",
+    "彰化縣",
+    "雲林縣",
+    "嘉義縣",
+    "臺南市",
+    "屏東縣",
+    "臺東縣",
+    "澎湖縣",
+    "連江縣"
+   ],
+   "text": "東北風明顯偏強，26日上午至27日晚上彰化縣、澎湖縣局部地區有平均風9級以上或陣風11級以上發生的機率(橙色燈號)，新北市、桃園市、新竹市、新竹縣、苗栗縣、臺中市、雲林縣、嘉義縣、臺南市、屏東縣、臺東縣(含蘭嶼、綠島)、連江縣局部地區有平均風6級以上或陣風8級以上發生的機率(黃色燈號)，請注意防範。",
+   "src": "中央氣象署",
+   "at": "2026-12-26T02:28:02Z",
+   "exp": "2026-12-27T23:00:00+08:00",
+   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_WIND/fifows_strong-wind_202612261028.cap"
+  },
+  {
+   "id": "CWA-Weather_extremely-rain_202612261023001",
+   "cat": "降雨",
+   "lvl": 2,
+   "area": [
+    "花蓮縣"
+   ],
+   "text": "東北季風影響，今(26)日北海岸、臺北山區及花蓮山區有局部大雨發生的機率，請慎防坍方及落石。",
+   "src": "中央氣象署",
+   "at": "2026-12-26T02:23:45Z",
+   "exp": "2026-12-26T23:00:00+08:00",
+   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_RAIN/fifows_extremely-rain_202612261023.cap"
+  },
+  {
    "id": "WRA_ReservoirWarn_20261226091840_0001",
    "cat": "水庫放流",
    "lvl": 2,
@@ -33,19 +72,6 @@
    "at": "2026-12-25T22:52:23Z",
    "exp": "2026-12-27T01:00:00+08:00",
    "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/coldSurge/fifows_cold-surge_202612260652.cap"
-  },
-  {
-   "id": "CWA-Weather_extremely-rain_202612260444001",
-   "cat": "降雨",
-   "lvl": 2,
-   "area": [
-    "花蓮縣"
-   ],
-   "text": "東北季風影響，今(26)日北海岸、臺北山區及花蓮山區有局部大雨發生的機率，請慎防坍方及落石。",
-   "src": "中央氣象署",
-   "at": "2026-12-25T20:44:33Z",
-   "exp": "2026-12-26T11:00:00+08:00",
-   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_RAIN/fifows_extremely-rain_202612260444.cap"
   },
   {
    "id": "CWA-Weather_strong-wind_202612260427001",
@@ -192,12 +218,12 @@
    "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_WIND/fifows_strong-wind_202612251027.cap"
   }
  ],
- "n_total": 9,
+ "n_total": 10,
  "stopwork": {
   "items": [],
   "none": true,
-  "updated": "2026/12/26 10:17:16"
+  "updated": "2026/12/26 10:44:16"
  },
  "errs": [],
- "updatedAt": "2026-12-26T02:20:25Z"
+ "updatedAt": "2026-12-26T02:45:14Z"
 }
