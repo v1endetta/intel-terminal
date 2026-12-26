@@ -1,21 +1,7 @@
 {
  "alerts": [
   {
-   "id": "WRA_ReservoirWarn_20261227061840_0000",
-   "cat": "水庫放流",
-   "lvl": 2,
-   "area": [
-    "新竹市",
-    "新竹縣"
-   ],
-   "text": "水利署訊寶山第二水庫:(放水至石井溪):自由溢流,影響範圍:新竹縣，寶山鄉、峨眉鄉；新竹市，東區、北區、香山區",
-   "src": "水利署",
-   "at": "2026-12-26T22:18:40Z",
-   "exp": "2026-12-27T09:19:00+08:00",
-   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/WRA/2026/ReservoirDis/WRA_ReservoirWarn_20261227061840_0000.cap"
-  },
-  {
-   "id": "CWA-Weather_cold-surge_202612270433001",
+   "id": "CWA-Weather_cold-surge_202612270641001",
    "cat": "低溫",
    "lvl": 2,
    "area": [
@@ -30,11 +16,25 @@
     "金門縣",
     "連江縣"
    ],
-   "text": "今(27)日寒流影響，各地天氣非常寒冷，臺中以北、南投、雲林至高雄、宜蘭地區及金門有持續10度左右或以下氣溫(橙色燈號)發生的機率，彰化、屏東、花蓮及連江局部地區有10度左右或以下氣溫(黃色燈號)發生的機率，請注意防範。",
+   "text": "今(27)日寒流影響，各地天氣非常寒冷，臺中以北、南投、雲林至高雄、宜蘭地區及金門、連江有持續10度左右或以下氣溫(橙色燈號)發生的機率，彰化、屏東、花蓮局部地區有10度左右或以下氣溫(黃色燈號)發生的機率，請注意防範。",
    "src": "中央氣象署",
-   "at": "2026-12-26T20:33:24Z",
+   "at": "2026-12-26T22:41:54Z",
    "exp": "2026-12-27T19:00:00+08:00",
-   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/coldSurge/fifows_cold-surge_202612270433.cap"
+   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/coldSurge/fifows_cold-surge_202612270641.cap"
+  },
+  {
+   "id": "WRA_ReservoirWarn_20261227061840_0000",
+   "cat": "水庫放流",
+   "lvl": 2,
+   "area": [
+    "新竹市",
+    "新竹縣"
+   ],
+   "text": "水利署訊寶山第二水庫:(放水至石井溪):自由溢流,影響範圍:新竹縣，寶山鄉、峨眉鄉；新竹市，東區、北區、香山區",
+   "src": "水利署",
+   "at": "2026-12-26T22:18:40Z",
+   "exp": "2026-12-27T09:19:00+08:00",
+   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/WRA/2026/ReservoirDis/WRA_ReservoirWarn_20261227061840_0000.cap"
   },
   {
    "id": "CWA-Weather_strong-wind_202612270425001",
@@ -224,8 +224,8 @@
  "stopwork": {
   "items": [],
   "none": true,
-  "updated": "2026/12/27 06:28:19"
+  "updated": "2026/12/27 06:52:20"
  },
  "errs": [],
- "updatedAt": "2026-12-26T22:26:55Z"
+ "updatedAt": "2026-12-26T22:52:03Z"
 }
