@@ -406,8 +406,8 @@
  "n_hot_week": 9,
  "congress": true,
  "errs": [
-  "國會: HTTPError: 520 Server Error: status code 520 for url: https://api.congress.gov/v3/bill?api_key=***&format=json&limit=250&offset=0&sort=updateDate+desc&fromDateTime=2026-12"
+  "國會: ConnectionError: HTTPSConnectionPool(host='api.congress.gov', port=443): Read timed out."
  ],
  "src": "Federal Register API（USTR、商務部 BIS、ITA，依關鍵字篩）、USTR 新聞稿 RSS、Congress.gov API",
- "updatedAt": "2026-12-25T22:51:58Z"
+ "updatedAt": "2026-12-26T01:01:30Z"
 }
