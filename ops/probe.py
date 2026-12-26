@@ -13,22 +13,20 @@ def grab(tag, url, ext="html", keep=700_000):
     except Exception as e:  # noqa: BLE001
         rec["err"] = repr(e)[:160]
     idx.append(rec); time.sleep(1.0)
-B = "https://www1.kaiho.mlit.go.jp/TUHO/keiho/"
-seen = set()
-for f in ("js/warnings.js", "js/AjaxLib.js", "navarea11.html", "navtex_en.html"):
-    grab("jcg_" + re.sub(r"\W", "_", f), B + f, "txt")
-    try:
-        t = open(os.path.join(OUT, "jcg_" + re.sub(r"\W", "_", f) + ".txt"), encoding="utf-8", errors="replace").read()
-    except Exception:
-        t = ""
-    for m in re.findall(r"""["']([\w./-]+\.(?:txt|json|xml|csv|cgi|php|html?)(?:\?[^"']*)?)["']""", t):
-        if m in seen or m.startswith("http") or "css" in m or len(seen) > 25:
-            continue
-        seen.add(m)
-        u = ("https://www1.kaiho.mlit.go.jp" + m) if m.startswith("/") else B + m
-        grab("jcgx_" + re.sub(r"\W", "_", m)[:40], u, "txt")
-for t, u in (("nga1", "https://msi.nga.mil/api/publications/broadcast-warn?navArea=P&status=A&output=json"), ("nga2", "https://msi.geo.nga.mil/api/publications/broadcast-warn?navArea=P&status=active&output=json"),
-             ("mpb_nav", "https://www.motcmpb.gov.tw/Information?SiteId=1&NodeId=103"), ("mpb_search", "https://www.motcmpb.gov.tw/Search?SiteId=1&q=%E5%B0%84%E6%93%8A"),
-             ("navy_tw", "https://navy.mnd.gov.tw/"), ("cga_tw", "https://www.cga.gov.tw/GipOpen/wSite/lp?ctNode=650&mp=999")):
-    grab(t, u, "html")
+C = "https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/"
+for ty in ("NAVAREA11",):
+    for lg in ("EG",):
+        rec = {"tag": f"jcgp_{ty}_{lg}", "url": C + "warnings.cgi"}
+        try:
+            r = requests.post(C + "warnings.cgi", data=f"YEAR=2026&TYPE={ty}&LANG={lg}", headers={**UA, "Content-Type": "application/x-www-form-urlencoded"}, timeout=30)
+            rec.update(status=r.status_code, len=len(r.content), head=re.sub(r"\s+", " ", r.content[:300].decode("utf-8", "replace"))[:200])
+            open(os.path.join(OUT, rec["tag"] + ".xml"), "wb").write(r.content[:900000])
+            m = re.search(r"<tana>([^<]+)</tana>", r.text)
+            if m and len(r.content) > 300 and not os.path.exists(os.path.join(OUT, "jcg_one.html")):
+                ts = re.findall(r"<tana>([^<]+)</tana>", r.text)[-6:]
+                d = requests.get(C + f"disp_warnings.cgi?TYPE={ty}&TANA={':'.join(ts)}:&LANG={lg}", headers=UA, timeout=30)
+                open(os.path.join(OUT, "jcg_one.html"), "wb").write(d.content[:400000])
+        except Exception as e:  # noqa: BLE001
+            rec["err"] = repr(e)[:160]
+        idx.append(rec); time.sleep(0.8)
 json.dump(idx, open(os.path.join(OUT, "index.json"), "w"), ensure_ascii=False, indent=1)
