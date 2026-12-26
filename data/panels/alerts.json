@@ -1,6 +1,28 @@
 {
  "alerts": [
   {
+   "id": "CWA-Weather_cold-surge_202612261052001",
+   "cat": "低溫",
+   "lvl": 2,
+   "area": [
+    "臺中市",
+    "彰化縣",
+    "南投縣",
+    "雲林縣",
+    "臺南市",
+    "高雄市",
+    "宜蘭縣",
+    "花蓮縣",
+    "金門縣",
+    "連江縣"
+   ],
+   "text": "今、明(26日、27日)兩天寒流影響，中部以北、東北部、東部天氣非常寒冷，其他地區亦寒冷，臺中以北、臺南、南投、宜蘭及花蓮地區有持續10度左右或以下氣溫(橙色燈號)發生的機率，彰化、雲林、嘉義、高雄局部地區及金門有10度左右或以下氣溫，連江有6度左右氣溫(黃色燈號)發生的機率，請注意防範。",
+   "src": "中央氣象署",
+   "at": "2026-12-26T02:52:48Z",
+   "exp": "2026-12-27T19:00:00+08:00",
+   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/coldSurge/fifows_cold-surge_202612261052.cap"
+  },
+  {
    "id": "CWA-Weather_strong-wind_202612261028001",
    "cat": "強風",
    "lvl": 2,
@@ -101,19 +123,6 @@
    "at": "2026-12-25T20:27:45Z",
    "exp": "2026-12-26T23:00:00+08:00",
    "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_WIND/fifows_strong-wind_202612260427.cap"
-  },
-  {
-   "id": "CWA-Weather_extremely-rain_202612252322001",
-   "cat": "降雨",
-   "lvl": 2,
-   "area": [
-    "花蓮縣"
-   ],
-   "text": "東北季風影響，今(25日)晚至明(26)日北海岸及花蓮山區有局部大雨發生的機率，請慎防坍方及落石。",
-   "src": "中央氣象署",
-   "at": "2026-12-25T15:22:34Z",
-   "exp": "2026-12-26T11:00:00+08:00",
-   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_RAIN/fifows_extremely-rain_202612252322.cap"
   },
   {
    "id": "CWA-Weather_cold-surge_202612252238001",
@@ -222,8 +231,8 @@
  "stopwork": {
   "items": [],
   "none": true,
-  "updated": "2026/12/26 10:44:16"
+  "updated": "2026/12/26 11:11:16"
  },
  "errs": [],
- "updatedAt": "2026-12-26T02:45:14Z"
+ "updatedAt": "2026-12-26T03:09:22Z"
 }
