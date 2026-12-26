@@ -2,6 +2,24 @@
  "tw": [
   {
    "source": "中央社",
+   "title": "出席北市感恩茶會　鄭麗文：迎向2028國家美好未來也不遠了",
+   "url": "https://www.cna.com.tw/news/aipl/202612260039.aspx",
+   "at": "2026-12-26T03:43:18Z"
+  },
+  {
+   "source": "中央社",
+   "title": "出生嬰兒從母姓比率6.5%　歷年新高",
+   "url": "https://www.cna.com.tw/news/aipl/202612260028.aspx",
+   "at": "2026-12-26T03:16:55Z"
+  },
+  {
+   "source": "中央社",
+   "title": "蔣萬安談2028總統大選　盼黨中央盡快決定提名辦法及人選",
+   "url": "https://www.cna.com.tw/news/aipl/202612260026.aspx",
+   "at": "2026-12-26T03:11:51Z"
+  },
+  {
+   "source": "中央社",
    "title": "非約定轉帳OTP退場倒數　公股銀推生物辨識、搖一搖強化資安",
    "url": "https://www.cna.com.tw/news/afe/202612260025.aspx",
    "at": "2026-12-26T03:07:49Z"
@@ -29,24 +47,6 @@
    "title": "僑委會獎學金申請系統一度遭駭　籲僑生提高警覺",
    "url": "https://www.cna.com.tw/news/aipl/202612260016.aspx",
    "at": "2026-12-26T01:35:28Z"
-  },
-  {
-   "source": "中央社",
-   "title": "4大投顧高層展望2027年台股：慢牛走勢　5萬點不是夢",
-   "url": "https://www.cna.com.tw/news/afe/202612260011.aspx",
-   "at": "2026-12-26T00:57:17Z"
-  },
-  {
-   "source": "中央社",
-   "title": "主管、員工認知兩樣情　研究揭多數Z世代批AI反增工作難度",
-   "url": "https://www.cna.com.tw/news/aopl/202612260010.aspx",
-   "at": "2026-12-26T00:44:15Z"
-  },
-  {
-   "source": "中央社",
-   "title": "台灣大尾牙登場　蔡明忠再喊年營收拚兆元",
-   "url": "https://www.cna.com.tw/news/afe/202612250245.aspx",
-   "at": "2026-12-25T14:09:29Z"
   }
  ],
  "intl": [
@@ -724,21 +724,6 @@
   },
   "hot": [
    {
-    "term": "OpenAI",
-    "n": 3,
-    "src": 3,
-    "sources": [
-     "Anthropic",
-     "Mashable",
-     "OpenAI 論壇"
-    ],
-    "sample": {
-     "title": "OpenAI releases AI agent wedding photos and investigation fi",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBydDl5eHNaTW9PTkZGaURYREhvdHBXU3IxRE0xWU1SQTBDN3lZN2NtVGtrZWtfQmd1c3hTSDlNeEl3TzVTdEZSU2ZkR0tXNkRyU0tVX3dSdEJPcEVSUnplUUFoZEpNSWMw?oc=5"
-    },
-    "hot": true
-   },
-   {
     "term": "ETF",
     "n": 3,
     "src": 3,
@@ -754,6 +739,20 @@
     "hot": true
    },
    {
+    "term": "Claude",
+    "n": 3,
+    "src": 2,
+    "sources": [
+     "Anthropic",
+     "HN"
+    ],
+    "sample": {
+     "title": "Updating Claude’s constitution We’ve updated Claude’s consti",
+     "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+    },
+    "hot": false
+   },
+   {
     "term": "晶片",
     "n": 3,
     "src": 2,
@@ -764,6 +763,20 @@
     "sample": {
      "title": "川普擬簽新法收緊晶片出口  中國商務部：嚴重破壞國際經貿秩序",
      "url": "https://www.cna.com.tw/news/acn/202612260018.aspx"
+    },
+    "hot": false
+   },
+   {
+    "term": "Intelligence",
+    "n": 2,
+    "src": 2,
+    "sources": [
+     "HN",
+     "xAI"
+    ],
+    "sample": {
+     "title": "Read post : Introducing the SpaceX Super Intelligence Partne",
+     "url": "https://x.ai/news/partnernetworkannouncement"
     },
     "hot": false
    },
@@ -796,16 +809,16 @@
     "hot": false
    },
    {
-    "term": "Claude",
+    "term": "OpenAI",
     "n": 2,
     "src": 2,
     "sources": [
      "Anthropic",
-     "HN"
+     "OpenAI 論壇"
     ],
     "sample": {
-     "title": "Updating Claude’s constitution We’ve updated Claude’s consti",
-     "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+     "title": "Joint statement from Anthropic and OpenAI on recent advances",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography"
     },
     "hot": false
    },
@@ -824,6 +837,20 @@
     "hot": false
    },
    {
+    "term": "蔣萬安",
+    "n": 2,
+    "src": 2,
+    "sources": [
+     "PTT",
+     "中央社"
+    ],
+    "sample": {
+     "title": "蔣萬安談2028總統大選　盼黨中央盡快決定提名辦法及人選",
+     "url": "https://www.cna.com.tw/news/aipl/202612260026.aspx"
+    },
+    "hot": false
+   },
+   {
     "term": "半導體",
     "n": 2,
     "src": 2,
@@ -836,46 +863,18 @@
      "url": "https://www.cna.com.tw/news/afe/202612260020.aspx"
     },
     "hot": false
-   },
-   {
-    "term": "資安",
-    "n": 2,
-    "src": 2,
-    "sources": [
-     "三立新聞",
-     "中央社"
-    ],
-    "sample": {
-     "title": "非約定轉帳OTP退場倒數　公股銀推生物辨識、搖一搖強化資安",
-     "url": "https://www.cna.com.tw/news/afe/202612260025.aspx"
-    },
-    "hot": false
-   },
-   {
-    "term": "出口",
-    "n": 2,
-    "src": 2,
-    "sources": [
-     "SUN MEDIA",
-     "中央社"
-    ],
-    "sample": {
-     "title": "川普擬簽新法收緊晶片出口  中國商務部：嚴重破壞國際經貿秩序",
-     "url": "https://www.cna.com.tw/news/acn/202612260018.aspx"
-    },
-    "hot": false
    }
   ]
  },
  "errs": [
-  "pts gnews: HTTPError: HTTP Error 503: ",
-  "kw OpenAI OR Anthropic OR DeepMind 發布 OR 推出: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=OpenAI+OR+Anthropic+OR+DeepMind+%E7%99%BC%E5%B8%83+OR+%E6%8E%A8%E5%87%BA&hl=",
-  "kw 灣區 OR 舊金山 OR 加州 台灣人: HTTPError: HTTP Error 503: ",
+  "pts gnews: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Anews.pts.org.tw&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
   "kw 坎城創意節 OR 時報廣告金像獎 OR 4A創意獎 OR 龍璽: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E5%9D%8E%E5%9F%8E%E5%89%B5%E6%84%8F%E7%AF%80+OR+%E6%99%82%E5%A0%B1%E5%BB%A3",
-  "kw en:OpenAI OR Anthropic OR \"Google DeepMind\" launches OR announces OR releases: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=OpenAI+OR+Anthropic+OR+%22Google+DeepMind%22+launches+OR+announces+OR+releas",
-  "kw ChatGPT OR Claude OR Gemini 新功能 OR 新模型: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=ChatGPT+OR+Claude+OR+Gemini+%E6%96%B0%E5%8A%9F%E8%83%BD+OR+%E6%96%B0%E6%A8%A",
+  "kw OpenAI OR Anthropic OR DeepMind 發布 OR 推出: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=OpenAI+OR+Anthropic+OR+DeepMind+%E7%99%BC%E5%B8%83+OR+%E6%8E%A8%E5%87%BA&hl=",
+  "kw 灣區 OR 舊金山 OR 加州 台灣人: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E7%81%A3%E5%8D%80+OR+%E8%88%8A%E9%87%91%E5%B1%B1+OR+%E5%8A%A0%E5%B7%9E+%E5%",
   "kw AI agent OR AI 代理人 OR 智慧代理: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=AI+agent+OR+AI+%E4%BB%A3%E7%90%86%E4%BA%BA+OR+%E6%99%BA%E6%85%A7%E4%BB%A3%E7",
-  "kw Sora OR Runway OR Kling 影片: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Sora+OR+Runway+OR+Kling+%E5%BD%B1%E7%89%87&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant"
+  "kw ChatGPT OR Claude OR Gemini 新功能 OR 新模型: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=ChatGPT+OR+Claude+OR+Gemini+%E6%96%B0%E5%8A%9F%E8%83%BD+OR+%E6%96%B0%E6%A8%A",
+  "kw en:OpenAI OR Anthropic OR \"Google DeepMind\" launches OR announces OR releases: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=OpenAI+OR+Anthropic+OR+%22Google+DeepMind%22+launches+OR+announces+OR+releas",
+  "kw en:\"AI agent\" OR agentic launch: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22AI+agent%22+OR+agentic+launch&hl=en-US&gl=US&ceid=US%3Aen"
  ],
- "updatedAt": "2026-12-26T04:29:35Z"
+ "updatedAt": "2026-12-26T04:56:14Z"
 }
