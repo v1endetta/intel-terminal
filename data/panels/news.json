@@ -2,9 +2,27 @@
  "tw": [
   {
    "source": "中央社",
+   "title": "非約定轉帳OTP退場倒數　公股銀推生物辨識、搖一搖強化資安",
+   "url": "https://www.cna.com.tw/news/afe/202612260025.aspx",
+   "at": "2026-12-26T03:07:49Z"
+  },
+  {
+   "source": "中央社",
    "title": "駁斥聖多美　外交部：中華民國台灣是主權獨立國家、兩岸互不隸屬",
    "url": "https://www.cna.com.tw/news/aipl/202612260021.aspx",
    "at": "2026-12-26T02:30:40Z"
+  },
+  {
+   "source": "中央社",
+   "title": "2026台股ETF績效排行榜　半導體主題型包辦前5名",
+   "url": "https://www.cna.com.tw/news/afe/202612260020.aspx",
+   "at": "2026-12-26T02:30:38Z"
+  },
+  {
+   "source": "中央社",
+   "title": "川普擬簽新法收緊晶片出口  中國商務部：嚴重破壞國際經貿秩序",
+   "url": "https://www.cna.com.tw/news/acn/202612260018.aspx",
+   "at": "2026-12-26T02:03:33Z"
   },
   {
    "source": "中央社",
@@ -29,27 +47,16 @@
    "title": "台灣大尾牙登場　蔡明忠再喊年營收拚兆元",
    "url": "https://www.cna.com.tw/news/afe/202612250245.aspx",
    "at": "2026-12-25T14:09:29Z"
-  },
-  {
-   "source": "中央社",
-   "title": "世界神明聯誼會　劉世芳肯定佛光山投入防災士培訓",
-   "url": "https://www.cna.com.tw/news/aipl/202612250241.aspx",
-   "at": "2026-12-25T13:49:18Z"
-  },
-  {
-   "source": "中央社",
-   "title": "侯友宜卸任員工夾道歡送　李四川盼續為國服務",
-   "url": "https://www.cna.com.tw/news/aipl/202612250232.aspx",
-   "at": "2026-12-25T12:47:56Z"
-  },
-  {
-   "source": "中央社",
-   "title": "宏都拉斯完成與台復交評估　外交部：願續推動交流合作",
-   "url": "https://www.cna.com.tw/news/aipl/202612250226.aspx",
-   "at": "2026-12-25T12:27:43Z"
   }
  ],
  "intl": [
+  {
+   "source": "Guardian",
+   "title": "Ukraine war briefing: Finland reports new suspected Russian violation of its airspace",
+   "url": "https://www.theguardian.com/world/2026/dec/26/ukraine-war-briefing-finland-reports-new-suspected-airspace-russian-violation",
+   "at": "2026-12-26T03:14:49Z",
+   "sec": "World news"
+  },
   {
    "source": "BBC",
    "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
@@ -119,13 +126,6 @@
    "source": "Guardian",
    "title": "Queen, Bowie and the Beatles: British invasion sweeps Brazil’s carnival groups",
    "url": "https://www.theguardian.com/world/2026/dec/25/brazil-carnival-groups-british-invasion-queen-bowie-beatles-blocos",
-   "at": "2026-12-25T08:00:47Z",
-   "sec": "World news"
-  },
-  {
-   "source": "Guardian",
-   "title": "Could an exit tax end Italy’s position as a haven for the super-rich?",
-   "url": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni",
    "at": "2026-12-25T08:00:47Z",
    "sec": "World news"
   }
@@ -647,7 +647,7 @@
    "vol": 2.76,
    "vol_ratio": 2.13,
    "tone": 1.13,
-   "tone_at": "2026-12-26T01:28:55Z",
+   "tone_at": "2026-12-26T03:35:36Z",
    "spark": [
     1.432,
     0.964,
@@ -664,7 +664,7 @@
     1.832,
     2.76
    ],
-   "at": "2026-12-26T02:45:14Z"
+   "at": "2026-12-26T03:35:36Z"
   },
   "wiki": {
    "zh": [
@@ -724,6 +724,22 @@
   },
   "hot": [
    {
+    "term": "ETF",
+    "n": 4,
+    "src": 4,
+    "sources": [
+     "PTT",
+     "SUN MEDIA",
+     "vocus.cc",
+     "中央社"
+    ],
+    "sample": {
+     "title": "2026台股ETF績效排行榜　半導體主題型包辦前5名",
+     "url": "https://www.cna.com.tw/news/afe/202612260020.aspx"
+    },
+    "hot": true
+   },
+   {
     "term": "OpenAI",
     "n": 3,
     "src": 3,
@@ -739,19 +755,32 @@
     "hot": true
    },
    {
-    "term": "ETF",
-    "n": 3,
-    "src": 3,
+    "term": "晶片",
+    "n": 4,
+    "src": 2,
     "sources": [
      "PTT",
-     "SUN MEDIA",
-     "vocus.cc"
+     "中央社"
     ],
     "sample": {
-     "title": "21Shares清算狗狗幣兩倍槓桿ETF 資產規模僅剩137萬美元 - 商傳媒",
-     "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPSm1EaWp5QWpGZzF3NWMtcHVwTXpMdGVWNHlPQVhyNlNTQ2dLVE5ta2s1Y21BWU1wbFpEREUweTJ4T3RmUHVGbG1oVk91ZFpVSVQzWkZhUXhyaGhET1VCUTNIYm8yX3ZtWmFvazVKQWV3TlFhY0JXaUhBNDVOR0NxTHlkLWlITXBfbjltUHlEYXVzbWJjdlIzcFNQM3ctVGpUWjhDbHlWcV9CNW1hb3M3dk9WdlhjYWF2TFhOV2hZamRNb1ExcWFIYnhIa09ud2hucnBCSFhzcFNYSEhqQ1ZZUkpsLXE4RmVzQjBOd0c1MGYyZDB2bW5OUThYaTdEcUpzdWNFNjYzc3VIbXpRdWNPcF9ERk5qcXFrci1BSlhjbHlrUDNXanZXY0Z4MGtFcHh5WmFHU3dpbS1kTUllUDBOOVlkaU1za1hRUTRBeHlR?oc=5"
+     "title": "川普擬簽新法收緊晶片出口  中國商務部：嚴重破壞國際經貿秩序",
+     "url": "https://www.cna.com.tw/news/acn/202612260018.aspx"
     },
-    "hot": true
+    "hot": false
+   },
+   {
+    "term": "Ukraine",
+    "n": 3,
+    "src": 2,
+    "sources": [
+     "BBC",
+     "Guardian"
+    ],
+    "sample": {
+     "title": "Ukraine war briefing: Finland reports new suspected Russian ",
+     "url": "https://www.theguardian.com/world/2026/dec/26/ukraine-war-briefing-finland-reports-new-suspected-airspace-russian-violation"
+    },
+    "hot": false
    },
    {
     "term": "Anthropic",
@@ -764,20 +793,6 @@
     "sample": {
      "title": "Joint statement from Anthropic and OpenAI on recent advances",
      "url": "https://www.anthropic.com/news/joint-statement-cryptography"
-    },
-    "hot": false
-   },
-   {
-    "term": "Ukraine",
-    "n": 2,
-    "src": 2,
-    "sources": [
-     "BBC",
-     "Guardian"
-    ],
-    "sample": {
-     "title": "Russia and Ukraine ceasefire ends with accusations of breach",
-     "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
     },
     "hot": false
    },
@@ -824,44 +839,30 @@
     "hot": false
    },
    {
-    "term": "員工",
-    "n": 2,
-    "src": 2,
-    "sources": [
-     "PTT",
-     "中央社"
-    ],
-    "sample": {
-     "title": "主管、員工認知兩樣情　研究揭多數Z世代批AI反增工作難度",
-     "url": "https://www.cna.com.tw/news/aopl/202612260010.aspx"
-    },
-    "hot": false
-   },
-   {
-    "term": "槓桿",
+    "term": "半導體",
     "n": 2,
     "src": 2,
     "sources": [
      "SUN MEDIA",
-     "vocus.cc"
+     "中央社"
     ],
     "sample": {
-     "title": "21Shares清算狗狗幣兩倍槓桿ETF 資產規模僅剩137萬美元 - 商傳媒",
-     "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPSm1EaWp5QWpGZzF3NWMtcHVwTXpMdGVWNHlPQVhyNlNTQ2dLVE5ta2s1Y21BWU1wbFpEREUweTJ4T3RmUHVGbG1oVk91ZFpVSVQzWkZhUXhyaGhET1VCUTNIYm8yX3ZtWmFvazVKQWV3TlFhY0JXaUhBNDVOR0NxTHlkLWlITXBfbjltUHlEYXVzbWJjdlIzcFNQM3ctVGpUWjhDbHlWcV9CNW1hb3M3dk9WdlhjYWF2TFhOV2hZamRNb1ExcWFIYnhIa09ud2hucnBCSFhzcFNYSEhqQ1ZZUkpsLXE4RmVzQjBOd0c1MGYyZDB2bW5OUThYaTdEcUpzdWNFNjYzc3VIbXpRdWNPcF9ERk5qcXFrci1BSlhjbHlrUDNXanZXY0Z4MGtFcHh5WmFHU3dpbS1kTUllUDBOOVlkaU1za1hRUTRBeHlR?oc=5"
+     "title": "2026台股ETF績效排行榜　半導體主題型包辦前5名",
+     "url": "https://www.cna.com.tw/news/afe/202612260020.aspx"
     },
     "hot": false
    },
    {
-    "term": "媽祖",
+    "term": "資安",
     "n": 2,
     "src": 2,
     "sources": [
-     "maygoddejia.",
-     "自由娛樂"
+     "三立新聞",
+     "中央社"
     ],
     "sample": {
-     "title": "白沙屯媽祖12/25南下屏東！東隆宮、東南宮幾點駐駕？3天遶境路線與交通指南",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAzYnFxbGt5dnRKMWFVUmN0akJyTG80RFpkLTJFcC1COUY2aVpCYnhWYzZqeENnSkgtc0pkWm14VGpnWE1PWmFORWY3eF9iRkdzd3RfcDJldTNmaWJiN2I4cWItbUVxMmR6b2w4UFA4R1FxZmxTQ2MxUQ?oc=5"
+     "title": "非約定轉帳OTP退場倒數　公股銀推生物辨識、搖一搖強化資安",
+     "url": "https://www.cna.com.tw/news/afe/202612260025.aspx"
     },
     "hot": false
    }
@@ -869,13 +870,13 @@
  },
  "errs": [
   "pts gnews: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Anews.pts.org.tw&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
+  "kw 灣區 OR 舊金山 OR 加州 台灣人: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E7%81%A3%E5%8D%80+OR+%E8%88%8A%E9%87%91%E5%B1%B1+OR+%E5%8A%A0%E5%B7%9E+%E5%",
   "kw 坎城創意節 OR 時報廣告金像獎 OR 4A創意獎 OR 龍璽: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E5%9D%8E%E5%9F%8E%E5%89%B5%E6%84%8F%E7%AF%80+OR+%E6%99%82%E5%A0%B1%E5%BB%A3",
   "kw OpenAI OR Anthropic OR DeepMind 發布 OR 推出: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=OpenAI+OR+Anthropic+OR+DeepMind+%E7%99%BC%E5%B8%83+OR+%E6%8E%A8%E5%87%BA&hl=",
-  "kw 灣區 OR 舊金山 OR 加州 台灣人: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E7%81%A3%E5%8D%80+OR+%E8%88%8A%E9%87%91%E5%B1%B1+OR+%E5%8A%A0%E5%B7%9E+%E5%",
-  "kw AI agent OR AI 代理人 OR 智慧代理: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=AI+agent+OR+AI+%E4%BB%A3%E7%90%86%E4%BA%BA+OR+%E6%99%BA%E6%85%A7%E4%BB%A3%E7",
   "kw ChatGPT OR Claude OR Gemini 新功能 OR 新模型: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=ChatGPT+OR+Claude+OR+Gemini+%E6%96%B0%E5%8A%9F%E8%83%BD+OR+%E6%96%B0%E6%A8%A",
   "kw en:OpenAI OR Anthropic OR \"Google DeepMind\" launches OR announces OR releases: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=OpenAI+OR+Anthropic+OR+%22Google+DeepMind%22+launches+OR+announces+OR+releas",
-  "kw Figma OR Canva 新功能: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Figma+OR+Canva+%E6%96%B0%E5%8A%9F%E8%83%BD&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant"
+  "kw AI agent OR AI 代理人 OR 智慧代理: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=AI+agent+OR+AI+%E4%BB%A3%E7%90%86%E4%BA%BA+OR+%E6%99%BA%E6%85%A7%E4%BB%A3%E7",
+  "kw en:\"AI agent\" OR agentic launch: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22AI+agent%22+OR+agentic+launch&hl=en-US&gl=US&ceid=US%3Aen"
  ],
- "updatedAt": "2026-12-26T03:09:22Z"
+ "updatedAt": "2026-12-26T03:35:36Z"
 }

@@ -1,6 +1,33 @@
 {
  "alerts": [
   {
+   "id": "THB-Bobe_636_24221_43601_20261226113732",
+   "cat": "道路封閉",
+   "lvl": 2,
+   "area": [
+    "南投縣"
+   ],
+   "text": "南投縣 仁愛鄉 台14甲線 18K+0~32K+781。受損狀況/管制原因: 台14甲線18K翠峰至32.7K松雪樓路段，於今(26)日16時實施道路預警性封閉：翌日視道路狀況再決定開放通行。",
+   "src": "交通部公路局",
+   "at": "2026-12-26T03:37:32Z",
+   "exp": "2026-12-27T11:00:00+08:00",
+   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/THB/2026/roadClose/THB-Bobe_636_24221_43601_20261226113732.cap"
+  },
+  {
+   "id": "WRA_ReservoirWarn_20261226111840_0001",
+   "cat": "水庫放流",
+   "lvl": 2,
+   "area": [
+    "新竹市",
+    "新竹縣"
+   ],
+   "text": "水利署訊寶山第二水庫:(放水至石井溪):自由溢流,影響範圍:新竹縣，寶山鄉、峨眉鄉；新竹市，東區、北區、香山區",
+   "src": "水利署",
+   "at": "2026-12-26T03:18:40Z",
+   "exp": "2026-12-26T14:19:00+08:00",
+   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/WRA/2026/ReservoirDis/WRA_ReservoirWarn_20261226111840_0001.cap"
+  },
+  {
    "id": "CWA-Weather_cold-surge_202612261052001",
    "cat": "低溫",
    "lvl": 2,
@@ -60,20 +87,6 @@
    "at": "2026-12-26T02:23:45Z",
    "exp": "2026-12-26T23:00:00+08:00",
    "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_RAIN/fifows_extremely-rain_202612261023.cap"
-  },
-  {
-   "id": "WRA_ReservoirWarn_20261226091840_0001",
-   "cat": "水庫放流",
-   "lvl": 2,
-   "area": [
-    "新竹市",
-    "新竹縣"
-   ],
-   "text": "水利署訊寶山第二水庫:(放水至石井溪):自由溢流,影響範圍:新竹縣，寶山鄉、峨眉鄉；新竹市，東區、北區、香山區",
-   "src": "水利署",
-   "at": "2026-12-26T01:18:40Z",
-   "exp": "2026-12-26T12:19:00+08:00",
-   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/WRA/2026/ReservoirDis/WRA_ReservoirWarn_20261226091840_0001.cap"
   },
   {
    "id": "CWA-Weather_cold-surge_202612260652001",
@@ -227,12 +240,12 @@
    "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_WIND/fifows_strong-wind_202612251027.cap"
   }
  ],
- "n_total": 10,
+ "n_total": 11,
  "stopwork": {
   "items": [],
   "none": true,
-  "updated": "2026/12/26 11:11:16"
+  "updated": "2026/12/26 11:35:16"
  },
  "errs": [],
- "updatedAt": "2026-12-26T03:09:22Z"
+ "updatedAt": "2026-12-26T03:35:36Z"
 }
