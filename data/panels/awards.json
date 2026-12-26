@@ -1,15 +1,6 @@
 {
  "items": [
   {
-   "key": "3.76.50.98.69/1151125",
-   "title": "嘉義縣朴子市祥和國民小學116年度附設幼兒園寒暑假延長照顧服務餐點財物採購",
-   "unit": "嘉義縣朴子市祥和國民小學",
-   "date": "20261224",
-   "winner": "保證責任嘉義市嘉全果菜生產合作社",
-   "url": "https://openfunltd.github.io/pcc-viewer/tender.html?unit_id=3.76.50.98.69&job_number=1151125",
-   "amount": 432752
-  },
-  {
    "key": "3.76.55.3.5/EPB116-2-12",
    "title": "116年度花蓮縣淨零碳排實施計畫",
    "unit": "花蓮縣環境保護局",
@@ -125,9 +116,19 @@
    "winner": "山川建築師事務所、雇捷工程顧問有限公司 (GOOD",
    "url": "https://openfunltd.github.io/pcc-viewer/tender.html?unit_id=3.76.48.97.11&job_number=115-03-51-004-B",
    "amount": 228122
+  },
+  {
+   "key": "3/Y116-B-01",
+   "title": "行政院(院本部)人工智慧服務管理平台建置案",
+   "unit": "行政院",
+   "date": "20261223",
+   "winner": "台灣智慧雲端服務股份有限公司 (、巧手科技有限公司",
+   "url": "https://openfunltd.github.io/pcc-viewer/tender.html?unit_id=3&job_number=Y116-B-01",
+   "amount": 4900000
   }
  ],
- "errs": [],
- "updatedAt": "2026-12-25T23:32:03Z",
- "error": "2026-12-26T00:37:17Z RuntimeError: awards: nothing errs=['人工智慧: HTTPError: HTTP Error 429: ', '長照: HTTPError: HTTP Error 429: ', '淨零: HTTPError: HTTP Error 429: ']"
+ "errs": [
+  "長照: Timeout: Failed to perform, curl: (28) Operation timed out after 25001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for mo"
+ ],
+ "updatedAt": "2026-12-26T01:54:19Z"
 }
