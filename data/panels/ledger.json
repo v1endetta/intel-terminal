@@ -63,7 +63,7 @@
   "veg_revert": {
    "cat": "生活成本",
    "desc": "兩週內漲超過 20% 的菜，再兩週會回落",
-   "open": 0,
+   "open": 1,
    "done": 17,
    "hits": 10,
    "brier": 0.284,
@@ -73,7 +73,7 @@
   "elect_fav": {
    "cat": "事件機率",
    "desc": "預測市場看好的候選人當選",
-   "open": 0,
+   "open": 5,
    "done": 22,
    "hits": 21,
    "brier": 0.037,
@@ -223,6 +223,66 @@
    "due": "2026-11",
    "status": "open",
    "base": 106.4711496
+  },
+  {
+   "id": "2026-12-27-elect_fav-100",
+   "made": "2026-12-27",
+   "rule": "elect_fav",
+   "subject": "台北",
+   "text": "台北市長：蔣萬安 當選",
+   "prob": 1.0,
+   "due": "2026-11-29",
+   "status": "open",
+   "en": "Chiang Wan-an",
+   "slug": "taipei-mayor-election-winner-20260813125857100"
+  },
+  {
+   "id": "2026-12-27-elect_fav-101",
+   "made": "2026-12-27",
+   "rule": "elect_fav",
+   "subject": "新北",
+   "text": "新北市長：李四川 當選",
+   "prob": 1.0,
+   "due": "2026-11-29",
+   "status": "open",
+   "en": "Lee Shu-chuan",
+   "slug": "new-taipei-mayor-election-winner-20260813125857200"
+  },
+  {
+   "id": "2026-12-27-elect_fav-102",
+   "made": "2026-12-27",
+   "rule": "elect_fav",
+   "subject": "台中",
+   "text": "台中市長：何欣純 當選",
+   "prob": 1.0,
+   "due": "2026-11-29",
+   "status": "open",
+   "en": "Ho Hsin-chun",
+   "slug": "taichung-mayor-election-winner-20260813125857400"
+  },
+  {
+   "id": "2026-12-27-elect_fav-103",
+   "made": "2026-12-27",
+   "rule": "elect_fav",
+   "subject": "台南",
+   "text": "台南市長：陳亭妃 當選",
+   "prob": 1.0,
+   "due": "2026-11-29",
+   "status": "open",
+   "en": "Chen Ting-fei",
+   "slug": "tainan-mayor-election-winner-20260813125857500"
+  },
+  {
+   "id": "2026-12-27-elect_fav-104",
+   "made": "2026-12-27",
+   "rule": "elect_fav",
+   "subject": "高雄",
+   "text": "高雄市長：賴瑞隆 當選",
+   "prob": 1.0,
+   "due": "2026-11-29",
+   "status": "open",
+   "en": "Lai Jui-lung",
+   "slug": "kaohsiung-mayor-election-winner-20260813125857600"
   },
   {
    "id": "2026-10-11-wiki_up-0",
@@ -456,6 +516,17 @@
    "rev": "r2"
   },
   {
+   "id": "2026-12-27-veg_revert-99",
+   "made": "2026-12-27",
+   "rule": "veg_revert",
+   "subject": "高麗菜",
+   "text": "高麗菜（26.5 元）兩週後會比現在便宜",
+   "prob": 0.6,
+   "due": "2027-01-03",
+   "status": "open",
+   "base": 26.5
+  },
+  {
    "id": "2026-10-16-credit_wide-37",
    "made": "2026-10-16",
    "rule": "credit_wide",
@@ -577,77 +648,6 @@
    "op": ">",
    "target": -3,
    "rev": "r2"
-  },
-  {
-   "id": "2026-10-17-thesis-53",
-   "made": "2026-10-17",
-   "rule": "thesis",
-   "subject": "g2",
-   "text": "【中國內需弱】2027 年 3 月台灣對中港非機電出口近 3 月年增仍低於 5%",
-   "prob": 0.6,
-   "due": "2027-03-01",
-   "status": "open",
-   "metric": "cn_nonee",
-   "op": "<",
-   "target": 5,
-   "rev": "r2"
-  },
-  {
-   "id": "2026-10-17-thesis-38",
-   "made": "2026-10-17",
-   "rule": "thesis",
-   "subject": "t1",
-   "text": "【AI 資本支出到 2027 上半年不收手】雲端五大 2027 年第 1 季資本支出年增仍高於 20%",
-   "prob": 0.65,
-   "due": "2027-03-31",
-   "status": "open",
-   "metric": "ai_capex_yoy",
-   "op": ">",
-   "target": 20,
-   "rev": "r2"
-  },
-  {
-   "id": "2026-11-08-wiki_abroad-64",
-   "made": "2026-11-08",
-   "rule": "wiki_abroad",
-   "subject": "古著",
-   "text": "「古著」國外先熱，台灣到 2027/04 也會轉熱",
-   "prob": 0.54,
-   "due": "2027-04",
-   "status": "open"
-  },
-  {
-   "id": "2026-10-11-chain_gap-25",
-   "made": "2026-10-11",
-   "rule": "chain_gap",
-   "subject": "毛孩",
-   "text": "「毛孩」相關新店到 2027/04 年增高於現在（-11%），供給會跟上",
-   "prob": 0.5,
-   "due": "2027-04-11",
-   "status": "open",
-   "base": -11
-  },
-  {
-   "id": "2026-10-11-chain_gap-26",
-   "made": "2026-10-11",
-   "rule": "chain_gap",
-   "subject": "睡眠",
-   "text": "「睡眠」相關新店到 2027/04 年增高於現在（-13%），供給會跟上",
-   "prob": 0.5,
-   "due": "2027-04-11",
-   "status": "open",
-   "base": -13
-  },
-  {
-   "id": "2026-10-11-chain_gap-27",
-   "made": "2026-10-11",
-   "rule": "chain_gap",
-   "subject": "老屋翻新",
-   "text": "「老屋翻新」相關新店到 2027/04 年增高於現在（-6%），供給會跟上",
-   "prob": 0.5,
-   "due": "2027-04-11",
-   "status": "open",
-   "base": -6
   }
  ],
  "recent": [
@@ -815,10 +815,10 @@
    "resolved": "2026-12-13"
   }
  ],
- "n_open": 58,
+ "n_open": 64,
  "n_done": 41,
  "n_hit": 32,
- "gen_at": "2026-12-20",
+ "gen_at": "2026-12-27",
  "bt_at": "2026-12-21",
- "updatedAt": "2026-12-26T15:51:19Z"
+ "updatedAt": "2026-12-26T16:09:49Z"
 }
