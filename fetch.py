@@ -12928,6 +12928,171 @@ def p_insure():
     out["src"] = "壽險公會壽險業業績統計（每月）、保發中心開放資料 I171／I26／K01、保發中心統計年報 6-1、證交所月營收"
     return out
 
+# ---------- 台海徵候（12/27 Vin 核准）：把互不相干的公開訊號放在一起看，同時異常才算數 ----------
+# 門檻 12/27 定下來就不改；之後每次實際發生演習，回頭記錄提前多久、有沒有漏報。
+WATCH_CACHE = DATA / "twwatch_cache.json"
+WATCH_NEAR = re.compile(r"TAIWAN|EAST CHINA SEA|LUZON STRAIT|BASHI|FORMOSA|YONAGUNI|MIYAKO|SAKISHIMA|PRATAS|PENGHU|FUJIAN|ZHEJIANG", re.I)
+WATCH_PM = re.compile(r"invade Taiwan|blockade[s]? Taiwan|Taiwan military clash", re.I)
+
+
+def p_twwatch():
+    c = {}
+    try:
+        c = json.loads(WATCH_CACHE.read_text("utf-8"))
+    except Exception:  # noqa: BLE001
+        pass
+    seen = c.setdefault("seen", {})      # 第一次看到某則公告的時間（用來算「48 小時內新增」）
+    first_run = not seen
+    now_ts, today = time.time(), NOW.astimezone(TPE).strftime("%Y-%m-%d")
+    sig, major, errs = [], [], []
+
+    def mark(k):
+        if k not in seen:
+            seen[k] = 0 if first_run else now_ts      # 第一輪看到的都當舊的，不算新增
+        return now_ts - seen[k] < 48 * 3600
+
+    def S(sid, name, value, base, abn, note, items=None, src=""):
+        sig.append({"id": sid, "name": name, "value": value, "base": base, "abn": bool(abn), "note": note, "items": (items or [])[:5], "src": src})
+
+    # 1) 國防部每日共機（本輪 plaact）：超過 30 天平均 2 倍且至少 20 架次（跟 Slack 第 4 條同一個門檻）
+    try:
+        pl = RESULTS.get("plaact") or load_prev("plaact") or {}
+        L, a30 = pl.get("latest") or {}, (pl.get("avg30") or {}).get("air") or 0
+        if L.get("air") is not None:
+            S("pla", "共機架次", L["air"], round(a30, 1), L["air"] >= 20 and L["air"] > 2 * a30, f"{L.get('date', '')[5:]} 公布 · 共艦 {L.get('ship', 0)}、越中線 {L.get('cross', 0)}", src="國防部")
+    except Exception as e:  # noqa: BLE001
+        errs.append("共機: " + safe_err(e))
+    # 2) 日本統合幕僚監部：跟中國有關的公告，近 7 天則數 vs 前 28 天的每週平均；超過 2 倍且至少 6 則
+    try:
+        h = get("https://www.mod.go.jp/js/press/index.html", timeout=40).content.decode("utf-8", "replace")
+        rows = [(d, re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", t)).strip()) for d, t in
+                re.findall(r'<time datetime="(\d{4}-\d\d-\d\d)">.*?<h5>(.*?)</h5>', h, re.S)]
+        cn = [(d, t) for d, t in rows if "中国" in t]
+        if not rows:
+            raise RuntimeError("讀不到清單")
+        d7, d35 = (NOW - timedelta(days=7)).strftime("%Y-%m-%d"), (NOW - timedelta(days=35)).strftime("%Y-%m-%d")
+        n7 = sum(1 for d, _ in cn if d > d7)
+        wk = sum(1 for d, _ in cn if d35 < d <= d7) / 4
+        hist_put("twwatch", "jso_cn7", today, n7)
+        S("jso", "日本通報中國軍機艦", n7, round(wk, 1), n7 >= 6 and n7 > 2 * wk, "近 7 天則數 · 對照前 4 週每週平均",
+          [{"d": d[5:], "t": t} for d, t in sorted(cn, reverse=True)[:5]], "日本統合幕僚監部")
+    except Exception as e:  # noqa: BLE001
+        errs.append("日本統幕: " + safe_err(e))
+    # 3) 中國海警公告：標題提到台灣（金門常態巡查不算），48 小時內新增就算異常
+    try:
+        h = get("https://www.ccg.gov.cn/wqzf/", timeout=40).content.decode("utf-8", "replace")
+        rows = [(re.sub(r"\s+", "", t), d) for t, d in re.findall(r'<p class="title">\s*<a[^>]*>(.*?)</a>\s*</p>\s*<p class="time">\s*([\d-]+)', h, re.S)]
+        if not rows:
+            raise RuntimeError("讀不到清單")
+        tw = [(t, d) for t, d in rows if re.search(r"台湾|台岛|澎湖|马祖|东引|乌坵", t) and not re.fullmatch(r".*金门附近海域.*常态执法巡查", t)]
+        new = [(t, d) for t, d in tw if mark("ccg:" + t + d)]
+        S("ccg", "中國海警點名台灣", len(new), 0, len(new) >= 1, f"48 小時內新公告 · 清單裡共 {len(tw)} 則提到台灣（金門常態巡查不算）",
+          [{"d": d[5:], "t": t} for t, d in (new or tw)[:5]], "中國海警局")
+    except Exception as e:  # noqa: BLE001
+        errs.append("海警: " + safe_err(e))
+    # 4) 航行警告（日本海上保安廳 NAVAREA XI，西太平洋）：演習類、地點在台灣周邊，48 小時內新增 3 則以上
+    try:
+        r = requests.post("https://www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/warnings.cgi", data=f"YEAR={NOW.year}&TYPE=NAVAREA11&LANG=EG",
+                          headers={"User-Agent": UA, "Content-Type": "application/x-www-form-urlencoded"}, timeout=40)
+        ms = [dict(re.findall(r"<(categoly|number|tana|title)>([^<]*)</\1>", m)) for m in re.findall(r"<Member>(.*?)</Member>", r.text, re.S)]
+        if r.status_code != 200 or "<" not in r.text:
+            raise RuntimeError(f"HTTP {r.status_code}")
+        ex = [m for m in ms if m.get("categoly") == "Exercises"]
+        near = [m for m in ex if WATCH_NEAR.search(m.get("title", ""))]
+        new = [m for m in near if mark("nav:" + m.get("tana", ""))]
+        hist_put("twwatch", "nav_near", today, len(near))
+        S("nav", "台灣周邊演習航行警告", len(near), None, len(new) >= 3, f"生效中 · 48 小時內新增 {len(new)} 則 · 西太平洋演習類共 {len(ex)} 則",
+          [{"d": "NO." + m.get("number", ""), "t": m.get("title", "")[:70]} for m in (new or near or ex)[:5]], "日本海上保安廳 NAVAREA XI")
+    except Exception as e:  # noqa: BLE001
+        errs.append("航行警告: " + safe_err(e))
+    # 5) 預測市場（Polymarket）：入侵、封鎖、軍事衝突題目，任一題比 24 小時前高 3 個百分點以上
+    try:
+        ev = gjson("https://gamma-api.polymarket.com/events?closed=false&limit=50&tag_slug=taiwan", timeout=40)
+        ms, pmh = [], c.setdefault("pm", {})
+        for e in ev:
+            for m in e.get("markets") or []:
+                q = m.get("question") or ""
+                if m.get("closed") or not WATCH_PM.search(q + " " + (e.get("title") or "")):
+                    continue
+                pr = num(json.loads(m.get("outcomePrices") or "[]")[0]) if m.get("outcomePrices") else None
+                if pr is None:
+                    continue
+                k, v = m.get("slug") or q, round(pr * 100, 2)
+                h_ = [x for x in pmh.get(k, []) if now_ts - x[0] < 3 * 86400]
+                old = max((x for x in h_ if now_ts - x[0] >= 20 * 3600), key=lambda x: x[0], default=[0, None])[1] if h_ else None   # 至少 20 小時前、最近的一筆
+                if not h_ or now_ts - h_[-1][0] >= 3000:
+                    h_.append([round(now_ts), v])
+                pmh[k] = h_
+                ms.append({"q": q, "p": v, "chg": None if old is None else round(v - old, 2), "vol": round(num(m.get("volume")) or 0), "end": (m.get("endDate") or "")[:10]})
+        if not ms:
+            raise RuntimeError("找不到題目")
+        ms.sort(key=lambda x: -x["p"])
+        top = ms[0]
+        up = max((x["chg"] for x in ms if x["chg"] is not None), default=None)
+        hist_put("twwatch", "pm_max", today, top["p"])
+        S("pm", "預測市場", top["p"], None, up is not None and up >= 3, "最高的一題（%）" + ("" if up is None else f" · 24 小時最大升幅 {up:+.1f} 點"),
+          [{"d": f"{x['p']:.1f}%", "t": x["q"] + (f"（{x['chg']:+.1f}）" if x["chg"] else "")} for x in ms[:5]], "Polymarket")
+    except Exception as e:  # noqa: BLE001
+        errs.append("預測市場: " + safe_err(e))
+    # 6) 台灣對外網路（IODA 的 BGP 路由數）：最新值低於 24 小時中位數的 90%
+    try:
+        t1 = int(now_ts)
+        j = gjson(f"https://api.ioda.inetintel.cc.gatech.edu/v2/signals/raw/country/TW?from={t1 - 86400}&until={t1}&datasource=bgp", timeout=40)
+        vals = [v for g in j.get("data") or [] for s_ in g if s_.get("datasource") == "bgp" for v in (s_.get("values") or []) if v is not None]
+        if len(vals) < 20:
+            raise RuntimeError("資料點不足")
+        med, last = sorted(vals)[len(vals) // 2], vals[-1]
+        S("net", "台灣對外網路", round(last / med * 100, 1) if med else None, 100, med and last < 0.9 * med, "可見路由數相對 24 小時中位數（%）", src="IODA")
+    except Exception as e:  # noqa: BLE001
+        errs.append("網路: " + safe_err(e))
+
+    # 重大層：四國對台旅遊警示。平常都在最低級；只要有一國調高就算
+    def M(cc, name, level, text, date, abn):
+        major.append({"cc": cc, "name": name, "level": level, "text": text, "date": date, "abn": bool(abn)})
+    try:
+        x = get("https://travel.state.gov/_res/rss/TAsTWs.xml", timeout=40).text
+        m = re.search(r"<title>\s*Taiwan\s*-\s*Level (\d):\s*([^<]*)</title>.*?<pubDate>([^<]*)</pubDate>", x, re.S)
+        if not m:
+            raise RuntimeError("找不到台灣")
+        M("US", "美國", int(m.group(1)), f"第 {m.group(1)} 級（共 4 級）", m.group(3).strip()[5:], int(m.group(1)) >= 2)
+    except Exception as e:  # noqa: BLE001
+        errs.append("美國警示: " + safe_err(e))
+    try:
+        u = gjson("https://www.gov.uk/api/content/foreign-travel-advice/taiwan", timeout=40)
+        al = (u.get("details") or {}).get("alert_status") or []
+        M("UK", "英國", len(al), "建議避免前往" if al else "沒有警示", (u.get("public_updated_at") or "")[:10], bool(al))
+    except Exception as e:  # noqa: BLE001
+        errs.append("英國警示: " + safe_err(e))
+    try:
+        x = get("https://www.ezairyu.mofa.go.jp/opendata/country/0886A.xml", timeout=60).content[:20000].decode("utf-8", "replace")
+        lv = [int(v) for v in re.findall(r"<riskLevel\d>(\d)</riskLevel\d>", x)]
+        if len(lv) < 4:
+            raise RuntimeError("讀不到等級")
+        top = max((i for i, v in zip((4, 3, 2, 1), lv) if v), default=0)
+        M("JP", "日本", top, f"危險等級 {top}" if top else "沒有危險情報", (re.search(r'lastModified="([\d/]+)', x) or [0, ""])[1], top >= 1)
+    except Exception as e:  # noqa: BLE001
+        errs.append("日本警示: " + safe_err(e))
+    try:
+        t = (gjson("https://data.international.gc.ca/travel-voyage/index-alpha-eng.json", timeout=60).get("data") or {}).get("TW") or {}
+        st = int(t.get("advisory-state") or 0)
+        M("CA", "加拿大", st, ["正常防範", "高度謹慎", "避免非必要旅行", "避免所有旅行"][min(st, 3)], ((t.get("date-published") or {}).get("date") or "")[:10],
+          st >= 1 or t.get("has-advisory-warning") or t.get("has-regional-advisory"))
+    except Exception as e:  # noqa: BLE001
+        errs.append("加拿大警示: " + safe_err(e))
+
+    if not sig and not major:
+        raise RuntimeError("; ".join(errs)[:300])
+    for k in [k for k, v in seen.items() if v and now_ts - v > 30 * 86400]:
+        seen.pop(k, None)
+    write_json(WATCH_CACHE, c)
+    n_abn, n_major = sum(1 for x in sig if x["abn"]), sum(1 for x in major if x["abn"])
+    level = "red" if n_major or n_abn >= 3 else "yellow" if n_abn >= 1 else "green"
+    hist_put("twwatch", "n_abn", today, n_abn)
+    return {"level": level, "n_abn": n_abn, "n_sig": len(sig), "n_major": n_major, "signals": sig, "major": major, "errs": errs,
+            "series": [v for _, v in (HISTORY.get("twwatch", {}).get("n_abn") or [])][-60:],
+            "rule": "日常訊號同時 3 項異常，或任一國調高對台旅遊警示，才發警報。門檻 2026/12/27 定案，不事後調整。",
+            "src": "國防部、日本統合幕僚監部、中國海警局、日本海上保安廳、Polymarket、IODA；美、英、日、加外交部門"}
+
 # ---------- 企業壓力：退票（央行）＋ 減班休息（勞動部每月兩次公布；官方沒有結構化資料，從新聞標題抽數字） ----------
 def p_stress():
     errs, out = [], {}
@@ -14241,6 +14406,7 @@ run("news", p_news, keep_if_fresh_hours=0.25)
 run("worldnews", p_worldnews, keep_if_fresh_hours=1)
 run("plaact", p_plaact, keep_if_fresh_hours=1)  # 台海：國防部每天早上公布前一天 06 時到今天 06 時
 run("cables", p_cables, keep_if_fresh_hours=6)
+run("twwatch", p_twwatch, keep_if_fresh_hours=1)  # 台海徵候：六個日常訊號＋四國旅遊警示，每小時；要在 plaact 後面
 run("gap", p_gap, keep_if_fresh_hours=3)  # 台灣還沒報：三小時一次（每次新進來的才判讀，台灣報導數一天查一次）  # 海纜：路線一週更新一次，受損新聞每 6 小時
 run("gtop", p_gtop, keep_if_fresh_hours=0.5)  # Google 焦點新聞：半小時一次
 run("social", p_social, keep_if_fresh_hours=0.5)
@@ -14582,6 +14748,11 @@ def notify():
         if re.search(r"颱風", str(a.get("cat") or "") + str(a.get("text") or "")[:20]) and re.search(r"警報", str(a.get("text") or "") + str(a.get("cat") or "")):
             cand.append((f"ty:{a.get('id')}", False, f"{a.get('cat') or '颱風警報'}", f"{str(a.get('text') or '')[:160]}\n{link('天氣')}"))
             break
+    # 17. 台海徵候：日常訊號同時 3 項異常，或任一國調高對台旅遊警示
+    tw = R("twwatch")
+    if tw.get("level") == "red":
+        ab = [x["name"] for x in tw.get("signals") or [] if x.get("abn")] + [x["name"] + "調高對台旅遊警示" for x in tw.get("major") or [] if x.get("abn")]
+        cand.append((f"twwatch:{today}:{len(ab)}", True, f"台海徵候：{len(ab)} 項同時異常", "、".join(ab) + "。這是公開訊號的交叉比對，不是官方判斷。 " + link("台海徵候")))
     # 4. 台海：共機超過近 30 天平均 2 倍，而且至少 20 架次；或國防部發布演習、聯合戰備警巡
     pl = R("plaact")
     L, a30 = pl.get("latest") or {}, (pl.get("avg30") or {}).get("air") or 0

@@ -3,7 +3,7 @@
 > 給接手的 Claude：這份是完整交接，開工前從頭讀一次。
 > - 這個 repo 是**公開**的：不要寫進任何客戶名、私人資料、金鑰值。
 > - 私人背景（決策紀錄、客戶雷達位置、排程）在 Vin 的記憶檔 `/areas/personal-intel-terminal.md`，不在這裡。
-> - 最後更新：2026-12-23。
+> - 最後更新：2026-12-27。
 
 ---
 
@@ -166,6 +166,7 @@ Claude 端（不在 repo）：情報站晨間判讀排程、客戶雷達私人 a
 14. 主論點的推翻條件觸發
 15. 美債 10 年單日 ±15 個基點（財政部收盤值）
 16. 美債 10 減 2 年、10 減 3 個月轉正或倒掛（翻轉前要連 6 個交易日在另一邊，避免在 0 附近來回洗）
+17. 台海徵候：日常訊號同時 3 項異常，或任一國調高對台旅遊警示
 
 ---
 
@@ -182,7 +183,7 @@ Claude 端（不在 repo）：情報站晨間判讀排程、客戶雷達私人 a
 | 走向 | `weekly`（weekly.py） · `chain` 主題鏈 · `ledger` 預測帳本 · `voice` 趨勢雷達 · `wiki` · `tech2` · `gap` 台灣還沒報 · `migration` · `births` · 地圖工具（圈地報告、住哪裡） |
 | 訊號 | `news`＋watch 關注領域 · `tenders`／`awards`／`tendermap` · `design` · `radar` 公司雷達 · `brands`／`taxreg` 新品牌 · `uspolicy` · `ossuse` · `clinics` · `aesthetic` 醫美 · `grants` · `crowd` · `aiwire` · `devpulse` · `tech` · `oss` · `lyst` · `media` · `think` · `corp` · `policy` · `ipr` · `secwords` |
 | 輿情 | `wind` 消費風向（說 vs 做四格） · `pop` · `appstore` App 排行 · `gtop` 焦點新聞 · `worldnews` · `townnews` 鄉鎮新聞 · `youtube` · `attention` · `mood` 台灣情緒（Gemini 判讀 PTT、Cofacts、Mobile01、Bluesky） · `cofacts` · `polls` 民調 · `forums` Mobile01 · `ptt` · `social` Bluesky · `trends` |
-| 台灣現場 | `geo`＋`mapfeed` 全台現場地圖 · `elect` 五都選戰 · `tw_pulse` · `roads` · `metro` · `weather`／`radar_wx`／`lightning`／`typhoon` · `alerts`（含停班停課） · `localnews` · `quake` · `power` · `airport`／`flights` · `plaact` 台海 · `cables` 海纜 · `pressure` 氣壓圖 · `cctv`（四都） · `oil` |
+| 台灣現場 | `twwatch` 台海徵候 · `geo`＋`mapfeed` 全台現場地圖 · `elect` 五都選戰 · `tw_pulse` · `roads` · `metro` · `weather`／`radar_wx`／`lightning`／`typhoon` · `alerts`（含停班停課） · `localnews` · `quake` · `power` · `airport`／`flights` · `plaact` 台海 · `cables` 海纜 · `pressure` 氣壓圖 · `cctv`（四都） · `oil` |
 | 資料庫 | BigQuery：授權、全文搜尋、時光機、走勢（`vault_push` 寫入）· `relay_stats` 雲端用量（p-cloud） |
 
 其他系統用的 run key：`villages`、`geocode`、`relay_stats`、`etfholders`、`attention`、`culture`（3D 地圖藝文點位）、`wiki`、`chain`。
@@ -308,6 +309,7 @@ RI=999999 STEPS="wait|15000;js|(__story.openAt('總經','內需產業'),1);wait|
 | ⏳ 待驗證 | **消費風向 `wind`（11/3 上線，Vin 核准 C）**：做＝`_wind_do()` 從 appstore（新進、爬升 ≥10 名、前 3 名）、pop（Spotify 上榜 ≤10 天或升 ≥5、KKBOX 新進或升 ≥3、Netflix 上榜 ≤2 週）、attention 票房前 6、trends、YouTube 7 天內上架的熱門挑候選，w＝行為強度；說＝`_wind_talk()` 的 PTT、Mobile01、LINE TODAY、焦點新聞、時尚媒體標題。Gemini（1 次）把同一件事歸成話題並排除政治、社會案件、比賽結果、常駐大 App；每個話題再查 Google 新聞 `when:14d` 算近 7 天 vs 前 7 天。x＝log10(新聞+1)/2＋標題提及每則 0.1（上限 0.4）；y＝最強排行 w＋多一個來源 0.12。四格：hit 真流行（x≥.5、y≥.5）、quiet 安靜成長（y≥.5、x<.5 且近 7 天有 3 天以上）、new 剛冒出來（同上但未滿 3 天）、hype 只有聲量（x≥.5、不在任何榜上，只限有排行可對照的影視／音樂／App／遊戲）、talk 有在講但沒有榜可對照（實體商品、飲食、生活習慣沒有銷售榜，不能說是炒作）；只在榜上沒在爬的（`_wind_onchart`）標 `static`，有人講算 hit、沒人講算 low。每 6 小時。終端機 `p-wind`（輿情第一段）、3D 輿情「消費風向」chip。待驗證：Gemini 歸類的品質、門檻 0.5 合不合理（新聞 10 篇≈0.52）、連 3 天的安靜成長在 11/6 後才會出現。社群（11/3 試跑後定案）：Threads 最新搜尋算每天篇數（用收集到的貼文跨幾小時換算、只算含全部關鍵字的貼文）、Dcard 搜尋（sort=created、要含全部關鍵字）算 7 天篇數、Dcard 3 板熱門與 IG 探索頁歸納成 `hot` 話題；`browser_batch` 整批 50 秒上限；Dcard 連續約 12 頁會跳 Cloudflare 驗證，所以最多 5 個話題＋3 個板、每頁等 8 秒、遇到驗證當天停。11/3 兩次排程都抓得到但推不上 GitHub：綁電腦的排程沒有 repo 設定、沒有 add_repo，git 403；所以 11/5 改成 Drive 中轉（檔案只分享給服務帳號，需要 GCP 專案開 Drive API）；11/3 第一份是對話內手動推的；IG 搜尋與 hashtag 沒有日期與數量，不用；Reels 不讀。`p_wind` 社群分數＝0.15×log10(Threads+1)＋0.15×log10(Dcard+1)，跟標題提及合計最多 0.4；`hot` 進 Gemini 的討論素材。兩天沒更新就不用。話題名稱會隨 Gemini 重新歸類變動，所以社群排程查過的名稱放在「沿用名稱」清單最前面，對應時用 `_wind_soc_match()`（去大小寫、標點後完全相同或互相包含，每筆只用一次）。11/5 Drive 中轉全線驗證通過。Claude 排程每天 21:52（需要 Vin 電腦開著、桌面 app 開著）。IG 副帳號由 Vin 在手機追蹤 Claude 列的台灣大眾帳號名單養探索頁。中央大學消費者信心指數要探測，拿來回測 `mood` |
 | ⏳ 待驗證 | **保險流向 `insure`（11/11 上線，Vin 核准）**：終端機 `p-insure`（總經「保險」段）。人在買什麼：壽險公會「壽險業業績統計」PDF（`?catg_id=10` 找連結，每月 20 號左右公布 1 月到上月累計；`pypdf` 讀，同網址就沿用）——新保單（初年度）傳統／投資型、各險別、通路、含非保險合約的投資型年金；保發中心開放資料 I171 壽險資金運用（月）、I26 地震險投保率（月）。把風險分給誰：保發中心統計年報 6-1（`information1/000006.html` 找 xlsx，每年 7 月；總表各險種、本國／外商各公司的分出比＝再保費支出÷（簽單＋再保費收入））、K01 在台註冊專業再保收入（年）、中再保 2851 月營收。流向海外是估算：產險分出 − 專業再保收的產險部分 − 產險公司自己收的再保費（114 年約 66%）。歷史在 `history.json` 的 `insure` 群組；單月＝累計相減，要累積幾個月才有。各公司**再保人名單**只在各公司官網，不接（名單幾乎不變）。保險業公開資訊觀測站只開放台灣 IP（11/11 用台灣抓取站確認）：季指標只有自留保費變動率、沒有自留率，業務概況跟 6-1 相同，所以不接。11/12 月報那段已出現。11/13 修：有任一段失敗 1 小時後重試、月報自我驗算（傳統＋投資＝小計）、流向海外標成下限、中再保拿掉累計年增（IFRS 17）且換月沒申報時沿用、國外投資年底值另存 `funds.years`、`pypdf` 鎖版本；t13 證據加壽險資金股票占比（比去年底 ±1 點）與新保單投資型占比（≥30／≤15）。**11/13 探測到可接的月資料（都是保發中心開放資料 `CSV_EXPORT?TableID=`，GitHub 讀得到，約晚 2–3 個月）**：I08 產險保費按險種（火、海、車、航空、工程、責任、傷害、健康）、I09 產險賠款按險種、I10／I11 人身保險保費與給付按險別、I14 保險業資產負債（含壽險業主權益）、I24 強制車險（承保車數、賠款率）、I27 地震險特別準備、I161 產險資金運用；年資料：I13 保單繼續率、I15_1 損益、年報 7-2 給付表（各公司解約金）。沒有：解約與保單貸款的月資料；金管會「保險業損益、淨值、兌換損益、避險損益與外匯價格變動準備金」月新聞稿只列到 114 年 12 月，115 年起沒看到（未確認是停發還是改名）；債券 ETF 規模在投信投顧公會是 ASP.NET 表單、還沒試送出；櫃買 `bond_ISSBD10_data`／`tpex_international_bond_issue_org` 有國際債逐檔發行資料。要不要接、預先登記規則，等 Vin 決定 |
 | ⏳ 待驗證 | **美股類股預估本益比（12/23 上線，Vin 核准）**：併在 `sectors`（美股板塊）面板，`_sector_pe()` 自己快取 12 小時（`data/sector_pe_cache.json`）。主資料：道富 SPDR 類股 ETF 頁面的「Price/Earnings Ratio FY1」（`sectorspdrs.com/mainfund/{代號}`，SPY 用 ssga.com 基金頁；GitHub 讀得到，每天更新）。對照：FactSet 每週五 Earnings Insight PDF（`EarningsInsight_MMDDYY.pdf`）只取大盤未來 12 個月本益比與 5 年、10 年均值——類股數字印在圖片裡讀不到，文字只點名最高最低幾類且 pypdf 會把數字拆開，所以不取。兩者算法不同（FY1 vs 未來 12 個月），數字不會一樣。歷史在 `history.json` 的 `sector_pe` 群組（各 ETF 代號、`factset_spx`）。Yahoo quote API 對 GitHub 回 429，不用。還沒做：接成 t1 的證據（等 Vin 決定） |
+| ⏳ 待驗證 | **台海徵候 `twwatch`（12/27 上線，Vin 核准）**：終端機 `p-twwatch`（台灣現場「國安與基礎設施」段第一個），每小時。想法：互不相干的公開訊號同時異常才算數。**門檻 12/27 定案不改**，之後每次實際演習回頭記錄提前多久、有沒有漏報。日常層 6 項：①共機（吃 `plaact`，≥20 架次且 >30 天均值 2 倍）②日本統合幕僚監部公告標題含「中国」的近 7 天則數（≥6 且 >前 4 週每週平均 2 倍；`mod.go.jp/js/press/index.html`）③中國海警公告點名台灣（金門常態巡查不算），48 小時內新增 ≥1（`ccg.gov.cn/wqzf/`）④日本海上保安廳 NAVAREA XI 航行警告：演習類且地點在台灣周邊，48 小時內新增 ≥3（POST `www1.kaiho.mlit.go.jp/TUHO/keiho/cgi/warnings.cgi`，`YEAR=…&TYPE=NAVAREA11&LANG=EG`，回 XML）⑤Polymarket 入侵／封鎖／軍事衝突題目，任一題 24 小時升 ≥3 個百分點（`gamma-api.polymarket.com/events?tag_slug=taiwan`）⑥IODA 台灣 BGP 路由數 <24 小時中位數 90%。重大層：美（RSS `TAsTWs.xml`，≥2 級）、英（gov.uk content API `alert_status`）、日（外務省開放資料 `0886A.xml` 危險等級 ≥1）、加（`index-alpha-eng.json` 的 TW）對台旅遊警示。紅燈＝日常 3 項同時異常或重大層任一 → Slack 第 17 條。「48 小時內新增」靠 `data/twwatch_cache.json` 記第一次看到的時間，第一輪看到的都當舊的。歷史在 `history.json` 的 `twwatch` 群組。12/27 探測被擋、不接：中國海事局航行警告（總局與閩浙粵分局）、美國 FAA 飛航公告查詢、美國 NGA 航行警告（503）、澳洲 Smartraveller、美國在台協會安全通知、USNI 航艦位置、菲律賓海巡。讀得到但還沒接：美國 DSCA 軍售通知 RSS（`ContentType=1&Site=1509`）、國台辦發言、中國國防部（清單另外載入）、gpsjam 衛星定位干擾（要先算基準）。還沒試：交通部航港局與民航局轉發的航行警告、飛航公告（要用台灣抓取站）。已知限制：中方自己劃的演習區不一定會進 NAVAREA XI；無預警演習任何公開來源都只能提前幾小時 |
 | ⚠️ 已知 | Netflix 台灣週榜 `pop.netflix.week` 11/2 還停在 10/18 那週，比預期晚一週，待查是 Netflix 晚發還是抓取問題 |
 | ⏳ 待驗證 | 3D 卡片隨資料更新重畫（`refresh_patch.py`）還沒實測 |
 | ✅ 已驗證 | 停班停課 22 縣市全部抓到（每個地區第一列少一格的問題）；雨量沒下雨的縣市記 0 |
