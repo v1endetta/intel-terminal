@@ -75,6 +75,12 @@
  ],
  "intl": [
   {
+   "source": "BBC",
+   "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+   "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-26T23:03:13Z"
+  },
+  {
    "source": "Guardian",
    "title": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
    "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
@@ -98,12 +104,6 @@
    "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian offic",
    "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-26T19:03:59Z"
-  },
-  {
-   "source": "BBC",
-   "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-   "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-26T18:27:47Z"
   },
   {
    "source": "BBC",
@@ -290,10 +290,10 @@
    "daily7": [
     15,
     49,
-    46,
-    34,
+    48,
+    35,
     15,
-    11,
+    10,
     2
    ],
    "days7": [
@@ -535,10 +535,10 @@
      "kw": "資安 新創 OR 資安 募資 OR 資安 併購"
     },
     {
-     "source": "The Next Web",
-     "title": "Rogers tells customers 'never click on suspicious links' after breach",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQmFnTUFRcjU2UU5EVE5BeXk0TEJudUV0ckF1bExrWjFsOEFUenJqXzctaG1LUEpQUDRHa0pITzI0ZjJEVTZiUUU4aUs3dkZsd1lISDBvQUtkXy11cTNWWGdmeUNza0lId0NLLXkyVHB1Z1NKRTB1TUJZRW81WV9iSg?oc=5",
-     "at": "2026-12-26T18:13:37Z",
+     "source": "CBC",
+     "title": "Rogers warns customer data may have been accessed in cybersecurity incident",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxV3ZDVkFZRlVORGRaaHlqVzJyWkpodjRmNm9zdE9kZ0tUNll3TlRyYVoyV2E2MFNmaGlENDBxWUprX1ppV3RPajlnTDVCdXdaalpZSXJXUmNwWVZhdGtMay1Id3RhcGpWMHNIVWxDMGt5ZTZu?oc=5",
+     "at": "2026-12-26T22:40:23Z",
      "kw": "en:cybersecurity breach OR ransomware OR \"zero-day\""
     }
    ],
@@ -546,10 +546,10 @@
     6,
     6,
     12,
-    39,
+    38,
     37,
-    84,
-    33
+    82,
+    34
    ],
    "days7": [
     "2026-12-21",
@@ -648,8 +648,8 @@
     10,
     12,
     15,
-    14,
-    33,
+    13,
+    34,
     34,
     1
    ],
@@ -666,8 +666,8 @@
  ],
  "signals": {
   "gdelt": {
-   "vol": 2.617,
-   "vol_ratio": 1.47,
+   "vol": 1.474,
+   "vol_ratio": 0.72,
    "tone": 1.59,
    "tone_at": "2026-12-26T20:36:20Z",
    "spark": [
@@ -684,9 +684,9 @@
     1.678,
     1.832,
     2.617,
-    2.617
+    1.474
    ],
-   "at": "2026-12-26T20:36:20Z"
+   "at": "2026-12-26T23:19:38Z"
   },
   "wiki": {
    "zh": [
@@ -762,21 +762,6 @@
     "hot": true
    },
    {
-    "term": "國防",
-    "n": 3,
-    "src": 3,
-    "sources": [
-     "PTT",
-     "中央社",
-     "公視新聞"
-    ],
-    "sample": {
-     "title": "國防部精進中共軍事部署預警　研議AI輔助情資分析",
-     "url": "https://www.cna.com.tw/news/aipl/202612260149.aspx"
-    },
-    "hot": true
-   },
-   {
     "term": "網攻",
     "n": 3,
     "src": 3,
@@ -800,8 +785,8 @@
      "Guardian"
     ],
     "sample": {
-     "title": "Crowd crush kills 21 people waiting for food and Christmas g",
-     "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
+     "title": "Beirut suspends all flights as protests block roads again af",
+     "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
     },
     "hot": false
    },
@@ -871,8 +856,8 @@
      "Guardian"
     ],
     "sample": {
-     "title": "Israel hits ‘military target’ near Beirut in worst breach of",
-     "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
+     "title": "Beirut suspends all flights as protests block roads again af",
+     "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
     },
     "hot": false
    },
@@ -885,15 +870,27 @@
      "The Next Web"
     ],
     "sample": {
-     "title": "Rogers tells customers 'never click on suspicious links' aft",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQmFnTUFRcjU2UU5EVE5BeXk0TEJudUV0ckF1bExrWjFsOEFUenJqXzctaG1LUEpQUDRHa0pITzI0ZjJEVTZiUUU4aUs3dkZsd1lISDBvQUtkXy11cTNWWGdmeUNza0lId0NLLXkyVHB1Z1NKRTB1TUJZRW81WV9iSg?oc=5"
+     "title": "Rogers warns customer data may have been accessed in cyberse",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxV3ZDVkFZRlVORGRaaHlqVzJyWkpodjRmNm9zdE9kZ0tUNll3TlRyYVoyV2E2MFNmaGlENDBxWUprX1ppV3RPajlnTDVCdXdaalpZSXJXUmNwWVZhdGtMay1Id3RhcGpWMHNIVWxDMGt5ZTZu?oc=5"
+    },
+    "hot": false
+   },
+   {
+    "term": "半導體",
+    "n": 2,
+    "src": 2,
+    "sources": [
+     "PTT",
+     "中央社"
+    ],
+    "sample": {
+     "title": "捷克學者：半導體為台捷關係支柱  看好技術人才合作",
+     "url": "https://www.cna.com.tw/news/aopl/202612260156.aspx"
     },
     "hot": false
    }
   ]
  },
- "errs": [
-  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
- ],
- "updatedAt": "2026-12-26T22:52:03Z"
+ "errs": [],
+ "updatedAt": "2026-12-26T23:19:38Z"
 }
