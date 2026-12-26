@@ -1,6 +1,6 @@
 {
  "label": "排行（做）× 討論（說）",
- "line": "這幾天台灣消費者的注意力主要集中在跨年活動卡司、熱門影視新作、App串流與短劇娛樂，以及各通路與平台的年末優惠話題。",
+ "line": "這幾天台灣消費者的目光高度集中在跨年活動卡司、熱門影視票房以及各類串流短劇與AI應用的下載熱潮。",
  "topics": [
   {
    "name": "Muse from Meta",
@@ -16,7 +16,7 @@
    "talk": [],
    "y": 0.75,
    "news7": 7,
-   "news_p7": 25,
+   "news_p7": 21,
    "news_capped": false,
    "social": {
     "Threads": 0.1,
@@ -31,9 +31,14 @@
   },
   {
    "name": "ReelShort",
-   "q": "ReelShort 短劇",
+   "q": "ReelShort",
    "cat": "App",
    "do": [
+    {
+     "src": "App 營收",
+     "name": "ReelShort - 全網熱門短劇盡情觀賞",
+     "how": "爬升 28 名到第 52"
+    },
     {
      "src": "App 下載",
      "name": "ReelShort - 全網熱門短劇盡情觀賞",
@@ -41,97 +46,24 @@
     }
    ],
    "talk": [],
-   "y": 0.7,
-   "news7": 5,
-   "news_p7": 4,
+   "y": 0.85,
+   "news7": 0,
+   "news_p7": 0,
    "news_capped": false,
    "social": {
     "Threads": 0,
     "Dcard": 0
    },
    "mentions": {},
-   "x": 0.39,
+   "x": 0.0,
    "talk_trend": "flat",
    "days": 6,
    "first": "2026-12-21",
    "quad": "quiet"
   },
   {
-   "name": "Netflix",
-   "q": "Netflix 影集 推薦",
-   "cat": "影視",
-   "do": [
-    {
-     "src": "Netflix 影集",
-     "name": "Tantara",
-     "how": "上榜第 2 週、第 2 名"
-    },
-    {
-     "src": "Netflix 影集",
-     "name": "Gift",
-     "how": "上榜第 2 週、第 3 名"
-    },
-    {
-     "src": "Netflix 影集",
-     "name": "Special Ops: Lioness",
-     "how": "上榜第 2 週、第 8 名"
-    },
-    {
-     "src": "Netflix 影集",
-     "name": "The Story Untold",
-     "how": "上榜第 2 週、第 9 名"
-    },
-    {
-     "src": "Netflix 電影",
-     "name": "Kungfu (International Cut)",
-     "how": "上榜第 1 週、第 1 名"
-    }
-   ],
-   "talk": [],
-   "y": 1.0,
-   "news7": 26,
-   "news_p7": 20,
-   "news_capped": false,
-   "social": {
-    "Threads": 312,
-    "Dcard": 29
-   },
-   "mentions": {},
-   "x": 1.0,
-   "talk_trend": "flat",
-   "days": 3,
-   "first": "2026-11-27",
-   "quad": "hit"
-  },
-  {
-   "name": "哥吉拉-0.0",
-   "q": "哥吉拉 0.0",
-   "cat": "影視",
-   "do": [
-    {
-     "src": "電影票房",
-     "name": "哥吉拉-0.0",
-     "how": "本週票房第 3（260 萬）"
-    }
-   ],
-   "talk": [],
-   "y": 0.79,
-   "news7": 19,
-   "news_p7": 13,
-   "news_capped": false,
-   "social": {
-    "Threads": 38
-   },
-   "mentions": {},
-   "x": 0.89,
-   "talk_trend": "flat",
-   "days": 6,
-   "first": "2026-11-27",
-   "quad": "hit"
-  },
-  {
    "name": "飢餓遊戲：黎明收割",
-   "q": "飢餓遊戲：黎明收割 票房",
+   "q": "飢餓遊戲 黎明收割",
    "cat": "影視",
    "do": [
     {
@@ -142,18 +74,93 @@
    ],
    "talk": [],
    "y": 0.87,
-   "news7": 8,
-   "news_p7": 11,
+   "news7": 23,
+   "news_p7": 19,
    "news_capped": false,
    "social": {
     "Threads": 28.6,
     "Dcard": 2
    },
    "mentions": {},
-   "x": 0.77,
+   "x": 0.98,
    "talk_trend": "flat",
    "days": 7,
    "first": "2026-12-01",
+   "quad": "hit"
+  },
+  {
+   "name": "哥吉拉-0.0",
+   "q": "哥吉拉0.0",
+   "cat": "影視",
+   "do": [
+    {
+     "src": "電影票房",
+     "name": "哥吉拉-0.0",
+     "how": "本週票房第 3（260 萬）"
+    }
+   ],
+   "talk": [],
+   "y": 0.79,
+   "news7": 32,
+   "news_p7": 14,
+   "news_capped": false,
+   "social": {
+    "Threads": 38
+   },
+   "mentions": {},
+   "x": 1.0,
+   "talk_trend": "up",
+   "days": 6,
+   "first": "2026-11-27",
+   "quad": "hit"
+  },
+  {
+   "name": "ChatGPT",
+   "q": "ChatGPT",
+   "cat": "App",
+   "do": [
+    {
+     "src": "App 營收",
+     "name": "ChatGPT",
+     "how": "第 1 名"
+    }
+   ],
+   "talk": [],
+   "y": 0.75,
+   "news7": 83,
+   "news_p7": 17,
+   "news_capped": true,
+   "social": {
+    "Threads": 37.2
+   },
+   "mentions": {},
+   "x": 1.0,
+   "talk_trend": "up",
+   "days": 7,
+   "first": "2026-11-27",
+   "quad": "hit"
+  },
+  {
+   "name": "UNIQLO",
+   "q": "UNIQLO TW",
+   "cat": "品牌商品",
+   "do": [
+    {
+     "src": "App 下載",
+     "name": "UNIQLO TW",
+     "how": "爬升 42 名到第 34"
+    }
+   ],
+   "talk": [],
+   "y": 0.87,
+   "news7": 23,
+   "news_p7": 19,
+   "news_capped": false,
+   "mentions": {},
+   "x": 0.69,
+   "talk_trend": "flat",
+   "days": 4,
+   "first": "2026-12-04",
    "quad": "hit"
   },
   {
@@ -174,49 +181,23 @@
    ],
    "talk": [],
    "y": 0.76,
-   "news7": 11,
-   "news_p7": 25,
+   "news7": 8,
+   "news_p7": 24,
    "news_capped": false,
    "social": {
     "Threads": 107.7
    },
    "mentions": {},
-   "x": 0.85,
+   "x": 0.78,
    "talk_trend": "down",
    "days": 5,
    "first": "2026-12-09",
    "quad": "hit"
   },
   {
-   "name": "ChatGPT",
-   "q": "ChatGPT 應用",
-   "cat": "App",
-   "do": [
-    {
-     "src": "App 營收",
-     "name": "ChatGPT",
-     "how": "第 1 名"
-    }
-   ],
-   "talk": [],
-   "y": 0.75,
-   "news7": 15,
-   "news_p7": 19,
-   "news_capped": false,
-   "social": {
-    "Threads": 37.2
-   },
-   "mentions": {},
-   "x": 0.84,
-   "talk_trend": "flat",
-   "days": 7,
-   "first": "2026-11-27",
-   "quad": "hit"
-  },
-  {
    "name": "徐佳瑩",
    "q": "徐佳瑩 跨年",
-   "cat": "音樂",
+   "cat": "人物",
    "do": [
     {
      "src": "KKBOX",
@@ -232,7 +213,7 @@
    ],
    "y": 0.5,
    "static": true,
-   "news7": 26,
+   "news7": 23,
    "news_p7": 14,
    "news_capped": false,
    "social": {
@@ -254,8 +235,8 @@
    "do": [
     {
      "src": "Google 熱搜",
-     "name": "孫德榮針對范姜彥豐與粿粿婚變事件說了什麼最新內幕?",
-     "how": "搜尋 500+"
+     "name": "台中跨年",
+     "how": "搜尋 100+"
     }
    ],
    "talk": [
@@ -278,51 +259,43 @@
    "quad": "hit"
   },
   {
-   "name": "蝦皮購物",
-   "q": "蝦皮 優惠 12",
-   "cat": "App",
-   "do": [],
-   "talk": [
+   "name": "GU Taiwan",
+   "q": "GU Taiwan",
+   "cat": "品牌商品",
+   "do": [
     {
-     "src": "PTT",
-     "title": "[情報] 蝦皮12/25加碼領5蝦幣"
+     "src": "App 下載",
+     "name": "GU Taiwan",
+     "how": "爬升 31 名到第 15"
     }
    ],
-   "y": 0.0,
-   "news7": 23,
-   "news_p7": 21,
+   "talk": [],
+   "y": 0.76,
+   "news7": 4,
+   "news_p7": 2,
    "news_capped": false,
-   "mentions": {
-    "PTT": 1
-   },
-   "x": 0.79,
-   "talk_trend": "flat",
+   "mentions": {},
+   "x": 0.35,
+   "talk_trend": "up",
    "days": 2,
-   "first": "2026-12-13",
-   "quad": "hype"
+   "first": "2026-12-21",
+   "quad": "new"
   },
   {
-   "name": "沙丘3",
-   "q": "沙丘3 安雅泰勒喬伊",
-   "cat": "影視",
+   "name": "原神",
+   "q": "原神",
+   "cat": "遊戲",
    "do": [],
-   "talk": [
-    {
-     "src": "時尚媒體",
-     "title": "《沙丘3》安雅泰勒喬伊髮型盤點！暗黑狼尾剪、精靈系白金長髮到復古盤髮，7款髮型自帶電影氛圍感"
-    }
-   ],
+   "talk": [],
    "y": 0.0,
-   "news7": 11,
-   "news_p7": 24,
+   "news7": 38,
+   "news_p7": 13,
    "news_capped": false,
-   "mentions": {
-    "時尚媒體": 1
-   },
-   "x": 0.64,
-   "talk_trend": "down",
-   "days": 4,
-   "first": "2026-12-11",
+   "mentions": {},
+   "x": 0.8,
+   "talk_trend": "up",
+   "days": 3,
+   "first": "2026-12-21",
    "quad": "hype"
   },
   {
@@ -337,8 +310,8 @@
     }
    ],
    "y": 0.0,
-   "news7": 11,
-   "news_p7": 5,
+   "news7": 12,
+   "news_p7": 7,
    "news_capped": false,
    "social": {
     "Threads": 264,
@@ -347,7 +320,7 @@
    "mentions": {
     "PTT": 1
    },
-   "x": 0.94,
+   "x": 0.96,
    "talk_trend": "up",
    "days": 2,
    "first": "2026-12-25",
@@ -355,66 +328,66 @@
   },
   {
    "name": "星巴克買一送一",
-   "q": "星巴克買一送一",
+   "q": "星巴克 買一送一",
    "cat": "飲食",
    "do": [],
    "talk": [],
    "y": 0.0,
-   "news7": 33,
-   "news_p7": 18,
+   "news7": 42,
+   "news_p7": 27,
    "news_capped": false,
    "mentions": {},
-   "x": 0.77,
+   "x": 0.82,
    "talk_trend": "up",
    "days": 5,
    "first": "2026-12-18",
    "quad": "talk"
   },
   {
-   "name": "台北蚤之市",
-   "q": "台北蚤之市",
-   "cat": "活動",
+   "name": "超慢跑",
+   "q": "超慢跑",
+   "cat": "生活習慣",
    "do": [],
    "talk": [],
    "y": 0.0,
-   "news7": 6,
-   "news_p7": 4,
+   "news7": 4,
+   "news_p7": 11,
    "news_capped": false,
    "mentions": {},
-   "x": 0.42,
-   "talk_trend": "up",
-   "days": 2,
-   "first": "2026-12-08",
-   "quad": "low"
-  },
-  {
-   "name": "超慢跑",
-   "q": "超慢跑 燃脂",
-   "cat": "生活習慣",
-   "do": [],
-   "talk": [
-    {
-     "src": "時尚媒體",
-     "title": "比深蹲、慢跑更有效！研究證實「1運動」每週做滿3小時讓你年輕8歲"
-    }
-   ],
-   "y": 0.0,
-   "news7": 3,
-   "news_p7": 6,
-   "news_capped": false,
-   "mentions": {
-    "時尚媒體": 1
-   },
-   "x": 0.4,
+   "x": 0.35,
    "talk_trend": "down",
    "days": 4,
    "first": "2026-12-13",
    "quad": "low"
   },
   {
-   "name": "全台捐血贈品",
-   "q": "2026 捐血贈品",
+   "name": "法式美甲",
+   "q": "珍珠美甲 2027",
    "cat": "生活習慣",
+   "do": [],
+   "talk": [
+    {
+     "src": "時尚媒體",
+     "title": "2027美甲推薦「珍珠美甲」！跟著BLACKPINK Jisoo換上指尖珠寶，8款優雅又顯氣質的設計推薦"
+    }
+   ],
+   "y": 0.0,
+   "news7": 1,
+   "news_p7": 1,
+   "news_capped": false,
+   "mentions": {
+    "時尚媒體": 1
+   },
+   "x": 0.25,
+   "talk_trend": "flat",
+   "days": 2,
+   "first": "2026-12-13",
+   "quad": "low"
+  },
+  {
+   "name": "全台捐血贈品",
+   "q": "全台捐血贈品",
+   "cat": "活動",
    "do": [],
    "talk": [
     {
@@ -439,8 +412,8 @@
  "quads": {
   "quiet": 2,
   "hit": 7,
-  "new": 0,
-  "hype": 2,
+  "new": 1,
+  "hype": 1,
   "talk": 2,
   "low": 3
  },
@@ -468,5 +441,5 @@
  "hist_days": 30,
  "model": "gemini-3.5-flash-lite",
  "errs": [],
- "updatedAt": "2026-12-26T05:59:54Z"
+ "updatedAt": "2026-12-26T12:07:10Z"
 }
