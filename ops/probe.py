@@ -13,34 +13,22 @@ def grab(tag, url, ext="html", keep=700_000):
     except Exception as e:  # noqa: BLE001
         rec["err"] = repr(e)[:160]
     idx.append(rec); time.sleep(1.0)
-for t, u, e in (
-    ("jcg_nav11", "https://www1.kaiho.mlit.go.jp/TUHO/keiho/navarea11_en.html", "html"),
-    ("jcg_nav11_txt", "https://www1.kaiho.mlit.go.jp/TUHO/keiho/navarea11.txt", "txt"),
-    ("jcg_keiho", "https://www1.kaiho.mlit.go.jp/TUHO/keiho/keiho_en.html", "html"),
-    ("jcg_top", "https://www1.kaiho.mlit.go.jp/TUHO/tuho/tuho_en.html", "html"),
-    ("jcg_navtex", "https://www1.kaiho.mlit.go.jp/TUHO/keiho/navtex_en.html", "html"),
-    ("nga_hydropac", "https://msi.nga.mil/api/publications/broadcast-warn?navArea=P&status=active&output=json", "json"),
-    ("nga_navarea12", "https://msi.nga.mil/api/publications/broadcast-warn?navArea=12&status=active&output=json", "json"),
-    ("tw_mpb", "https://www.motcmpb.gov.tw/Information?SiteId=1&NodeId=483", "html"),
-    ("tw_mpb2", "https://www.motcmpb.gov.tw/Information/Notice?SiteId=1&NodeId=483", "html"),
-    ("tw_navy_nav", "https://navy.mnd.gov.tw/Publish.aspx?cnid=3003", "html"),
-    ("tw_caa_notam", "https://ais.caa.gov.tw/eaip/NOTAM/", "html"),
-    ("tw_caa_eaip", "https://ais.caa.gov.tw/eaip/", "html"),
-    ("tw_anws", "https://www.anws.gov.tw/", "html"),
-    ("tw_fisheries", "https://www.fa.gov.tw/list.php?theme=Announcement&subtheme=", "html"),
-    ("cn_mod_list", "http://www.mod.gov.cn/gfbw/qwfb/index.html", "html"),
-    ("cn_mod_json", "http://www.mod.gov.cn/gfbw/qwfb/index.json", "json"),
-    ("cn_mod_xwfyr", "http://www.mod.gov.cn/gfbw/xwfyr/index.html", "html"),
-    ("jp_mod_press", "https://www.mod.go.jp/j/press/news/index.html", "html"),
-    ("us_indopacom", "https://www.pacom.mil/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=626&max=20", "xml"),
-    ("us_7flt", "https://www.c7f.navy.mil/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=1034&max=20", "xml"),
-    ("us_state_press", "https://www.state.gov/rss-feed/press-releases/feed/", "xml"),
-    ("us_dsca2", "https://www.dsca.mil/Press-Media/Major-Arms-Sales/rss", "xml"),
-    ("us_congress_ndaa", "https://www.dsca.mil/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=1509&max=30", "xml"),
-    ("ph_coast", "https://coastguard.gov.ph/index.php/notice-to-mariners", "html"),
-    ("kr_mofa", "https://www.0404.go.kr/dev/country_view.mofa?idx=121", "html"),
-    ("au_smart2", "https://www.smartraveller.gov.au/api/publishedpages", "json"),
-    ("pm_tags", "https://gamma-api.polymarket.com/events?closed=false&limit=20&tag_slug=china", "json"),
-):
-    grab(t, u, e)
+B = "https://www1.kaiho.mlit.go.jp/TUHO/keiho/"
+seen = set()
+for f in ("js/warnings.js", "js/AjaxLib.js", "navarea11.html", "navtex_en.html"):
+    grab("jcg_" + re.sub(r"\W", "_", f), B + f, "txt")
+    try:
+        t = open(os.path.join(OUT, "jcg_" + re.sub(r"\W", "_", f) + ".txt"), encoding="utf-8", errors="replace").read()
+    except Exception:
+        t = ""
+    for m in re.findall(r"""["']([\w./-]+\.(?:txt|json|xml|csv|cgi|php|html?)(?:\?[^"']*)?)["']""", t):
+        if m in seen or m.startswith("http") or "css" in m or len(seen) > 25:
+            continue
+        seen.add(m)
+        u = ("https://www1.kaiho.mlit.go.jp" + m) if m.startswith("/") else B + m
+        grab("jcgx_" + re.sub(r"\W", "_", m)[:40], u, "txt")
+for t, u in (("nga1", "https://msi.nga.mil/api/publications/broadcast-warn?navArea=P&status=A&output=json"), ("nga2", "https://msi.geo.nga.mil/api/publications/broadcast-warn?navArea=P&status=active&output=json"),
+             ("mpb_nav", "https://www.motcmpb.gov.tw/Information?SiteId=1&NodeId=103"), ("mpb_search", "https://www.motcmpb.gov.tw/Search?SiteId=1&q=%E5%B0%84%E6%93%8A"),
+             ("navy_tw", "https://navy.mnd.gov.tw/"), ("cga_tw", "https://www.cga.gov.tw/GipOpen/wSite/lp?ctNode=650&mp=999")):
+    grab(t, u, "html")
 json.dump(idx, open(os.path.join(OUT, "index.json"), "w"), ensure_ascii=False, indent=1)
