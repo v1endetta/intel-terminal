@@ -391,11 +391,11 @@
    ],
    "daily7": [
     3,
-    9,
-    19,
-    25,
+    10,
+    17,
+    22,
     27,
-    21,
+    20,
     3
    ],
    "days7": [
@@ -441,12 +441,12 @@
     }
    ],
    "daily7": [
-    11,
-    58,
+    10,
+    57,
     56,
     37,
     27,
-    10,
+    11,
     2
    ],
    "days7": [
@@ -647,9 +647,9 @@
    "daily7": [
     10,
     13,
+    16,
     15,
-    15,
-    35,
+    32,
     32,
     0
    ],
@@ -893,6 +893,8 @@
    }
   ]
  },
- "errs": [],
- "updatedAt": "2026-12-26T19:51:33Z"
+ "errs": [
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
+ ],
+ "updatedAt": "2026-12-26T20:11:11Z"
 }
