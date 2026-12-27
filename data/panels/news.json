@@ -76,6 +76,19 @@
  "intl": [
   {
    "source": "Guardian",
+   "title": "Vodafone says ‘limited information about some customers’ affected by cyber-attack",
+   "url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
+   "at": "2026-12-27T15:18:24Z",
+   "sec": "Business"
+  },
+  {
+   "source": "BBC",
+   "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+   "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-27T15:04:29Z"
+  },
+  {
+   "source": "Guardian",
    "title": "There were dark clouds over Australia’s economy this year. Will the sun finally break thro",
    "url": "https://www.theguardian.com/business/2026/dec/28/dark-clouds-australian-economy-questions-2027-outlook",
    "at": "2026-12-27T14:00:56Z",
@@ -140,18 +153,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
    "at": "2026-12-27T09:45:53Z",
    "sec": "World news"
-  },
-  {
-   "source": "BBC",
-   "title": "Beirut flights to resume after street protests stopped air travel",
-   "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-27T09:18:03Z"
-  },
-  {
-   "source": "BBC",
-   "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-   "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-27T09:13:58Z"
   }
  ],
  "groups": [
@@ -290,9 +291,9 @@
     }
    ],
    "daily7": [
-    12,
+    13,
     47,
-    40,
+    39,
     32,
     14,
     8,
@@ -548,10 +549,10 @@
     6,
     8,
     10,
-    28,
+    26,
     35,
-    39,
-    86
+    38,
+    88
    ],
    "days7": [
     "2026-12-21",
@@ -810,21 +811,6 @@
     "hot": true
    },
    {
-    "term": "資金",
-    "n": 3,
-    "src": 3,
-    "sources": [
-     "經濟日報",
-     "聚財網",
-     "自由財經"
-    ],
-    "sample": {
-     "title": "Coinbase遭駭客攻擊 「少量」公司資金被盜 | 國際焦點 | 國際",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtQjNrWjM1NmpxTU14VnBLU0p3S25Vd1I3djBaSVNoajgxWkQ2b0FDdmNwTEE1QTVBMUlXbUZhUEVEa29pZE8weHdzeVFPZzZ0S0Z3ZmFaTDNhdw?oc=5"
-    },
-    "hot": true
-   },
-   {
     "term": "女友",
     "n": 4,
     "src": 2,
@@ -839,16 +825,16 @@
     "hot": false
    },
    {
-    "term": "Israeli",
+    "term": "NVIDIA",
     "n": 3,
     "src": 2,
     "sources": [
-     "BBC",
-     "Guardian"
+     "HN",
+     "PTT"
     ],
     "sample": {
-     "title": "Funeral taking place for Hezbollah commander killed in Israe",
-     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+     "title": "Re: [新聞]NVIDIA 宣告成為前沿 AI 模型公司 黃仁勳",
+     "url": "https://www.ptt.cc/bbs/Stock/M.1798337972.A.3D1.html"
     },
     "hot": false
    },
@@ -894,9 +880,25 @@
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtQjNrWjM1NmpxTU14VnBLU0p3S25Vd1I3djBaSVNoajgxWkQ2b0FDdmNwTEE1QTVBMUlXbUZhUEVEa29pZE8weHdzeVFPZzZ0S0Z3ZmFaTDNhdw?oc=5"
     },
     "hot": false
+   },
+   {
+    "term": "Israeli",
+    "n": 2,
+    "src": 2,
+    "sources": [
+     "BBC",
+     "Guardian"
+    ],
+    "sample": {
+     "title": "Funeral taking place for Hezbollah commander killed in Israe",
+     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+    },
+    "hot": false
    }
   ]
  },
- "errs": [],
- "updatedAt": "2026-12-27T15:03:35Z"
+ "errs": [
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
+ ],
+ "updatedAt": "2026-12-27T15:27:02Z"
 }
