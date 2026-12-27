@@ -1,6 +1,20 @@
 {
  "alerts": [
   {
+   "id": "CWA-Weather_strong-wind_202612280430001",
+   "cat": "強風",
+   "lvl": 2,
+   "area": [
+    "屏東縣",
+    "澎湖縣"
+   ],
+   "text": "東北風偏強，28日晨至28日晚上屏東縣、澎湖縣局部地區有平均風6級以上或陣風8級以上發生的機率(黃色燈號)，請注意。",
+   "src": "中央氣象署",
+   "at": "2026-12-27T20:30:36Z",
+   "exp": "2026-12-28T23:00:00+08:00",
+   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_WIND/fifows_strong-wind_202612280430.cap"
+  },
+  {
    "id": "WRA_ReservoirWarn_20261228021840_0000",
    "cat": "水庫放流",
    "lvl": 2,
@@ -128,12 +142,12 @@
    "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_WIND/fifows_strong-wind_202612271025.cap"
   }
  ],
- "n_total": 8,
+ "n_total": 9,
  "stopwork": {
   "items": [],
   "none": true,
-  "updated": "2026/12/28 04:20:14"
+  "updated": "2026/12/28 04:41:15"
  },
  "errs": [],
- "updatedAt": "2026-12-27T20:22:32Z"
+ "updatedAt": "2026-12-27T20:46:42Z"
 }
