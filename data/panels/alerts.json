@@ -1,7 +1,26 @@
 {
  "alerts": [
   {
-   "id": "WRA_ReservoirWarn_20261227140840_0000",
+   "id": "CWA-Weather_strong-wind_202612271624001",
+   "cat": "強風",
+   "lvl": 2,
+   "area": [
+    "苗栗縣",
+    "臺中市",
+    "彰化縣",
+    "雲林縣",
+    "屏東縣",
+    "臺東縣",
+    "澎湖縣"
+   ],
+   "text": "東北風偏強，27日下午至28日晚上苗栗縣、臺中市、彰化縣、雲林縣、屏東縣、臺東縣(含蘭嶼、綠島)、澎湖縣局部地區有平均風6級以上或陣風8級以上發生的機率(黃色燈號)，請注意。",
+   "src": "中央氣象署",
+   "at": "2026-12-27T08:24:53Z",
+   "exp": "2026-12-28T23:00:00+08:00",
+   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_WIND/fifows_strong-wind_202612271624.cap"
+  },
+  {
+   "id": "WRA_ReservoirWarn_20261227161840_0001",
    "cat": "水庫放流",
    "lvl": 2,
    "area": [
@@ -10,9 +29,9 @@
    ],
    "text": "水利署訊寶山第二水庫:(放水至石井溪):自由溢流,影響範圍:新竹縣，寶山鄉、峨眉鄉；新竹市，東區、北區、香山區",
    "src": "水利署",
-   "at": "2026-12-27T06:08:40Z",
-   "exp": "2026-12-27T17:09:00+08:00",
-   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/WRA/2026/ReservoirDis/WRA_ReservoirWarn_20261227140840_0000.cap"
+   "at": "2026-12-27T08:18:40Z",
+   "exp": "2026-12-27T19:19:00+08:00",
+   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/WRA/2026/ReservoirDis/WRA_ReservoirWarn_20261227161840_0001.cap"
   },
   {
    "id": "THB-Bobe_634_24226_43611_20261227140817",
@@ -242,12 +261,12 @@
    "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_WIND/fifows_strong-wind_202612261028.cap"
   }
  ],
- "n_total": 12,
+ "n_total": 13,
  "stopwork": {
   "items": [],
   "none": true,
-  "updated": "2026/12/27 15:53:13"
+  "updated": "2026/12/27 16:23:15"
  },
  "errs": [],
- "updatedAt": "2026-12-27T07:58:17Z"
+ "updatedAt": "2026-12-27T08:23:12Z"
 }
