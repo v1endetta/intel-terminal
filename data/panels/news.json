@@ -76,6 +76,13 @@
  "intl": [
   {
    "source": "Guardian",
+   "title": "Eisenkot promises ‘firm action’ after more violent protests by Netanyahu supporters",
+   "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+   "at": "2026-12-27T17:13:32Z",
+   "sec": "World news"
+  },
+  {
+   "source": "Guardian",
    "title": "At least 21 killed in stadium crush before French rapper’s Cameroon show",
    "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
    "at": "2026-12-27T16:48:23Z",
@@ -145,12 +152,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
    "at": "2026-12-27T12:44:01Z",
    "sec": "World news"
-  },
-  {
-   "source": "BBC",
-   "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-   "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-27T12:01:12Z"
   }
  ],
  "groups": [
@@ -442,12 +443,12 @@
     }
    ],
    "daily7": [
-    56,
+    55,
     48,
     36,
     29,
     11,
-    20,
+    21,
     0
    ],
    "days7": [
@@ -547,10 +548,10 @@
     8,
     8,
     24,
-    35,
-    41,
+    34,
+    39,
     87,
-    1
+    4
    ],
    "days7": [
     "2026-12-22",
@@ -646,7 +647,7 @@
     }
    ],
    "daily7": [
-    6,
+    5,
     6,
     6,
     29,
@@ -877,12 +878,12 @@
     "hot": false
    },
    {
-    "term": "聯準會",
+    "term": "國際焦",
     "n": 2,
     "src": 2,
     "sources": [
      "太報 TaiSounds",
-     "鉅亨網"
+     "經濟日報"
     ],
     "sample": {
      "title": "投資人迎來2026最後一週聯準會利率走向牽動AI交易信心| 國際焦點",
@@ -892,6 +893,8 @@
    }
   ]
  },
- "errs": [],
- "updatedAt": "2026-12-27T16:51:37Z"
+ "errs": [
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
+ ],
+ "updatedAt": "2026-12-27T17:16:03Z"
 }
