@@ -1,7 +1,7 @@
 {
  "win": [
-  "2026-09-27",
-  "2026-12-25"
+  "2026-09-28",
+  "2026-12-26"
  ],
  "rows": [
   {
@@ -18,6 +18,22 @@
    "ind": [
     "軟體服務",
     "金融"
+   ]
+  },
+  {
+   "w": "data center",
+   "label": "資料中心",
+   "n": 1700,
+   "prev": 1178,
+   "chg": 44,
+   "co": [
+    "Exascale Labs Holdings Inc. (XLAB, XLABW)",
+    "Hyperscale Data, Inc. (GPUS, GPUS-PD)",
+    "TERAWULF INC. (WULF)"
+   ],
+   "ind": [
+    "金融",
+    "電子半導體"
    ]
   },
   {
@@ -275,9 +291,7 @@
    ]
   }
  ],
- "errs": [
-  "data center: HTTPError: 500 Server Error: Internal Server Error for url: https://efts.sec.gov/LATEST/search-index?q=%22data+center%22&dateRange=custom&startdt=2026-09-27&enddt=2026-12-"
- ],
+ "errs": [],
  "src": "SEC EDGAR 全文檢索（10-K、10-Q、8-K 含附件，計文件數）",
- "updatedAt": "2026-12-26T07:05:35Z"
+ "updatedAt": "2026-12-27T07:13:06Z"
 }
