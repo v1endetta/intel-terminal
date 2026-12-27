@@ -1,6 +1,34 @@
 {
  "alerts": [
   {
+   "id": "CWA-Weather_cold-surge_202612280638001",
+   "cat": "低溫",
+   "lvl": 2,
+   "area": [
+    "臺中市",
+    "宜蘭縣",
+    "金門縣"
+   ],
+   "text": "強烈大陸冷氣團影響，各地天氣寒冷，今(28日)晨臺中以北，宜蘭及金門局部地區有持續10度左右或以下氣溫(橙色燈號)發生的機率，中部局部地區有10度以下氣溫(黃色燈號)發生的機率，請注意防範。",
+   "src": "中央氣象署",
+   "at": "2026-12-27T22:38:41Z",
+   "exp": "2026-12-28T09:00:00+08:00",
+   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/coldSurge/fifows_cold-surge_202612280638.cap"
+  },
+  {
+   "id": "THB-Bobe_634_24226_43613_20261228062457",
+   "cat": "道路封閉",
+   "lvl": 2,
+   "area": [
+    "花蓮縣"
+   ],
+   "text": "花蓮縣 秀林鄉 台14甲線 32K+782~41K+533。受損狀況/管制原因: 為防範合歡山夜間低溫道路結冰。",
+   "src": "交通部公路局",
+   "at": "2026-12-27T22:24:57Z",
+   "exp": "2026-12-28T10:00:00+08:00",
+   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/THB/2026/roadClose/THB-Bobe_634_24226_43613_20261228062457.cap"
+  },
+  {
    "id": "WRA_ReservoirWarn_20261228055840_0000",
    "cat": "水庫放流",
    "lvl": 2,
@@ -13,21 +41,6 @@
    "at": "2026-12-27T21:58:40Z",
    "exp": "2026-12-28T08:59:00+08:00",
    "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/WRA/2026/ReservoirDis/WRA_ReservoirWarn_20261228055840_0000.cap"
-  },
-  {
-   "id": "CWA-Weather_cold-surge_202612280506001",
-   "cat": "低溫",
-   "lvl": 2,
-   "area": [
-    "臺中市",
-    "宜蘭縣",
-    "金門縣"
-   ],
-   "text": "強烈大陸冷氣團影響，各地天氣寒冷，今(28日)晨至上午臺中以北，宜蘭及金門局部地區有持續10度左右或以下氣溫(橙色燈號)發生的機率，中部局部地區有10度以下氣溫(黃色燈號)發生的機率，請注意防範。",
-   "src": "中央氣象署",
-   "at": "2026-12-27T21:06:48Z",
-   "exp": "2026-12-28T11:00:00+08:00",
-   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/coldSurge/fifows_cold-surge_202612280506.cap"
   },
   {
    "id": "CWA-Weather_strong-wind_202612280430001",
@@ -74,19 +87,6 @@
    "at": "2026-12-27T14:26:39Z",
    "exp": "2026-12-28T23:00:00+08:00",
    "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_WIND/fifows_strong-wind_202612272226.cap"
-  },
-  {
-   "id": "THB-Bobe_634_24226_43612_20261227171230",
-   "cat": "道路封閉",
-   "lvl": 2,
-   "area": [
-    "花蓮縣"
-   ],
-   "text": "花蓮縣 秀林鄉 台14甲線 32K+782~41K+533。受損狀況/管制原因: 為防範合歡山夜間低溫道路結冰。",
-   "src": "交通部公路局",
-   "at": "2026-12-27T09:12:30Z",
-   "exp": "2026-12-28T11:00:00+08:00",
-   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/THB/2026/roadClose/THB-Bobe_634_24226_43612_20261227171230.cap"
   },
   {
    "id": "CWA-Weather_strong-wind_202612271624001",
@@ -161,8 +161,8 @@
  "stopwork": {
   "items": [],
   "none": true,
-  "updated": "2026/12/28 06:17:16"
+  "updated": "2026/12/28 06:35:16"
  },
  "errs": [],
- "updatedAt": "2026-12-27T22:15:47Z"
+ "updatedAt": "2026-12-27T22:37:18Z"
 }

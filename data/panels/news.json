@@ -76,6 +76,12 @@
  "intl": [
   {
    "source": "BBC",
+   "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+   "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-27T22:37:54Z"
+  },
+  {
+   "source": "BBC",
    "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
    "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-27T21:55:31Z"
@@ -92,12 +98,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
    "at": "2026-12-27T18:18:58Z",
    "sec": "World news"
-  },
-  {
-   "source": "BBC",
-   "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-   "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-27T18:18:37Z"
   },
   {
    "source": "BBC",
@@ -393,7 +393,7 @@
    "daily7": [
     4,
     15,
-    19,
+    18,
     22,
     14,
     14,
@@ -427,10 +427,10 @@
      "kw": "關稅 台灣 OR 232條款"
     },
     {
-     "source": "科技產業資訊室",
-     "title": "iKnow",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyRHVJclhBUU1PcmRLNUdFNWRsV0poWnRGTlFaNHlZaDFQVWE3c3pXTEtUOTUwMW1XM0stQ2lLZlFwNHBNWGlneFhDNmtZYmJKLXAtVUlLV1d1UQ?oc=5",
-     "at": "2026-12-27T06:26:52Z",
+     "source": "CMoney投資網誌",
+     "title": "川普反簽AI晶片出口管制法案：稱「嚴重損害」美中關係，半導體與農業衝擊恐擴大",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTDZLclJfWVhnb3ZmSjJ4ZVlySWZ0eWd2WFNXRTNGZHJ2TjFQb0dsOTY5VThXZzVjV0Z3Znd0OGZDUTR2b2tNanZIMTJXUEZXWTZaZnBWbnZuSVZoOUtZdXI3c2JLT3NhMWVTRWZrNE1HZ0dUQmtBelR1OGRNd1phOVdwMlo2NVFOd3hBQnR3?oc=5",
+     "at": "2026-12-27T22:22:06Z",
      "kw": "半導體 出口管制 OR 晶片法案"
     },
     {
@@ -444,11 +444,11 @@
    "daily7": [
     53,
     47,
-    35,
+    34,
     28,
     11,
     21,
-    4
+    6
    ],
    "days7": [
     "2026-12-22",
@@ -596,7 +596,7 @@
    ],
    "daily7": [
     12,
-    20,
+    21,
     15,
     5,
     4,
@@ -649,10 +649,10 @@
     6,
     6,
     10,
-    28,
+    27,
     26,
     29,
-    4
+    6
    ],
    "days7": [
     "2026-12-22",
@@ -779,21 +779,6 @@
     "hot": true
    },
    {
-    "term": "Gemini",
-    "n": 3,
-    "src": 3,
-    "sources": [
-     "Gemini changelog",
-     "HN",
-     "TechCrunch"
-    ],
-    "sample": {
-     "title": "Google says it’s adding guardrails to prevent Gemini from we",
-     "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
-    },
-    "hot": true
-   },
-   {
     "term": "Google",
     "n": 3,
     "src": 3,
@@ -809,6 +794,35 @@
     "hot": true
    },
    {
+    "term": "Gemini",
+    "n": 3,
+    "src": 3,
+    "sources": [
+     "Gemini changelog",
+     "HN",
+     "TechCrunch"
+    ],
+    "sample": {
+     "title": "Google says it’s adding guardrails to prevent Gemini from we",
+     "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    },
+    "hot": true
+   },
+   {
+    "term": "晶片",
+    "n": 4,
+    "src": 2,
+    "sources": [
+     "CMoney投資網誌",
+     "PTT"
+    ],
+    "sample": {
+     "title": "川普反簽AI晶片出口管制法案：稱「嚴重損害」美中關係，半導體與農業衝擊恐擴大",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTDZLclJfWVhnb3ZmSjJ4ZVlySWZ0eWd2WFNXRTNGZHJ2TjFQb0dsOTY5VThXZzVjV0Z3Znd0OGZDUTR2b2tNanZIMTJXUEZXWTZaZnBWbnZuSVZoOUtZdXI3c2JLT3NhMWVTRWZrNE1HZ0dUQmtBelR1OGRNd1phOVdwMlo2NVFOd3hBQnR3?oc=5"
+    },
+    "hot": false
+   },
+   {
     "term": "NVIDIA",
     "n": 3,
     "src": 2,
@@ -819,6 +833,20 @@
     "sample": {
      "title": "Re: [新聞]NVIDIA 宣告成為前沿 AI 模型公司 黃仁勳",
      "url": "https://www.ptt.cc/bbs/Stock/M.1798337972.A.3D1.html"
+    },
+    "hot": false
+   },
+   {
+    "term": "管制",
+    "n": 3,
+    "src": 2,
+    "sources": [
+     "CMoney投資網誌",
+     "PTT"
+    ],
+    "sample": {
+     "title": "川普反簽AI晶片出口管制法案：稱「嚴重損害」美中關係，半導體與農業衝擊恐擴大",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTDZLclJfWVhnb3ZmSjJ4ZVlySWZ0eWd2WFNXRTNGZHJ2TjFQb0dsOTY5VThXZzVjV0Z3Znd0OGZDUTR2b2tNanZIMTJXUEZXWTZaZnBWbnZuSVZoOUtZdXI3c2JLT3NhMWVTRWZrNE1HZ0dUQmtBelR1OGRNd1phOVdwMlo2NVFOd3hBQnR3?oc=5"
     },
     "hot": false
    },
@@ -863,37 +891,11 @@
      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
     },
     "hot": false
-   },
-   {
-    "term": "Vodafone",
-    "n": 2,
-    "src": 2,
-    "sources": [
-     "BleepingComp",
-     "Guardian"
-    ],
-    "sample": {
-     "title": "Vodafone says ‘limited information about some customers’ acc",
-     "url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack"
-    },
-    "hot": false
-   },
-   {
-    "term": "Tiakola",
-    "n": 2,
-    "src": 2,
-    "sources": [
-     "BBC",
-     "Guardian"
-    ],
-    "sample": {
-     "title": "More than 20 killed in crush at Cameroon stadium before Tiak",
-     "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
-    },
-    "hot": false
    }
   ]
  },
- "errs": [],
- "updatedAt": "2026-12-27T22:15:47Z"
+ "errs": [
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
+ ],
+ "updatedAt": "2026-12-27T22:37:18Z"
 }
