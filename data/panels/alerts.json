@@ -1,6 +1,23 @@
 {
  "alerts": [
   {
+   "id": "CWA-Weather_cold-surge_202612271630001",
+   "cat": "低溫",
+   "lvl": 2,
+   "area": [
+    "臺中市",
+    "高雄市",
+    "宜蘭縣",
+    "花蓮縣",
+    "金門縣"
+   ],
+   "text": "今(27日)晚至明(28日)晨強烈大陸冷氣團影響，各地天氣寒冷，臺中以北、宜蘭、花蓮地區及金門有持續10度左右或以下氣溫(橙色燈號)發生的機率，高雄以北局部地區有10度左右或以下氣溫(黃色燈號)發生的機率，請注意防範。",
+   "src": "中央氣象署",
+   "at": "2026-12-27T08:30:16Z",
+   "exp": "2026-12-28T12:00:00+08:00",
+   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/coldSurge/fifows_cold-surge_202612271630.cap"
+  },
+  {
    "id": "CWA-Weather_strong-wind_202612271624001",
    "cat": "強風",
    "lvl": 2,
@@ -261,12 +278,12 @@
    "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_WIND/fifows_strong-wind_202612261028.cap"
   }
  ],
- "n_total": 13,
+ "n_total": 14,
  "stopwork": {
   "items": [],
   "none": true,
-  "updated": "2026/12/27 16:23:15"
+  "updated": "2026/12/27 16:38:15"
  },
  "errs": [],
- "updatedAt": "2026-12-27T08:23:12Z"
+ "updatedAt": "2026-12-27T08:44:45Z"
 }
