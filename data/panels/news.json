@@ -75,6 +75,12 @@
  ],
  "intl": [
   {
+   "source": "BBC",
+   "title": "Polls close in Serbia's election for new president weeks after Vučić ousted",
+   "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-27T20:01:39Z"
+  },
+  {
    "source": "Guardian",
    "title": "Caribbean countries offer to mediate talks between Cuba and the US",
    "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
@@ -146,12 +152,6 @@
    "url": "https://www.theguardian.com/business/2026/dec/28/dark-clouds-australian-economy-questions-2027-outlook",
    "at": "2026-12-27T14:00:56Z",
    "sec": "Business"
-  },
-  {
-   "source": "BBC",
-   "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-   "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-27T13:34:38Z"
   }
  ],
  "groups": [
@@ -394,8 +394,8 @@
    "daily7": [
     4,
     15,
-    18,
-    21,
+    19,
+    22,
     14,
     14,
     2
@@ -444,10 +444,10 @@
    ],
    "daily7": [
     54,
-    48,
+    47,
     36,
     29,
-    10,
+    11,
     21,
     2
    ],
@@ -596,7 +596,7 @@
     }
    ],
    "daily7": [
-    12,
+    13,
     20,
     16,
     5,
@@ -639,21 +639,21 @@
      "kw": "獨立書店 OR 誠品"
     },
     {
-     "source": "好房網News",
-     "title": "別只看萬坪公園、雙鐵共構！台中北屯單元12看屋　內行先查「這項限制」",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBKb0ZUbUM2ejNENjd6d2JWSFQzSk9wcEZMMWdlSEZIU2VhTXlYN3BIZkJsUmZjMEZTNktKYWxJcjNETjEzc3BpU2EtakpNUnM0WEpmNXI0aUdlMlMwZGtISXNlc2NaNXk3aVFZ0gFwQVVfeXFMUDQ3ZEdwckhKeW1sOURVSUl2SzB4WDhQeTB6eERONEg0aUdXd0E3bFE0LXRLS2xVN1pWemhHYnVSTF8wZVFFbno5MkF1QTluLVpUbV9qRHF4SnZyS0EtMjIyNjlOelJib2RzSkFfbFRKZQ?oc=5",
-     "at": "2026-12-23T09:31:00Z",
+     "source": "自由時報",
+     "title": "台中平安夜驚悚車禍！左轉休旅車撞飛21歲騎士 機車瞬解體零件噴滿地",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fQjFhQldJbkU4UnBfZVZOeW9XYThUZjBVb3U3STdEMmRKMk9JUjN0MzJLQXRTT0xCbXp5U1o4YklubHlMX3JlZkNRN09wUFF5b3lWbl8wZThnWEYtaEV2RkRuNnA0NEFQ0gFuQVVfeXFMT3dOV3ZtZllvMTk3ZElxSkw0eTFmSjk5S2FwSVFvUk01WndvUm1SaXVhdmk2SlAyTF80UmVKTmlxblZvck1kMzlocDdoUFoyaGdtQkVfU3p2Ynd4WXAzX3U1LXQwamN2MGM3QW95VXc?oc=5",
+     "at": "2026-12-25T03:29:59Z",
      "kw": "潭子 OR 台中 北屯"
     }
    ],
    "daily7": [
     6,
     6,
-    8,
-    28,
+    10,
     27,
+    26,
     28,
-    1
+    3
    ],
    "days7": [
     "2026-12-22",
@@ -895,6 +895,8 @@
    }
   ]
  },
- "errs": [],
- "updatedAt": "2026-12-27T20:04:41Z"
+ "errs": [
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
+ ],
+ "updatedAt": "2026-12-27T20:22:32Z"
 }
