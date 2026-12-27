@@ -396,7 +396,7 @@
     15,
     19,
     22,
-    14,
+    15,
     14,
     2
    ],
@@ -444,8 +444,8 @@
    ],
    "daily7": [
     53,
-    47,
-    38,
+    48,
+    36,
     28,
     11,
     21,
@@ -618,10 +618,10 @@
    "name": "文化與生活",
    "items": [
     {
-     "source": "元丰傳媒",
-     "title": "從畫筆描繪媽祖到國軍精神 西螺藝術家蘇慧棉接任理事長",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5keFZkTXo3TDEtZ2Rsb05RcE9LY2tMeGZNN0k4dVRneFI3S0lrOWR2TWl2TUpsN2psdHlzcEdmUWoteUpHZm9lOUcxME10U2M2RDJNZFRhMUFXTnJaUGhtOGF6RjZoSFZH?oc=5",
-     "at": "2026-12-27T16:24:47Z",
+     "source": "PChome Onlin",
+     "title": "何欣純赴梧棲浩天宮還願媽祖盃花燈賽逾300組參賽、明年2月展出- 生活新聞",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOXpMZjZoSndZemtFdTJWTnpEY2ZmZ1piSXpVajdGY1VneVdtSmFvM1dpXzAzcnpjbTRrczhmMDFsOFNYT1ZOUVh0QVVGZVRqWXozOEtrLTZJZjF6c19RRnU4ZEJKblZPQklNTkFLYmlfcTRSc0NoR2hVMlAtZUx0U1RmRUltaGFp?oc=5",
+     "at": "2026-12-27T21:11:15Z",
      "kw": "廟宇 OR 媽祖 OR 民間信仰"
     },
     {
@@ -650,10 +650,10 @@
     6,
     6,
     10,
-    27,
+    28,
     26,
     28,
-    3
+    4
    ],
    "days7": [
     "2026-12-22",
@@ -780,6 +780,21 @@
     "hot": true
    },
    {
+    "term": "Google",
+    "n": 3,
+    "src": 3,
+    "sources": [
+     "Google AI 論壇",
+     "HN",
+     "TechCrunch"
+    ],
+    "sample": {
+     "title": "Google says it’s adding guardrails to prevent Gemini from we",
+     "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    },
+    "hot": true
+   },
+   {
     "term": "Gemini",
     "n": 3,
     "src": 3,
@@ -877,23 +892,11 @@
      "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon"
     },
     "hot": false
-   },
-   {
-    "term": "ChatGPT",
-    "n": 2,
-    "src": 2,
-    "sources": [
-     "Florida Toda",
-     "硬是要學"
-    ],
-    "sample": {
-     "title": "OpenAI 推出 Sound 之後，ChatGPT 和 Codex 不肯用 MIDI 幫你寫原創曲了",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTFZxY0pvZ2lGMk40WVRfSVJQTnNZTVRienhlcmJiZXZ0LUM5cnN5RWFtdDBpRmtTZnZTRkpKZlF0ZmxpeG5iZXl2X0pTcl9ibTFhb0YtUzRYMDdpdERFVEtOOHRqUVFkVlEtYlYxWFE1RTV4bmxNMWZGRXZqUnY4NllNcEw1Z3FDOGl0TE5ZVDZWRGM?oc=5"
-    },
-    "hot": false
    }
   ]
  },
- "errs": [],
- "updatedAt": "2026-12-27T21:11:32Z"
+ "errs": [
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
+ ],
+ "updatedAt": "2026-12-27T21:28:58Z"
 }
