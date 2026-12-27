@@ -1,7 +1,39 @@
 {
  "label": "排行（做）× 討論（說）",
- "line": "這幾天台灣消費者的注意力集中在熱門影視票房、短劇App應用以及年末節慶相關的購物與生活話題。",
+ "line": "寒流來襲帶動室內居家與串流娛樂需求，兼具話題的AI工具與年末購物優惠也持續吸引大眾目光。",
  "topics": [
+  {
+   "name": "Muse from Meta",
+   "q": "Muse from Meta",
+   "cat": "App",
+   "do": [
+    {
+     "src": "App 營收",
+     "name": "Muse from Meta",
+     "how": "爬升 44 名到第 55"
+    },
+    {
+     "src": "App 下載",
+     "name": "Muse from Meta",
+     "how": "第 1 名"
+    }
+   ],
+   "talk": [],
+   "y": 1.0,
+   "news7": 8,
+   "news_p7": 21,
+   "news_capped": false,
+   "social": {
+    "Threads": 0,
+    "Dcard": 0
+   },
+   "mentions": {},
+   "x": 0.48,
+   "talk_trend": "down",
+   "days": 7,
+   "first": "2026-12-11",
+   "quad": "quiet"
+  },
   {
    "name": "ReelShort",
    "q": "ReelShort",
@@ -13,7 +45,12 @@
      "how": "第 3 名"
     }
    ],
-   "talk": [],
+   "talk": [
+    {
+     "src": "新聞焦點",
+     "title": "AI 霸總短劇席捲全球：為何疲憊的現代人，渴望一場「絕對偏愛」？"
+    }
+   ],
    "y": 0.65,
    "news7": 0,
    "news_p7": 0,
@@ -22,46 +59,18 @@
     "Threads": 0,
     "Dcard": 0
    },
-   "mentions": {},
-   "x": 0.0,
+   "mentions": {
+    "新聞焦點": 1
+   },
+   "x": 0.1,
    "talk_trend": "flat",
    "days": 7,
    "first": "2026-12-21",
    "quad": "quiet"
   },
   {
-   "name": "新光三越",
-   "q": "新光三越",
-   "cat": "品牌商品",
-   "do": [
-    {
-     "src": "App 下載",
-     "name": "新光三越",
-     "how": "爬升 41 名到第 43"
-    }
-   ],
-   "talk": [
-    {
-     "src": "PTT",
-     "title": "[情報] 新光三越app拿1000點=100元"
-    }
-   ],
-   "y": 0.86,
-   "news7": 57,
-   "news_p7": 43,
-   "news_capped": true,
-   "mentions": {
-    "PTT": 1
-   },
-   "x": 0.98,
-   "talk_trend": "flat",
-   "days": 3,
-   "first": "2026-12-25",
-   "quad": "hit"
-  },
-  {
    "name": "飢餓遊戲：黎明收割",
-   "q": "飢餓遊戲黎明收割",
+   "q": "飢餓遊戲 黎明收割",
    "cat": "影視",
    "do": [
     {
@@ -72,7 +81,7 @@
    ],
    "talk": [],
    "y": 0.87,
-   "news7": 21,
+   "news7": 22,
    "news_p7": 20,
    "news_capped": false,
    "social": {
@@ -80,37 +89,10 @@
     "Dcard": 1
    },
    "mentions": {},
-   "x": 0.9,
+   "x": 0.91,
    "talk_trend": "flat",
    "days": 7,
    "first": "2026-12-01",
-   "quad": "hit"
-  },
-  {
-   "name": "ChatGPT",
-   "q": "ChatGPT",
-   "cat": "App",
-   "do": [
-    {
-     "src": "App 營收",
-     "name": "ChatGPT",
-     "how": "第 1 名"
-    }
-   ],
-   "talk": [],
-   "y": 0.75,
-   "news7": 83,
-   "news_p7": 17,
-   "news_capped": true,
-   "social": {
-    "Threads": 42.7,
-    "Dcard": 30
-   },
-   "mentions": {},
-   "x": 1.0,
-   "talk_trend": "up",
-   "days": 7,
-   "first": "2026-11-28",
    "quad": "hit"
   },
   {
@@ -126,51 +108,156 @@
    ],
    "talk": [],
    "y": 0.79,
-   "news7": 22,
-   "news_p7": 10,
+   "news7": 23,
+   "news_p7": 8,
    "news_capped": false,
    "social": {
     "Threads": 61.1,
     "Dcard": 0
    },
    "mentions": {},
-   "x": 0.95,
+   "x": 0.96,
    "talk_trend": "up",
    "days": 7,
    "first": "2026-11-28",
    "quad": "hit"
   },
   {
-   "name": "Muse from Meta",
-   "q": "Muse from Meta",
+   "name": "ChatGPT",
+   "q": "ChatGPT",
    "cat": "App",
    "do": [
     {
      "src": "App 營收",
-     "name": "Muse from Meta",
-     "how": "爬升 48 名到第 51"
-    },
-    {
-     "src": "App 下載",
-     "name": "Muse from Meta",
+     "name": "ChatGPT",
      "how": "第 1 名"
     }
    ],
    "talk": [],
-   "y": 1.0,
-   "news7": 9,
-   "news_p7": 21,
-   "news_capped": false,
+   "y": 0.75,
+   "news7": 85,
+   "news_p7": 15,
+   "news_capped": true,
    "social": {
-    "Threads": 0,
-    "Dcard": 0
+    "Threads": 42.7,
+    "Dcard": 30
    },
    "mentions": {},
-   "x": 0.5,
-   "talk_trend": "down",
+   "x": 1.0,
+   "talk_trend": "up",
    "days": 7,
-   "first": "2026-12-11",
+   "first": "2026-11-28",
    "quad": "hit"
+  },
+  {
+   "name": "A-Lin",
+   "q": "A-Lin 陽光女子合唱團",
+   "cat": "音樂",
+   "do": [
+    {
+     "src": "KKBOX",
+     "name": "A-Lin - 幸福在歌唱 - 電影《陽光女子合唱團》幸福版主題曲",
+     "how": "升 4 名到第 10"
+    },
+    {
+     "src": "KKBOX",
+     "name": "A-Lin - 我很瘋也可以鬧",
+     "how": "升 9 名到第 15"
+    }
+   ],
+   "talk": [],
+   "y": 0.76,
+   "news7": 7,
+   "news_p7": 22,
+   "news_capped": false,
+   "social": {
+    "Threads": 129.9
+   },
+   "mentions": {},
+   "x": 0.77,
+   "talk_trend": "down",
+   "days": 5,
+   "first": "2026-12-09",
+   "quad": "hit"
+  },
+  {
+   "name": "新光三越",
+   "q": "新光三越 app 點數",
+   "cat": "品牌商品",
+   "do": [
+    {
+     "src": "App 下載",
+     "name": "新光三越",
+     "how": "爬升 30 名到第 54"
+    }
+   ],
+   "talk": [
+    {
+     "src": "PTT",
+     "title": "[情報] 新光三越app拿1000點=100元"
+    }
+   ],
+   "y": 0.75,
+   "news7": 13,
+   "news_p7": 8,
+   "news_capped": false,
+   "mentions": {
+    "PTT": 1
+   },
+   "x": 0.67,
+   "talk_trend": "up",
+   "days": 3,
+   "first": "2026-12-25",
+   "quad": "hit"
+  },
+  {
+   "name": "UNIQLO",
+   "q": "UNIQLO",
+   "cat": "品牌商品",
+   "do": [],
+   "talk": [],
+   "y": 0.0,
+   "news7": 45,
+   "news_p7": 55,
+   "news_capped": true,
+   "social": {
+    "Threads": 64.2
+   },
+   "mentions": {},
+   "x": 1.0,
+   "talk_trend": "flat",
+   "days": 4,
+   "first": "2026-12-04",
+   "quad": "talk"
+  },
+  {
+   "name": "輝達",
+   "q": "NVIDIA 黃仁勳",
+   "cat": "人物",
+   "do": [],
+   "talk": [
+    {
+     "src": "PTT",
+     "title": "[新聞]NVIDIA 宣告成為前沿 AI 模型公司 黃仁勳"
+    },
+    {
+     "src": "Mobile01",
+     "title": "Nvidia改做大模型生意 (準備收拾ANT& OpenAI)"
+    }
+   ],
+   "y": 0.0,
+   "news7": 89,
+   "news_p7": 6,
+   "news_capped": true,
+   "mentions": {
+    "PTT": 1,
+    "Mobile01": 1
+   },
+   "x": 1.0,
+   "talk_trend": "up",
+   "days": 2,
+   "first": "2026-12-13",
+   "quad": "talk"
   },
   {
    "name": "黃仁勳",
@@ -184,8 +271,8 @@
     }
    ],
    "y": 0.0,
-   "news7": 81,
-   "news_p7": 19,
+   "news7": 83,
+   "news_p7": 17,
    "news_capped": true,
    "mentions": {
     "PTT": 1
@@ -198,8 +285,8 @@
   },
   {
    "name": "蝦皮購物",
-   "q": "蝦皮購物",
-   "cat": "品牌商品",
+   "q": "蝦皮 5蝦幣",
+   "cat": "App",
    "do": [],
    "talk": [
     {
@@ -208,21 +295,45 @@
     }
    ],
    "y": 0.0,
-   "news7": 29,
-   "news_p7": 28,
+   "news7": 4,
+   "news_p7": 0,
    "news_capped": false,
    "mentions": {
     "PTT": 1
    },
-   "x": 0.84,
-   "talk_trend": "flat",
+   "x": 0.45,
+   "talk_trend": "up",
    "days": 1,
    "first": "2026-12-13",
-   "quad": "talk"
+   "quad": "low"
+  },
+  {
+   "name": "超慢跑",
+   "q": "超慢跑",
+   "cat": "生活習慣",
+   "do": [],
+   "talk": [
+    {
+     "src": "時尚媒體",
+     "title": "比深蹲、慢跑更有效！研究證實「1運動」每週做滿3小時讓你年輕8歲"
+    }
+   ],
+   "y": 0.0,
+   "news7": 4,
+   "news_p7": 11,
+   "news_capped": false,
+   "mentions": {
+    "時尚媒體": 1
+   },
+   "x": 0.45,
+   "talk_trend": "down",
+   "days": 5,
+   "first": "2026-12-13",
+   "quad": "low"
   },
   {
    "name": "法式美甲",
-   "q": "珍珠美甲",
+   "q": "珍珠美甲 Jisoo",
    "cat": "生活習慣",
    "do": [],
    "talk": [
@@ -242,6 +353,40 @@
    "talk_trend": "flat",
    "days": 3,
    "first": "2026-12-13",
+   "quad": "low"
+  },
+  {
+   "name": "微分碎蓋",
+   "q": "微分碎蓋",
+   "cat": "生活習慣",
+   "do": [],
+   "talk": [],
+   "y": 0.0,
+   "news7": 1,
+   "news_p7": 0,
+   "news_capped": false,
+   "mentions": {},
+   "x": 0.15,
+   "talk_trend": "flat",
+   "days": 2,
+   "first": "2026-12-23",
+   "quad": "low"
+  },
+  {
+   "name": "紅光瑜珈",
+   "q": "紅光瑜珈",
+   "cat": "生活習慣",
+   "do": [],
+   "talk": [],
+   "y": 0.0,
+   "news7": 1,
+   "news_p7": 0,
+   "news_capped": false,
+   "mentions": {},
+   "x": 0.15,
+   "talk_trend": "flat",
+   "days": 2,
+   "first": "2026-12-23",
    "quad": "low"
   },
   {
@@ -270,12 +415,12 @@
   }
  ],
  "quads": {
-  "quiet": 1,
+  "quiet": 2,
   "hit": 5,
   "new": 0,
   "hype": 0,
-  "talk": 2,
-  "low": 2
+  "talk": 3,
+  "low": 6
  },
  "src_do": [
   "App 下載",
@@ -299,5 +444,5 @@
  "hist_days": 30,
  "model": "gemini-3.5-flash-lite",
  "errs": [],
- "updatedAt": "2026-12-26T18:22:25Z"
+ "updatedAt": "2026-12-27T00:23:32Z"
 }
