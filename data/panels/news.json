@@ -76,17 +76,24 @@
  "intl": [
   {
    "source": "Guardian",
+   "title": "Why has the US attacked Cuba, and what might happen next?",
+   "url": "https://www.theguardian.com/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next",
+   "at": "2026-12-28T12:15:53Z",
+   "sec": "World news"
+  },
+  {
+   "source": "Guardian",
+   "title": "Iran dismisses US proposal of direct talks as propaganda to ‘prepare ground for another at",
+   "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
+   "at": "2026-12-28T12:06:48Z",
+   "sec": "World news"
+  },
+  {
+   "source": "Guardian",
    "title": "Paul Bracq obituary",
    "url": "https://www.theguardian.com/business/2026/dec/28/paul-bracq-obituary",
    "at": "2026-12-28T12:00:26Z",
    "sec": "Business"
-  },
-  {
-   "source": "Guardian",
-   "title": "Why has the US attacked Cuba, and what might happen next?",
-   "url": "https://www.theguardian.com/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next",
-   "at": "2026-12-28T11:42:22Z",
-   "sec": "World news"
   },
   {
    "source": "Guardian",
@@ -147,13 +154,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
    "at": "2026-12-28T06:40:12Z",
    "sec": "World news"
-  },
-  {
-   "source": "Guardian",
-   "title": "Draught plan: why Scotland’s ‘guest beer’ rule could export cheer to pubs in England and W",
-   "url": "https://www.theguardian.com/business/2026/dec/28/scotland-guest-beer-pub-rule-small-brewers",
-   "at": "2026-12-28T06:00:14Z",
-   "sec": "Business"
   }
  ],
  "groups": [
@@ -751,15 +751,15 @@
   "hot": [
    {
     "term": "川普",
-    "n": 11,
-    "src": 9,
+    "n": 10,
+    "src": 8,
     "sources": [
      "BigGo 財經",
-     "CMoney投資網誌",
      "PTT",
      "UDN",
      "Yahoo新聞",
-     "Yahoo股市"
+     "Yahoo股市",
+     "工商時報"
     ],
     "sample": {
      "title": "川普重砲批聯準會是「比中俄更危險的敵人」 喊話要求全球最低利率",
@@ -852,22 +852,6 @@
     "hot": true
    },
    {
-    "term": "聯準會",
-    "n": 4,
-    "src": 4,
-    "sources": [
-     "CMoney投資網誌",
-     "Yahoo新聞",
-     "工商時報",
-     "鉅亨網"
-    ],
-    "sample": {
-     "title": "川普重砲批聯準會是「比中俄更危險的敵人」 喊話要求全球最低利率",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFByTkt1Mk9qZEtDbEVFN2JPcXFPUG9JdFVqNU5xWWh0SEVwNTk0cDd0bGdQNWRXTEZNeFRSNFdwbmJvbUxUM1Y5ekxWS2o0MFU?oc=5"
-    },
-    "hot": true
-   },
-   {
     "term": "半導體",
     "n": 4,
     "src": 4,
@@ -914,9 +898,27 @@
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5LY2dWLUxzLVJ1TWo3aVJwdm5vVFBxT1c0WHpfVUlsYjJCMGg3TU5GMlZSX0FZd2lJRTVFOW1qM09WUF93bUFHZngtTGhxY3cxNzV1NUg5TFpCclVTRnJOYXVkenY0UQ?oc=5"
     },
     "hot": true
+   },
+   {
+    "term": "北港",
+    "n": 4,
+    "src": 4,
+    "sources": [
+     "中國評論新聞",
+     "微笑台灣",
+     "聯合新聞網",
+     "雲林縣政府全球資訊網"
+    ],
+    "sample": {
+     "title": "雲林北港古蹟十角水塔 變身媽祖婆咖啡館",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9IVGhPVDF4Q25vUkYybGVMQ1VVbVNYWGdHYjhrMXRTcG80THd0NUNlOVNDM05nTGpFbkQ0c3ItNWNGLXd6N3dudXF1R3dkNmJQMzdEYnI2WWhGZ2ZOMk1CMGln?oc=5"
+    },
+    "hot": true
    }
   ]
  },
- "errs": [],
- "updatedAt": "2026-12-28T12:04:29Z"
+ "errs": [
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
+ ],
+ "updatedAt": "2026-12-28T12:24:23Z"
 }
