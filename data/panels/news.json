@@ -76,6 +76,20 @@
  "intl": [
   {
    "source": "Guardian",
+   "title": "Lydia Tischler obituary",
+   "url": "https://www.theguardian.com/world/2026/dec/28/lydia-tischler-obituary",
+   "at": "2026-12-28T17:03:51Z",
+   "sec": "World news"
+  },
+  {
+   "source": "Guardian",
+   "title": "Why has the US attacked Cuba, and what might happen next?",
+   "url": "https://www.theguardian.com/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next",
+   "at": "2026-12-28T16:58:45Z",
+   "sec": "World news"
+  },
+  {
+   "source": "Guardian",
    "title": "Democratic ‘gang of eight’ members say they weren’t briefed before Cuba strikes",
    "url": "https://www.theguardian.com/world/2026/dec/28/cuba-military-strike-us-congress-reaction",
    "at": "2026-12-28T15:54:02Z",
@@ -143,20 +157,6 @@
    "url": "https://www.theguardian.com/business/2026/dec/28/steel-industry-government-promised-investment",
    "at": "2026-12-28T12:57:48Z",
    "sec": "Business"
-  },
-  {
-   "source": "Guardian",
-   "title": "Why has the US attacked Cuba, and what might happen next?",
-   "url": "https://www.theguardian.com/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next",
-   "at": "2026-12-28T12:15:53Z",
-   "sec": "World news"
-  },
-  {
-   "source": "Guardian",
-   "title": "Iran dismisses US proposal of direct talks as propaganda to ‘prepare ground for another at",
-   "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
-   "at": "2026-12-28T12:06:48Z",
-   "sec": "World news"
   }
  ],
  "groups": [
@@ -653,10 +653,10 @@
    ],
    "daily7": [
     7,
-    6,
+    5,
     14,
     15,
-    20,
+    19,
     45,
     1
    ],
@@ -915,6 +915,8 @@
    }
   ]
  },
- "errs": [],
- "updatedAt": "2026-12-28T16:46:40Z"
+ "errs": [
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
+ ],
+ "updatedAt": "2026-12-28T17:07:01Z"
 }
