@@ -1,6 +1,6 @@
 {
- "level": "green",
- "n_abn": 0,
+ "level": "yellow",
+ "n_abn": 1,
  "n_sig": 6,
  "n_major": 0,
  "signals": [
@@ -86,26 +86,26 @@
   {
    "id": "pm",
    "name": "預測市場",
-   "value": 11.5,
+   "value": 15.0,
    "base": null,
-   "abn": false,
-   "note": "最高的一題（%） · 24 小時最大升幅 +2.0 點",
+   "abn": true,
+   "note": "最高的一題（%） · 24 小時最大升幅 +5.5 點",
    "items": [
     {
-     "d": "11.5%",
-     "t": "Will China blockade Taiwan by December 31, 2027?（+2.0）"
+     "d": "15.0%",
+     "t": "Will China blockade Taiwan by December 31, 2027?（+5.5）"
     },
     {
-     "d": "4.5%",
-     "t": "Will China blockade Taiwan by June 30, 2027?"
+     "d": "6.0%",
+     "t": "Will China blockade Taiwan by June 30, 2027?（+1.5）"
     },
     {
-     "d": "3.8%",
-     "t": "Will China invade Taiwan by June 30, 2027?（-0.9）"
+     "d": "4.2%",
+     "t": "Will China invade Taiwan by June 30, 2027?（-0.5）"
     },
     {
-     "d": "0.2%",
-     "t": "China x Taiwan military clash before 2027?"
+     "d": "0.7%",
+     "t": "China x Taiwan military clash before 2027?（+0.4）"
     },
     {
      "d": "0.2%",
@@ -162,9 +162,9 @@
  "errs": [],
  "series": [
   0,
-  0
+  1
  ],
  "rule": "日常訊號同時 3 項異常，或任一國調高對台旅遊警示，才發警報。門檻 2026/12/27 定案，不事後調整。",
  "src": "國防部、日本統合幕僚監部、中國海警局、日本海上保安廳、Polymarket、IODA；美、英、日、加外交部門",
- "updatedAt": "2026-12-28T06:45:34Z"
+ "updatedAt": "2026-12-28T08:01:27Z"
 }
