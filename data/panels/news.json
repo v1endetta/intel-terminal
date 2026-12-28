@@ -290,10 +290,10 @@
     }
    ],
    "daily7": [
-    49,
-    39,
-    33,
-    12,
+    46,
+    38,
+    34,
+    13,
     11,
     9,
     3
@@ -548,10 +548,10 @@
     6,
     7,
     26,
-    30,
+    28,
     35,
     56,
-    45
+    47
    ],
    "days7": [
     "2026-12-22",
@@ -688,7 +688,7 @@
     2.561,
     2.038
    ],
-   "at": "2026-12-28T00:14:56Z"
+   "at": "2026-12-28T00:58:19Z"
   },
   "wiki": {
    "zh": [
@@ -765,6 +765,36 @@
     "hot": true
    },
    {
+    "term": "Anthropic",
+    "n": 4,
+    "src": 3,
+    "sources": [
+     "Anthropic",
+     "HN",
+     "PTT"
+    ],
+    "sample": {
+     "title": "Joint statement from Anthropic and OpenAI on recent advances",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+    },
+    "hot": true
+   },
+   {
+    "term": "法案",
+    "n": 4,
+    "src": 3,
+    "sources": [
+     "BigGo 財經",
+     "CMoney投資網誌",
+     "PTT"
+    ],
+    "sample": {
+     "title": "【即時新聞】川普警告晶片法案恐引發台海危機！台積電(TSM)與半導體股面臨風險-川爺講美股",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbGxfRUxvX0Npa2c0dHhjN0V0dXYxNjRmczBtMThYaGpjZnJSand4Wk1xeEc1MC1Gd243R3NNSmdQM2o5UFRLNEwteUVHdzVLdVNKc2ktejJ3M2o1dlNlTXFPTkpldTZ5a0VBZnBwMVNyMmIwd2Y0RS0wd3lSdDUtSnlLbw?oc=5"
+    },
+    "hot": true
+   },
+   {
     "term": "Gemini",
     "n": 3,
     "src": 3,
@@ -780,7 +810,7 @@
     "hot": true
    },
    {
-    "term": "管制法案",
+    "term": "口管制法",
     "n": 3,
     "src": 3,
     "sources": [
@@ -837,20 +867,6 @@
     "hot": false
    },
    {
-    "term": "Anthropic",
-    "n": 3,
-    "src": 2,
-    "sources": [
-     "Anthropic",
-     "PTT"
-    ],
-    "sample": {
-     "title": "Joint statement from Anthropic and OpenAI on recent advances",
-     "url": "https://www.anthropic.com/news/joint-statement-cryptography"
-    },
-    "hot": false
-   },
-   {
     "term": "NVIDIA",
     "n": 3,
     "src": 2,
@@ -877,25 +893,9 @@
      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbGxfRUxvX0Npa2c0dHhjN0V0dXYxNjRmczBtMThYaGpjZnJSand4Wk1xeEc1MC1Gd243R3NNSmdQM2o5UFRLNEwteUVHdzVLdVNKc2ktejJ3M2o1dlNlTXFPTkpldTZ5a0VBZnBwMVNyMmIwd2Y0RS0wd3lSdDUtSnlLbw?oc=5"
     },
     "hot": false
-   },
-   {
-    "term": "Hezbollah",
-    "n": 2,
-    "src": 2,
-    "sources": [
-     "BBC",
-     "Guardian"
-    ],
-    "sample": {
-     "title": "Israel escalates military action in Lebanon with airstrikes ",
-     "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah"
-    },
-    "hot": false
    }
   ]
  },
- "errs": [
-  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
- ],
- "updatedAt": "2026-12-28T00:34:17Z"
+ "errs": [],
+ "updatedAt": "2026-12-28T00:58:19Z"
 }
