@@ -76,6 +76,13 @@
  "intl": [
   {
    "source": "Guardian",
+   "title": "Serbia’s student movement faces ideological reckoning after presidential election",
+   "url": "https://www.theguardian.com/world/2026/dec/28/serbia-student-movement-president-radomir-saicic-election",
+   "at": "2026-12-28T10:32:18Z",
+   "sec": "World news"
+  },
+  {
+   "source": "Guardian",
    "title": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
    "url": "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
    "at": "2026-12-28T09:56:40Z",
@@ -146,13 +153,6 @@
    "title": "Serbia's student-led movement declares victory in presidential election",
    "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-28T03:10:33Z"
-  },
-  {
-   "source": "Guardian",
-   "title": "Ukraine war briefing: Zelenskyy hails strike on Russia using only Ukrainian-made missiles",
-   "url": "https://www.theguardian.com/world/2026/dec/28/ukraine-war-briefing-strike-russia-ukrainian-made-missiles",
-   "at": "2026-12-28T02:12:43Z",
-   "sec": "World news"
   }
  ],
  "groups": [
@@ -293,7 +293,7 @@
    "daily7": [
     42,
     27,
-    29,
+    30,
     9,
     9,
     8,
@@ -538,21 +538,21 @@
      "kw": "資安 新創 OR 資安 募資 OR 資安 併購"
     },
     {
-     "source": "Anadolu Ajan",
-     "title": "Maybank Singapore says cybersecurity breach affects 1,160 customers",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObm94SHBDX0xvc3dLQ1VvdURoRFJfTXlwSnBsaDByYVI2bVRVNXZWUzJURVZET3BWdURhOXZXdzJ2NnF3c3NrQlQxUDNCaGVseC1fQXUzS3NQa0h1VW1GTmhKZmtnbklOOURjendJeVZIMG1nOUtQa21lSklTYkxSbXprRkxjcTVCc1AxVC02YmFDM2hhc20zVGJsTlBXc0pEU0F5bzdwZUNQdERj?oc=5",
-     "at": "2026-12-28T07:42:15Z",
+     "source": "Telecompaper",
+     "title": "Rogers discloses data breach to customers after cybersecurity incident",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd2pKLTdodnRxYjhERGJiYl82MV9oZTRkNFB6dnJnaVB4RkpWZk90dUxuNGxveWhwdWVJZkJjN00xZklROUt3bDlIVDd6VlVvcGFVU3JDRDA3NkxhRC1fLUl0QjYwSlZNVjNBbXY4VzVybFNyRnJTQWtPU3Q4SGx5eENZX2xGN3BxN3JDZi1Fb1IyZzBYVmtRZUlPOXFlUlIyUEZHY2FocFpMX3RPWGJoQkZiVQ?oc=5",
+     "at": "2026-12-28T09:00:43Z",
      "kw": "en:cybersecurity breach OR ransomware OR \"zero-day\""
     }
    ],
    "daily7": [
     5,
-    4,
-    21,
+    3,
+    20,
     16,
-    11,
+    10,
     19,
-    139
+    142
    ],
    "days7": [
     "2026-12-22",
@@ -750,7 +750,7 @@
   "hot": [
    {
     "term": "川普",
-    "n": 12,
+    "n": 11,
     "src": 9,
     "sources": [
      "BigGo 財經",
@@ -900,23 +900,25 @@
     "hot": true
    },
    {
-    "term": "晶片",
+    "term": "北港",
     "n": 4,
     "src": 4,
     "sources": [
-     "CMoney投資網誌",
-     "UDN",
-     "口袋證券",
-     "工商時報"
+     "Yahoo新聞",
+     "微笑台灣",
+     "聯合新聞網",
+     "自由時報"
     ],
     "sample": {
-     "title": "川普憂晶片管制恐引爆台海衝突中方：美應慎處台灣問題- 兩岸",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1fM1ZXUFpWZGRMVERBa3hTRHB4ai1vQmtSUHBDeDJXdDNGQWJPMzQ4WUY1LU9sV0h0dWFmVzBXVVBrWW9sMzdVMGdXMXRiSGhDWl9jN3RKLVRoREZsY0R3?oc=5"
+     "title": "媽祖聖駕坐鎮台北花博！北港朝天宮《最強台灣媽》元旦登場，8大展區打造沉浸體驗",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5oQk5tb1VmaVdVeWUtRmZ0N1B1c3ppVTVOaWRmaDhsb0RpVXJxdDNFWmF1V1N4cW8ybU1ZM0VhczExaTdxaGFuc2d4eXZXUGZERFhiSw?oc=5"
     },
     "hot": true
    }
   ]
  },
- "errs": [],
- "updatedAt": "2026-12-28T10:16:13Z"
+ "errs": [
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
+ ],
+ "updatedAt": "2026-12-28T10:38:39Z"
 }
