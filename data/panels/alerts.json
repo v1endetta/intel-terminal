@@ -1,6 +1,23 @@
 {
  "alerts": [
   {
+   "id": "CWA-Weather_strong-wind_202612281030001",
+   "cat": "強風",
+   "lvl": 2,
+   "area": [
+    "新北市",
+    "新竹縣",
+    "屏東縣",
+    "澎湖縣",
+    "連江縣"
+   ],
+   "text": "風力偏強，28日上午至29日晚上新北市、新竹縣、屏東縣、澎湖縣、連江縣局部地區有平均風6級以上或陣風8級以上發生的機率(黃色燈號)，請注意。",
+   "src": "中央氣象署",
+   "at": "2026-12-28T02:30:49Z",
+   "exp": "2026-12-29T23:00:00+08:00",
+   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_WIND/fifows_strong-wind_202612281030.cap"
+  },
+  {
    "id": "WRA_ReservoirWarn_20261228090840_0001",
    "cat": "水庫放流",
    "lvl": 2,
@@ -157,12 +174,12 @@
    "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_WIND/fifows_strong-wind_202612271025.cap"
   }
  ],
- "n_total": 10,
+ "n_total": 11,
  "stopwork": {
   "items": [],
   "none": true,
-  "updated": "2026/12/28 10:17:15"
+  "updated": "2026/12/28 10:35:15"
  },
  "errs": [],
- "updatedAt": "2026-12-28T02:17:28Z"
+ "updatedAt": "2026-12-28T02:35:36Z"
 }
