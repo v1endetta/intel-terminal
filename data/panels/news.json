@@ -76,6 +76,20 @@
  "intl": [
   {
    "source": "Guardian",
+   "title": "Democratic ‘gang of eight’ members say they weren’t briefed before Cuba strikes",
+   "url": "https://www.theguardian.com/world/2026/dec/28/cuba-military-strike-us-congress-reaction",
+   "at": "2026-12-28T15:54:02Z",
+   "sec": "World news"
+  },
+  {
+   "source": "Guardian",
+   "title": "‘Finally the Americans came – and I slept through it’: limited attack baffles and angers C",
+   "url": "https://www.theguardian.com/world/2026/dec/28/us-limited-attack-baffles-cubans",
+   "at": "2026-12-28T15:38:45Z",
+   "sec": "World news"
+  },
+  {
+   "source": "Guardian",
    "title": "Trump claims Cuban drones posed a threat to the US. Not everyone is convinced",
    "url": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis",
    "at": "2026-12-28T15:06:29Z",
@@ -94,13 +108,6 @@
    "url": "https://www.theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma",
    "at": "2026-12-28T14:22:56Z",
    "sec": "Business"
-  },
-  {
-   "source": "Guardian",
-   "title": "Democratic and Republican lawmakers condemn ‘unprovoked’ US airstrikes on Cuba",
-   "url": "https://www.theguardian.com/world/2026/dec/28/cuba-military-strike-us-congress-reaction",
-   "at": "2026-12-28T14:04:17Z",
-   "sec": "World news"
   },
   {
    "source": "Guardian",
@@ -150,13 +157,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
    "at": "2026-12-28T12:06:48Z",
    "sec": "World news"
-  },
-  {
-   "source": "Guardian",
-   "title": "Paul Bracq obituary",
-   "url": "https://www.theguardian.com/business/2026/dec/28/paul-bracq-obituary",
-   "at": "2026-12-28T12:00:26Z",
-   "sec": "Business"
   }
  ],
  "groups": [
@@ -652,7 +652,7 @@
     }
    ],
    "daily7": [
-    3,
+    4,
     6,
     6,
     14,
@@ -834,7 +834,7 @@
     "hot": true
    },
    {
-    "term": "北港古蹟",
+    "term": "媽祖婆咖",
     "n": 3,
     "src": 3,
     "sources": [
@@ -910,6 +910,8 @@
    }
   ]
  },
- "errs": [],
- "updatedAt": "2026-12-28T15:34:07Z"
+ "errs": [
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
+ ],
+ "updatedAt": "2026-12-28T15:52:42Z"
 }
