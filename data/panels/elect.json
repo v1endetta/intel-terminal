@@ -62,10 +62,10 @@
       149,
       96,
       34,
-      58,
+      62,
       0
      ],
-     "n14": 1290,
+     "n14": 1294,
      "topics": [
       [
        "教育／青年",
@@ -190,10 +190,10 @@
       147,
       43,
       77,
-      25,
-      1
+      26,
+      2
      ],
-     "n14": 722,
+     "n14": 725,
      "topics": [
       [
        "運動／文化",
@@ -209,7 +209,7 @@
       ],
       [
        "交通建設",
-       11
+       12
       ]
      ]
     }
@@ -300,14 +300,14 @@
       135,
       73,
       66,
-      93,
-      0
+      96,
+      1
      ],
-     "n14": 769,
+     "n14": 773,
      "topics": [
       [
        "補助／發錢",
-       63
+       64
       ],
       [
        "交通建設",
@@ -428,14 +428,14 @@
       126,
       44,
       60,
-      88,
-      0
+      93,
+      1
      ],
-     "n14": 784,
+     "n14": 790,
      "topics": [
       [
        "教育／青年",
-       49
+       50
       ],
       [
        "觀光／城市活動",
@@ -556,14 +556,14 @@
       88,
       78,
       44,
-      41,
+      43,
       1
      ],
-     "n14": 460,
+     "n14": 462,
      "topics": [
       [
        "交通建設",
-       51
+       52
       ],
       [
        "觀光／城市活動",
@@ -627,7 +627,7 @@
  "wind": [
   {
    "topic": "運動／文化",
-   "score": 1.1,
+   "score": 1.09,
    "cities": [
     "台中",
     "台北",
@@ -638,7 +638,7 @@
   },
   {
    "topic": "交通建設",
-   "score": 1.08,
+   "score": 1.09,
    "cities": [
     "台中",
     "台北",
@@ -712,7 +712,12 @@
   "2026-12-29"
  ],
  "pollsAt": "2026-10-11",
- "errs": [],
+ "errs": [
+  "新聞 江啟臣: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%E6%B1%9F%E5%95%9F%E8%87%A3%22&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
+  "新聞 謝龍介: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%E8%AC%9D%E9%BE%8D%E4%BB%8B%22&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
+  "新聞 林義豐: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%E6%9E%97%E7%BE%A9%E8%B1%90%22&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
+  "新聞 柯志恩: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%E6%9F%AF%E5%BF%97%E6%81%A9%22&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant"
+ ],
  "src": "Polymarket 公開報價（只看不押）＋ 情報站收進來的新聞與 PTT 標題 ＋ 手動整理民調",
- "updatedAt": "2026-12-28T16:07:28Z"
+ "updatedAt": "2026-12-28T16:37:42Z"
 }
