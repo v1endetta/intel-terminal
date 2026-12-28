@@ -1,6 +1,33 @@
 {
  "alerts": [
   {
+   "id": "THB-Bobe_634_24227_43616_20261228231943",
+   "cat": "道路封閉",
+   "lvl": 2,
+   "area": [
+    "臺中市"
+   ],
+   "text": "臺中市 潭子區 台74線 19K+0~19K+0。受損狀況/管制原因: 台中市潭子區台74線西向19k潭子段聯結車事故。",
+   "src": "交通部公路局",
+   "at": "2026-12-28T15:19:43Z",
+   "exp": "2026-12-29T04:00:00+08:00",
+   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/THB/2026/roadClose/THB-Bobe_634_24227_43616_20261228231943.cap"
+  },
+  {
+   "id": "WRA_ReservoirWarn_20261228230840_0000",
+   "cat": "水庫放流",
+   "lvl": 2,
+   "area": [
+    "新竹市",
+    "新竹縣"
+   ],
+   "text": "水利署訊寶山第二水庫:(放水至石井溪):自由溢流,影響範圍:新竹縣，寶山鄉、峨眉鄉；新竹市，東區、北區、香山區",
+   "src": "水利署",
+   "at": "2026-12-28T15:08:40Z",
+   "exp": "2026-12-29T02:09:00+08:00",
+   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/WRA/2026/ReservoirDis/WRA_ReservoirWarn_20261228230840_0000.cap"
+  },
+  {
    "id": "CWA-Weather_strong-wind_202612282227001",
    "cat": "強風",
    "lvl": 2,
@@ -15,20 +42,6 @@
    "at": "2026-12-28T14:27:40Z",
    "exp": "2026-12-29T23:00:00+08:00",
    "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_WIND/fifows_strong-wind_202612282227.cap"
-  },
-  {
-   "id": "WRA_ReservoirWarn_20261228210840_0001",
-   "cat": "水庫放流",
-   "lvl": 2,
-   "area": [
-    "新竹市",
-    "新竹縣"
-   ],
-   "text": "水利署訊寶山第二水庫:(放水至石井溪):自由溢流,影響範圍:新竹縣，寶山鄉、峨眉鄉；新竹市，東區、北區、香山區",
-   "src": "水利署",
-   "at": "2026-12-28T13:08:40Z",
-   "exp": "2026-12-29T00:09:00+08:00",
-   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/WRA/2026/ReservoirDis/WRA_ReservoirWarn_20261228210840_0001.cap"
   },
   {
    "id": "CWA-Weather_strong-wind_202612281635001",
@@ -63,12 +76,12 @@
    "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_WIND/fifows_strong-wind_202612281030.cap"
   }
  ],
- "n_total": 4,
+ "n_total": 5,
  "stopwork": {
   "items": [],
   "none": true,
-  "updated": "2026/12/28 23:08:15"
+  "updated": "2026/12/28 23:23:15"
  },
  "errs": [],
- "updatedAt": "2026-12-28T15:08:19Z"
+ "updatedAt": "2026-12-28T15:26:58Z"
 }
