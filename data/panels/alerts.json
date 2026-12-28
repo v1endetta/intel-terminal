@@ -19,20 +19,6 @@
    "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_WIND/fifows_strong-wind_202612290431.cap"
   },
   {
-   "id": "WRA_ReservoirWarn_20261229020840_0000",
-   "cat": "水庫放流",
-   "lvl": 2,
-   "area": [
-    "新竹市",
-    "新竹縣"
-   ],
-   "text": "水利署訊寶山第二水庫:(放水至石井溪):自由溢流,影響範圍:新竹縣，寶山鄉、峨眉鄉；新竹市，東區、北區、香山區",
-   "src": "水利署",
-   "at": "2026-12-28T18:08:40Z",
-   "exp": "2026-12-29T05:09:00+08:00",
-   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/WRA/2026/ReservoirDis/WRA_ReservoirWarn_20261229020840_0000.cap"
-  },
-  {
    "id": "CWA-Weather_strong-wind_202612282227001",
    "cat": "強風",
    "lvl": 2,
@@ -81,12 +67,14 @@
    "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_WIND/fifows_strong-wind_202612281030.cap"
   }
  ],
- "n_total": 5,
+ "n_total": 4,
  "stopwork": {
   "items": [],
-  "none": true,
-  "updated": "2026/12/29 05:02:17"
+  "none": null,
+  "updated": ""
  },
- "errs": [],
- "updatedAt": "2026-12-28T21:04:48Z"
+ "errs": [
+  "停班停課: ReadTimeout: HTTPSConnectionPool(host='www.dgpa.gov.tw', port=443): Read timed out. (read timeout=25)"
+ ],
+ "updatedAt": "2026-12-28T21:24:23Z"
 }
