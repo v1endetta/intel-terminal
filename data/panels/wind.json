@@ -1,76 +1,139 @@
 {
  "label": "排行（做）× 討論（說）",
- "line": "台灣消費者這幾天聚焦於AI新應用、跨年活動熱潮、串流影音話題與網購優惠資訊。",
+ "line": "台灣消費者近期聚焦好萊塢強檔電影、AI應用工具與短影音App，同時關注跨年連假優惠與健康養生話題。",
  "topics": [
   {
-   "name": "Netflix",
-   "q": "Netflix",
+   "name": "ReelShort",
+   "q": "ReelShort",
+   "cat": "App",
+   "do": [
+    {
+     "src": "App 下載",
+     "name": "ReelShort - 全網熱門短劇盡情觀賞",
+     "how": "第 3 名"
+    }
+   ],
+   "talk": [],
+   "y": 0.65,
+   "news7": 1,
+   "news_p7": 0,
+   "news_capped": false,
+   "social": {
+    "Threads": 0,
+    "Dcard": 0
+   },
+   "mentions": {},
+   "x": 0.15,
+   "talk_trend": "flat",
+   "days": 6,
+   "first": "2026-12-21",
+   "quad": "quiet"
+  },
+  {
+   "name": "復仇者聯盟：末日崛起",
+   "q": "復仇者聯盟：末日崛起",
    "cat": "影視",
    "do": [
     {
-     "src": "Netflix 影集",
-     "name": "Tantara",
-     "how": "上榜第 2 週、第 2 名"
-    },
+     "src": "電影票房",
+     "name": "復仇者聯盟：末日崛起",
+     "how": "本週票房第 1（29800 萬）"
+    }
+   ],
+   "talk": [
     {
-     "src": "Netflix 影集",
-     "name": "Gift",
-     "how": "上榜第 2 週、第 3 名"
-    },
+     "src": "PTT",
+     "title": "[新聞] 《復仇者聯盟：末日崛起》蟬聯全球雙週冠軍！北美兩週衝上年"
+    }
+   ],
+   "y": 0.95,
+   "news7": 62,
+   "news_p7": 38,
+   "news_capped": true,
+   "social": {
+    "Threads": 72
+   },
+   "mentions": {
+    "PTT": 1
+   },
+   "x": 1.0,
+   "talk_trend": "up",
+   "days": 2,
+   "first": "2026-12-16",
+   "quad": "hit"
+  },
+  {
+   "name": "HBO Max",
+   "q": "HBO Max 台灣",
+   "cat": "App",
+   "do": [
     {
-     "src": "Netflix 影集",
-     "name": "Special Ops: Lioness",
-     "how": "上榜第 2 週、第 8 名"
-    },
-    {
-     "src": "Netflix 影集",
-     "name": "The Story Untold",
-     "how": "上榜第 2 週、第 9 名"
-    },
-    {
-     "src": "Netflix 電影",
-     "name": "Kungfu (International Cut)",
-     "how": "上榜第 1 週、第 1 名"
+     "src": "App 下載",
+     "name": "HBO Max：串流播放電視節目和電影",
+     "how": "爬升 62 名到第 10"
     }
    ],
    "talk": [
     {
      "src": "時尚媒體",
      "title": "《哈利波特》影集線上看哪裡看？第3集什麼時候上架？HBO Max台灣8集更新時間一次看"
-    },
-    {
-     "src": "時尚媒體",
-     "title": "《哈利波特》影集18個彩蛋線上看：海格的蛋糕這次拼對了！麥教授戲服藏著瑪姬史密斯的舊衣料？"
     }
    ],
    "y": 1.0,
-   "news7": 92,
-   "news_p7": 8,
-   "news_capped": true,
+   "news7": 29,
+   "news_p7": 6,
+   "news_capped": false,
    "mentions": {
-    "時尚媒體": 2
+    "時尚媒體": 1
    },
-   "x": 1.0,
+   "x": 0.84,
    "talk_trend": "up",
-   "days": 2,
-   "first": "2026-12-01",
+   "days": 1,
+   "first": "2026-12-29",
+   "quad": "hit"
+  },
+  {
+   "name": "ChatGPT",
+   "q": "ChatGPT",
+   "cat": "App",
+   "do": [
+    {
+     "src": "App 營收",
+     "name": "ChatGPT",
+     "how": "第 1 名"
+    }
+   ],
+   "talk": [],
+   "y": 0.75,
+   "news7": 51,
+   "news_p7": 49,
+   "news_capped": true,
+   "social": {
+    "Threads": 216,
+    "Dcard": 30
+   },
+   "mentions": {},
+   "x": 1.0,
+   "talk_trend": "flat",
+   "days": 7,
+   "first": "2026-11-30",
    "quad": "hit"
   },
   {
    "name": "飢餓遊戲：黎明收割",
-   "q": "飢餓遊戲：黎明收割",
+   "q": "飢餓遊戲 黎明收割",
    "cat": "影視",
    "do": [
     {
      "src": "電影票房",
      "name": "飢餓遊戲：黎明收割",
-     "how": "本週票房第 2（516 萬）"
+     "how": "本週票房第 4（492 萬）"
     }
    ],
    "talk": [],
-   "y": 0.87,
-   "news7": 26,
-   "news_p7": 20,
+   "y": 0.71,
+   "news7": 25,
+   "news_p7": 21,
    "news_capped": false,
    "social": {
     "Threads": 75.1,
@@ -91,12 +154,12 @@
     {
      "src": "電影票房",
      "name": "哥吉拉-0.0",
-     "how": "本週票房第 3（260 萬）"
+     "how": "本週票房第 5（201 萬）"
     }
    ],
    "talk": [],
-   "y": 0.79,
-   "news7": 28,
+   "y": 0.63,
+   "news7": 33,
    "news_p7": 7,
    "news_capped": false,
    "social": {
@@ -107,64 +170,114 @@
    "x": 1.0,
    "talk_trend": "up",
    "days": 7,
-   "first": "2026-11-29",
+   "first": "2026-11-30",
    "quad": "hit"
   },
   {
-   "name": "ChatGPT",
-   "q": "ChatGPT",
-   "cat": "App",
+   "name": "沙丘：第三部",
+   "q": "沙丘 第三部",
+   "cat": "影視",
    "do": [
     {
-     "src": "App 營收",
-     "name": "ChatGPT",
-     "how": "第 1 名"
+     "src": "電影票房",
+     "name": "沙丘：第三部",
+     "how": "本週票房第 2（10823 萬）"
     }
    ],
    "talk": [],
-   "y": 0.75,
-   "news7": 55,
-   "news_p7": 45,
+   "y": 0.87,
+   "news7": 30,
+   "news_p7": 70,
    "news_capped": true,
-   "social": {
-    "Threads": 216,
-    "Dcard": 30
-   },
    "mentions": {},
-   "x": 1.0,
-   "talk_trend": "flat",
-   "days": 7,
-   "first": "2026-11-29",
+   "x": 0.75,
+   "talk_trend": "down",
+   "days": 1,
+   "first": "2026-12-29",
    "quad": "hit"
   },
   {
-   "name": "台北跨年",
-   "q": "台北跨年",
-   "cat": "活動",
+   "name": "GU Taiwan",
+   "q": "GU Taiwan",
+   "cat": "品牌商品",
    "do": [
     {
-     "src": "Google 熱搜",
-     "name": "台南跨年",
-     "how": "搜尋 200+"
+     "src": "App 下載",
+     "name": "GU Taiwan",
+     "how": "爬升 43 名到第 16"
     }
    ],
    "talk": [
     {
      "src": "Dcard 穿搭",
-     "title": "跨年夜穿搭（1 則）"
+     "title": "GU 外套（1 則）"
     }
    ],
-   "y": 0.6,
-   "news7": 98,
-   "news_p7": 2,
-   "news_capped": true,
+   "y": 0.88,
+   "news7": 5,
+   "news_p7": 1,
+   "news_capped": false,
+   "social": {
+    "Threads": 6
+   },
    "mentions": {
     "Dcard 穿搭": 1
    },
-   "x": 1.0,
+   "x": 0.62,
    "talk_trend": "up",
+   "days": 4,
+   "first": "2026-12-21",
+   "quad": "hit"
+  },
+  {
+   "name": "燕尾蝶",
+   "q": "燕尾蝶 宋雨琦",
+   "cat": "音樂",
+   "do": [
+    {
+     "src": "KKBOX",
+     "name": "Various Artists - 燕尾蝶",
+     "how": "升 4 名到第 19"
+    },
+    {
+     "src": "YouTube 熱門",
+     "name": "女也 2：Herstory 2 with Mayday｜宋雨琦 YUQI [ 燕尾蝶 Swallowtail Butte",
+     "how": "7 天內上架、發燒第 6"
+    }
+   ],
+   "talk": [],
+   "y": 0.72,
+   "news7": 31,
+   "news_p7": 0,
+   "news_capped": false,
+   "mentions": {},
+   "x": 0.75,
+   "talk_trend": "up",
+   "days": 1,
+   "first": "2026-12-29",
+   "quad": "hit"
+  },
+  {
+   "name": "UNIQLO",
+   "q": "UNIQLO TW",
+   "cat": "品牌商品",
+   "do": [
+    {
+     "src": "App 下載",
+     "name": "UNIQLO TW",
+     "how": "爬升 44 名到第 24"
+    }
+   ],
+   "talk": [],
+   "y": 0.89,
+   "news7": 13,
+   "news_p7": 18,
+   "news_capped": false,
+   "mentions": {},
+   "x": 0.57,
+   "talk_trend": "flat",
    "days": 3,
-   "first": "2026-12-17",
+   "first": "2026-12-04",
    "quad": "hit"
   },
   {
@@ -185,7 +298,7 @@
     }
    ],
    "y": 0.75,
-   "news7": 12,
+   "news7": 10,
    "news_p7": 18,
    "news_capped": false,
    "social": {
@@ -194,75 +307,87 @@
    "mentions": {
     "時尚媒體": 1
    },
-   "x": 0.66,
+   "x": 0.62,
    "talk_trend": "down",
    "days": 7,
    "first": "2026-12-11",
    "quad": "hit"
   },
   {
-   "name": "GU Taiwan",
-   "q": "GU Taiwan",
-   "cat": "品牌商品",
-   "do": [
-    {
-     "src": "App 下載",
-     "name": "GU Taiwan",
-     "how": "爬升 26 名到第 12"
-    }
-   ],
-   "talk": [
-    {
-     "src": "Dcard 穿搭",
-     "title": "GU 外套（1 則）"
-    }
-   ],
-   "y": 0.71,
-   "news7": 6,
-   "news_p7": 1,
-   "news_capped": false,
-   "social": {
-    "Threads": 6
-   },
-   "mentions": {
-    "Dcard 穿搭": 1
-   },
-   "x": 0.65,
-   "talk_trend": "up",
-   "days": 3,
-   "first": "2026-12-21",
-   "quad": "hit"
-  },
-  {
-   "name": "復仇者聯盟：末日崛起",
-   "q": "復仇者聯盟：末日崛起",
-   "cat": "影視",
+   "name": "臉部瑜珈",
+   "q": "臉部瑜珈",
+   "cat": "生活習慣",
    "do": [],
    "talk": [
     {
-     "src": "PTT",
-     "title": "[新聞] 《復仇者聯盟：末日崛起》蟬聯全球雙週冠軍！北美兩週衝上年"
+     "src": "時尚媒體",
+     "title": "臉愈來愈垮、嘴邊肉愈來愈明顯？臉部肌肉也需要練！睡前5分鐘「臉部瑜珈」5個動作快學起來"
     }
    ],
    "y": 0.0,
-   "news7": 62,
-   "news_p7": 38,
-   "news_capped": true,
-   "social": {
-    "Threads": 72
-   },
+   "news7": 1,
+   "news_p7": 0,
+   "news_capped": false,
    "mentions": {
-    "PTT": 1
+    "時尚媒體": 1
    },
-   "x": 1.0,
-   "talk_trend": "up",
-   "days": 2,
-   "first": "2026-12-16",
-   "quad": "hype"
+   "x": 0.25,
+   "talk_trend": "flat",
+   "days": 1,
+   "first": "2026-12-29",
+   "quad": "low"
+  },
+  {
+   "name": "開羅遊戲",
+   "q": "開羅遊戲 Steam",
+   "cat": "遊戲",
+   "do": [],
+   "talk": [
+    {
+     "src": "新聞焦點",
+     "title": "開羅遊戲Steam全系列64款特價中！新作《時尚購物中心物語》同步開賣"
+    }
+   ],
+   "y": 0.0,
+   "news7": 1,
+   "news_p7": 0,
+   "news_capped": false,
+   "mentions": {
+    "新聞焦點": 1
+   },
+   "x": 0.25,
+   "talk_trend": "flat",
+   "days": 1,
+   "first": "2026-12-29",
+   "quad": "low"
+  },
+  {
+   "name": "茶湯會",
+   "q": "茶湯會 短頸鹿",
+   "cat": "飲食",
+   "do": [],
+   "talk": [
+    {
+     "src": "時尚媒體",
+     "title": "把可愛台味袋著走！茶湯會推短頸鹿PaPa聯名保冷袋，元旦連假草莓系列第二杯75折"
+    }
+   ],
+   "y": 0.0,
+   "news7": 1,
+   "news_p7": 9,
+   "news_capped": false,
+   "mentions": {
+    "時尚媒體": 1
+   },
+   "x": 0.25,
+   "talk_trend": "down",
+   "days": 1,
+   "first": "2026-12-29",
+   "quad": "low"
   },
   {
    "name": "蝦皮購物",
-   "q": "蝦皮購物",
+   "q": "蝦皮 資安補償",
    "cat": "品牌商品",
    "do": [],
    "talk": [
@@ -276,18 +401,18 @@
     }
    ],
    "y": 0.0,
-   "news7": 23,
-   "news_p7": 27,
+   "news7": 0,
+   "news_p7": 0,
    "news_capped": false,
    "mentions": {
     "PTT": 1,
     "Dcard 網購": 1
    },
-   "x": 0.89,
+   "x": 0.2,
    "talk_trend": "flat",
-   "days": 2,
+   "days": 3,
    "first": "2026-12-13",
-   "quad": "talk"
+   "quad": "low"
   },
   {
    "name": "全台捐血贈品",
@@ -315,12 +440,12 @@
   }
  ],
  "quads": {
-  "quiet": 0,
-  "hit": 7,
+  "quiet": 1,
+  "hit": 10,
   "new": 0,
-  "hype": 1,
-  "talk": 1,
-  "low": 1
+  "hype": 0,
+  "talk": 0,
+  "low": 5
  },
  "src_do": [
   "App 下載",
@@ -345,7 +470,7 @@
  ],
  "social_at": "2026-12-28",
  "hist_days": 30,
- "model": "gemini-3.5-flash-lite",
+ "model": "gemini-3.1-flash-lite",
  "errs": [],
- "updatedAt": "2026-12-28T14:27:08Z"
+ "updatedAt": "2026-12-28T20:32:30Z"
 }
