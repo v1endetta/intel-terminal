@@ -1,37 +1,64 @@
 {
  "label": "排行（做）× 討論（說）",
- "line": "這幾天台灣消費者的注意力集中在熱門電影續集票房、跨年活動規劃、各大通路優惠與串流影音短劇熱潮上。",
+ "line": "台灣消費者這幾天聚焦於AI新應用、跨年活動熱潮、串流影音話題與網購優惠資訊。",
  "topics": [
   {
-   "name": "ReelShort",
-   "q": "ReelShort",
-   "cat": "App",
+   "name": "Netflix",
+   "q": "Netflix",
+   "cat": "影視",
    "do": [
     {
-     "src": "App 下載",
-     "name": "ReelShort - 全網熱門短劇盡情觀賞",
-     "how": "第 3 名"
+     "src": "Netflix 影集",
+     "name": "Tantara",
+     "how": "上榜第 2 週、第 2 名"
+    },
+    {
+     "src": "Netflix 影集",
+     "name": "Gift",
+     "how": "上榜第 2 週、第 3 名"
+    },
+    {
+     "src": "Netflix 影集",
+     "name": "Special Ops: Lioness",
+     "how": "上榜第 2 週、第 8 名"
+    },
+    {
+     "src": "Netflix 影集",
+     "name": "The Story Untold",
+     "how": "上榜第 2 週、第 9 名"
+    },
+    {
+     "src": "Netflix 電影",
+     "name": "Kungfu (International Cut)",
+     "how": "上榜第 1 週、第 1 名"
     }
    ],
-   "talk": [],
-   "y": 0.65,
-   "news7": 1,
-   "news_p7": 0,
-   "news_capped": false,
-   "social": {
-    "Threads": 0.3,
-    "Dcard": 0
+   "talk": [
+    {
+     "src": "時尚媒體",
+     "title": "《哈利波特》影集線上看哪裡看？第3集什麼時候上架？HBO Max台灣8集更新時間一次看"
+    },
+    {
+     "src": "時尚媒體",
+     "title": "《哈利波特》影集18個彩蛋線上看：海格的蛋糕這次拼對了！麥教授戲服藏著瑪姬史密斯的舊衣料？"
+    }
+   ],
+   "y": 1.0,
+   "news7": 92,
+   "news_p7": 8,
+   "news_capped": true,
+   "mentions": {
+    "時尚媒體": 2
    },
-   "mentions": {},
-   "x": 0.17,
-   "talk_trend": "flat",
-   "days": 7,
-   "first": "2026-12-21",
-   "quad": "quiet"
+   "x": 1.0,
+   "talk_trend": "up",
+   "days": 2,
+   "first": "2026-12-01",
+   "quad": "hit"
   },
   {
    "name": "飢餓遊戲：黎明收割",
-   "q": "飢餓遊戲黎明收割",
+   "q": "飢餓遊戲：黎明收割",
    "cat": "影視",
    "do": [
     {
@@ -42,16 +69,16 @@
    ],
    "talk": [],
    "y": 0.87,
-   "news7": 28,
-   "news_p7": 18,
+   "news7": 26,
+   "news_p7": 20,
    "news_capped": false,
    "social": {
-    "Threads": 30.9,
+    "Threads": 75.1,
     "Dcard": 1
    },
    "mentions": {},
    "x": 1.0,
-   "talk_trend": "up",
+   "talk_trend": "flat",
    "days": 7,
    "first": "2026-12-01",
    "quad": "hit"
@@ -70,13 +97,14 @@
    "talk": [],
    "y": 0.79,
    "news7": 28,
-   "news_p7": 8,
+   "news_p7": 7,
    "news_capped": false,
    "social": {
-    "Threads": 35.2
+    "Threads": 29.6,
+    "Dcard": 1
    },
    "mentions": {},
-   "x": 0.97,
+   "x": 1.0,
    "talk_trend": "up",
    "days": 7,
    "first": "2026-11-29",
@@ -95,82 +123,48 @@
    ],
    "talk": [],
    "y": 0.75,
-   "news7": 61,
-   "news_p7": 39,
+   "news7": 55,
+   "news_p7": 45,
    "news_capped": true,
    "social": {
-    "Threads": 192,
+    "Threads": 216,
     "Dcard": 30
    },
    "mentions": {},
    "x": 1.0,
-   "talk_trend": "up",
+   "talk_trend": "flat",
    "days": 7,
    "first": "2026-11-29",
    "quad": "hit"
   },
   {
-   "name": "五月天",
-   "q": "五月天",
-   "cat": "音樂",
+   "name": "台北跨年",
+   "q": "台北跨年",
+   "cat": "活動",
    "do": [
     {
-     "src": "KKBOX",
-     "name": "Various Artists - 燕尾蝶",
-     "how": "升 4 名到第 19"
-    },
-    {
-     "src": "KKBOX",
-     "name": "Various Artists - 後來的我們",
-     "how": "第 3 名"
-    },
-    {
-     "src": "YouTube 熱門",
-     "name": "女也 2：Herstory 2 with Mayday｜宋雨琦 YUQI [ 燕尾蝶 Swallowtail Butte",
-     "how": "7 天內上架、發燒第 6"
+     "src": "Google 熱搜",
+     "name": "台南跨年",
+     "how": "搜尋 200+"
     }
    ],
    "talk": [
     {
-     "src": "新聞焦點",
-     "title": "轟蔣市府盜用蔡英文進場樂 民進黨提告：警惕侵權累犯"
+     "src": "Dcard 穿搭",
+     "title": "跨年夜穿搭（1 則）"
     }
    ],
-   "y": 0.77,
-   "news7": 52,
-   "news_p7": 48,
+   "y": 0.6,
+   "news7": 98,
+   "news_p7": 2,
    "news_capped": true,
    "mentions": {
-    "新聞焦點": 1
+    "Dcard 穿搭": 1
    },
-   "x": 0.96,
-   "talk_trend": "flat",
-   "days": 2,
-   "first": "2026-11-29",
-   "quad": "hit"
-  },
-  {
-   "name": "A-Lin",
-   "q": "A-Lin",
-   "cat": "音樂",
-   "do": [
-    {
-     "src": "KKBOX",
-     "name": "A-Lin 幸福在歌唱 - 電影《陽光女子合唱團》幸福版主題曲",
-     "how": "在榜上第 8 名（沒有在爬）"
-    }
-   ],
-   "talk": [],
-   "y": 0.5,
-   "static": true,
-   "news7": 76,
-   "news_p7": 24,
-   "news_capped": true,
-   "mentions": {},
-   "x": 0.94,
+   "x": 1.0,
    "talk_trend": "up",
-   "days": 5,
-   "first": "2026-12-09",
+   "days": 3,
+   "first": "2026-12-17",
    "quad": "hit"
   },
   {
@@ -184,17 +178,23 @@
      "how": "第 1 名"
     }
    ],
-   "talk": [],
+   "talk": [
+    {
+     "src": "時尚媒體",
+     "title": "Meta「Muse AI」是什麼？台灣免費下載！幫你訂高鐵票、整理IG珍藏，實測下載與隱私設定"
+    }
+   ],
    "y": 0.75,
    "news7": 12,
-   "news_p7": 19,
+   "news_p7": 18,
    "news_capped": false,
    "social": {
-    "Threads": 0,
-    "Dcard": 0
+    "Threads": 0
    },
-   "mentions": {},
-   "x": 0.56,
+   "mentions": {
+    "時尚媒體": 1
+   },
+   "x": 0.66,
    "talk_trend": "down",
    "days": 7,
    "first": "2026-12-11",
@@ -214,91 +214,51 @@
    "talk": [
     {
      "src": "Dcard 穿搭",
-     "title": "GU（1 則）"
+     "title": "GU 外套（1 則）"
     }
    ],
    "y": 0.71,
-   "news7": 5,
+   "news7": 6,
    "news_p7": 1,
    "news_capped": false,
+   "social": {
+    "Threads": 6
+   },
    "mentions": {
     "Dcard 穿搭": 1
    },
-   "x": 0.49,
+   "x": 0.65,
    "talk_trend": "up",
    "days": 3,
    "first": "2026-12-21",
-   "quad": "new"
+   "quad": "hit"
   },
   {
    "name": "復仇者聯盟：末日崛起",
-   "q": "復仇者聯盟 末日崛起",
+   "q": "復仇者聯盟：末日崛起",
    "cat": "影視",
    "do": [],
    "talk": [
     {
      "src": "PTT",
      "title": "[新聞] 《復仇者聯盟：末日崛起》蟬聯全球雙週冠軍！北美兩週衝上年"
-    },
-    {
-     "src": "時尚媒體",
-     "title": "「湯姆霍蘭德」會回歸《復仇者聯盟：秘密戰爭》飾演蜘蛛人嗎？這些線索可能就是答案！"
     }
    ],
    "y": 0.0,
-   "news7": 69,
-   "news_p7": 31,
+   "news7": 62,
+   "news_p7": 38,
    "news_capped": true,
+   "social": {
+    "Threads": 72
+   },
    "mentions": {
-    "PTT": 1,
-    "時尚媒體": 1
+    "PTT": 1
    },
    "x": 1.0,
    "talk_trend": "up",
    "days": 2,
    "first": "2026-12-16",
    "quad": "hype"
-  },
-  {
-   "name": "米津玄師",
-   "q": "米津玄師",
-   "cat": "音樂",
-   "do": [],
-   "talk": [],
-   "y": 0.0,
-   "news7": 77,
-   "news_p7": 4,
-   "news_capped": false,
-   "mentions": {},
-   "x": 0.95,
-   "talk_trend": "up",
-   "days": 1,
-   "first": "2026-12-28",
-   "quad": "hype"
-  },
-  {
-   "name": "台北跨年",
-   "q": "台北跨年",
-   "cat": "活動",
-   "do": [],
-   "talk": [
-    {
-     "src": "時尚媒體",
-     "title": "2027宜蘭跨年攻略！魏如萱、丁噹、李雅英等15組卡司、180秒煙火，免費接駁車及臺鐵加班車資訊一次看"
-    }
-   ],
-   "y": 0.0,
-   "news7": 98,
-   "news_p7": 2,
-   "news_capped": true,
-   "mentions": {
-    "時尚媒體": 1
-   },
-   "x": 1.0,
-   "talk_trend": "up",
-   "days": 3,
-   "first": "2026-12-17",
-   "quad": "talk"
   },
   {
    "name": "蝦皮購物",
@@ -308,99 +268,31 @@
    "talk": [
     {
      "src": "PTT",
-     "title": "[情報] 蝦皮12/25加碼領5蝦幣"
+     "title": "[情報] 蝦皮 資安補償 500蝦幣"
     },
     {
      "src": "Dcard 網購",
-     "title": "蝦皮優選（1 則）"
+     "title": "蝦皮（2 則）"
     }
    ],
    "y": 0.0,
-   "news7": 25,
-   "news_p7": 30,
+   "news7": 23,
+   "news_p7": 27,
    "news_capped": false,
-   "social": {
-    "Threads": 0.3
-   },
    "mentions": {
     "PTT": 1,
     "Dcard 網購": 1
    },
-   "x": 0.92,
+   "x": 0.89,
    "talk_trend": "flat",
    "days": 2,
    "first": "2026-12-13",
    "quad": "talk"
   },
   {
-   "name": "宋慧喬",
-   "q": "宋慧喬",
-   "cat": "人物",
-   "do": [],
-   "talk": [],
-   "y": 0.0,
-   "news7": 43,
-   "news_p7": 57,
-   "news_capped": true,
-   "mentions": {},
-   "x": 0.82,
-   "talk_trend": "flat",
-   "days": 1,
-   "first": "2026-12-28",
-   "quad": "talk"
-  },
-  {
-   "name": "新光三越",
-   "q": "新光三越 app 點數",
-   "cat": "品牌商品",
-   "do": [],
-   "talk": [
-    {
-     "src": "PTT",
-     "title": "[情報] 新光三越app拿1000點=100元"
-    }
-   ],
-   "y": 0.0,
-   "news7": 13,
-   "news_p7": 11,
-   "news_capped": false,
-   "mentions": {
-    "PTT": 1
-   },
-   "x": 0.67,
-   "talk_trend": "flat",
-   "days": 4,
-   "first": "2026-12-25",
-   "quad": "talk"
-  },
-  {
-   "name": "酸菜白肉鍋",
-   "q": "爐邸小銅鍋 酸菜白肉鍋",
-   "cat": "飲食",
-   "do": [],
-   "talk": [
-    {
-     "src": "時尚媒體",
-     "title": "一個人也能吃正宗酸菜白肉鍋！圍爐二代打造「爐邸‧小銅鍋」，5大必吃亮點一次看"
-    }
-   ],
-   "y": 0.0,
-   "news7": 5,
-   "news_p7": 11,
-   "news_capped": false,
-   "mentions": {
-    "時尚媒體": 1
-   },
-   "x": 0.49,
-   "talk_trend": "down",
-   "days": 1,
-   "first": "2026-12-28",
-   "quad": "low"
-  },
-  {
    "name": "全台捐血贈品",
    "q": "全台捐血贈品",
-   "cat": "生活習慣",
+   "cat": "活動",
    "do": [],
    "talk": [
     {
@@ -423,12 +315,12 @@
   }
  ],
  "quads": {
-  "quiet": 1,
-  "hit": 6,
-  "new": 1,
-  "hype": 2,
-  "talk": 4,
-  "low": 2
+  "quiet": 0,
+  "hit": 7,
+  "new": 0,
+  "hype": 1,
+  "talk": 1,
+  "low": 1
  },
  "src_do": [
   "App 下載",
@@ -444,16 +336,16 @@
  "src_talk": [
   "Dcard 穿搭",
   "Dcard 網購",
-  "Dcard 美妝",
+  "IG 推薦",
   "Mobile01",
   "PTT",
   "新聞焦點",
   "時尚媒體",
   "社群（Threads・Dcard・IG）"
  ],
- "social_at": "2026-12-27",
+ "social_at": "2026-12-28",
  "hist_days": 30,
  "model": "gemini-3.5-flash-lite",
  "errs": [],
- "updatedAt": "2026-12-28T08:23:20Z"
+ "updatedAt": "2026-12-28T14:27:08Z"
 }
