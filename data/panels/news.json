@@ -2,9 +2,33 @@
  "tw": [
   {
    "source": "中央社",
+   "title": "台股早盤跌780點　科技股領跌",
+   "url": "https://www.cna.com.tw/news/afe/202612280025.aspx",
+   "at": "2026-12-28T01:32:23Z"
+  },
+  {
+   "source": "中央社",
    "title": "美國反對中國在台灣以東海域「執法」批北京刻意脅迫",
    "url": "https://www.cna.com.tw/news/aipl/202612280023.aspx",
    "at": "2026-12-28T01:18:19Z"
+  },
+  {
+   "source": "中央社",
+   "title": "憂AI產業財務惡化　超大雲端業者違約避險成本飆新高",
+   "url": "https://www.cna.com.tw/news/afe/202612280022.aspx",
+   "at": "2026-12-28T01:14:17Z"
+  },
+  {
+   "source": "中央社",
+   "title": "新台幣開盤升0.3分　為32.04元",
+   "url": "https://www.cna.com.tw/news/afe/202612280020.aspx",
+   "at": "2026-12-28T01:06:12Z"
+  },
+  {
+   "source": "中央社",
+   "title": "台股開盤跌74.31點",
+   "url": "https://www.cna.com.tw/news/afe/202612280018.aspx",
+   "at": "2026-12-28T01:05:08Z"
   },
   {
    "source": "中央社",
@@ -23,30 +47,6 @@
    "title": "法人：台股2026年封關倒數　年底作帳行情受關注",
    "url": "https://www.cna.com.tw/news/afe/202612280011.aspx",
    "at": "2026-12-27T23:44:52Z"
-  },
-  {
-   "source": "中央社",
-   "title": "忘了科技7雄  華爾街看好明年股市由超大型雲端業者占鰲頭",
-   "url": "https://www.cna.com.tw/news/aopl/202612270174.aspx",
-   "at": "2026-12-27T15:43:17Z"
-  },
-  {
-   "source": "中央社",
-   "title": "以色列央行總裁請辭　稱留任至2027年3月以利交接",
-   "url": "https://www.cna.com.tw/news/aopl/202612270173.aspx",
-   "at": "2026-12-27T15:29:15Z"
-  },
-  {
-   "source": "中央社",
-   "title": "國際太空站太空人再度出艙漫步　繼續更換冷卻泵",
-   "url": "https://www.cna.com.tw/news/ait/202612270168.aspx",
-   "at": "2026-12-27T14:14:01Z"
-  },
-  {
-   "source": "中央社",
-   "title": "伊萊克斯澳洲網路商城遭網攻　1.8萬筆顧客個資可能外洩",
-   "url": "https://www.cna.com.tw/news/aopl/202612270161.aspx",
-   "at": "2026-12-27T12:12:38Z"
   },
   {
    "source": "公視",
@@ -74,6 +74,13 @@
   }
  ],
  "intl": [
+  {
+   "source": "Guardian",
+   "title": "Ukraine war briefing: Zelenskyy hails strike on Russia using only Ukrainian-made missiles",
+   "url": "https://www.theguardian.com/world/2026/dec/28/ukraine-war-briefing-strike-russia-ukrainian-made-missiles",
+   "at": "2026-12-28T02:12:43Z",
+   "sec": "World news"
+  },
   {
    "source": "Guardian",
    "title": "VietJet puts Qantas and Virgin on notice as it seeks to ‘shake up’ domestic flights in Aus",
@@ -145,13 +152,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/27/citing-migrant-is-no-way-to-justify-banning-albanians-from-uk-visas",
    "at": "2026-12-27T16:01:07Z",
    "sec": "World news"
-  },
-  {
-   "source": "Guardian",
-   "title": "Vodafone says ‘limited information about some customers’ accessed in cyber-attack",
-   "url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
-   "at": "2026-12-27T15:18:24Z",
-   "sec": "Business"
   }
  ],
  "groups": [
@@ -668,8 +668,8 @@
  ],
  "signals": {
   "gdelt": {
-   "vol": 2.046,
-   "vol_ratio": 0.91,
+   "vol": 1.993,
+   "vol_ratio": 0.78,
    "tone": 0.32,
    "tone_at": "2026-12-28T01:56:40Z",
    "spark": [
@@ -686,9 +686,9 @@
     1.832,
     2.617,
     2.561,
-    2.046
+    1.993
    ],
-   "at": "2026-12-28T01:56:40Z"
+   "at": "2026-12-28T02:17:28Z"
   },
   "wiki": {
    "zh": [
@@ -749,14 +749,13 @@
   "hot": [
    {
     "term": "資安",
-    "n": 7,
-    "src": 5,
+    "n": 6,
+    "src": 4,
     "sources": [
      "CIO Taiwan",
      "MoneyDJ理財網",
      "TechNews 科技新",
-     "iThome",
-     "鉅聞天下"
+     "iThome"
     ],
     "sample": {
      "title": "資安新創 Cyera 完成 10 億美元 H 輪融資，估值躍升 200 億美元強攻 AI 代理人防護",
@@ -903,8 +902,6 @@
    }
   ]
  },
- "errs": [
-  "kw Sora OR Runway OR Kling 影片: HTTPError: HTTP Error 429: "
- ],
- "updatedAt": "2026-12-28T01:56:40Z"
+ "errs": [],
+ "updatedAt": "2026-12-28T02:17:28Z"
 }
