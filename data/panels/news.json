@@ -76,6 +76,13 @@
  "intl": [
   {
    "source": "Guardian",
+   "title": "London has had biggest exodus of residents among global capitals, says OECD",
+   "url": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+   "at": "2026-12-28T18:57:26Z",
+   "sec": "Business"
+  },
+  {
+   "source": "Guardian",
    "title": "Brazil leads leftwing Latin America in denouncing Trump’s Cuba attack",
    "url": "https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack",
    "at": "2026-12-28T18:00:26Z",
@@ -118,7 +125,7 @@
   },
   {
    "source": "Guardian",
-   "title": "Democratic ‘gang of eight’ members say they weren’t briefed before Cuba strikes",
+   "title": "‘Gang of eight’ Democrats say they were not briefed on Cuba attack amid bipartisan anger",
    "url": "https://www.theguardian.com/world/2026/dec/28/cuba-military-strike-us-congress-reaction",
    "at": "2026-12-28T15:54:02Z",
    "sec": "World news"
@@ -149,13 +156,6 @@
    "title": "Bayer to resume scheme giving UK patients early access to cancer drugs ",
    "url": "https://www.theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma",
    "at": "2026-12-28T14:22:56Z",
-   "sec": "Business"
-  },
-  {
-   "source": "Guardian",
-   "title": "London has had biggest exodus of residents among global capitals, says OECD",
-   "url": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
-   "at": "2026-12-28T13:14:12Z",
    "sec": "Business"
   }
  ],
@@ -402,8 +402,8 @@
     9,
     12,
     10,
-    42,
-    2
+    44,
+    6
    ],
    "days7": [
     "2026-12-23",
@@ -572,10 +572,10 @@
    "name": "生物科技",
    "items": [
     {
-     "source": "環球生技月刊",
-     "title": "圓祥授權信達生物新藥中國上市申請獲受理！搶全球首款VEGF/補體雙標靶眼藥",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81WGwzNkpGMEFLd2hGLVRZUDdxdE43YzFLX0pOcmxPUERwQWEtZGRUczVWaFFNM1ZvSGFCMHJfMGRJbGMyTG9OWmJaQ0o1bEVFcXVxb1MtNHdMYXFCcE5mQnRTZV9lR1hh?oc=5",
-     "at": "2026-12-28T11:30:48Z",
+     "source": "聚財網",
+     "title": "生技股再掀資金攻防！浩鼎領軍、新藥授權成焦點",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1DcnlYeGZiQWR5VlJrU1BPMXJUeWNnWEN6NkV2b1p5Z19rY1gxYmdfVXdqTlJQMnpQU2hSTUw4S3Z6NUpNXzdTR1JNUHo?oc=5",
+     "at": "2026-12-28T17:19:24Z",
      "kw": "生技 新藥 OR 生技 募資 OR 生技 授權"
     },
     {
@@ -607,7 +607,7 @@
     5,
     5,
     13,
-    1
+    2
    ],
    "days7": [
     "2026-12-23",
@@ -654,10 +654,10 @@
    "daily7": [
     7,
     4,
-    14,
+    17,
     13,
     18,
-    47,
+    45,
     2
    ],
    "days7": [
@@ -884,7 +884,7 @@
     "hot": true
    },
    {
-    "term": "北港水道",
+    "term": "港水道頭",
     "n": 3,
     "src": 3,
     "sources": [
@@ -915,6 +915,8 @@
    }
   ]
  },
- "errs": [],
- "updatedAt": "2026-12-28T18:50:58Z"
+ "errs": [
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
+ ],
+ "updatedAt": "2026-12-28T19:07:45Z"
 }
