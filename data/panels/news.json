@@ -76,6 +76,13 @@
  "intl": [
   {
    "source": "Guardian",
+   "title": "From blockade to bombing: how the US returned to combat in Cuba",
+   "url": "https://www.theguardian.com/world/2026/dec/28/from-blockade-to-bombing-how-the-us-returned-to-combat-in-cuba",
+   "at": "2026-12-28T20:03:34Z",
+   "sec": "World news"
+  },
+  {
+   "source": "Guardian",
    "title": "London has had biggest exodus of residents among global capitals, says OECD",
    "url": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
    "at": "2026-12-28T19:39:02Z",
@@ -150,13 +157,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/28/pasqual-maragall-obituary",
    "at": "2026-12-28T15:03:34Z",
    "sec": "World news"
-  },
-  {
-   "source": "Guardian",
-   "title": "Bayer to resume scheme giving UK patients early access to cancer drugs ",
-   "url": "https://www.theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma",
-   "at": "2026-12-28T14:22:56Z",
-   "sec": "Business"
   }
  ],
  "groups": [
@@ -301,7 +301,7 @@
     8,
     8,
     26,
-    3
+    4
    ],
    "days7": [
     "2026-12-23",
@@ -542,21 +542,21 @@
      "kw": "資安 新創 OR 資安 募資 OR 資安 併購"
     },
     {
-     "source": "shattered.io",
-     "title": "Vodafone Hack Hits Under 25,000 UK Customers",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbWRyQUFTWFVBWFZ1Mkx5SFk2SU5NNlhsUm5rdERXTG9HQmRpR3dFcFdMMEJmU1MtZWt5amthWUlXTHhlOXZEeGpFbU5qSHVPQU5tY2g0a1dOTTI5TmI4UzlUajBTdm1rQXVNZlJwaEdZYUFYUFhmX21tTU50Zm9Ib1lsMGgyQQ?oc=5",
-     "at": "2026-12-28T13:33:53Z",
+     "source": "POWDER Magaz",
+     "title": "Vail Resorts Suffers Data Breach, Staff Warned of \"Heightened Exposure\"",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBZV3ZJdHN4dDhKTGZPNFR5VU9laGJVbjFLSkVHdnNqN0RiRlVkWDBJa3BfWWlTSm01d0hQS2NaZWY2YTVrMnlYdGJhNi1zck5sTUNRc0ZsZzNVV3EzTXMwLWV3?oc=5",
+     "at": "2026-12-28T18:03:35Z",
      "kw": "en:cybersecurity breach OR ransomware OR \"zero-day\""
     }
    ],
    "daily7": [
     5,
-    16,
+    19,
+    12,
+    3,
     9,
-    5,
-    8,
-    145,
-    30
+    133,
+    31
    ],
    "days7": [
     "2026-12-23",
@@ -883,7 +883,7 @@
     "hot": true
    },
    {
-    "term": "港水道頭",
+    "term": "北港水道",
     "n": 3,
     "src": 3,
     "sources": [
@@ -914,6 +914,8 @@
    }
   ]
  },
- "errs": [],
- "updatedAt": "2026-12-28T19:51:01Z"
+ "errs": [
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
+ ],
+ "updatedAt": "2026-12-28T20:07:18Z"
 }
