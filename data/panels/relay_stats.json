@@ -1011,35 +1011,36 @@
   }
  },
  "relay": {
-  "runs": 167,
-  "since": "2026-12-26T23:35:11+08:00",
-  "avg_sec": 3.8,
+  "runs": 168,
+  "since": "2026-12-27T00:10:15+08:00",
+  "avg_sec": 3.9,
   "max_sec": 65.2,
   "sections": {
    "live": 1.2,
    "geo_b": 0.8,
    "gtrends": 0.5,
    "mnd": 0.5,
+   "moea": 0.0,
    "static": 0.0,
    "stats": 0.0,
    "tdcs": 0.0,
    "city_cctv": 0.0
   },
   "avg_a": 1.22,
-  "avg_b": 1.59,
-  "last": "2026-12-29T23:00:15+08:00"
+  "avg_b": 1.6,
+  "last": "2026-12-29T23:55:07+08:00"
  },
  "fetch": {
   "vault_writes": 312,
-  "relay_reads": 3851,
+  "relay_reads": 3857,
   "month": "2026-12",
-  "day": 29
+  "day": 30
  },
  "est": {
-  "vcpu": 37432,
-  "gib": 37432,
+  "vcpu": 37517,
+  "gib": 37517,
   "a": 3088,
-  "b": 7568
+  "b": 7460
  },
  "free": {
   "vcpu": 240000,
@@ -1057,5 +1058,5 @@
   "runs_day": 75,
   "boot_sec": 10
  },
- "updatedAt": "2026-12-29T14:56:39Z"
+ "updatedAt": "2026-12-29T16:02:11Z"
 }
