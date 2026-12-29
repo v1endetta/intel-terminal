@@ -6,20 +6,20 @@
     {
      "title": "Fed Decision in January?",
      "slug": "fed-decision-in-january-20260729233815502",
-     "vol24h": 1978256,
+     "vol24h": 2080440,
      "end": "2027-01-28",
      "multi": true,
      "outs": [
       {
        "name": "25 bps increase",
-       "yes": 87.5,
-       "d1": -2.0,
+       "yes": 86.5,
+       "d1": -3.0,
        "zh": "調升25個基點"
       },
       {
        "name": "No change",
-       "yes": 11.5,
-       "d1": 2.0,
+       "yes": 12.5,
+       "d1": 3.0,
        "zh": "維持不變"
       },
       {
@@ -34,35 +34,65 @@
     {
      "title": "Fed Decision in March?",
      "slug": "fed-decision-in-march-2027",
-     "vol24h": 45032,
+     "vol24h": 44034,
      "end": "2027-03-18",
      "multi": true,
      "outs": [
       {
        "name": "25 bps increase",
        "yes": 62.5,
-       "d1": 1.0,
+       "d1": null,
        "zh": "調升25個基點"
       },
       {
        "name": "No change",
        "yes": 33.5,
-       "d1": -1.0,
+       "d1": null,
        "zh": "維持不變"
       },
       {
        "name": "25 bps decrease",
        "yes": 3.4,
-       "d1": 0.3,
+       "d1": 0.4,
        "zh": "降息 25 基點"
       }
      ],
      "zh": "3月聯準會決議？"
     },
     {
+     "title": "How many Fed rate cuts in 2027?",
+     "slug": "how-many-fed-rate-cuts-in-2027",
+     "vol24h": 34782,
+     "end": "2028-01-01",
+     "multi": true,
+     "outs": [
+      {
+       "name": "0",
+       "yes": 44.5,
+       "d1": null
+      },
+      {
+       "name": "1",
+       "yes": 27.5,
+       "d1": 2.0
+      },
+      {
+       "name": "2",
+       "yes": 15.2,
+       "d1": 0.6
+      }
+     ],
+     "zh": "2027年聯準會將降息幾次？"
+    }
+   ]
+  },
+  {
+   "topic": "經濟／通膨",
+   "events": [
+    {
      "title": "Fed Decision in April?",
      "slug": "fed-decision-in-april-2027",
-     "vol24h": 35816,
+     "vol24h": 31727,
      "end": "2027-04-28",
      "multi": true,
      "outs": [
@@ -75,7 +105,7 @@
       {
        "name": "25 bps increase",
        "yes": 31.5,
-       "d1": null,
+       "d1": 6.0,
        "zh": "調升25個基點"
       },
       {
@@ -86,41 +116,11 @@
       }
      ],
      "zh": "聯準會 4 月會做出決定嗎？"
-    }
-   ]
-  },
-  {
-   "topic": "經濟／通膨",
-   "events": [
-    {
-     "title": "How many Fed rate cuts in 2027?",
-     "slug": "how-many-fed-rate-cuts-in-2027",
-     "vol24h": 34017,
-     "end": "2028-01-01",
-     "multi": true,
-     "outs": [
-      {
-       "name": "0",
-       "yes": 46.5,
-       "d1": null
-      },
-      {
-       "name": "1",
-       "yes": 27.5,
-       "d1": 2.0
-      },
-      {
-       "name": "2",
-       "yes": 16.1,
-       "d1": 1.6
-      }
-     ],
-     "zh": "2027年聯準會將降息幾次？"
     },
     {
      "title": "Largest Company end of December 2026?",
      "slug": "largest-company-end-of-december-2026",
-     "vol24h": 24835,
+     "vol24h": 27872,
      "end": "2027-01-01",
      "multi": true,
      "outs": [
@@ -152,7 +152,7 @@
       },
       {
        "name": "5.5%",
-       "yes": 13.1,
+       "yes": 13.0,
        "d1": 8.3
       }
      ],
@@ -161,19 +161,19 @@
     {
      "title": "Core PCE MoM - December 2026",
      "slug": "core-pce-mom-december-2026",
-     "vol24h": 7060,
+     "vol24h": 7235,
      "end": "2027-01-28",
      "multi": true,
      "outs": [
       {
        "name": "0.3%",
-       "yes": 41.5,
-       "d1": 11.0
+       "yes": 38.5,
+       "d1": 8.0
       },
       {
        "name": "0.2%",
        "yes": 34.5,
-       "d1": -4.5
+       "d1": -5.0
       },
       {
        "name": "0.4%",
@@ -191,7 +191,7 @@
     {
      "title": "Will China invade Taiwan by December 31, 2027?",
      "slug": "will-china-invade-taiwan-by-december-31-2027",
-     "vol24h": 319098,
+     "vol24h": 319308,
      "end": "2028-01-01",
      "multi": false,
      "outs": [
@@ -206,14 +206,14 @@
     {
      "title": "Will Trump veto the chip export bill?",
      "slug": "will-trump-veto-the-chip-export-bill",
-     "vol24h": 178848,
+     "vol24h": 148531,
      "end": "2027-04-01",
      "multi": false,
      "outs": [
       {
        "name": "Yes",
-       "yes": 4.2,
-       "d1": -1.5
+       "yes": 4.5,
+       "d1": -0.9
       }
      ],
      "zh": "川普會否決晶片出口法案嗎？"
@@ -221,14 +221,14 @@
     {
      "title": "China blockades Taiwan by...?",
      "slug": "will-china-blockade-taiwan-by-in-2026",
-     "vol24h": 83792,
+     "vol24h": 67556,
      "end": "2028-01-01",
      "multi": true,
      "outs": [
       {
        "name": "December 31, 2027",
        "yes": 14.5,
-       "d1": 3.0,
+       "d1": -1.5,
        "zh": "2027年12月31日"
       },
       {
@@ -254,14 +254,14 @@
     {
      "title": "China x Taiwan military clash before 2027?",
      "slug": "china-x-taiwan-military-clash-before-2027",
-     "vol24h": 45318,
+     "vol24h": 40987,
      "end": "2027-01-01",
      "multi": false,
      "outs": [
       {
        "name": "Yes",
        "yes": 0.5,
-       "d1": null
+       "d1": -0.2
       }
      ],
      "zh": "2027年前中國會跟台灣發生軍事衝突嗎？"
@@ -269,14 +269,14 @@
     {
      "title": "Will China invade Taiwan by June 30, 2027?",
      "slug": "will-china-invade-taiwan-by-june-30-2027",
-     "vol24h": 37535,
+     "vol24h": 36601,
      "end": "2027-07-01",
      "multi": false,
      "outs": [
       {
        "name": "Yes",
        "yes": 5.7,
-       "d1": 1.9
+       "d1": -2.3
       }
      ],
      "zh": "中國會在 2027 年 6 月 30 日前侵略台灣嗎？"
@@ -317,14 +317,14 @@
     {
      "title": "Will the U.S. invade Cuba in 2026?",
      "slug": "will-the-us-invade-cuba-in-2026",
-     "vol24h": 2325739,
+     "vol24h": 1926298,
      "end": "2027-01-01",
      "multi": false,
      "outs": [
       {
        "name": "Yes",
-       "yes": 3.4,
-       "d1": -4.6
+       "yes": 4.0,
+       "d1": -4.0
       }
      ],
      "zh": "美國會在2026年入侵古巴嗎？"
@@ -332,20 +332,20 @@
     {
      "title": "Cuban regime falls by...?",
      "slug": "cuban-regime-falls-in-2026",
-     "vol24h": 1338233,
+     "vol24h": 1232254,
      "end": "2028-01-01",
      "multi": true,
      "outs": [
       {
        "name": "December 31, 2027",
-       "yes": 34.5,
-       "d1": -5.5,
+       "yes": 33.5,
+       "d1": -6.0,
        "zh": "2027年12月31日"
       },
       {
        "name": "June 30, 2027",
        "yes": 22.5,
-       "d1": -7.0,
+       "d1": -5.0,
        "zh": "2027年6月30日"
       },
       {
@@ -360,26 +360,26 @@
     {
      "title": "Cuba leader Miguel Diaz-Canel in US custody by...?",
      "slug": "cuba-leader-miguel-diaz-canel-in-us-custody-by-june-30",
-     "vol24h": 727199,
+     "vol24h": 704974,
      "end": "2028-01-01",
      "multi": true,
      "outs": [
       {
        "name": "December 31, 2027",
-       "yes": 28.5,
-       "d1": -4.5,
+       "yes": 25.0,
+       "d1": -11.0,
        "zh": "2027年12月31日"
       },
       {
        "name": "June 30, 2027",
        "yes": 22.0,
-       "d1": -8.0,
+       "d1": -7.0,
        "zh": "2027年6月30日"
       },
       {
        "name": "March 31, 2027",
-       "yes": 15.5,
-       "d1": -12.5,
+       "yes": 17.0,
+       "d1": -6.0,
        "zh": "2027年3月31日"
       }
      ],
@@ -388,14 +388,14 @@
     {
      "title": "Israel military action against Lebanon on...?",
      "slug": "israel-military-action-against-lebanon-on-december-2026",
-     "vol24h": 700595,
+     "vol24h": 700662,
      "end": "2027-01-01",
      "multi": true,
      "outs": [
       {
        "name": "December 30",
-       "yes": 66.0,
-       "d1": -9.5,
+       "yes": 68.5,
+       "d1": -7.0,
        "zh": "12月30日"
       },
       {
@@ -406,8 +406,8 @@
       },
       {
        "name": "December 29",
-       "yes": 42.5,
-       "d1": -22.5,
+       "yes": 43.5,
+       "d1": -21.5,
        "zh": "12月29日"
       }
      ],
@@ -416,26 +416,26 @@
     {
      "title": "US-Iran effective ceasefire continues through...?",
      "slug": "us-iran-effective-ceasefire-continues-throughptptpt-20261130",
-     "vol24h": 226091,
+     "vol24h": 222633,
      "end": "2027-02-01",
      "multi": true,
      "outs": [
       {
        "name": "December 31, 2026",
-       "yes": 90.0,
-       "d1": 2.0,
+       "yes": 90.5,
+       "d1": 3.0,
        "zh": "2026年12月31日"
       },
       {
        "name": "January 8, 2027",
        "yes": 76.5,
-       "d1": 1.0,
+       "d1": 3.0,
        "zh": "2027年1月8日"
       },
       {
        "name": "January 15, 2027",
        "yes": 60.5,
-       "d1": -0.5,
+       "d1": 1.5,
        "zh": "2027年1月15日"
       }
      ],
@@ -444,7 +444,7 @@
     {
      "title": "Russia military action against EU country by...?",
      "slug": "russia-military-action-against-eu-country-byptptpt",
-     "vol24h": 96994,
+     "vol24h": 96082,
      "end": "2028-01-01",
      "multi": true,
      "outs": [
@@ -466,7 +466,7 @@
     {
      "title": "Putin out as President of Russia by...?",
      "slug": "putin-out-before-2027",
-     "vol24h": 87964,
+     "vol24h": 84797,
      "end": "2027-07-01",
      "multi": true,
      "outs": [
@@ -479,7 +479,7 @@
       {
        "name": "March 31, 2027",
        "yes": 3.1,
-       "d1": -0.4,
+       "d1": -0.5,
        "zh": "2027年3月31日"
       }
      ],
@@ -493,26 +493,26 @@
     {
      "title": "Which company has best AI model end of 2026?",
      "slug": "which-company-has-best-ai-model-end-of-2026",
-     "vol24h": 381083,
+     "vol24h": 379499,
      "end": "2027-01-01",
      "multi": true,
      "outs": [
       {
        "name": "OpenAI",
-       "yes": 84.0,
-       "d1": -6.3,
+       "yes": 83.5,
+       "d1": -5.1,
        "zh": "OpenAI"
       },
       {
        "name": "Google",
-       "yes": 13.8,
-       "d1": 4.8,
+       "yes": 13.7,
+       "d1": 4.2,
        "zh": "Google"
       },
       {
        "name": "Anthropic",
-       "yes": 1.1,
-       "d1": 0.4,
+       "yes": 0.9,
+       "d1": 0.1,
        "zh": "Anthropic"
       }
      ],
@@ -521,26 +521,26 @@
     {
      "title": "Next Grok Model (4.8+) released on...?",
      "slug": "next-grok-model-4pt8-released-onptptpt-20261201",
-     "vol24h": 192947,
+     "vol24h": 195586,
      "end": "2027-01-01",
      "multi": true,
      "outs": [
       {
        "name": "No release by December 31",
-       "yes": 75.6,
-       "d1": 32.6,
+       "yes": 71.2,
+       "d1": 29.7,
        "zh": "12月31日前未發布"
       },
       {
        "name": "December 30",
-       "yes": 9.0,
-       "d1": -9.0,
+       "yes": 14.0,
+       "d1": -6.6,
        "zh": "12月30日"
       },
       {
        "name": "December 31",
-       "yes": 8.8,
-       "d1": 3.5,
+       "yes": 9.3,
+       "d1": 4.0,
        "zh": "12月31日"
       }
      ],
@@ -549,7 +549,7 @@
     {
      "title": "H100 average rental price in January 2027?",
      "slug": "h100-average-rental-price-in-january-2027",
-     "vol24h": 129845,
+     "vol24h": 114855,
      "end": "2027-02-01",
      "multi": true,
      "outs": [
@@ -561,7 +561,7 @@
       },
       {
        "name": "Above $2.10",
-       "yes": 97.7,
+       "yes": 97.8,
        "d1": 0.5,
        "zh": "高於2.10美元"
       },
@@ -605,7 +605,7 @@
     {
      "title": "Jensen Huang out as NVIDIA CEO again by...?",
      "slug": "jensen-huang-out-as-nvidia-ceo-again-byptptpt",
-     "vol24h": 67701,
+     "vol24h": 65420,
      "end": "2028-01-01",
      "multi": true,
      "outs": [
@@ -623,7 +623,7 @@
       },
       {
        "name": "March 31, 2027",
-       "yes": 13.5,
+       "yes": 12.5,
        "d1": 1.0,
        "zh": "2027年3月31日"
       }
@@ -638,7 +638,7 @@
     {
      "title": "Next Senate Majority Leader?",
      "slug": "next-senate-majority-leader-485",
-     "vol24h": 48246,
+     "vol24h": 48420,
      "end": "2026-11-04",
      "multi": true,
      "outs": [
@@ -676,7 +676,7 @@
       {
        "name": "115-120m",
        "yes": 96.0,
-       "d1": -0.5,
+       "d1": -0.3,
        "zh": "1.15億-1.2億"
       },
       {
@@ -696,19 +696,19 @@
     {
      "title": "What price will Bitcoin hit in 2026?",
      "slug": "what-price-will-bitcoin-hit-before-2027",
-     "vol24h": 952303,
+     "vol24h": 677882,
      "end": "2027-01-01",
      "multi": true,
      "outs": [
       {
        "name": "↑ 55,000",
-       "yes": 3.1,
-       "d1": -0.8
+       "yes": 2.2,
+       "d1": -0.9
       },
       {
        "name": "↓ 40,000",
-       "yes": 1.1,
-       "d1": -3.8
+       "yes": 1.8,
+       "d1": -3.1
       }
      ],
      "zh": "比特幣在 2026 年會達到多少價格？"
@@ -716,24 +716,24 @@
     {
      "title": "What price will Bitcoin hit in December?",
      "slug": "what-price-will-bitcoin-hit-in-december-2026",
-     "vol24h": 597231,
+     "vol24h": 564255,
      "end": "2027-01-01",
      "multi": true,
      "outs": [
       {
+       "name": "↓ 47,500",
+       "yes": 69.5,
+       "d1": -16.5
+      },
+      {
        "name": "↑ 50,000",
-       "yes": 62.5,
+       "yes": 46.5,
        "d1": null
       },
       {
-       "name": "↓ 47,500",
-       "yes": 51.5,
-       "d1": -36.5
-      },
-      {
-       "name": "↑ 52,500",
-       "yes": 14.5,
-       "d1": 1.0
+       "name": "↓ 45,000",
+       "yes": 18.5,
+       "d1": -14.0
       }
      ],
      "zh": "比特幣 12 月會漲到多少？"
@@ -743,51 +743,41 @@
  ],
  "items": [
   {
-   "question": "Will the U.S. invade Cuba in 2026?",
-   "slug": "will-the-us-invade-cuba-in-2026",
-   "yes": 3.4,
-   "d1": -4.6,
-   "vol24h": 2325739,
-   "end": "2027-01-01",
-   "topic": "地緣政治",
-   "zh": "美國會在2026年入侵古巴嗎？"
-  },
-  {
    "question": "Fed Decision in January? — 25 bps increase",
    "slug": "fed-decision-in-january-20260729233815502",
-   "yes": 87.5,
-   "d1": -2.0,
-   "vol24h": 1978256,
+   "yes": 86.5,
+   "d1": -3.0,
+   "vol24h": 2080440,
    "end": "2027-01-28",
    "topic": "Fed／利率",
    "zh": "聯準會一月決議？— 升息 25 基點"
   },
   {
+   "question": "Will the U.S. invade Cuba in 2026?",
+   "slug": "will-the-us-invade-cuba-in-2026",
+   "yes": 4.0,
+   "d1": -4.0,
+   "vol24h": 1926298,
+   "end": "2027-01-01",
+   "topic": "地緣政治",
+   "zh": "美國會在2026年入侵古巴嗎？"
+  },
+  {
    "question": "Cuban regime falls by...? — December 31, 2027",
    "slug": "cuban-regime-falls-in-2026",
-   "yes": 34.5,
-   "d1": -5.5,
-   "vol24h": 1338233,
+   "yes": 33.5,
+   "d1": -6.0,
+   "vol24h": 1232254,
    "end": "2028-01-01",
    "topic": "地緣政治",
    "zh": "古巴政權會在 2027年12月31日前倒台嗎？"
   },
   {
-   "question": "What price will Bitcoin hit in 2026? — ↑ 55,000",
-   "slug": "what-price-will-bitcoin-hit-before-2027",
-   "yes": 3.1,
-   "d1": -0.8,
-   "vol24h": 952303,
-   "end": "2027-01-01",
-   "topic": "加密貨幣",
-   "zh": "比特幣在2026年會達到什麼價格？ — ↑ 55,000"
-  },
-  {
    "question": "Cuba leader Miguel Diaz-Canel in US custody by...? — December 31, 2027",
    "slug": "cuba-leader-miguel-diaz-canel-in-us-custody-by-june-30",
-   "yes": 28.5,
-   "d1": -4.5,
-   "vol24h": 727199,
+   "yes": 25.0,
+   "d1": -11.0,
+   "vol24h": 704974,
    "end": "2028-01-01",
    "topic": "地緣政治",
    "zh": "古巴領導人米格爾·迪亞斯-卡內爾會在 2027年12月31日 前遭到美國拘留嗎？"
@@ -795,29 +785,39 @@
   {
    "question": "Israel military action against Lebanon on...? — December 30",
    "slug": "israel-military-action-against-lebanon-on-december-2026",
-   "yes": 66.0,
-   "d1": -9.5,
-   "vol24h": 700595,
+   "yes": 68.5,
+   "d1": -7.0,
+   "vol24h": 700662,
    "end": "2027-01-01",
    "topic": "地緣政治",
    "zh": "以色列對黎巴嫩採取軍事行動的時間在……？ — 12月30日"
   },
   {
-   "question": "What price will Bitcoin hit in December? — ↑ 50,000",
-   "slug": "what-price-will-bitcoin-hit-in-december-2026",
-   "yes": 62.5,
-   "d1": null,
-   "vol24h": 597231,
+   "question": "What price will Bitcoin hit in 2026? — ↑ 55,000",
+   "slug": "what-price-will-bitcoin-hit-before-2027",
+   "yes": 2.2,
+   "d1": -0.9,
+   "vol24h": 677882,
    "end": "2027-01-01",
    "topic": "加密貨幣",
-   "zh": "比特幣12月會達到什麼 價格？ — ↑ 50,000"
+   "zh": "比特幣在2026年會達到什麼價格？ — ↑ 55,000"
+  },
+  {
+   "question": "What price will Bitcoin hit in December? — ↓ 47,500",
+   "slug": "what-price-will-bitcoin-hit-in-december-2026",
+   "yes": 69.5,
+   "d1": -16.5,
+   "vol24h": 564255,
+   "end": "2027-01-01",
+   "topic": "加密貨幣",
+   "zh": "比特幣 12 月會跌到多少？— ↓ 47,500"
   },
   {
    "question": "Which company has best AI model end of 2026? — OpenAI",
    "slug": "which-company-has-best-ai-model-end-of-2026",
-   "yes": 84.0,
-   "d1": -6.3,
-   "vol24h": 381083,
+   "yes": 83.5,
+   "d1": -5.1,
+   "vol24h": 379499,
    "end": "2027-01-01",
    "topic": "AI／科技",
    "zh": "哪家公司在 2026 年底擁有最好的 AI 模型？— OpenAI"
@@ -827,7 +827,7 @@
    "slug": "will-china-invade-taiwan-by-december-31-2027",
    "yes": 9.5,
    "d1": 2.0,
-   "vol24h": 319098,
+   "vol24h": 319308,
    "end": "2028-01-01",
    "topic": "台海／中國",
    "zh": "中國會在2027年12月31日以前攻打台灣嗎？"
@@ -835,9 +835,9 @@
   {
    "question": "US-Iran effective ceasefire continues through...? — December 31, 2026",
    "slug": "us-iran-effective-ceasefire-continues-throughptptpt-20261130",
-   "yes": 90.0,
-   "d1": 2.0,
-   "vol24h": 226091,
+   "yes": 90.5,
+   "d1": 3.0,
+   "vol24h": 222633,
    "end": "2027-02-01",
    "topic": "地緣政治",
    "zh": "美伊實質停火持續到...? — 2026年12月31日"
@@ -845,9 +845,9 @@
   {
    "question": "Next Grok Model (4.8+) released on...? — No release by December 31",
    "slug": "next-grok-model-4pt8-released-onptptpt-20261201",
-   "yes": 75.6,
-   "d1": 32.6,
-   "vol24h": 192947,
+   "yes": 71.2,
+   "d1": 29.7,
+   "vol24h": 195586,
    "end": "2027-01-01",
    "topic": "AI／科技",
    "zh": "下一代 Grok 模型（4.8以上）何時發布？— 12月31日前未發布"
@@ -855,9 +855,9 @@
   {
    "question": "Will Trump veto the chip export bill?",
    "slug": "will-trump-veto-the-chip-export-bill",
-   "yes": 4.2,
-   "d1": -1.5,
-   "vol24h": 178848,
+   "yes": 4.5,
+   "d1": -0.9,
+   "vol24h": 148531,
    "end": "2027-04-01",
    "topic": "台海／中國",
    "zh": "川普會否決晶片出口法案嗎？"
@@ -867,7 +867,7 @@
    "slug": "h100-average-rental-price-in-january-2027",
    "yes": 99.2,
    "d1": null,
-   "vol24h": 129845,
+   "vol24h": 114855,
    "end": "2027-02-01",
    "topic": "AI／科技",
    "zh": "2027年1月H100平均租金高於1.50美元嗎？"
@@ -877,7 +877,7 @@
    "slug": "russia-military-action-against-eu-country-byptptpt",
    "yes": 41.0,
    "d1": 1.0,
-   "vol24h": 96994,
+   "vol24h": 96082,
    "end": "2028-01-01",
    "topic": "地緣政治",
    "zh": "俄羅斯對歐盟國家採取軍事行動於...？ — 2027年12月31日"
@@ -897,7 +897,7 @@
    "slug": "putin-out-before-2027",
    "yes": 6.5,
    "d1": null,
-   "vol24h": 87964,
+   "vol24h": 84797,
    "end": "2027-07-01",
    "topic": "地緣政治",
    "zh": "普丁會在 2027年6月30日以前卸任俄羅斯總統嗎？"
@@ -906,8 +906,8 @@
    "question": "China blockades Taiwan by...? — December 31, 2027",
    "slug": "will-china-blockade-taiwan-by-in-2026",
    "yes": 14.5,
-   "d1": 3.0,
-   "vol24h": 83792,
+   "d1": -1.5,
+   "vol24h": 67556,
    "end": "2028-01-01",
    "topic": "台海／中國",
    "zh": "中國是否會在 2027年12月31日之前對台灣實施海上封鎖...？"
@@ -917,7 +917,7 @@
    "slug": "jensen-huang-out-as-nvidia-ceo-again-byptptpt",
    "yes": 31.5,
    "d1": 5.0,
-   "vol24h": 67701,
+   "vol24h": 65420,
    "end": "2028-01-01",
    "topic": "AI／科技",
    "zh": "黃仁勳卸任輝達執行長的時間？ — 2027年12月31日"
@@ -927,67 +927,67 @@
    "slug": "next-senate-majority-leader-485",
    "yes": 99.3,
    "d1": -0.1,
-   "vol24h": 48246,
+   "vol24h": 48420,
    "end": "2026-11-04",
    "topic": "美國期中選舉",
    "zh": "誰會是下一任參議院多數黨領袖？ — 查克·舒默"
   },
   {
-   "question": "China x Taiwan military clash before 2027?",
-   "slug": "china-x-taiwan-military-clash-before-2027",
-   "yes": 0.5,
-   "d1": null,
-   "vol24h": 45318,
-   "end": "2027-01-01",
-   "topic": "台灣選舉",
-   "zh": "2027年前中國會跟台灣發生軍事衝突嗎？"
-  },
-  {
    "question": "Fed Decision in March? — 25 bps increase",
    "slug": "fed-decision-in-march-2027",
    "yes": 62.5,
-   "d1": 1.0,
-   "vol24h": 45032,
+   "d1": null,
+   "vol24h": 44034,
    "end": "2027-03-18",
    "topic": "Fed／利率",
    "zh": "3月聯準會決議？— 升息25個基點"
   },
   {
+   "question": "China x Taiwan military clash before 2027?",
+   "slug": "china-x-taiwan-military-clash-before-2027",
+   "yes": 0.5,
+   "d1": -0.2,
+   "vol24h": 40987,
+   "end": "2027-01-01",
+   "topic": "台灣選舉",
+   "zh": "2027年前中國會跟台灣發生軍事衝突嗎？"
+  },
+  {
    "question": "Will China invade Taiwan by June 30, 2027?",
    "slug": "will-china-invade-taiwan-by-june-30-2027",
    "yes": 5.7,
-   "d1": 1.9,
-   "vol24h": 37535,
+   "d1": -2.3,
+   "vol24h": 36601,
    "end": "2027-07-01",
    "topic": "台灣選舉",
    "zh": "中國會在 2027 年 6 月 30 日前侵略台灣嗎？"
+  },
+  {
+   "question": "How many Fed rate cuts in 2027? — 0",
+   "slug": "how-many-fed-rate-cuts-in-2027",
+   "yes": 44.5,
+   "d1": null,
+   "vol24h": 34782,
+   "end": "2028-01-01",
+   "topic": "Fed／利率",
+   "zh": "2027年聯準會將降息幾次？ — 0次"
   },
   {
    "question": "Fed Decision in April? — No change",
    "slug": "fed-decision-in-april-2027",
    "yes": 58.5,
    "d1": null,
-   "vol24h": 35816,
+   "vol24h": 31727,
    "end": "2027-04-28",
-   "topic": "Fed／利率",
-   "zh": "聯準會 4 月會做出決定嗎？— 利率不變"
-  },
-  {
-   "question": "How many Fed rate cuts in 2027? — 0",
-   "slug": "how-many-fed-rate-cuts-in-2027",
-   "yes": 46.5,
-   "d1": null,
-   "vol24h": 34017,
-   "end": "2028-01-01",
    "topic": "經濟／通膨",
-   "zh": "2027年聯準會將降息幾次？ — 0次"
+   "zh": "聯準會 4 月會做出決定嗎？— 利率不變"
   },
   {
    "question": "Largest Company end of December 2026? — Apple",
    "slug": "largest-company-end-of-december-2026",
    "yes": 99.5,
    "d1": null,
-   "vol24h": 24835,
+   "vol24h": 27872,
    "end": "2027-01-01",
    "topic": "經濟／通膨",
    "zh": "2026年12月底市值最大的公司？— 蘋果"
@@ -1005,9 +1005,9 @@
   {
    "question": "Core PCE MoM - December 2026 — 0.3%",
    "slug": "core-pce-mom-december-2026",
-   "yes": 41.5,
-   "d1": 11.0,
-   "vol24h": 7060,
+   "yes": 38.5,
+   "d1": 8.0,
+   "vol24h": 7235,
    "end": "2027-01-28",
    "topic": "經濟／通膨",
    "zh": "2026年12月核心PCE月增率 — 0.3%"
@@ -1036,12 +1036,12 @@
    "question": "2026 Midterms: House Turnout — 115-120m",
    "slug": "2026-midterms-house-turnout",
    "yes": 96.0,
-   "d1": -0.5,
+   "d1": -0.3,
    "vol24h": 494,
    "end": "2026-11-04",
    "topic": "美國期中選舉",
    "zh": "2026期中選舉：眾議院投票率—1.15至1.2億"
   }
  ],
- "updatedAt": "2026-12-29T07:28:08Z"
+ "updatedAt": "2026-12-29T08:10:40Z"
 }
