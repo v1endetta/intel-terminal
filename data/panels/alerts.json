@@ -1,6 +1,33 @@
 {
  "alerts": [
   {
+   "id": "CWA-Weather_extremely-rain_202612292229001",
+   "cat": "降雨",
+   "lvl": 2,
+   "area": [],
+   "text": "水氣偏多，今(29日)晚至明(30日)晨北海岸有局部大雨發生的機率。",
+   "src": "中央氣象署",
+   "at": "2026-12-29T14:29:52Z",
+   "exp": "2026-12-30T11:00:00+08:00",
+   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_RAIN/fifows_extremely-rain_202612292229.cap"
+  },
+  {
+   "id": "CWA-Weather_strong-wind_202612292227001",
+   "cat": "強風",
+   "lvl": 2,
+   "area": [
+    "桃園市",
+    "臺南市",
+    "澎湖縣",
+    "連江縣"
+   ],
+   "text": "風力偏強，29日晚上至30日晨桃園市、臺南市、澎湖縣、連江縣局部地區有平均風6級以上或陣風8級以上發生的機率(黃色燈號)，請注意。",
+   "src": "中央氣象署",
+   "at": "2026-12-29T14:27:03Z",
+   "exp": "2026-12-30T05:00:00+08:00",
+   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_WIND/fifows_strong-wind_202612292227.cap"
+  },
+  {
    "id": "WRA_ReservoirWarn_20261229221840_0000",
    "cat": "水庫放流",
    "lvl": 2,
@@ -116,12 +143,12 @@
    "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_WIND/fifows_strong-wind_202612281030.cap"
   }
  ],
- "n_total": 7,
+ "n_total": 9,
  "stopwork": {
   "items": [],
   "none": true,
-  "updated": "2026/12/29 22:17:15"
+  "updated": "2026/12/29 22:26:16"
  },
  "errs": [],
- "updatedAt": "2026-12-29T14:20:49Z"
+ "updatedAt": "2026-12-29T14:30:00Z"
 }
