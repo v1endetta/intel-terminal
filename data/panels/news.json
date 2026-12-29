@@ -2,6 +2,18 @@
  "tw": [
   {
    "source": "中央社",
+   "title": "聯準會公布會議紀要前夕　美債殖利率攀升美股收低",
+   "url": "https://www.cna.com.tw/news/afe/202612300013.aspx",
+   "at": "2026-12-29T22:09:43Z"
+  },
+  {
+   "source": "中央社",
+   "title": "荷莫茲海峽能源運輸仍強勁　國際油價收低",
+   "url": "https://www.cna.com.tw/news/afe/202612300011.aspx",
+   "at": "2026-12-29T21:03:37Z"
+  },
+  {
+   "source": "中央社",
    "title": "國際太空站更換冷卻泵　兩太空人成功完成任務",
    "url": "https://www.cna.com.tw/news/ait/202612300009.aspx",
    "at": "2026-12-29T20:02:32Z"
@@ -37,18 +49,6 @@
    "at": "2026-12-29T15:41:05Z"
   },
   {
-   "source": "中央社",
-   "title": "國泰金2027年徵才聚焦3領域　儲備幹部招76人",
-   "url": "https://www.cna.com.tw/news/afe/202612290339.aspx",
-   "at": "2026-12-29T14:34:45Z"
-  },
-  {
-   "source": "中央社",
-   "title": "新台幣保單動能強　壽險前10月外幣保單占比8年新低",
-   "url": "https://www.cna.com.tw/news/afe/202612290338.aspx",
-   "at": "2026-12-29T14:32:42Z"
-  },
-  {
    "source": "公視",
    "title": "中華郵政宣布無人機送郵件 明年1月嘉義、南投試辦",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBneUZUYjA4eXprcnFDRzhVZlpGT2RIbHRzSUIyaDJrQ0pIR1RlZlJTeGhQT2ZoX1ZXRmVZYkVXVHpvYXhyYnVvRTV4QXVVQVE?oc=5",
@@ -78,8 +78,14 @@
    "source": "Guardian",
    "title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condem",
    "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-   "at": "2026-12-29T21:58:32Z",
+   "at": "2026-12-29T22:17:46Z",
    "sec": "World news"
+  },
+  {
+   "source": "BBC",
+   "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+   "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-29T22:06:58Z"
   },
   {
    "source": "Guardian",
@@ -120,12 +126,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/29/cuba-market-traders-fear-bombs-lives-harder",
    "at": "2026-12-29T19:04:20Z",
    "sec": "World news"
-  },
-  {
-   "source": "BBC",
-   "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
-   "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-29T18:33:55Z"
   },
   {
    "source": "BBC",
@@ -550,9 +550,9 @@
     9,
     3,
     5,
-    19,
-    127,
-    42
+    22,
+    117,
+    48
    ],
    "days7": [
     "2026-12-24",
@@ -669,8 +669,8 @@
  ],
  "signals": {
   "gdelt": {
-   "vol": 2.294,
-   "vol_ratio": 1.0,
+   "vol": 2.269,
+   "vol_ratio": 1.01,
    "tone": 0.12,
    "tone_at": "2026-12-29T21:16:58Z",
    "spark": [
@@ -687,9 +687,9 @@
     2.561,
     2.567,
     2.399,
-    2.294
+    2.269
    ],
-   "at": "2026-12-29T21:16:58Z"
+   "at": "2026-12-29T22:17:24Z"
   },
   "wiki": {
    "zh": [
@@ -750,19 +750,36 @@
   "hot": [
    {
     "term": "資安",
-    "n": 7,
-    "src": 7,
+    "n": 6,
+    "src": 6,
     "sources": [
      "Newtalk新聞",
      "PTT",
      "PeoPo 公民新聞",
-     "Yahoo股市",
      "iThome",
-     "中央社 CNA"
+     "中央社 CNA",
+     "工商時報"
     ],
     "sample": {
      "title": "Acronis 安克諾斯® TRU揭露2026七大資安威脅趨勢",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB3WFJJUGc2Wl9fdVRzNmdBb3BNeE1Jb19DVHVuTDRuaFRyVzNqOGkxRzFiRE5QdWhOelVhYkdGOUtyWmNvS1VfSFg2RQ?oc=5"
+    },
+    "hot": true
+   },
+   {
+    "term": "Gemini",
+    "n": 5,
+    "src": 4,
+    "sources": [
+     "CNBC",
+     "Gemini changelog",
+     "Reuters",
+     "UDN",
+     "中央社"
+    ],
+    "sample": {
+     "title": "Google資料外洩　駭客竊取兩款Gemini模型程式碼",
+     "url": "https://www.cna.com.tw/news/ait/202612300006.aspx"
     },
     "hot": true
    },
@@ -783,24 +800,24 @@
     "hot": true
    },
    {
-    "term": "Gemini",
+    "term": "利率",
     "n": 4,
     "src": 4,
     "sources": [
-     "CNBC",
-     "Gemini changelog",
-     "Reuters",
-     "中央社"
+     "SUN MEDIA",
+     "UDN",
+     "中央社",
+     "區塊客"
     ],
     "sample": {
-     "title": "Google資料外洩　駭客竊取兩款Gemini模型程式碼",
-     "url": "https://www.cna.com.tw/news/ait/202612300006.aspx"
+     "title": "聯準會公布會議紀要前夕　美債殖利率攀升美股收低",
+     "url": "https://www.cna.com.tw/news/afe/202612300013.aspx"
     },
     "hot": true
    },
    {
     "term": "Claude",
-    "n": 6,
+    "n": 7,
     "src": 3,
     "sources": [
      "Anthropic",
@@ -815,11 +832,12 @@
    },
    {
     "term": "Google",
-    "n": 3,
+    "n": 4,
     "src": 3,
     "sources": [
      "CNBC",
      "Reuters",
+     "UDN",
      "中央社"
     ],
     "sample": {
@@ -887,26 +905,9 @@
      "url": "https://www.cna.com.tw/news/afe/202612300004.aspx"
     },
     "hot": true
-   },
-   {
-    "term": "利率",
-    "n": 3,
-    "src": 3,
-    "sources": [
-     "SUN MEDIA",
-     "UDN",
-     "區塊客"
-    ],
-    "sample": {
-     "title": "華爾街共識「Fed年初勢必升息」 美基準利率明年Q2衝向5%",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8zSS1zNHhOalEtamt3Z0prMzRXdGF5dnlLb2JRX1FVTXJPX0dNYkt0N2YtbjJNX2tvNVI2VDlSN0RacWlJQjItTEtxTXFsRUVa?oc=5"
-    },
-    "hot": true
    }
   ]
  },
- "errs": [
-  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
- ],
- "updatedAt": "2026-12-29T21:57:40Z"
+ "errs": [],
+ "updatedAt": "2026-12-29T22:17:24Z"
 }
