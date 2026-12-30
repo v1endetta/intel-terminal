@@ -7014,7 +7014,10 @@
    1
   ]
  ],
- "today": 193,
- "errs": [],
- "updatedAt": "2026-12-30T01:56:38Z"
+ "today": 0,
+ "errs": [
+  "上市重大訊息: ConnectionError: HTTPSConnectionPool(host='openapi.twse.com.tw', port=443): Max retries exceeded with url: /v1/opendata/t187ap04_L (Caused by NameResolutionError(\"HTTPSConnectio",
+  "上櫃重大訊息: HTTPError: 525 Server Error: <none> for url: https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap04_O"
+ ],
+ "updatedAt": "2026-12-30T02:40:03Z"
 }
