@@ -33,10 +33,10 @@
   "cards_hot": {
    "cat": "品類起落",
    "desc": "上個月最熱的刷卡類別，下個月仍比整體熱",
-   "open": 1,
-   "done": 2,
-   "hits": 1,
-   "brier": 0.312,
+   "open": 0,
+   "done": 3,
+   "hits": 2,
+   "brier": 0.228,
    "bt_n": 140,
    "bt_rate": 0.75
   },
@@ -192,16 +192,6 @@
   }
  },
  "open": [
-  {
-   "id": "2026-11-29-cards_hot-73",
-   "made": "2026-11-29",
-   "rule": "cards_hot",
-   "subject": "行",
-   "text": "刷卡「行」到 2026/10 仍比整體熱",
-   "prob": 0.76,
-   "due": "2026-10",
-   "status": "open"
-  },
   {
    "id": "2026-10-11-wiki_up-0",
    "made": "2026-10-11",
@@ -648,9 +638,32 @@
    "due": "2027-04-11",
    "status": "open",
    "base": -48
+  },
+  {
+   "id": "2026-10-11-chain_gap-29",
+   "made": "2026-10-11",
+   "rule": "chain_gap",
+   "subject": "獨居",
+   "text": "「獨居」相關新店到 2027/04 年增高於現在（-2%），供給會跟上",
+   "prob": 0.5,
+   "due": "2027-04-11",
+   "status": "open",
+   "base": -2
   }
  ],
  "recent": [
+  {
+   "id": "2026-11-29-cards_hot-73",
+   "made": "2026-11-29",
+   "rule": "cards_hot",
+   "subject": "行",
+   "text": "刷卡「行」到 2026/10 仍比整體熱",
+   "prob": 0.76,
+   "due": "2026-10",
+   "status": "hit",
+   "actual": "比整體 +7.0",
+   "resolved": "2026-12-31"
+  },
   {
    "id": "2026-10-11-lead_up-17",
    "made": "2026-10-11",
@@ -802,26 +815,12 @@
    "slug": "tainan-mayor-election-winner-20260813125857500",
    "actual": "當選：Chen Ting-fei",
    "resolved": "2026-12-20"
-  },
-  {
-   "id": "2026-12-20-elect_fav-98",
-   "made": "2026-12-20",
-   "rule": "elect_fav",
-   "subject": "高雄",
-   "text": "高雄市長：賴瑞隆 當選",
-   "prob": 1.0,
-   "due": "2026-11-29",
-   "status": "hit",
-   "en": "Lai Jui-lung",
-   "slug": "kaohsiung-mayor-election-winner-20260813125857600",
-   "actual": "當選：Lai Jui-lung",
-   "resolved": "2026-12-20"
   }
  ],
- "n_open": 57,
- "n_done": 48,
- "n_hit": 38,
+ "n_open": 56,
+ "n_done": 49,
+ "n_hit": 39,
  "gen_at": "2026-12-27",
  "bt_at": "2026-12-28",
- "updatedAt": "2026-12-30T18:56:13Z"
+ "updatedAt": "2026-12-30T19:05:39Z"
 }
