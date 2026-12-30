@@ -144,7 +144,8 @@
    63.4,
    62.5,
    58.6
-  ]
+  ],
+  "stale": true
  },
  "nmi": {
   "value": 55.3,
@@ -499,6 +500,8 @@
    ]
   }
  ],
- "errs": [],
- "updatedAt": "2026-12-30T05:43:54Z"
+ "errs": [
+  "PMI: RuntimeError: ndc PMI parse (len=55, axis=False, pct=0)"
+ ],
+ "updatedAt": "2026-12-30T11:43:59Z"
 }
