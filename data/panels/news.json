@@ -76,9 +76,16 @@
  "intl": [
   {
    "source": "Guardian",
+   "title": "‘The focus on the family is intentional’: The Castros who could be key to how Cuba crisis ",
+   "url": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
+   "at": "2026-12-30T19:58:33Z",
+   "sec": "World news"
+  },
+  {
+   "source": "Guardian",
    "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complic",
    "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-   "at": "2026-12-30T19:23:55Z",
+   "at": "2026-12-30T19:55:55Z",
    "sec": "World news"
   },
   {
@@ -144,13 +151,6 @@
    "title": "Ordinary Cubans are caught in the ideological crossfire | Letters",
    "url": "https://www.theguardian.com/world/2026/dec/30/ordinary-cubans-are-caught-in-the-ideological-crossfire",
    "at": "2026-12-30T16:54:03Z",
-   "sec": "World news"
-  },
-  {
-   "source": "Guardian",
-   "title": "Humanism isn’t the same as human exceptionalism | Letters",
-   "url": "https://www.theguardian.com/world/2026/dec/30/humanism-isnt-the-same-as-human-exceptionalism",
-   "at": "2026-12-30T16:52:30Z",
    "sec": "World news"
   }
  ],
@@ -668,8 +668,8 @@
  ],
  "signals": {
   "gdelt": {
-   "vol": 2.244,
-   "vol_ratio": 0.93,
+   "vol": 2.247,
+   "vol_ratio": 0.94,
    "tone": 0.09,
    "tone_at": "2026-12-30T17:35:27Z",
    "spark": [
@@ -686,9 +686,9 @@
     2.567,
     2.399,
     2.221,
-    2.244
+    2.247
    ],
-   "at": "2026-12-30T18:35:42Z"
+   "at": "2026-12-30T20:03:19Z"
   },
   "wiki": {
    "zh": [
@@ -863,22 +863,6 @@
     "hot": true
    },
    {
-    "term": "媽祖",
-    "n": 4,
-    "src": 4,
-    "sources": [
-     "XINMEDIA欣傳媒",
-     "Yahoo新聞",
-     "中央社 CNA",
-     "自由時報"
-    ],
-    "sample": {
-     "title": "北港媽祖聖駕進駐臺北花博媽祖文化展元旦登場| 全球中央",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOdExPTjBWRV91d1NOM1ZILTF2R0NwZDZEbXBRM3VXSW9iS2puZTFqamRINHVUU1NmMW5rTG9TeFFQZVVQT0hwZjlBRXBBb3JTM0cxNW1kdDBrVzJnN19OVlBLb3ZGQQ?oc=5"
-    },
-    "hot": true
-   },
-   {
     "term": "Anthropic",
     "n": 3,
     "src": 3,
@@ -907,11 +891,24 @@
      "url": "https://www.cna.com.tw/news/aopl/202612310005.aspx"
     },
     "hot": true
+   },
+   {
+    "term": "MyData",
+    "n": 3,
+    "src": 3,
+    "sources": [
+     "PTT",
+     "iThome",
+     "公視新聞"
+    ],
+    "sample": {
+     "title": "【資安日報】12月30日，MyData近46萬戶戶籍資料疑外洩，多次資安檢測未能發現弱點，數發部將強化API安全",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBmejkyd0JaQmZ6aXB1aG80VE9FSWxNRzBWcl8yUHJpVTJvT0xiZnFZaW9SSFRVbXJmR3ZJV1ktcjBQMFJFcGtDSFBILXZyUQ?oc=5"
+    },
+    "hot": true
    }
   ]
  },
- "errs": [
-  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
- ],
- "updatedAt": "2026-12-30T19:48:08Z"
+ "errs": [],
+ "updatedAt": "2026-12-30T20:03:19Z"
 }
