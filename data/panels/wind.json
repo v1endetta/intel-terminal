@@ -1,39 +1,7 @@
 {
  "label": "排行（做）× 討論（說）",
- "line": "跨年活動與強檔電影帶動年末娛樂消費，串流影音與短劇 App 持續霸榜，同時生活風格與保養話題也受到高度關注。",
+ "line": "這幾天台灣消費者的注意力高度集中在跨年活動卡司、熱門強檔電影票房以及串流影音話題上。",
  "topics": [
-  {
-   "name": "ReelShort",
-   "q": "ReelShort 短劇",
-   "cat": "App",
-   "do": [
-    {
-     "src": "App 下載",
-     "name": "NetShort - 熱門短劇盡情觀賞",
-     "how": "爬升 31 名到第 7"
-    },
-    {
-     "src": "App 下載",
-     "name": "紅果短劇 - 好內容多品類隨心看",
-     "how": "第 2 名"
-    }
-   ],
-   "talk": [],
-   "y": 0.76,
-   "news7": 5,
-   "news_p7": 3,
-   "news_capped": false,
-   "social": {
-    "Threads": 0,
-    "Dcard": 0
-   },
-   "mentions": {},
-   "x": 0.39,
-   "talk_trend": "up",
-   "days": 5,
-   "first": "2026-12-21",
-   "quad": "quiet"
-  },
   {
    "name": "Muse from Meta",
    "q": "Muse from Meta",
@@ -48,7 +16,7 @@
    "talk": [],
    "y": 0.75,
    "news7": 5,
-   "news_p7": 21,
+   "news_p7": 22,
    "news_capped": false,
    "social": {
     "Threads": 0.1,
@@ -60,6 +28,49 @@
    "days": 7,
    "first": "2026-12-11",
    "quad": "quiet"
+  },
+  {
+   "name": "Netflix",
+   "q": "Netflix",
+   "cat": "App",
+   "do": [
+    {
+     "src": "Netflix 影集",
+     "name": "Purple Dahlia",
+     "how": "上榜第 1 週、第 3 名"
+    },
+    {
+     "src": "Netflix 影集",
+     "name": "Emily in Paris",
+     "how": "上榜第 1 週、第 4 名"
+    },
+    {
+     "src": "Netflix 影集",
+     "name": "Quiztopia",
+     "how": "上榜第 1 週、第 8 名"
+    },
+    {
+     "src": "Netflix 影集",
+     "name": "Blossom in Darkness",
+     "how": "上榜第 1 週、第 9 名"
+    },
+    {
+     "src": "Netflix 電影",
+     "name": "Kungfu (International Cut)",
+     "how": "上榜第 2 週、第 1 名"
+    }
+   ],
+   "talk": [],
+   "y": 1.0,
+   "news7": 91,
+   "news_p7": 9,
+   "news_capped": true,
+   "mentions": {},
+   "x": 0.98,
+   "talk_trend": "up",
+   "days": 4,
+   "first": "2026-12-01",
+   "quad": "hit"
   },
   {
    "name": "復仇者聯盟：末日崛起",
@@ -74,20 +85,20 @@
    ],
    "talk": [
     {
-     "src": "PTT",
-     "title": "[新聞]爛番茄39%照樣狂賣！《復仇者聯盟：末日崛"
+     "src": "新聞焦點",
+     "title": "Valve公開Steam 2026年暢銷遊戲《惡靈古堡安魂曲》、《赤血沙漠》、《極限競速地平線6》雙料白金"
     }
    ],
    "y": 0.95,
-   "news7": 49,
-   "news_p7": 51,
+   "news7": 48,
+   "news_p7": 52,
    "news_capped": true,
    "social": {
     "Threads": 480,
     "Dcard": 11
    },
    "mentions": {
-    "PTT": 1
+    "新聞焦點": 1
    },
    "x": 1.0,
    "talk_trend": "flat",
@@ -122,81 +133,6 @@
    "quad": "hit"
   },
   {
-   "name": "五月天",
-   "q": "五月天 燕尾蝶",
-   "cat": "音樂",
-   "do": [
-    {
-     "src": "KKBOX",
-     "name": "Various Artists - 燕尾蝶",
-     "how": "升 3 名到第 16"
-    },
-    {
-     "src": "YouTube 熱門",
-     "name": "女也 2：Herstory 2 with Mayday｜宋雨琦 YUQI [ 燕尾蝶 Swallowtail Butte",
-     "how": "7 天內上架、發燒第 5"
-    }
-   ],
-   "talk": [],
-   "y": 0.76,
-   "news7": 28,
-   "news_p7": 0,
-   "news_capped": false,
-   "social": {
-    "Threads": 312,
-    "Dcard": 6
-   },
-   "mentions": {},
-   "x": 1.0,
-   "talk_trend": "up",
-   "days": 2,
-   "first": "2026-12-04",
-   "quad": "hit"
-  },
-  {
-   "name": "Netflix",
-   "q": "Netflix 影集",
-   "cat": "影視",
-   "do": [
-    {
-     "src": "Netflix 影集",
-     "name": "Purple Dahlia",
-     "how": "上榜第 1 週、第 3 名"
-    },
-    {
-     "src": "Netflix 影集",
-     "name": "Emily in Paris",
-     "how": "上榜第 1 週、第 4 名"
-    },
-    {
-     "src": "Netflix 影集",
-     "name": "Quiztopia",
-     "how": "上榜第 1 週、第 8 名"
-    },
-    {
-     "src": "Netflix 影集",
-     "name": "Blossom in Darkness",
-     "how": "上榜第 1 週、第 9 名"
-    },
-    {
-     "src": "Netflix 電影",
-     "name": "Kungfu (International Cut)",
-     "how": "上榜第 2 週、第 1 名"
-    }
-   ],
-   "talk": [],
-   "y": 1.0,
-   "news7": 31,
-   "news_p7": 29,
-   "news_capped": false,
-   "mentions": {},
-   "x": 0.75,
-   "talk_trend": "flat",
-   "days": 4,
-   "first": "2026-12-01",
-   "quad": "hit"
-  },
-  {
    "name": "ChatGPT",
    "q": "ChatGPT",
    "cat": "App",
@@ -207,16 +143,23 @@
      "how": "第 1 名"
     }
    ],
-   "talk": [],
+   "talk": [
+    {
+     "src": "PTT",
+     "title": "[新聞] Google證實耶誕節遭駭 兩款Gemini模型程"
+    }
+   ],
    "y": 0.75,
-   "news7": 48,
-   "news_p7": 52,
+   "news7": 46,
+   "news_p7": 54,
    "news_capped": true,
    "social": {
     "Threads": 216,
     "Dcard": 28
    },
-   "mentions": {},
+   "mentions": {
+    "PTT": 1
+   },
    "x": 1.0,
    "talk_trend": "flat",
    "days": 7,
@@ -236,17 +179,43 @@
    ],
    "talk": [],
    "y": 0.71,
-   "news7": 37,
-   "news_p7": 13,
+   "news7": 35,
+   "news_p7": 16,
    "news_capped": false,
    "social": {
     "Threads": 25.1
    },
    "mentions": {},
-   "x": 1.0,
+   "x": 0.99,
    "talk_trend": "up",
    "days": 7,
    "first": "2026-12-01",
+   "quad": "hit"
+  },
+  {
+   "name": "GU Taiwan",
+   "q": "GU Taiwan",
+   "cat": "品牌商品",
+   "do": [
+    {
+     "src": "App 下載",
+     "name": "GU Taiwan",
+     "how": "爬升 69 名到第 26"
+    }
+   ],
+   "talk": [],
+   "y": 1.0,
+   "news7": 5,
+   "news_p7": 2,
+   "news_capped": false,
+   "social": {
+    "Threads": 11.2
+   },
+   "mentions": {},
+   "x": 0.55,
+   "talk_trend": "up",
+   "days": 5,
+   "first": "2026-12-21",
    "quad": "hit"
   },
   {
@@ -263,7 +232,7 @@
    "talk": [],
    "y": 0.63,
    "news7": 23,
-   "news_p7": 15,
+   "news_p7": 14,
    "news_capped": false,
    "social": {
     "Threads": 35.2
@@ -277,13 +246,13 @@
   },
   {
    "name": "A-Lin",
-   "q": "A-Lin 我很瘋也可以鬧",
-   "cat": "音樂",
+   "q": "A-Lin 跨年",
+   "cat": "人物",
    "do": [
     {
      "src": "KKBOX",
-     "name": "A-Lin - 我很瘋也可以鬧",
-     "how": "升 5 名到第 9"
+     "name": "A-Lin 花見",
+     "how": "在榜上第 8 名（沒有在爬）"
     }
    ],
    "talk": [
@@ -292,9 +261,10 @@
      "title": "2027台北跨年攻略！A-Lin、YENA、5566等9組卡司，101煙火360秒、演唱會時間、交通與續攤一次看"
     }
    ],
-   "y": 0.79,
-   "news7": 12,
-   "news_p7": 17,
+   "y": 0.5,
+   "static": true,
+   "news7": 19,
+   "news_p7": 26,
    "news_capped": false,
    "social": {
     "Threads": 3.4
@@ -302,42 +272,16 @@
    "mentions": {
     "時尚媒體": 1
    },
-   "x": 0.75,
+   "x": 0.85,
    "talk_trend": "flat",
    "days": 6,
    "first": "2026-12-09",
    "quad": "hit"
   },
   {
-   "name": "GU Taiwan",
-   "q": "GU Taiwan",
-   "cat": "品牌商品",
-   "do": [
-    {
-     "src": "App 下載",
-     "name": "GU Taiwan",
-     "how": "爬升 70 名到第 25"
-    }
-   ],
-   "talk": [],
-   "y": 1.0,
-   "news7": 4,
-   "news_p7": 1,
-   "news_capped": false,
-   "social": {
-    "Threads": 11.2
-   },
-   "mentions": {},
-   "x": 0.51,
-   "talk_trend": "up",
-   "days": 5,
-   "first": "2026-12-21",
-   "quad": "hit"
-  },
-  {
    "name": "徐佳瑩",
-   "q": "徐佳瑩",
-   "cat": "音樂",
+   "q": "徐佳瑩 跨年",
+   "cat": "人物",
    "do": [
     {
      "src": "KKBOX",
@@ -348,32 +292,15 @@
    "talk": [],
    "y": 0.5,
    "static": true,
-   "news7": 15,
-   "news_p7": 67,
+   "news7": 14,
+   "news_p7": 31,
    "news_capped": false,
    "mentions": {},
-   "x": 0.6,
+   "x": 0.59,
    "talk_trend": "down",
    "days": 5,
    "first": "2026-12-08",
    "quad": "hit"
-  },
-  {
-   "name": "蔡依林",
-   "q": "蔡依林",
-   "cat": "音樂",
-   "do": [],
-   "talk": [],
-   "y": 0.0,
-   "news7": 33,
-   "news_p7": 46,
-   "news_capped": false,
-   "mentions": {},
-   "x": 0.77,
-   "talk_trend": "flat",
-   "days": 3,
-   "first": "2026-12-14",
-   "quad": "hype"
   },
   {
    "name": "台北跨年",
@@ -400,51 +327,17 @@
    "quad": "talk"
   },
   {
-   "name": "新光三越",
-   "q": "新光三越",
-   "cat": "品牌商品",
-   "do": [],
-   "talk": [],
-   "y": 0.0,
-   "news7": 80,
-   "news_p7": 20,
-   "news_capped": true,
-   "mentions": {},
-   "x": 0.95,
-   "talk_trend": "up",
-   "days": 4,
-   "first": "2026-12-25",
-   "quad": "talk"
-  },
-  {
-   "name": "UNIQLO",
-   "q": "UNIQLO",
-   "cat": "品牌商品",
-   "do": [],
-   "talk": [],
-   "y": 0.0,
-   "news7": 46,
-   "news_p7": 54,
-   "news_capped": true,
-   "mentions": {},
-   "x": 0.84,
-   "talk_trend": "flat",
-   "days": 4,
-   "first": "2026-12-04",
-   "quad": "talk"
-  },
-  {
    "name": "星巴克買一送一",
    "q": "星巴克 買一送一",
-   "cat": "飲食",
+   "cat": "品牌商品",
    "do": [],
    "talk": [],
    "y": 0.0,
-   "news7": 44,
+   "news7": 43,
    "news_p7": 46,
    "news_capped": false,
    "mentions": {},
-   "x": 0.83,
+   "x": 0.82,
    "talk_trend": "flat",
    "days": 3,
    "first": "2026-12-18",
@@ -455,32 +348,50 @@
    "q": "黃立行",
    "cat": "人物",
    "do": [],
-   "talk": [],
+   "talk": [
+    {
+     "src": "新聞焦點",
+     "title": "黃立行淡出多年！黃立成親曝弟弟每天打高爾夫「退休定案」：你再也見不到他了"
+    }
+   ],
    "y": 0.0,
-   "news7": 14,
+   "news7": 23,
    "news_p7": 0,
    "news_capped": false,
-   "mentions": {},
-   "x": 0.59,
+   "mentions": {
+    "新聞焦點": 1
+   },
+   "x": 0.79,
    "talk_trend": "up",
    "days": 2,
    "first": "2026-12-29",
    "quad": "talk"
   },
   {
-   "name": "田馥甄",
-   "q": "田馥甄",
-   "cat": "音樂",
-   "do": [],
+   "name": "ReelShort",
+   "q": "ReelShort",
+   "cat": "App",
+   "do": [
+    {
+     "src": "App 下載",
+     "name": "ReelShort - 全網熱門短劇盡情觀賞",
+     "how": "在榜上第 14 名（沒有在爬）"
+    }
+   ],
    "talk": [],
-   "y": 0.0,
-   "news7": 7,
-   "news_p7": 93,
-   "news_capped": true,
+   "y": 0.5,
+   "static": true,
+   "news7": 1,
+   "news_p7": 0,
+   "news_capped": false,
+   "social": {
+    "Threads": 0,
+    "Dcard": 0
+   },
    "mentions": {},
-   "x": 0.45,
-   "talk_trend": "down",
-   "days": 3,
+   "x": 0.15,
+   "talk_trend": "flat",
+   "days": 5,
    "first": "2026-12-21",
    "quad": "low"
   },
@@ -491,71 +402,20 @@
    "do": [],
    "talk": [],
    "y": 0.0,
-   "news7": 7,
+   "news7": 8,
    "news_p7": 8,
    "news_capped": false,
    "mentions": {},
-   "x": 0.45,
+   "x": 0.48,
    "talk_trend": "flat",
    "days": 4,
    "first": "2026-12-13",
    "quad": "low"
   },
   {
-   "name": "電子閱讀器",
-   "q": "電子閱讀器",
-   "cat": "品牌商品",
-   "do": [],
-   "talk": [],
-   "y": 0.0,
-   "news7": 7,
-   "news_p7": 5,
-   "news_capped": false,
-   "mentions": {},
-   "x": 0.45,
-   "talk_trend": "flat",
-   "days": 2,
-   "first": "2026-12-23",
-   "quad": "low"
-  },
-  {
-   "name": "法式美甲",
-   "q": "法式美甲",
-   "cat": "生活習慣",
-   "do": [],
-   "talk": [],
-   "y": 0.0,
-   "news7": 3,
-   "news_p7": 7,
-   "news_capped": false,
-   "mentions": {},
-   "x": 0.3,
-   "talk_trend": "down",
-   "days": 3,
-   "first": "2026-12-13",
-   "quad": "low"
-  },
-  {
-   "name": "微分碎蓋",
-   "q": "微分碎蓋 髮型",
-   "cat": "生活習慣",
-   "do": [],
-   "talk": [],
-   "y": 0.0,
-   "news7": 1,
-   "news_p7": 0,
-   "news_capped": false,
-   "mentions": {},
-   "x": 0.15,
-   "talk_trend": "flat",
-   "days": 2,
-   "first": "2026-12-23",
-   "quad": "low"
-  },
-  {
    "name": "全台捐血贈品",
    "q": "全台捐血贈品",
-   "cat": "活動",
+   "cat": "生活習慣",
    "do": [],
    "talk": [
     {
@@ -578,12 +438,12 @@
   }
  ],
  "quads": {
-  "quiet": 2,
-  "hit": 10,
+  "quiet": 1,
+  "hit": 9,
   "new": 0,
-  "hype": 1,
-  "talk": 5,
-  "low": 6
+  "hype": 0,
+  "talk": 3,
+  "low": 3
  },
  "src_do": [
   "App 下載",
@@ -611,5 +471,5 @@
  "hist_days": 30,
  "model": "gemini-3.5-flash-lite",
  "errs": [],
- "updatedAt": "2026-12-29T20:50:53Z"
+ "updatedAt": "2026-12-30T03:00:19Z"
 }
