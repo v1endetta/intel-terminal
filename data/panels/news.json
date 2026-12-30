@@ -76,6 +76,12 @@
  "intl": [
   {
    "source": "BBC",
+   "title": "Cuba backlash puts distance between US and European allies",
+   "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-30T01:33:11Z"
+  },
+  {
+   "source": "BBC",
    "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN mee",
    "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-30T01:21:28Z"
@@ -144,13 +150,6 @@
    "title": "Cubans tell of anxiety and fears over what could follow US strikes",
    "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-29T21:34:32Z"
-  },
-  {
-   "source": "Guardian",
-   "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
-   "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
-   "at": "2026-12-29T21:16:47Z",
-   "sec": "World news"
   }
  ],
  "groups": [
@@ -848,7 +847,7 @@
     "hot": true
    },
    {
-    "term": "台積電",
+    "term": "ADR",
     "n": 4,
     "src": 4,
     "sources": [
@@ -864,7 +863,7 @@
     "hot": true
    },
    {
-    "term": "ADR",
+    "term": "台積電",
     "n": 4,
     "src": 4,
     "sources": [
@@ -913,6 +912,8 @@
    }
   ]
  },
- "errs": [],
- "updatedAt": "2026-12-30T01:24:33Z"
+ "errs": [
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
+ ],
+ "updatedAt": "2026-12-30T01:43:32Z"
 }
