@@ -1,6 +1,21 @@
 {
  "alerts": [
   {
+   "id": "CWA-Weather_cold-surge_202612311042001",
+   "cat": "低溫",
+   "lvl": 2,
+   "area": [
+    "苗栗縣",
+    "宜蘭縣",
+    "金門縣"
+   ],
+   "text": "明(1)日大陸冷氣團南下，中部以北、東北部及東部天氣轉冷，明(1)日下午至晚上苗栗以北、宜蘭及金門局部地區有10度以下氣溫(黃色燈號)發生的機率，請注意。",
+   "src": "中央氣象署",
+   "at": "2026-12-31T02:42:00Z",
+   "exp": "2027-01-02T00:00:00+08:00",
+   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/coldSurge/fifows_cold-surge_202612311042.cap"
+  },
+  {
    "id": "CWA-Weather_strong-wind_202612311031001",
    "cat": "強風",
    "lvl": 2,
@@ -94,12 +109,12 @@
    "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_WIND/fifows_strong-wind_202612301032.cap"
   }
  ],
- "n_total": 5,
+ "n_total": 6,
  "stopwork": {
   "items": [],
   "none": true,
-  "updated": "2026/12/31 10:32:15"
+  "updated": "2026/12/31 10:53:14"
  },
  "errs": [],
- "updatedAt": "2026-12-31T02:35:25Z"
+ "updatedAt": "2026-12-31T02:56:02Z"
 }
