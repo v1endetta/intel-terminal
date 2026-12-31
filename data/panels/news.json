@@ -2,6 +2,12 @@
  "tw": [
   {
    "source": "中央社",
+   "title": "美伊戰爭推升油價　全年漲幅逾40%創2021年以來最大",
+   "url": "https://www.cna.com.tw/news/afe/202701010017.aspx",
+   "at": "2026-12-31T21:34:45Z"
+  },
+  {
+   "source": "中央社",
    "title": "川普簽署NASA授權法案　擴大美台太空與先進製造合作",
    "url": "https://www.cna.com.tw/news/aipl/202701010011.aspx",
    "at": "2026-12-31T18:20:30Z"
@@ -35,12 +41,6 @@
    "title": "台灣光華雜誌116年元旦改版　同步推出首檔線上策展",
    "url": "https://www.cna.com.tw/news/aipl/202612310308.aspx",
    "at": "2026-12-31T13:46:34Z"
-  },
-  {
-   "source": "中央社",
-   "title": "台股11月大跌壽險業連2月虧損　前11月獲利同期次高",
-   "url": "https://www.cna.com.tw/news/afe/202612310306.aspx",
-   "at": "2026-12-31T13:23:30Z"
   },
   {
    "source": "中央社",
@@ -669,8 +669,8 @@
  ],
  "signals": {
   "gdelt": {
-   "vol": 2.394,
-   "vol_ratio": 1.07,
+   "vol": 2.448,
+   "vol_ratio": 1.1,
    "tone": 0.59,
    "tone_at": "2026-12-31T20:47:21Z",
    "spark": [
@@ -687,9 +687,9 @@
     2.399,
     2.221,
     2.255,
-    2.394
+    2.448
    ],
-   "at": "2026-12-31T21:20:06Z"
+   "at": "2026-12-31T22:00:01Z"
   },
   "wiki": {
    "zh": [
@@ -813,6 +813,21 @@
     "hot": true
    },
    {
+    "term": "油價",
+    "n": 3,
+    "src": 3,
+    "sources": [
+     "BigGo 財經",
+     "PTT",
+     "中央社"
+    ],
+    "sample": {
+     "title": "美伊戰爭推升油價　全年漲幅逾40%創2021年以來最大",
+     "url": "https://www.cna.com.tw/news/afe/202701010017.aspx"
+    },
+    "hot": true
+   },
+   {
     "term": "交易",
     "n": 3,
     "src": 3,
@@ -882,25 +897,9 @@
      "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss"
     },
     "hot": false
-   },
-   {
-    "term": "Google",
-    "n": 2,
-    "src": 2,
-    "sources": [
-     "Google AI 論壇",
-     "HN"
-    ],
-    "sample": {
-     "title": "Bug / Privacy Design Issue: Google AI Studio still opens, pr",
-     "url": "https://discuss.ai.google.dev/t/bug-privacy-design-issue-google-ai-studio-still-opens-processes-tools-55-day-abuse-monitoring-and-overwrites-drive-prompt-files-while-trashed-true/220147"
-    },
-    "hot": false
    }
   ]
  },
- "errs": [
-  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
- ],
- "updatedAt": "2026-12-31T21:42:16Z"
+ "errs": [],
+ "updatedAt": "2026-12-31T22:00:01Z"
 }
