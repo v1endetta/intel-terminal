@@ -75,6 +75,20 @@
  ],
  "intl": [
   {
+   "source": "Guardian",
+   "title": "After 30 years, is the ANC’s domination of South African politics fading?",
+   "url": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading",
+   "at": "2026-12-31T06:00:44Z",
+   "sec": "World news"
+  },
+  {
+   "source": "Guardian",
+   "title": "Greek cabinet ministers barred from testifying in Predator spyware trial",
+   "url": "https://www.theguardian.com/world/2026/dec/31/greece-cabinet-ministers-barred-trial-predator-spyware-surveillance",
+   "at": "2026-12-31T06:00:43Z",
+   "sec": "World news"
+  },
+  {
    "source": "BBC",
    "title": "Trump signs legislation to ban Chinese cars from US market",
    "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
@@ -138,20 +152,6 @@
    "title": "Ukraine war briefing: New Year truce begins after prisoner exchange and deadly strikes",
    "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-war-briefing-new-year-truce-begins-russia",
    "at": "2026-12-31T01:08:01Z",
-   "sec": "World news"
-  },
-  {
-   "source": "Guardian",
-   "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
-   "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
-   "at": "2026-12-30T23:18:16Z",
-   "sec": "World news"
-  },
-  {
-   "source": "Guardian",
-   "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complic",
-   "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-   "at": "2026-12-30T22:27:55Z",
    "sec": "World news"
   }
  ],
@@ -295,7 +295,7 @@
     4,
     3,
     18,
-    30,
+    29,
     12,
     5
    ],
@@ -347,7 +347,7 @@
     6,
     5,
     1,
-    3,
+    4,
     0
    ],
    "days7": [
@@ -446,11 +446,11 @@
    "daily7": [
     13,
     7,
-    6,
+    5,
     31,
-    40,
-    47,
-    12
+    39,
+    48,
+    13
    ],
    "days7": [
     "2026-12-25",
@@ -490,7 +490,7 @@
      "source": "Hypebeast",
      "title": "Kering 行政總裁「如擠牛奶般」言論令奢侈品 VIP 策略備受關注",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOY043Y0NKOE5MRGJHTXEwQk9kUzFnNHVQX2VhZVVQUm42YzhoTFlQN0s1NldDenJFZ0JyZEZHdEw0RUdpdG12OGtieWh4a3RLbm9uMHFQbFJvQnFNbm9vaTBISWRaV25SM1loX1h4ME81YlJNODEwbHZYN242MG9KTU5LTFNKNFVOMFRDUE9KT3BQWVVLRDlvcVdR?oc=5",
-     "at": "2026-12-29T23:18:59Z",
+     "at": "2026-12-29T23:21:52Z",
      "kw": "LVMH OR Kering OR Hermès OR 愛馬仕"
     }
    ],
@@ -650,10 +650,10 @@
    "daily7": [
     2,
     4,
-    12,
+    11,
     29,
     22,
-    33,
+    32,
     16
    ],
    "days7": [
@@ -800,7 +800,7 @@
    },
    {
     "term": "Anthropic",
-    "n": 4,
+    "n": 5,
     "src": 3,
     "sources": [
      "Anthropic",
@@ -890,7 +890,7 @@
    },
    {
     "term": "Trump",
-    "n": 4,
+    "n": 3,
     "src": 2,
     "sources": [
      "BBC",
@@ -904,6 +904,8 @@
    }
   ]
  },
- "errs": [],
- "updatedAt": "2026-12-31T05:49:17Z"
+ "errs": [
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
+ ],
+ "updatedAt": "2026-12-31T06:15:04Z"
 }
