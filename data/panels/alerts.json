@@ -1,6 +1,48 @@
 {
  "alerts": [
   {
+   "id": "CWA-Weather_strong-wind_202701010617001",
+   "cat": "強風",
+   "lvl": 2,
+   "area": [
+    "新北市",
+    "桃園市",
+    "新竹市",
+    "新竹縣",
+    "苗栗縣",
+    "臺中市",
+    "彰化縣",
+    "雲林縣",
+    "嘉義縣",
+    "臺南市",
+    "屏東縣",
+    "宜蘭縣",
+    "花蓮縣",
+    "臺東縣",
+    "澎湖縣",
+    "連江縣"
+   ],
+   "text": "東北風明顯偏強，1日晨至晚上屏東縣局部地區有平均風9級以上或陣風11級以上發生的機率(橙色燈號)，新北市、桃園市、新竹市、新竹縣、苗栗縣、臺中市、彰化縣、雲林縣、嘉義縣、臺南市、宜蘭縣、花蓮縣、臺東縣(含蘭嶼、綠島)、澎湖縣、連江縣局部地區有平均風6級以上或陣風8級以上發生的機率(黃色燈號)，請注意防範。",
+   "src": "中央氣象署",
+   "at": "2026-12-31T22:17:03Z",
+   "exp": "2027-01-01T23:00:00+08:00",
+   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2027/Weather_warnings_WIND/fifows_strong-wind_202701010617.cap"
+  },
+  {
+   "id": "WRA_ReservoirWarn_20270101060840_0000",
+   "cat": "水庫放流",
+   "lvl": 2,
+   "area": [
+    "新竹市",
+    "新竹縣"
+   ],
+   "text": "水利署訊寶山第二水庫:(放水至石井溪):自由溢流,影響範圍:新竹縣，寶山鄉、峨眉鄉；新竹市，東區、北區、香山區",
+   "src": "水利署",
+   "at": "2026-12-31T22:08:40Z",
+   "exp": "2027-01-01T09:09:00+08:00",
+   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/WRA/2027/ReservoirDis/WRA_ReservoirWarn_20270101060840_0000.cap"
+  },
+  {
    "id": "CWA-Weather_cold-surge_202701010431001",
    "cat": "低溫",
    "lvl": 2,
@@ -43,20 +85,6 @@
    "at": "2026-12-31T20:26:42Z",
    "exp": "2027-01-01T23:00:00+08:00",
    "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2027/Weather_warnings_WIND/fifows_strong-wind_202701010426.cap"
-  },
-  {
-   "id": "WRA_ReservoirWarn_20270101040840_0000",
-   "cat": "水庫放流",
-   "lvl": 2,
-   "area": [
-    "新竹市",
-    "新竹縣"
-   ],
-   "text": "水利署訊寶山第二水庫:(放水至石井溪):自由溢流,影響範圍:新竹縣，寶山鄉、峨眉鄉；新竹市，東區、北區、香山區",
-   "src": "水利署",
-   "at": "2026-12-31T20:08:40Z",
-   "exp": "2027-01-01T07:09:00+08:00",
-   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/WRA/2027/ReservoirDis/WRA_ReservoirWarn_20270101040840_0000.cap"
   },
   {
    "id": "CWA-Weather_strong-wind_202612312252001",
@@ -132,12 +160,12 @@
    "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_WIND/fifows_strong-wind_202612311634.cap"
   }
  ],
- "n_total": 6,
+ "n_total": 7,
  "stopwork": {
   "items": [],
   "none": true,
-  "updated": "2027/01/01 05:59:26"
+  "updated": "2027/01/01 06:23:15"
  },
  "errs": [],
- "updatedAt": "2026-12-31T22:00:01Z"
+ "updatedAt": "2026-12-31T22:21:07Z"
 }

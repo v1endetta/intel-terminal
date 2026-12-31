@@ -1,7 +1,34 @@
 {
  "label": "排行（做）× 討論（說）",
- "line": "跨年熱潮與強檔電影帶動娛樂消費，同時演唱會話題與穿搭、美甲等生活風格備受關注。",
+ "line": "跨年熱潮與強檔電影帶動娛樂消費，同時特斯拉銷售破紀錄與電動車話題持續引發關注。",
  "topics": [
+  {
+   "name": "Muse from Meta",
+   "q": "Muse from Meta",
+   "cat": "App",
+   "do": [
+    {
+     "src": "App 下載",
+     "name": "Muse from Meta",
+     "how": "第 1 名"
+    }
+   ],
+   "talk": [],
+   "y": 0.75,
+   "news7": 8,
+   "news_p7": 15,
+   "news_capped": false,
+   "social": {
+    "Threads": 0,
+    "Dcard": 0
+   },
+   "mentions": {},
+   "x": 0.48,
+   "talk_trend": "down",
+   "days": 7,
+   "first": "2026-12-11",
+   "quad": "quiet"
+  },
   {
    "name": "復仇者聯盟：末日崛起",
    "q": "復仇者聯盟 末日崛起",
@@ -37,6 +64,74 @@
    "quad": "hit"
   },
   {
+   "name": "沙丘：第三部",
+   "q": "沙丘 第三部",
+   "cat": "影視",
+   "do": [
+    {
+     "src": "電影票房",
+     "name": "沙丘：第三部",
+     "how": "本週票房第 2（10823 萬）"
+    }
+   ],
+   "talk": [],
+   "y": 0.87,
+   "news7": 24,
+   "news_p7": 76,
+   "news_capped": true,
+   "social": {
+    "Threads": 44.7,
+    "Dcard": 1
+   },
+   "mentions": {},
+   "x": 0.99,
+   "talk_trend": "down",
+   "days": 4,
+   "first": "2026-12-29",
+   "quad": "hit"
+  },
+  {
+   "name": "台北跨年",
+   "q": "台北跨年 晚會",
+   "cat": "活動",
+   "do": [
+    {
+     "src": "YouTube 熱門",
+     "name": "【跨年直播完整版】2027台中最強跨年｜周湯豪、孫淑媚、TRASH、理想混蛋、美秀集團、GENBLUE幻藍小熊｜三立新聞",
+     "how": "7 天內上架、發燒第 1"
+    }
+   ],
+   "talk": [
+    {
+     "src": "新聞焦點",
+     "title": "台北跨年晚間8時不見擠人…市府周遭運量少0.3萬 人潮疑被「這處」吸走"
+    },
+    {
+     "src": "新聞焦點",
+     "title": "台北跨年／5號練習生發威！大咖韓國女神登台 蔣萬安台下熱舞全被拍"
+    },
+    {
+     "src": "新聞焦點",
+     "title": "台北跨年／大咖歌王壓軸登場 突揭「驚人巧合」：上一次也是12/31"
+    }
+   ],
+   "y": 0.8,
+   "news7": 99,
+   "news_p7": 1,
+   "news_capped": true,
+   "social": {
+    "Threads": 72
+   },
+   "mentions": {
+    "新聞焦點": 3
+   },
+   "x": 1.0,
+   "talk_trend": "up",
+   "days": 6,
+   "first": "2026-12-17",
+   "quad": "hit"
+  },
+  {
    "name": "張惠妹",
    "q": "張惠妹 阿密特",
    "cat": "人物",
@@ -60,30 +155,18 @@
      "src": "KKBOX",
      "name": "阿密特 - 我的煙蒂燒掉你的床",
      "how": "新進第 19 名"
-    },
-    {
-     "src": "YouTube 熱門",
-     "name": "談日夜",
-     "how": "7 天內上架、發燒第 2"
     }
    ],
-   "talk": [
-    {
-     "src": "新聞焦點",
-     "title": "張惠妹宣布阿密特相隔11年回歸 每一小時發布一首新歌"
-    }
-   ],
-   "y": 0.91,
-   "news7": 91,
+   "talk": [],
+   "y": 0.79,
+   "news7": 93,
    "news_p7": 2,
-   "news_capped": false,
+   "news_capped": true,
    "social": {
     "Threads": 11.2,
     "Dcard": 3
    },
-   "mentions": {
-    "新聞焦點": 1
-   },
+   "mentions": {},
    "x": 1.0,
    "talk_trend": "up",
    "days": 3,
@@ -91,35 +174,8 @@
    "quad": "hit"
   },
   {
-   "name": "沙丘：第三部",
-   "q": "沙丘 第三部",
-   "cat": "影視",
-   "do": [
-    {
-     "src": "電影票房",
-     "name": "沙丘：第三部",
-     "how": "本週票房第 2（10823 萬）"
-    }
-   ],
-   "talk": [],
-   "y": 0.87,
-   "news7": 25,
-   "news_p7": 75,
-   "news_capped": true,
-   "social": {
-    "Threads": 44.7,
-    "Dcard": 1
-   },
-   "mentions": {},
-   "x": 1.0,
-   "talk_trend": "down",
-   "days": 4,
-   "first": "2026-12-29",
-   "quad": "hit"
-  },
-  {
    "name": "ChatGPT",
-   "q": "ChatGPT 營收",
+   "q": "ChatGPT",
    "cat": "App",
    "do": [
     {
@@ -128,172 +184,27 @@
      "how": "第 1 名"
     }
    ],
-   "talk": [],
+   "talk": [
+    {
+     "src": "新聞焦點",
+     "title": "全靠AI模型？OpenAI不排除自建晶圓廠考慮走向完全垂直整合| 全球財經| 全球"
+    }
+   ],
    "y": 0.75,
-   "news7": 31,
-   "news_p7": 19,
-   "news_capped": false,
+   "news7": 37,
+   "news_p7": 63,
+   "news_capped": true,
    "social": {
     "Threads": 264,
     "Dcard": 30
    },
-   "mentions": {},
-   "x": 1.0,
-   "talk_trend": "up",
-   "days": 7,
-   "first": "2026-12-03",
-   "quad": "hit"
-  },
-  {
-   "name": "台北跨年",
-   "q": "台北跨年 轉播 卡司",
-   "cat": "活動",
-   "do": [
-    {
-     "src": "Google 熱搜",
-     "name": "新年倒數",
-     "how": "搜尋 500+"
-    },
-    {
-     "src": "Google 熱搜",
-     "name": "台北跨年主持",
-     "how": "搜尋 500+"
-    }
-   ],
-   "talk": [
-    {
-     "src": "新聞焦點",
-     "title": "2027跨年直播線上看！全台18場晚會YouTube、電視轉播、卡司順序 | 生活消費 | 生活"
-    },
-    {
-     "src": "新聞焦點",
-     "title": "直擊／跨年信義馬路坐滿人！北捷破247萬 市府4站單小時人潮暴增27%"
-    },
-    {
-     "src": "時尚媒體",
-     "title": "2027全台「北中南跨年演唱會」卡司總整理！YENA嗨翻台北、頌樂空降台南，圭賢也要來台東一起狂歡？"
-    }
-   ],
-   "y": 0.6,
-   "news7": 61,
-   "news_p7": 10,
-   "news_capped": false,
-   "social": {
-    "Threads": 72
-   },
    "mentions": {
-    "新聞焦點": 2,
-    "時尚媒體": 1
+    "新聞焦點": 1
    },
    "x": 1.0,
-   "talk_trend": "up",
-   "days": 6,
-   "first": "2026-12-17",
-   "quad": "hit"
-  },
-  {
-   "name": "飢餓遊戲：黎明收割",
-   "q": "飢餓遊戲 黎明收割",
-   "cat": "影視",
-   "do": [
-    {
-     "src": "電影票房",
-     "name": "飢餓遊戲：黎明收割",
-     "how": "本週票房第 4（492 萬）"
-    }
-   ],
-   "talk": [],
-   "y": 0.71,
-   "news7": 32,
-   "news_p7": 18,
-   "news_capped": false,
-   "social": {
-    "Threads": 0
-   },
-   "mentions": {},
-   "x": 0.76,
-   "talk_trend": "up",
-   "days": 6,
-   "first": "2026-12-03",
-   "quad": "hit"
-  },
-  {
-   "name": "GU Taiwan",
-   "q": "GU Taiwan",
-   "cat": "品牌商品",
-   "do": [
-    {
-     "src": "App 下載",
-     "name": "GU Taiwan",
-     "how": "爬升 45 名到第 42"
-    }
-   ],
-   "talk": [],
-   "y": 0.9,
-   "news7": 5,
-   "news_p7": 2,
-   "news_capped": false,
-   "social": {
-    "Threads": 8
-   },
-   "mentions": {},
-   "x": 0.53,
-   "talk_trend": "up",
-   "days": 7,
-   "first": "2026-12-21",
-   "quad": "hit"
-  },
-  {
-   "name": "Muse from Meta",
-   "q": "Muse from Meta",
-   "cat": "App",
-   "do": [
-    {
-     "src": "App 下載",
-     "name": "Muse from Meta",
-     "how": "第 1 名"
-    }
-   ],
-   "talk": [],
-   "y": 0.75,
-   "news7": 9,
-   "news_p7": 14,
-   "news_capped": false,
-   "social": {
-    "Threads": 0,
-    "Dcard": 0
-   },
-   "mentions": {},
-   "x": 0.5,
    "talk_trend": "down",
    "days": 7,
-   "first": "2026-12-11",
-   "quad": "hit"
-  },
-  {
-   "name": "哥吉拉-0.0",
-   "q": "哥吉拉 0.0 票房",
-   "cat": "影視",
-   "do": [
-    {
-     "src": "電影票房",
-     "name": "哥吉拉-0.0",
-     "how": "本週票房第 5（201 萬）"
-    }
-   ],
-   "talk": [],
-   "y": 0.63,
-   "news7": 5,
-   "news_p7": 3,
-   "news_capped": false,
-   "social": {
-    "Threads": 26
-   },
-   "mentions": {},
-   "x": 0.6,
-   "talk_trend": "up",
-   "days": 6,
-   "first": "2026-12-04",
+   "first": "2026-12-03",
    "quad": "hit"
   },
   {
@@ -304,11 +215,11 @@
     {
      "src": "App 下載",
      "name": "極行",
-     "how": "第 3 名"
+     "how": "新進榜第 5 名"
     }
    ],
    "talk": [],
-   "y": 0.65,
+   "y": 0.9,
    "news7": 0,
    "news_p7": 0,
    "news_capped": false,
@@ -320,49 +231,8 @@
    "quad": "new"
   },
   {
-   "name": "星巴克買一送一",
-   "q": "星巴克買一送一",
-   "cat": "飲食",
-   "do": [],
-   "talk": [],
-   "y": 0.0,
-   "news7": 38,
-   "news_p7": 32,
-   "news_capped": false,
-   "mentions": {},
-   "x": 0.8,
-   "talk_trend": "flat",
-   "days": 4,
-   "first": "2026-12-18",
-   "quad": "talk"
-  },
-  {
-   "name": "超慢跑",
-   "q": "超慢跑 瘦腿 臀腿",
-   "cat": "生活習慣",
-   "do": [],
-   "talk": [
-    {
-     "src": "時尚媒體",
-     "title": "比深蹲更有效瘦腿！「這動作」一次鍛鍊臀腿4大肌群！3種變化式加強核心與平衡感"
-    }
-   ],
-   "y": 0.0,
-   "news7": 7,
-   "news_p7": 3,
-   "news_capped": false,
-   "mentions": {
-    "時尚媒體": 1
-   },
-   "x": 0.55,
-   "talk_trend": "up",
-   "days": 4,
-   "first": "2026-12-13",
-   "quad": "talk"
-  },
-  {
-   "name": "Tesla",
-   "q": "特斯拉 銷售紀錄",
+   "name": "特斯拉",
+   "q": "特斯拉 Model Y",
    "cat": "品牌商品",
    "do": [],
    "talk": [
@@ -372,46 +242,131 @@
     }
    ],
    "y": 0.0,
-   "news7": 1,
-   "news_p7": 0,
+   "news7": 49,
+   "news_p7": 29,
    "news_capped": false,
+   "social": {
+    "Threads": 238.7
+   },
    "mentions": {
     "PTT": 1
    },
-   "x": 0.25,
-   "talk_trend": "flat",
-   "days": 1,
-   "first": "2026-12-04",
-   "quad": "low"
+   "x": 1.0,
+   "talk_trend": "up",
+   "days": 2,
+   "first": "2026-12-31",
+   "quad": "talk"
   },
   {
-   "name": "UNIQLO",
-   "q": "UNIQLO 熱銷服飾",
+   "name": "長榮海運",
+   "q": "長榮海運 年終",
    "cat": "品牌商品",
    "do": [],
    "talk": [
     {
-     "src": "時尚媒體",
-     "title": "UNIQLO 2026年度十大熱銷服飾趨勢揭曉！台灣人最愛短袖T恤、繭型褲與涼感穿搭，發熱衣也成時尚單品"
+     "src": "新聞焦點",
+     "title": "長榮海運年終開獎！豪氣發15個月 員工百萬大紅包落袋"
     }
    ],
    "y": 0.0,
-   "news7": 1,
-   "news_p7": 0,
+   "news7": 55,
+   "news_p7": 2,
+   "news_capped": false,
+   "mentions": {
+    "新聞焦點": 1
+   },
+   "x": 0.97,
+   "talk_trend": "up",
+   "days": 1,
+   "first": "2027-01-01",
+   "quad": "talk"
+  },
+  {
+   "name": "黃仁勳",
+   "q": "黃仁勳",
+   "cat": "人物",
+   "do": [],
+   "talk": [],
+   "y": 0.0,
+   "news7": 76,
+   "news_p7": 24,
+   "news_capped": true,
+   "mentions": {},
+   "x": 0.94,
+   "talk_trend": "up",
+   "days": 3,
+   "first": "2026-12-03",
+   "quad": "talk"
+  },
+  {
+   "name": "微步行",
+   "q": "微步行 運動",
+   "cat": "生活習慣",
+   "do": [],
+   "talk": [
+    {
+     "src": "時尚媒體",
+     "title": "久坐族救星！研究證實「微步行」燃燒熱量比久走更多，10秒就能更健康"
+    }
+   ],
+   "y": 0.0,
+   "news7": 5,
+   "news_p7": 3,
    "news_capped": false,
    "mentions": {
     "時尚媒體": 1
    },
-   "x": 0.25,
+   "x": 0.49,
+   "talk_trend": "up",
+   "days": 1,
+   "first": "2027-01-01",
+   "quad": "low"
+  },
+  {
+   "name": "法式美甲",
+   "q": "法式美甲 2027",
+   "cat": "生活習慣",
+   "do": [],
+   "talk": [
+    {
+     "src": "時尚媒體",
+     "title": "2027開運美甲不只看幸運色！10根手指各有不同寓意，想招財、招桃花原來要做這一指"
+    }
+   ],
+   "y": 0.0,
+   "news7": 5,
+   "news_p7": 5,
+   "news_capped": false,
+   "mentions": {
+    "時尚媒體": 1
+   },
+   "x": 0.49,
    "talk_trend": "flat",
-   "days": 5,
-   "first": "2026-12-04",
+   "days": 4,
+   "first": "2026-12-13",
+   "quad": "low"
+  },
+  {
+   "name": "電子閱讀器",
+   "q": "電子閱讀器",
+   "cat": "品牌商品",
+   "do": [],
+   "talk": [],
+   "y": 0.0,
+   "news7": 5,
+   "news_p7": 6,
+   "news_capped": false,
+   "mentions": {},
+   "x": 0.39,
+   "talk_trend": "flat",
+   "days": 3,
+   "first": "2026-12-23",
    "quad": "low"
   },
   {
    "name": "全台捐血贈品",
    "q": "全台捐血贈品",
-   "cat": "品牌商品",
+   "cat": "活動",
    "do": [],
    "talk": [
     {
@@ -431,56 +386,15 @@
    "days": 6,
    "first": "2026-12-14",
    "quad": "low"
-  },
-  {
-   "name": "法式美甲",
-   "q": "開運美甲 幸運色",
-   "cat": "生活習慣",
-   "do": [],
-   "talk": [
-    {
-     "src": "時尚媒體",
-     "title": "2027開運美甲不只看幸運色！10根手指各有不同寓意，想招財、招桃花原來要做這一指"
-    }
-   ],
-   "y": 0.0,
-   "news7": 0,
-   "news_p7": 1,
-   "news_capped": false,
-   "mentions": {
-    "時尚媒體": 1
-   },
-   "x": 0.1,
-   "talk_trend": "flat",
-   "days": 4,
-   "first": "2026-12-13",
-   "quad": "low"
-  },
-  {
-   "name": "微分碎蓋",
-   "q": "微分碎蓋 髮型",
-   "cat": "生活習慣",
-   "do": [],
-   "talk": [],
-   "y": 0.0,
-   "news7": 0,
-   "news_p7": 1,
-   "news_capped": false,
-   "mentions": {},
-   "x": 0.0,
-   "talk_trend": "flat",
-   "days": 2,
-   "first": "2026-12-23",
-   "quad": "low"
   }
  ],
  "quads": {
-  "quiet": 0,
-  "hit": 9,
+  "quiet": 1,
+  "hit": 5,
   "new": 1,
   "hype": 0,
-  "talk": 2,
-  "low": 5
+  "talk": 3,
+  "low": 4
  },
  "src_do": [
   "App 下載",
@@ -506,5 +420,5 @@
  "hist_days": 30,
  "model": "gemini-3.5-flash-lite",
  "errs": [],
- "updatedAt": "2026-12-31T16:08:03Z"
+ "updatedAt": "2026-12-31T22:21:07Z"
 }
