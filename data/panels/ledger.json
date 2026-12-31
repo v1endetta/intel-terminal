@@ -183,10 +183,10 @@
   "thesis": {
    "cat": "論點追蹤",
    "desc": "每個論點寫一條可驗證的預測，到期日指標過門檻就算對；機率是設定論點時的信心，不是回測",
-   "open": 16,
-   "done": 0,
-   "hits": 0,
-   "brier": null,
+   "open": 15,
+   "done": 1,
+   "hits": 1,
+   "brier": 0.202,
    "bt_n": 0,
    "bt_rate": null
   }
@@ -393,20 +393,6 @@
    "metric": "births_yoy",
    "op": "<",
    "target": 0,
-   "rev": "r2"
-  },
-  {
-   "id": "2026-10-17-thesis-45",
-   "made": "2026-10-17",
-   "rule": "thesis",
-   "subject": "t12",
-   "text": "【貨櫃運價年底前上漲】2026/12/31 Drewry WCI 高於現在（4,485）",
-   "prob": 0.55,
-   "due": "2026-12-31",
-   "status": "open",
-   "metric": "wci",
-   "op": ">",
-   "target": 4485.0,
    "rev": "r2"
   },
   {
@@ -649,9 +635,36 @@
    "due": "2027-04-11",
    "status": "open",
    "base": -2
+  },
+  {
+   "id": "2026-10-11-chain_gap-30",
+   "made": "2026-10-11",
+   "rule": "chain_gap",
+   "subject": "AI 生圖",
+   "text": "「AI 生圖」相關新店到 2027/04 年增高於現在（+8%），供給會跟上",
+   "prob": 0.5,
+   "due": "2027-04-11",
+   "status": "open",
+   "base": 8
   }
  ],
  "recent": [
+  {
+   "id": "2026-10-17-thesis-45",
+   "made": "2026-10-17",
+   "rule": "thesis",
+   "subject": "t12",
+   "text": "【貨櫃運價年底前上漲】2026/12/31 Drewry WCI 高於現在（4,485）",
+   "prob": 0.55,
+   "due": "2026-12-31",
+   "status": "hit",
+   "metric": "wci",
+   "op": ">",
+   "target": 4485.0,
+   "rev": "r2",
+   "actual": "4,924.00（門檻 > 4,485.00，2026-12-31）",
+   "resolved": "2026-12-31"
+  },
   {
    "id": "2026-11-29-cards_hot-73",
    "made": "2026-11-29",
@@ -801,26 +814,12 @@
    "slug": "taichung-mayor-election-winner-20260813125857400",
    "actual": "當選：Ho Hsin-chun",
    "resolved": "2026-12-20"
-  },
-  {
-   "id": "2026-12-20-elect_fav-97",
-   "made": "2026-12-20",
-   "rule": "elect_fav",
-   "subject": "台南",
-   "text": "台南市長：陳亭妃 當選",
-   "prob": 1.0,
-   "due": "2026-11-29",
-   "status": "hit",
-   "en": "Chen Ting-fei",
-   "slug": "tainan-mayor-election-winner-20260813125857500",
-   "actual": "當選：Chen Ting-fei",
-   "resolved": "2026-12-20"
   }
  ],
- "n_open": 56,
- "n_done": 49,
- "n_hit": 39,
+ "n_open": 55,
+ "n_done": 50,
+ "n_hit": 40,
  "gen_at": "2026-12-27",
  "bt_at": "2026-12-28",
- "updatedAt": "2026-12-31T15:34:34Z"
+ "updatedAt": "2026-12-31T15:41:21Z"
 }
