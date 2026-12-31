@@ -76,7 +76,7 @@
  "intl": [
   {
    "source": "Guardian",
-   "title": "Cuban authorities release dissident arrested shortly after US attack on Havana base",
+   "title": "Cuba releases dissident arrested shortly after US attack on Havana base",
    "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
    "at": "2026-12-31T18:24:38Z",
    "sec": "World news"
@@ -379,10 +379,10 @@
      "kw": "聯準會 利率 OR FOMC"
     },
     {
-     "source": "Yahoo股市",
-     "title": "快訊／美股封關日賣壓湧現！恐慌指數跳漲逾4%、三大指數全黑 台積電ADR逆勢上漲",
-     "url": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxOTXVUbjMtUnRaTVNMTlNiaDZoS2E5SzhVSjBoWHVNQ1dXN3BMZTJmXzJQeDg1Rmt5Tk1TblR1Sk9FNjU5amN1a2pQcUo5cW9uZ2kwWGlvdGNSZnN6dEVKQktuWk54YzBFN052dTl0SEdhWWxPS2oxQ0NPQm5JNWxuNVNTLWVadjIzRVFDaHNYdVNycG5nNkhtZkFFR3hlQUpWRmxKN1ZKYmw5Mk9kQkwyUnI1ZnI3VFUwR2NxWnI3NmNQMGdCcDlHSnljZXlDMGdROHA4LVRjeVlJaHNUUHZNMVNIVlFfNlRpUEdXNjN1alJYUGRwQU9UTUZLOHBxYTlMSGtjTEt0X3JIMWJuUmVVQ3NwcGRYMUx1WDF0Tnhtc0NRODFseXY4QzBTS3VnM1ZnYzl6cTAyaGg5ajZOTWZVZ3dSdWQ1VGhjeDlTaks0a0dDWG9rZ1BTejRteUZ4UEMzQUsyNmoyQTBCMUJLTzQtTVV4M0kxMU1xZVhiMmxJVzNoVzFEVkhsWV9Od3N6WGNhVVhOU1AzQTJEUlk5cHE4a3RPREVCVVFuMTlsRlJxNW1YZ0tDM3cxU2p6STBwV3l6aG02S09ZWk9PMzRpNVdmTTR0bjhwanU1Znc?oc=5",
-     "at": "2026-12-31T14:40:00Z",
+     "source": "UDN",
+     "title": "台積電ADR收盤再跌0.4% 台指期跌720點",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BNVYxS3VoWUY1anpVTno4U0w3MXpLNThVVTFZcW83OUkwN1puZzdPNU52N1kzc0MtelgtakQzVGtVNElKUHYwQVA2SnZVV2Jv?oc=5",
+     "at": "2026-12-30T22:52:26Z",
      "kw": "台積電 法說 OR 台積電 ADR"
     },
     {
@@ -396,11 +396,11 @@
    "daily7": [
     6,
     0,
-    9,
+    11,
     19,
     35,
-    63,
-    5
+    62,
+    6
    ],
    "days7": [
     "2026-12-26",
@@ -447,7 +447,7 @@
    "daily7": [
     5,
     5,
-    28,
+    29,
     38,
     41,
     26,
@@ -550,10 +550,10 @@
     3,
     1,
     9,
-    13,
-    29,
-    128,
-    34
+    14,
+    28,
+    124,
+    41
    ],
    "days7": [
     "2026-12-26",
@@ -903,6 +903,8 @@
    }
   ]
  },
- "errs": [],
- "updatedAt": "2026-12-31T18:46:37Z"
+ "errs": [
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
+ ],
+ "updatedAt": "2026-12-31T19:09:08Z"
 }
