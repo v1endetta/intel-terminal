@@ -244,7 +244,7 @@
     0,
     1,
     5,
-    2,
+    1,
     2,
     1,
     0
@@ -296,7 +296,7 @@
     2,
     16,
     28,
-    12,
+    11,
     16,
     3
    ],
@@ -448,7 +448,7 @@
     5,
     5,
     29,
-    38,
+    37,
     41,
     26,
     0
@@ -651,10 +651,10 @@
    "daily7": [
     2,
     5,
-    25,
-    17,
+    24,
+    15,
     26,
-    42,
+    41,
     4
    ],
    "days7": [
@@ -751,7 +751,7 @@
   "hot": [
    {
     "term": "Anthropic",
-    "n": 5,
+    "n": 6,
     "src": 5,
     "sources": [
      "Anthropic",
@@ -860,34 +860,6 @@
     "hot": true
    },
    {
-    "term": "Claude",
-    "n": 3,
-    "src": 2,
-    "sources": [
-     "Anthropic",
-     "HN"
-    ],
-    "sample": {
-     "title": "Updating Claude’s constitution We’ve updated Claude’s consti",
-     "url": "https://www.anthropic.com/news/updating-claudes-constitution"
-    },
-    "hot": false
-   },
-   {
-    "term": "誠品",
-    "n": 3,
-    "src": 2,
-    "sources": [
-     "500輯",
-     "迷誠品"
-    ],
-    "sample": {
-     "title": "🌟2027年度誠品會員迎新禮──加入會員，輸入專屬邀請碼贈$100電子抵用券！",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51eUlQU2pLenRTWUJOU25VVHpmTkgzSHBfR2JHRnpqb2RBSkRnblRKVWJZQ2c0MU9uV2w2bEs0SWktVHJ3dktNTWtSQmRHVUJ3MFZEbmZUcXQ2ME0?oc=5"
-    },
-    "hot": false
-   },
-   {
     "term": "工程",
     "n": 3,
     "src": 2,
@@ -900,11 +872,39 @@
      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE95TG9KOGlLYlpESnRPenZBeHpaUXBHdmN1TkJRSEZMYXVvMVItVVJHYzYwZ0pxcFZjTFZmVVJtM1YxbEYyUXhKLWNzYVJ4UmhmNDd1TDYtcw?oc=5"
     },
     "hot": false
+   },
+   {
+    "term": "ChatGPT",
+    "n": 2,
+    "src": 2,
+    "sources": [
+     "Business Ins",
+     "HN"
+    ],
+    "sample": {
+     "title": "OpenAI 程式設計主管戲仿 Anthropic 道歉文宣揚 ChatGPT 與 Codex",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9NWUxZUnE4YU5LYXduWjVpUkxmS2lZVUljVi1kOTZuMjJYYW9QY2hFYk4wSU12SDQwU3lHT3ZZd2lVeXBmRXFQcTVHaWh1VnoyeVl5OXJkNA?oc=5"
+    },
+    "hot": false
+   },
+   {
+    "term": "Claude",
+    "n": 2,
+    "src": 2,
+    "sources": [
+     "Anthropic",
+     "HN"
+    ],
+    "sample": {
+     "title": "Updating Claude’s constitution We’ve updated Claude’s consti",
+     "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+    },
+    "hot": false
    }
   ]
  },
  "errs": [
   "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
  ],
- "updatedAt": "2026-12-31T19:09:08Z"
+ "updatedAt": "2026-12-31T19:24:31Z"
 }
