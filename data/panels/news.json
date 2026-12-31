@@ -519,9 +519,9 @@
    "items": [
     {
      "source": "UDN",
-     "title": "個資外洩補救別成二次傷害| 民意論壇| 評論",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8yRFRpajk0M19jRWRfQkdoMENkOHJxNmwzYThPdU1McmFQNGpkd1Qwby1lUlN6RGYwbEk2aVlzakQ4S19fdG16Y0JkSkRPSzBk?oc=5",
-     "at": "2026-12-31T16:04:53Z",
+     "title": "MyData個資外洩近46萬戶 數發部將用多套先進AI模型強化資安檢測",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91YjZYM2JYU1ozb08yRTRvNURoZzlZQVBnekVMb040LWlKaWhOUHp1X1dtTF9KQXlpWHNJc29iU0ExVjJNdXM2OTI4cUJjVjY0RlNORnhB0gFWQVVfeXFMT3ViNlgzYlhTWjNvTzJFNG81RGhnOVlBUGd6RUxvTjQtaUppaE5QenVfV21MX0pBeWlYc0lzb2JTQTFWMk11czY5MjhxQmNWNjRGU05GeEE?oc=5",
+     "at": "2026-12-31T17:44:24Z",
      "kw": "資安 OR 駭客 OR 勒索軟體 OR 個資外洩"
     },
     {
@@ -549,11 +549,11 @@
    "daily7": [
     3,
     1,
-    9,
+    8,
     14,
     28,
-    124,
-    41
+    114,
+    51
    ],
    "days7": [
     "2026-12-26",
@@ -767,6 +767,23 @@
     "hot": true
    },
    {
+    "term": "資安",
+    "n": 5,
+    "src": 5,
+    "sources": [
+     "SUN MEDIA",
+     "UDN",
+     "Yahoo股市",
+     "iThome",
+     "永豐金證券"
+    ],
+    "sample": {
+     "title": "馬來西亞金融業因應跨年期間資安威脅，至少5家銀行暫停網頁版網銀、3家縮短服務時間，另祭出全國性交易限額",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5DTFhqa0NUY3N5SElBSTFjMFVaNlRUTExSSXN5Q1lfb1k4dmtmai03cVY5WXVNVHg3TVFtRm5XTEZ1Y0dyLXlPUjBJbXVOUQ?oc=5"
+    },
+    "hot": true
+   },
+   {
     "term": "OpenAI",
     "n": 4,
     "src": 4,
@@ -799,22 +816,6 @@
     "hot": true
    },
    {
-    "term": "資安",
-    "n": 4,
-    "src": 4,
-    "sources": [
-     "SUN MEDIA",
-     "Yahoo股市",
-     "iThome",
-     "永豐金證券"
-    ],
-    "sample": {
-     "title": "馬來西亞金融業因應跨年期間資安威脅，至少5家銀行暫停網頁版網銀、3家縮短服務時間，另祭出全國性交易限額",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5DTFhqa0NUY3N5SElBSTFjMFVaNlRUTExSSXN5Q1lfb1k4dmtmai03cVY5WXVNVHg3TVFtRm5XTEZ1Y0dyLXlPUjBJbXVOUQ?oc=5"
-    },
-    "hot": true
-   },
-   {
     "term": "國防部",
     "n": 3,
     "src": 3,
@@ -841,6 +842,21 @@
     "sample": {
      "title": "過去4年共7次環台軍演，共軍今年未宣布大型演習！中國國防部避答原因 | 中央社 | 新聞",
      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KaUZiQ3pCOE96X3I1ZW9OUHhITGJCTW12VWJxZTFZbVUtbzNsZVVXY0FsS3laYm5PTHp0X1JtbWpiSU95blJRbjZKZmZHQQ?oc=5"
+    },
+    "hot": true
+   },
+   {
+    "term": "先進",
+    "n": 3,
+    "src": 3,
+    "sources": [
+     "PTT",
+     "UDN",
+     "中央社"
+    ],
+    "sample": {
+     "title": "川普簽署NASA授權法案　擴大美台太空與先進製造合作",
+     "url": "https://www.cna.com.tw/news/aipl/202701010011.aspx"
     },
     "hot": true
    },
@@ -886,23 +902,11 @@
      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9NWUxZUnE4YU5LYXduWjVpUkxmS2lZVUljVi1kOTZuMjJYYW9QY2hFYk4wSU12SDQwU3lHT3ZZd2lVeXBmRXFQcTVHaWh1VnoyeVl5OXJkNA?oc=5"
     },
     "hot": false
-   },
-   {
-    "term": "Claude",
-    "n": 2,
-    "src": 2,
-    "sources": [
-     "Anthropic",
-     "HN"
-    ],
-    "sample": {
-     "title": "Updating Claude’s constitution We’ve updated Claude’s consti",
-     "url": "https://www.anthropic.com/news/updating-claudes-constitution"
-    },
-    "hot": false
    }
   ]
  },
- "errs": [],
- "updatedAt": "2026-12-31T19:43:20Z"
+ "errs": [
+  "gdelt: ReadTimeout: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=25)"
+ ],
+ "updatedAt": "2026-12-31T20:00:13Z"
 }
