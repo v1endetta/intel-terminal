@@ -1,10 +1,37 @@
 {
  "label": "排行（做）× 討論（說）",
- "line": "這幾天台灣消費者的注意力高度集中在跨年活動卡司、天王天后音樂新作回歸以及強檔電影票房表現上。",
+ "line": "跨年倒數與年末假期帶動戶外活動、車市銷售與串流影音熱潮，同時歌手張惠妹的分身新曲與漫威大片續集成為全台焦點。",
  "topics": [
   {
+   "name": "Muse from Meta",
+   "q": "Muse from Meta",
+   "cat": "App",
+   "do": [
+    {
+     "src": "App 下載",
+     "name": "Muse from Meta",
+     "how": "第 1 名"
+    }
+   ],
+   "talk": [],
+   "y": 0.75,
+   "news7": 8,
+   "news_p7": 15,
+   "news_capped": false,
+   "social": {
+    "Threads": 0.1,
+    "Dcard": 0
+   },
+   "mentions": {},
+   "x": 0.48,
+   "talk_trend": "down",
+   "days": 7,
+   "first": "2026-12-11",
+   "quad": "quiet"
+  },
+  {
    "name": "復仇者聯盟：末日崛起",
-   "q": "復仇者聯盟：末日崛起 票房",
+   "q": "復仇者聯盟 末日崛起",
    "cat": "影視",
    "do": [
     {
@@ -13,16 +40,32 @@
      "how": "本週票房第 1（29800 萬）"
     }
    ],
-   "talk": [],
+   "talk": [
+    {
+     "src": "PTT",
+     "title": "[新聞] 《復仇者5》催票房又出新招 本週五起 4DX"
+    },
+    {
+     "src": "PTT",
+     "title": "[新聞]《復仇者聯盟5》導演版來了！本週五加碼上"
+    },
+    {
+     "src": "時尚媒體",
+     "title": "【GQ 科普】《復仇者聯盟：末日崛起》關鍵處「鬥界」是什麼？會如何銜接到《秘密戰爭》？"
+    }
+   ],
    "y": 0.95,
-   "news7": 22,
-   "news_p7": 78,
+   "news7": 37,
+   "news_p7": 63,
    "news_capped": true,
    "social": {
     "Threads": 210.9,
     "Dcard": 10
    },
-   "mentions": {},
+   "mentions": {
+    "PTT": 2,
+    "時尚媒體": 1
+   },
    "x": 1.0,
    "talk_trend": "down",
    "days": 4,
@@ -30,9 +73,9 @@
    "quad": "hit"
   },
   {
-   "name": "阿密特",
-   "q": "阿密特 新歌 回歸",
-   "cat": "音樂",
+   "name": "張惠妹",
+   "q": "張惠妹 阿密特",
+   "cat": "人物",
    "do": [
     {
      "src": "KKBOX",
@@ -57,36 +100,39 @@
     {
      "src": "YouTube 熱門",
      "name": "談日夜",
-     "how": "7 天內上架、發燒第 7"
+     "how": "7 天內上架、發燒第 4"
     }
    ],
    "talk": [
     {
      "src": "新聞焦點",
-     "title": "快訊／等了11年！阿密特無預警拋震撼彈回歸 第一首創作人是他"
+     "title": "張惠妹宣布阿密特相隔11年回歸 每一小時發布一首新歌"
     },
     {
      "src": "時尚媒體",
-     "title": "AMIT阿密特10首新歌詮釋出！睽違11年回歸：「沒多想什麼就想讓大家聽歌！」"
+     "title": "阿密特全新專輯《3⁰》10首歌曲全釋出！專輯MV將等她「長出畫面」"
     }
    ],
    "y": 0.91,
-   "news7": 35,
-   "news_p7": 0,
+   "news7": 90,
+   "news_p7": 2,
    "news_capped": false,
+   "social": {
+    "Threads": 69.1
+   },
    "mentions": {
     "新聞焦點": 1,
     "時尚媒體": 1
    },
-   "x": 0.98,
+   "x": 1.0,
    "talk_trend": "up",
-   "days": 1,
-   "first": "2026-12-31",
+   "days": 2,
+   "first": "2026-12-15",
    "quad": "hit"
   },
   {
    "name": "沙丘：第三部",
-   "q": "沙丘 第三部 票房",
+   "q": "沙丘 第三部",
    "cat": "影視",
    "do": [
     {
@@ -97,9 +143,9 @@
    ],
    "talk": [],
    "y": 0.87,
-   "news7": 21,
-   "news_p7": 43,
-   "news_capped": false,
+   "news7": 25,
+   "news_p7": 75,
+   "news_capped": true,
    "social": {
     "Threads": 264,
     "Dcard": 2
@@ -124,8 +170,8 @@
    ],
    "talk": [],
    "y": 0.75,
-   "news7": 37,
-   "news_p7": 63,
+   "news7": 32,
+   "news_p7": 68,
    "news_capped": true,
    "social": {
     "Threads": 216
@@ -139,7 +185,7 @@
   },
   {
    "name": "飢餓遊戲：黎明收割",
-   "q": "飢餓遊戲 黎明收割 票房",
+   "q": "飢餓遊戲 黎明收割",
    "cat": "影視",
    "do": [
     {
@@ -150,15 +196,15 @@
    ],
    "talk": [],
    "y": 0.71,
-   "news7": 15,
-   "news_p7": 7,
+   "news7": 33,
+   "news_p7": 16,
    "news_capped": false,
    "social": {
     "Threads": 42.7,
     "Dcard": 0
    },
    "mentions": {},
-   "x": 0.85,
+   "x": 1.0,
    "talk_trend": "up",
    "days": 6,
    "first": "2026-12-02",
@@ -172,11 +218,11 @@
     {
      "src": "App 下載",
      "name": "GU Taiwan",
-     "how": "爬升 45 名到第 42"
+     "how": "爬升 35 名到第 52"
     }
    ],
    "talk": [],
-   "y": 0.9,
+   "y": 0.8,
    "news7": 6,
    "news_p7": 1,
    "news_capped": false,
@@ -192,56 +238,8 @@
    "quad": "hit"
   },
   {
-   "name": "A-Lin",
-   "q": "A-Lin",
-   "cat": "人物",
-   "do": [
-    {
-     "src": "KKBOX",
-     "name": "A-Lin 花見",
-     "how": "在榜上第 10 名（沒有在爬）"
-    }
-   ],
-   "talk": [],
-   "y": 0.5,
-   "static": true,
-   "news7": 55,
-   "news_p7": 45,
-   "news_capped": true,
-   "mentions": {},
-   "x": 0.87,
-   "talk_trend": "flat",
-   "days": 5,
-   "first": "2026-12-09",
-   "quad": "hit"
-  },
-  {
-   "name": "徐佳瑩",
-   "q": "徐佳瑩",
-   "cat": "人物",
-   "do": [
-    {
-     "src": "KKBOX",
-     "name": "徐佳瑩 (LaLa Hsu) 百年好合",
-     "how": "在榜上第 5 名（沒有在爬）"
-    }
-   ],
-   "talk": [],
-   "y": 0.5,
-   "static": true,
-   "news7": 30,
-   "news_p7": 54,
-   "news_capped": false,
-   "mentions": {},
-   "x": 0.75,
-   "talk_trend": "down",
-   "days": 4,
-   "first": "2026-12-08",
-   "quad": "hit"
-  },
-  {
    "name": "哥吉拉-0.0",
-   "q": "哥吉拉 0.0 票房",
+   "q": "哥吉拉 0.0",
    "cat": "影視",
    "do": [
     {
@@ -252,47 +250,39 @@
    ],
    "talk": [],
    "y": 0.63,
-   "news7": 6,
-   "news_p7": 2,
+   "news7": 11,
+   "news_p7": 9,
    "news_capped": false,
    "social": {
     "Threads": 14.7
    },
    "mentions": {},
-   "x": 0.6,
-   "talk_trend": "up",
+   "x": 0.72,
+   "talk_trend": "flat",
    "days": 6,
    "first": "2026-12-02",
    "quad": "hit"
   },
   {
    "name": "台北跨年",
-   "q": "台北跨年 演唱會 卡司",
+   "q": "台北跨年",
    "cat": "活動",
    "do": [],
    "talk": [
     {
-     "src": "時尚媒體",
-     "title": "2026 MBC歌謠大祭典直播線上看在哪？台灣轉播時間、演出卡司，Stray Kids、IVE、CORTIS陪跨年"
-    },
-    {
-     "src": "時尚媒體",
-     "title": "2027台東跨年演唱會卡司有誰？圭賢＆蔡健雅登台熱唱，長達600秒跨年煙火，線上直播資訊一次看！"
-    },
-    {
-     "src": "時尚媒體",
-     "title": "2027全台「北中南跨年演唱會」卡司總整理！YENA嗨翻台北、頌樂空降台南，圭賢也要來台東一起狂歡？"
+     "src": "新聞焦點",
+     "title": "2027跨年就在今晚！台北、台中、高雄晚會交通管制及大眾運輸一次看"
     }
    ],
    "y": 0.0,
-   "news7": 86,
-   "news_p7": 14,
+   "news7": 96,
+   "news_p7": 4,
    "news_capped": true,
    "social": {
     "Threads": 72
    },
    "mentions": {
-    "時尚媒體": 3
+    "新聞焦點": 1
    },
    "x": 1.0,
    "talk_trend": "up",
@@ -301,94 +291,68 @@
    "quad": "talk"
   },
   {
-   "name": "黃仁勳",
-   "q": "黃仁勳",
-   "cat": "人物",
+   "name": "特斯拉",
+   "q": "特斯拉 Model Y 銷售",
+   "cat": "品牌商品",
    "do": [],
-   "talk": [],
+   "talk": [
+    {
+     "src": "PTT",
+     "title": "[閒聊] 特斯拉model Y打破台灣單月銷售紀錄"
+    }
+   ],
    "y": 0.0,
-   "news7": 69,
-   "news_p7": 31,
-   "news_capped": true,
-   "social": {
-    "Threads": 264
+   "news7": 10,
+   "news_p7": 3,
+   "news_capped": false,
+   "mentions": {
+    "PTT": 1
    },
-   "mentions": {},
-   "x": 1.0,
+   "x": 0.62,
    "talk_trend": "up",
-   "days": 3,
-   "first": "2026-12-02",
+   "days": 1,
+   "first": "2026-12-31",
    "quad": "talk"
   },
   {
-   "name": "張惠妹",
-   "q": "張惠妹",
-   "cat": "人物",
+   "name": "星巴克買一送一",
+   "q": "Dairy Queen",
+   "cat": "飲食",
    "do": [],
-   "talk": [],
+   "talk": [
+    {
+     "src": "時尚媒體",
+     "title": "Dairy Queen全台最大門市開幕！DQ信義A11設內用座位，倒唸品名享暴風雪買一送一"
+    }
+   ],
    "y": 0.0,
-   "news7": 67,
-   "news_p7": 33,
-   "news_capped": true,
-   "social": {
-    "Threads": 69.1
+   "news7": 7,
+   "news_p7": 5,
+   "news_capped": false,
+   "mentions": {
+    "時尚媒體": 1
    },
-   "mentions": {},
-   "x": 1.0,
-   "talk_trend": "up",
-   "days": 2,
-   "first": "2026-12-15",
-   "quad": "talk"
-  },
-  {
-   "name": "五月天",
-   "q": "五月天",
-   "cat": "人物",
-   "do": [],
-   "talk": [],
-   "y": 0.0,
-   "news7": 43,
-   "news_p7": 57,
-   "news_capped": true,
-   "mentions": {},
-   "x": 0.82,
+   "x": 0.55,
    "talk_trend": "flat",
-   "days": 2,
-   "first": "2026-12-04",
+   "days": 3,
+   "first": "2026-12-18",
    "quad": "talk"
   },
   {
-   "name": "蔡依林",
-   "q": "蔡依林",
-   "cat": "人物",
+   "name": "電子閱讀器",
+   "q": "電子閱讀器",
+   "cat": "品牌商品",
    "do": [],
    "talk": [],
    "y": 0.0,
-   "news7": 28,
-   "news_p7": 38,
+   "news7": 5,
+   "news_p7": 4,
    "news_capped": false,
    "mentions": {},
-   "x": 0.73,
+   "x": 0.39,
    "talk_trend": "flat",
    "days": 3,
-   "first": "2026-12-14",
-   "quad": "talk"
-  },
-  {
-   "name": "田馥甄",
-   "q": "田馥甄",
-   "cat": "人物",
-   "do": [],
-   "talk": [],
-   "y": 0.0,
-   "news7": 8,
-   "news_p7": 92,
-   "news_capped": true,
-   "mentions": {},
-   "x": 0.48,
-   "talk_trend": "down",
-   "days": 3,
-   "first": "2026-12-21",
+   "first": "2026-12-23",
    "quad": "low"
   },
   {
@@ -417,11 +381,11 @@
   }
  ],
  "quads": {
-  "quiet": 0,
-  "hit": 9,
+  "quiet": 1,
+  "hit": 7,
   "new": 0,
   "hype": 0,
-  "talk": 5,
+  "talk": 3,
   "low": 2
  },
  "src_do": [
@@ -440,7 +404,6 @@
   "Dcard 網購",
   "Dcard 美妝",
   "IG 推薦",
-  "LINE TODAY",
   "Mobile01",
   "PTT",
   "新聞焦點",
@@ -451,5 +414,5 @@
  "hist_days": 30,
  "model": "gemini-3.5-flash-lite",
  "errs": [],
- "updatedAt": "2026-12-31T03:47:39Z"
+ "updatedAt": "2026-12-31T10:03:09Z"
 }
