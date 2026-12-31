@@ -2,6 +2,12 @@
  "tw": [
   {
    "source": "中央社",
+   "title": "台股11月大跌壽險業連2月虧損　前11月獲利同期次高",
+   "url": "https://www.cna.com.tw/news/afe/202612310306.aspx",
+   "at": "2026-12-31T13:23:30Z"
+  },
+  {
+   "source": "中央社",
    "title": "立法院新會期　傅崐萁續任國民黨團總召",
    "url": "https://www.cna.com.tw/news/aipl/202612310300.aspx",
    "at": "2026-12-31T12:29:14Z"
@@ -11,6 +17,12 @@
    "title": "林宜瑾辭立委　中選會：召開委員會決定補選日期",
    "url": "https://www.cna.com.tw/news/aipl/202612310297.aspx",
    "at": "2026-12-31T12:12:08Z"
+  },
+  {
+   "source": "中央社",
+   "title": "17家券商前10月增資744億元　歷年同期新高",
+   "url": "https://www.cna.com.tw/news/afe/202612310293.aspx",
+   "at": "2026-12-31T12:08:59Z"
   },
   {
    "source": "中央社",
@@ -32,21 +44,9 @@
   },
   {
    "source": "中央社",
-   "title": "櫃買全年漲9.4%　成交值翻倍衝破51兆寫新高",
-   "url": "https://www.cna.com.tw/news/afe/202612310283.aspx",
-   "at": "2026-12-31T11:25:37Z"
-  },
-  {
-   "source": "中央社",
-   "title": "林榮錦更一審獲判無罪　東洋將請求檢方上訴",
-   "url": "https://www.cna.com.tw/news/afe/202612310280.aspx",
-   "at": "2026-12-31T11:17:31Z"
-  },
-  {
-   "source": "中央社",
-   "title": "個資外洩頻傳　金管會：聯徵擬增註記民眾可要求金融機構加強查核",
-   "url": "https://www.cna.com.tw/news/afe/202612310278.aspx",
-   "at": "2026-12-31T11:11:26Z"
+   "title": "MyData資安事件 綠籲行政院建一站式服務協助受害者",
+   "url": "https://www.cna.com.tw/news/aipl/202612310273.aspx",
+   "at": "2026-12-31T10:52:16Z"
   },
   {
    "source": "公視",
@@ -74,6 +74,13 @@
   }
  ],
  "intl": [
+  {
+   "source": "Guardian",
+   "title": "Hungarian police arrest man after nine-year-old Roma girl shot and killed",
+   "url": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed",
+   "at": "2026-12-31T13:41:41Z",
+   "sec": "World news"
+  },
   {
    "source": "BBC",
    "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
@@ -146,13 +153,6 @@
    "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
    "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
    "at": "2026-12-31T11:08:35Z"
-  },
-  {
-   "source": "Guardian",
-   "title": "Hungarian police arrest man after nine-year-old Roma girl shot and killed",
-   "url": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed",
-   "at": "2026-12-31T11:05:31Z",
-   "sec": "World news"
   }
  ],
  "groups": [
@@ -669,8 +669,8 @@
  ],
  "signals": {
   "gdelt": {
-   "vol": 2.176,
-   "vol_ratio": 0.95,
+   "vol": 2.195,
+   "vol_ratio": 0.96,
    "tone": -0.09,
    "tone_at": "2026-12-31T12:34:24Z",
    "spark": [
@@ -687,9 +687,9 @@
     2.567,
     2.399,
     2.221,
-    2.176
+    2.195
    ],
-   "at": "2026-12-31T13:19:33Z"
+   "at": "2026-12-31T13:56:27Z"
   },
   "wiki": {
    "zh": [
@@ -749,6 +749,39 @@
   },
   "hot": [
    {
+    "term": "資安",
+    "n": 5,
+    "src": 5,
+    "sources": [
+     "CMoney",
+     "iThome",
+     "中央社",
+     "中央社 CNA",
+     "永豐金證券"
+    ],
+    "sample": {
+     "title": "MyData資安事件 綠籲行政院建一站式服務協助受害者",
+     "url": "https://www.cna.com.tw/news/aipl/202612310273.aspx"
+    },
+    "hot": true
+   },
+   {
+    "term": "MyData",
+    "n": 4,
+    "src": 4,
+    "sources": [
+     "中央社",
+     "中央社 CNA",
+     "公視",
+     "工商時報"
+    ],
+    "sample": {
+     "title": "MyData資安事件 綠籲行政院建一站式服務協助受害者",
+     "url": "https://www.cna.com.tw/news/aipl/202612310273.aspx"
+    },
+    "hot": true
+   },
+   {
     "term": "OpenAI",
     "n": 4,
     "src": 4,
@@ -761,37 +794,6 @@
     "sample": {
      "title": "OpenAI 推出 GPT-Ada 殺入 3D 動畫界！寫程式模擬物理細節、 連音效都能自動對齊",
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Ic2lfVkdkWGNya3RQOXFnTVVCUDN3aWdZUTFfamQ1N2NPQzlxc2s4Q2d4WU9Ebm1ZTDBCemRJcFc1dGVSQkN5czlEdVFxQmZ6aWR4ZU5maEVlQmlFWkNJdUl6Z2pla3N1YnlscHA4OXdCQy03T3k1Q0EzTG9ndkE?oc=5"
-    },
-    "hot": true
-   },
-   {
-    "term": "資安",
-    "n": 4,
-    "src": 4,
-    "sources": [
-     "CMoney",
-     "iThome",
-     "中央社 CNA",
-     "永豐金證券"
-    ],
-    "sample": {
-     "title": "南韓已完成約3千個核心系統資安檢查，明年1月將提前部署自主資安AI模型",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1WOWZCT3Q2NHRCN1NKRFNrRG9YN1V0elM3MUdjVk9LVURLNS14Y1VlZ0ktN0o0Z3kzaTVCU3VEdzhGWkpoWGNrdXhDQWFfQQ?oc=5"
-    },
-    "hot": true
-   },
-   {
-    "term": "MyData",
-    "n": 3,
-    "src": 3,
-    "sources": [
-     "中央社 CNA",
-     "公視",
-     "工商時報"
-    ],
-    "sample": {
-     "title": "數發部MyData平台遭入侵 全台逾45萬戶個資疑似外洩",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBNd2FWUFY3TnQwbUFZZTBHVHF0MkhyLW02RmxDZ0x1ZDRxQWNIMHI3YlAxbV9TbVRuUUhNekpPX29qUWs5QnljbjJuOE9FUkk?oc=5"
     },
     "hot": true
    },
@@ -816,7 +818,7 @@
     "src": 3,
     "sources": [
      "500輯",
-     "Yahoo新聞",
+     "報新聞 Mega New",
      "輕旅行"
     ],
     "sample": {
@@ -842,7 +844,7 @@
    },
    {
     "term": "Anthropic",
-    "n": 4,
+    "n": 3,
     "src": 2,
     "sources": [
      "Anthropic",
@@ -869,20 +871,6 @@
     "hot": false
    },
    {
-    "term": "金管會",
-    "n": 3,
-    "src": 2,
-    "sources": [
-     "中央社",
-     "工商時報"
-    ],
-    "sample": {
-     "title": "台股封關全年大漲34%　金管會2027年推3項新制",
-     "url": "https://www.cna.com.tw/news/afe/202612310286.aspx"
-    },
-    "hot": false
-   },
-   {
     "term": "工程",
     "n": 3,
     "src": 2,
@@ -895,11 +883,23 @@
      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5keFU5S2dJc2Q0VkVYWF9uUTJlQ2hwSWRlNGMtMXU1RGwyVFBCREI5VEc3WVdqNG5XTXNYZ2x1LW4ySDVFVWUyLWMxTGtDdw?oc=5"
     },
     "hot": false
+   },
+   {
+    "term": "Baylor Scott",
+    "n": 2,
+    "src": 2,
+    "sources": [
+     "Bitdefender",
+     "Click2Housto"
+    ],
+    "sample": {
+     "title": "Data breach at Baylor Scott & White affects 8.8 million peop",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQM3VZX0NtMGMxVDBocWU4TWNiVWdCeFRINjFiM1RWS0JDZVA4dXJ6dGEzZUpBS3NnMmhHdkZUb0dBa18xSnRNLXlzb1ZUSW14VF83dVdlTG53ZzZscXhuRHRhQTFqc2RBSmYxd0ZjcG5oTWp2MEpuRE5HNEpQQ09rOWU5b3dVUlpvMThQbw?oc=5"
+    },
+    "hot": false
    }
   ]
  },
- "errs": [
-  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
- ],
- "updatedAt": "2026-12-31T13:35:15Z"
+ "errs": [],
+ "updatedAt": "2026-12-31T13:56:27Z"
 }
