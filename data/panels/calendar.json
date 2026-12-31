@@ -8,20 +8,6 @@
    "kind": "data"
   },
   {
-   "date": "2027-01-01",
-   "label": "台股休市：中華民國開國紀念日",
-   "region": "台",
-   "approx": false,
-   "kind": "holiday"
-  },
-  {
-   "date": "2027-01-04",
-   "label": "台股休市：國曆新年開始交易日",
-   "region": "台",
-   "approx": false,
-   "kind": "holiday"
-  },
-  {
    "date": "2027-01-06",
    "label": "台灣 CPI／PPI（主計總處）",
    "region": "台",
@@ -38,6 +24,8 @@
  ],
  "from": "2026-12-31",
  "to": "2027-01-21",
- "errs": [],
- "updatedAt": "2026-12-30T21:42:31Z"
+ "errs": [
+  "休市: ConnectionError: HTTPSConnectionPool(host='openapi.twse.com.tw', port=443): Max retries exceeded with url: /v1/holidaySchedule/holidaySchedule (Caused by NameResolutionError(\"HT"
+ ],
+ "updatedAt": "2026-12-31T03:47:39Z"
 }

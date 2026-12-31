@@ -1,37 +1,10 @@
 {
  "label": "排行（做）× 討論（說）",
- "line": "這幾天台灣消費者的注意力高度集中在強檔電影票房、跨年演唱會卡司，以及時尚與科技品牌的最新話題。",
+ "line": "這幾天台灣消費者的注意力高度集中在跨年活動卡司、天王天后音樂新作回歸以及強檔電影票房表現上。",
  "topics": [
   {
-   "name": "Muse from Meta",
-   "q": "Muse from Meta",
-   "cat": "App",
-   "do": [
-    {
-     "src": "App 下載",
-     "name": "Muse from Meta",
-     "how": "第 1 名"
-    }
-   ],
-   "talk": [],
-   "y": 0.75,
-   "news7": 7,
-   "news_p7": 15,
-   "news_capped": false,
-   "social": {
-    "Threads": 0.1,
-    "Dcard": 0
-   },
-   "mentions": {},
-   "x": 0.46,
-   "talk_trend": "down",
-   "days": 7,
-   "first": "2026-12-11",
-   "quad": "quiet"
-  },
-  {
    "name": "復仇者聯盟：末日崛起",
-   "q": "復仇者聯盟：末日崛起",
+   "q": "復仇者聯盟：末日崛起 票房",
    "cat": "影視",
    "do": [
     {
@@ -42,8 +15,8 @@
    ],
    "talk": [],
    "y": 0.95,
-   "news7": 45,
-   "news_p7": 55,
+   "news7": 22,
+   "news_p7": 78,
    "news_capped": true,
    "social": {
     "Threads": 210.9,
@@ -51,14 +24,69 @@
    },
    "mentions": {},
    "x": 1.0,
-   "talk_trend": "flat",
+   "talk_trend": "down",
    "days": 4,
    "first": "2026-12-16",
    "quad": "hit"
   },
   {
+   "name": "阿密特",
+   "q": "阿密特 新歌 回歸",
+   "cat": "音樂",
+   "do": [
+    {
+     "src": "KKBOX",
+     "name": "阿密特 - 談日夜",
+     "how": "新進第 9 名"
+    },
+    {
+     "src": "KKBOX",
+     "name": "阿密特 - 放在我肩上",
+     "how": "新進第 15 名"
+    },
+    {
+     "src": "KKBOX",
+     "name": "阿密特 - 裡面",
+     "how": "新進第 18 名"
+    },
+    {
+     "src": "KKBOX",
+     "name": "阿密特 - 我的煙蒂燒掉你的床",
+     "how": "新進第 19 名"
+    },
+    {
+     "src": "YouTube 熱門",
+     "name": "談日夜",
+     "how": "7 天內上架、發燒第 7"
+    }
+   ],
+   "talk": [
+    {
+     "src": "新聞焦點",
+     "title": "快訊／等了11年！阿密特無預警拋震撼彈回歸 第一首創作人是他"
+    },
+    {
+     "src": "時尚媒體",
+     "title": "AMIT阿密特10首新歌詮釋出！睽違11年回歸：「沒多想什麼就想讓大家聽歌！」"
+    }
+   ],
+   "y": 0.91,
+   "news7": 35,
+   "news_p7": 0,
+   "news_capped": false,
+   "mentions": {
+    "新聞焦點": 1,
+    "時尚媒體": 1
+   },
+   "x": 0.98,
+   "talk_trend": "up",
+   "days": 1,
+   "first": "2026-12-31",
+   "quad": "hit"
+  },
+  {
    "name": "沙丘：第三部",
-   "q": "沙丘：第三部",
+   "q": "沙丘 第三部 票房",
    "cat": "影視",
    "do": [
     {
@@ -69,9 +97,9 @@
    ],
    "talk": [],
    "y": 0.87,
-   "news7": 18,
-   "news_p7": 82,
-   "news_capped": true,
+   "news7": 21,
+   "news_p7": 43,
+   "news_capped": false,
    "social": {
     "Threads": 264,
     "Dcard": 2
@@ -81,86 +109,6 @@
    "talk_trend": "down",
    "days": 3,
    "first": "2026-12-29",
-   "quad": "hit"
-  },
-  {
-   "name": "飢餓遊戲：黎明收割",
-   "q": "飢餓遊戲：黎明收割",
-   "cat": "影視",
-   "do": [
-    {
-     "src": "電影票房",
-     "name": "飢餓遊戲：黎明收割",
-     "how": "本週票房第 4（492 萬）"
-    }
-   ],
-   "talk": [],
-   "y": 0.71,
-   "news7": 32,
-   "news_p7": 19,
-   "news_capped": false,
-   "social": {
-    "Threads": 42.7,
-    "Dcard": 0
-   },
-   "mentions": {},
-   "x": 1.0,
-   "talk_trend": "up",
-   "days": 6,
-   "first": "2026-12-02",
-   "quad": "hit"
-  },
-  {
-   "name": "哥吉拉-0.0",
-   "q": "哥吉拉-0.0",
-   "cat": "影視",
-   "do": [
-    {
-     "src": "電影票房",
-     "name": "哥吉拉-0.0",
-     "how": "本週票房第 5（201 萬）"
-    }
-   ],
-   "talk": [],
-   "y": 0.63,
-   "news7": 19,
-   "news_p7": 11,
-   "news_capped": false,
-   "social": {
-    "Threads": 14.7
-   },
-   "mentions": {},
-   "x": 0.83,
-   "talk_trend": "up",
-   "days": 6,
-   "first": "2026-12-02",
-   "quad": "hit"
-  },
-  {
-   "name": "GU Taiwan",
-   "q": "GU Taiwan",
-   "cat": "App",
-   "do": [
-    {
-     "src": "App 下載",
-     "name": "GU Taiwan",
-     "how": "爬升 48 名到第 39"
-    }
-   ],
-   "talk": [],
-   "y": 0.93,
-   "news7": 5,
-   "news_p7": 2,
-   "news_capped": false,
-   "social": {
-    "Threads": 7.4,
-    "Dcard": 0
-   },
-   "mentions": {},
-   "x": 0.53,
-   "talk_trend": "up",
-   "days": 6,
-   "first": "2026-12-21",
    "quad": "hit"
   },
   {
@@ -176,12 +124,144 @@
    ],
    "talk": [],
    "y": 0.75,
+   "news7": 37,
+   "news_p7": 63,
+   "news_capped": true,
    "social": {
     "Threads": 216
    },
    "mentions": {},
-   "x": 0.65,
+   "x": 1.0,
+   "talk_trend": "down",
    "days": 7,
+   "first": "2026-12-02",
+   "quad": "hit"
+  },
+  {
+   "name": "飢餓遊戲：黎明收割",
+   "q": "飢餓遊戲 黎明收割 票房",
+   "cat": "影視",
+   "do": [
+    {
+     "src": "電影票房",
+     "name": "飢餓遊戲：黎明收割",
+     "how": "本週票房第 4（492 萬）"
+    }
+   ],
+   "talk": [],
+   "y": 0.71,
+   "news7": 15,
+   "news_p7": 7,
+   "news_capped": false,
+   "social": {
+    "Threads": 42.7,
+    "Dcard": 0
+   },
+   "mentions": {},
+   "x": 0.85,
+   "talk_trend": "up",
+   "days": 6,
+   "first": "2026-12-02",
+   "quad": "hit"
+  },
+  {
+   "name": "GU Taiwan",
+   "q": "GU Taiwan",
+   "cat": "品牌商品",
+   "do": [
+    {
+     "src": "App 下載",
+     "name": "GU Taiwan",
+     "how": "爬升 45 名到第 42"
+    }
+   ],
+   "talk": [],
+   "y": 0.9,
+   "news7": 6,
+   "news_p7": 1,
+   "news_capped": false,
+   "social": {
+    "Threads": 7.4,
+    "Dcard": 0
+   },
+   "mentions": {},
+   "x": 0.56,
+   "talk_trend": "up",
+   "days": 6,
+   "first": "2026-12-21",
+   "quad": "hit"
+  },
+  {
+   "name": "A-Lin",
+   "q": "A-Lin",
+   "cat": "人物",
+   "do": [
+    {
+     "src": "KKBOX",
+     "name": "A-Lin 花見",
+     "how": "在榜上第 10 名（沒有在爬）"
+    }
+   ],
+   "talk": [],
+   "y": 0.5,
+   "static": true,
+   "news7": 55,
+   "news_p7": 45,
+   "news_capped": true,
+   "mentions": {},
+   "x": 0.87,
+   "talk_trend": "flat",
+   "days": 5,
+   "first": "2026-12-09",
+   "quad": "hit"
+  },
+  {
+   "name": "徐佳瑩",
+   "q": "徐佳瑩",
+   "cat": "人物",
+   "do": [
+    {
+     "src": "KKBOX",
+     "name": "徐佳瑩 (LaLa Hsu) 百年好合",
+     "how": "在榜上第 5 名（沒有在爬）"
+    }
+   ],
+   "talk": [],
+   "y": 0.5,
+   "static": true,
+   "news7": 30,
+   "news_p7": 54,
+   "news_capped": false,
+   "mentions": {},
+   "x": 0.75,
+   "talk_trend": "down",
+   "days": 4,
+   "first": "2026-12-08",
+   "quad": "hit"
+  },
+  {
+   "name": "哥吉拉-0.0",
+   "q": "哥吉拉 0.0 票房",
+   "cat": "影視",
+   "do": [
+    {
+     "src": "電影票房",
+     "name": "哥吉拉-0.0",
+     "how": "本週票房第 5（201 萬）"
+    }
+   ],
+   "talk": [],
+   "y": 0.63,
+   "news7": 6,
+   "news_p7": 2,
+   "news_capped": false,
+   "social": {
+    "Threads": 14.7
+   },
+   "mentions": {},
+   "x": 0.6,
+   "talk_trend": "up",
+   "days": 6,
    "first": "2026-12-02",
    "quad": "hit"
   },
@@ -193,6 +273,10 @@
    "talk": [
     {
      "src": "時尚媒體",
+     "title": "2026 MBC歌謠大祭典直播線上看在哪？台灣轉播時間、演出卡司，Stray Kids、IVE、CORTIS陪跨年"
+    },
+    {
+     "src": "時尚媒體",
      "title": "2027台東跨年演唱會卡司有誰？圭賢＆蔡健雅登台熱唱，長達600秒跨年煙火，線上直播資訊一次看！"
     },
     {
@@ -201,14 +285,14 @@
     }
    ],
    "y": 0.0,
-   "news7": 82,
-   "news_p7": 18,
+   "news7": 86,
+   "news_p7": 14,
    "news_capped": true,
    "social": {
     "Threads": 72
    },
    "mentions": {
-    "時尚媒體": 2
+    "時尚媒體": 3
    },
    "x": 1.0,
    "talk_trend": "up",
@@ -217,103 +301,94 @@
    "quad": "talk"
   },
   {
-   "name": "張惠妹",
-   "q": "張惠妹 AMIT3",
+   "name": "黃仁勳",
+   "q": "黃仁勳",
    "cat": "人物",
    "do": [],
-   "talk": [
-    {
-     "src": "新聞焦點",
-     "title": "張惠妹無預警再出招？網瘋傳《AMIT3》將現身，金曲歌后戰局添變數"
-    },
-    {
-     "src": "時尚媒體",
-     "title": "AMIT阿密特10首新歌詮釋出！睽違11年回歸：「沒多想什麼就想讓大家聽歌！」"
-    }
-   ],
+   "talk": [],
    "y": 0.0,
-   "news7": 7,
-   "news_p7": 0,
-   "news_capped": false,
+   "news7": 69,
+   "news_p7": 31,
+   "news_capped": true,
+   "social": {
+    "Threads": 264
+   },
+   "mentions": {},
+   "x": 1.0,
+   "talk_trend": "up",
+   "days": 3,
+   "first": "2026-12-02",
+   "quad": "talk"
+  },
+  {
+   "name": "張惠妹",
+   "q": "張惠妹",
+   "cat": "人物",
+   "do": [],
+   "talk": [],
+   "y": 0.0,
+   "news7": 67,
+   "news_p7": 33,
+   "news_capped": true,
    "social": {
     "Threads": 69.1
    },
-   "mentions": {
-    "新聞焦點": 1,
-    "時尚媒體": 1
-   },
-   "x": 0.85,
+   "mentions": {},
+   "x": 1.0,
    "talk_trend": "up",
    "days": 2,
    "first": "2026-12-15",
    "quad": "talk"
   },
   {
-   "name": "輝達",
-   "q": "輝達 台灣 亞太總部",
-   "cat": "品牌商品",
+   "name": "五月天",
+   "q": "五月天",
+   "cat": "人物",
    "do": [],
-   "talk": [
-    {
-     "src": "新聞焦點",
-     "title": "經濟部准了！輝達通過在台增資15億元建「亞太總部」 總投資上升至58億元"
-    }
-   ],
+   "talk": [],
    "y": 0.0,
-   "mentions": {
-    "新聞焦點": 1
-   },
-   "x": 0.4,
+   "news7": 43,
+   "news_p7": 57,
+   "news_capped": true,
+   "mentions": {},
+   "x": 0.82,
+   "talk_trend": "flat",
    "days": 2,
-   "first": "2026-12-13",
-   "quad": "low"
-  },
-  {
-   "name": "法式美甲",
-   "q": "開運美甲",
-   "cat": "生活習慣",
-   "do": [],
-   "talk": [
-    {
-     "src": "時尚媒體",
-     "title": "2027開運美甲不只看幸運色！10根手指各有不同寓意，想招財、招桃花原來要做這一指"
-    }
-   ],
-   "y": 0.0,
-   "news7": 3,
-   "news_p7": 7,
-   "news_capped": false,
-   "mentions": {
-    "時尚媒體": 1
-   },
-   "x": 0.4,
-   "talk_trend": "down",
-   "days": 4,
-   "first": "2026-12-13",
-   "quad": "low"
-  },
-  {
-   "name": "UNIQLO",
-   "q": "UNIQLO Theory 羽絨衣",
-   "cat": "品牌商品",
-   "do": [],
-   "talk": [
-    {
-     "src": "時尚媒體",
-     "title": "Uniqlo極簡風長版羽絨衣顯瘦又時髦！睽違15年再度攜手紐約品牌Theory打造羽絨衣系列"
-    }
-   ],
-   "y": 0.0,
-   "news7": 2,
-   "news_p7": 3,
-   "news_capped": false,
-   "mentions": {
-    "時尚媒體": 1
-   },
-   "x": 0.34,
-   "talk_trend": "down",
-   "days": 5,
    "first": "2026-12-04",
+   "quad": "talk"
+  },
+  {
+   "name": "蔡依林",
+   "q": "蔡依林",
+   "cat": "人物",
+   "do": [],
+   "talk": [],
+   "y": 0.0,
+   "news7": 28,
+   "news_p7": 38,
+   "news_capped": false,
+   "mentions": {},
+   "x": 0.73,
+   "talk_trend": "flat",
+   "days": 3,
+   "first": "2026-12-14",
+   "quad": "talk"
+  },
+  {
+   "name": "田馥甄",
+   "q": "田馥甄",
+   "cat": "人物",
+   "do": [],
+   "talk": [],
+   "y": 0.0,
+   "news7": 8,
+   "news_p7": 92,
+   "news_capped": true,
+   "mentions": {},
+   "x": 0.48,
+   "talk_trend": "down",
+   "days": 3,
+   "first": "2026-12-21",
    "quad": "low"
   },
   {
@@ -339,39 +414,15 @@
    "days": 6,
    "first": "2026-12-14",
    "quad": "low"
-  },
-  {
-   "name": "超慢跑",
-   "q": "超慢跑 逆深蹲",
-   "cat": "生活習慣",
-   "do": [],
-   "talk": [
-    {
-     "src": "時尚媒體",
-     "title": "深蹲反過來做！日本醫師推「30秒逆深蹲」練臀又練腿，從蹲姿站起來鍛鍊臀腿"
-    }
-   ],
-   "y": 0.0,
-   "news7": 0,
-   "news_p7": 0,
-   "news_capped": false,
-   "mentions": {
-    "時尚媒體": 1
-   },
-   "x": 0.1,
-   "talk_trend": "flat",
-   "days": 5,
-   "first": "2026-12-13",
-   "quad": "low"
   }
  ],
  "quads": {
-  "quiet": 1,
-  "hit": 6,
+  "quiet": 0,
+  "hit": 9,
   "new": 0,
   "hype": 0,
-  "talk": 2,
-  "low": 5
+  "talk": 5,
+  "low": 2
  },
  "src_do": [
   "App 下載",
@@ -399,9 +450,6 @@
  "social_at": "2026-12-30",
  "hist_days": 30,
  "model": "gemini-3.5-flash-lite",
- "errs": [
-  "輝達 新聞: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%E8%BC%9D%E9%81%94%22+%22%E5%8F%B0%E7%81%A3%22+%22%E4%BA%9E%E5%A4%AA%E7%B8%",
-  "ChatGPT 新聞: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22ChatGPT%22+when%3A14d&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant"
- ],
- "updatedAt": "2026-12-30T21:42:31Z"
+ "errs": [],
+ "updatedAt": "2026-12-31T03:47:39Z"
 }
