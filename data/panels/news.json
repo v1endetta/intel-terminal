@@ -2,6 +2,18 @@
  "tw": [
   {
    "source": "中央社",
+   "title": "總統元旦談話　藍籲回到九二共識、兩岸對話務實避戰",
+   "url": "https://www.cna.com.tw/news/aipl/202701010202.aspx",
+   "at": "2027-01-01T11:29:40Z"
+  },
+  {
+   "source": "中央社",
+   "title": "民眾黨公職黨籍遭誤載　內政部：苗縣審核上傳、已先下架",
+   "url": "https://www.cna.com.tw/news/aipl/202701010198.aspx",
+   "at": "2027-01-01T11:00:29Z"
+  },
+  {
+   "source": "中央社",
    "title": "蕭副總統：豪豬法案助台灣更有效率取得防衛裝備",
    "url": "https://www.cna.com.tw/news/aipl/202701010167.aspx",
    "at": "2027-01-01T09:12:20Z"
@@ -37,18 +49,6 @@
    "at": "2027-01-01T07:50:45Z"
   },
   {
-   "source": "中央社",
-   "title": "金融時報：2027不至爆AI失業潮　估值修正方為隱憂",
-   "url": "https://www.cna.com.tw/news/aopl/202701010148.aspx",
-   "at": "2027-01-01T07:34:38Z"
-  },
-  {
-   "source": "中央社",
-   "title": "總統元旦談話　黨政人士：掌握國家自主詮釋權重新定義2027",
-   "url": "https://www.cna.com.tw/news/aipl/202701010147.aspx",
-   "at": "2027-01-01T07:28:36Z"
-  },
-  {
    "source": "公視",
    "title": "網友罵越兇、平台創作者賺越多 演算法正助長「憤怒經濟」",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9FZmhBT1pyM19uU05vbXkxTXJVSmZDTmxXVXhlTWFzRnpDS1Iybk02TU9BaFplbXBKOXFqMVJUQkFiZGY1djVYd3V0bi1aNU0?oc=5",
@@ -74,6 +74,13 @@
   }
  ],
  "intl": [
+  {
+   "source": "Guardian",
+   "title": "Death of doctor jailed by China for criticising traditional medicine sparks grief and ange",
+   "url": "https://www.theguardian.com/world/2027/jan/01/tan-qindong-death-chinese-doctor-outpouring-sadness-china",
+   "at": "2027-01-01T11:30:16Z",
+   "sec": "World news"
+  },
   {
    "source": "BBC",
    "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
@@ -145,13 +152,6 @@
    "title": "EVs cause electricity use in Great Britain to climb for third year in a row",
    "url": "https://www.theguardian.com/business/2027/jan/01/evs-electricity-use-great-britain-ai-air-conditioning",
    "at": "2027-01-01T06:00:13Z",
-   "sec": "Business"
-  },
-  {
-   "source": "Guardian",
-   "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
-   "url": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
-   "at": "2027-01-01T05:00:10Z",
    "sec": "Business"
   }
  ],
@@ -294,10 +294,10 @@
     5,
     2,
     11,
-    23,
+    24,
     10,
     15,
-    15
+    16
    ],
    "days7": [
     "2026-12-26",
@@ -448,9 +448,9 @@
     3,
     20,
     35,
-    38,
+    37,
     22,
-    21
+    22
    ],
    "days7": [
     "2026-12-26",
@@ -599,7 +599,7 @@
    "daily7": [
     5,
     3,
-    10,
+    11,
     8,
     7,
     8,
@@ -669,8 +669,10 @@
  ],
  "signals": {
   "gdelt": {
-   "vol": 2.33,
-   "vol_ratio": 1.07,
+   "vol": 2.361,
+   "vol_ratio": 1.09,
+   "tone": 0.89,
+   "tone_at": "2027-01-01T11:49:46Z",
    "spark": [
     0.673,
     2.192,
@@ -685,9 +687,9 @@
     2.399,
     2.221,
     2.255,
-    2.33
+    2.361
    ],
-   "at": "2027-01-01T11:01:49Z"
+   "at": "2027-01-01T11:49:46Z"
   },
   "wiki": {
    "zh": [
@@ -899,8 +901,6 @@
    }
   ]
  },
- "errs": [
-  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
- ],
- "updatedAt": "2027-01-01T11:25:31Z"
+ "errs": [],
+ "updatedAt": "2027-01-01T11:49:46Z"
 }
