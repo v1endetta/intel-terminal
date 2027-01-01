@@ -1,43 +1,11 @@
 {
  "label": "排行（做）× 討論（說）",
- "line": "這幾天台灣消費者聚焦於強檔電影票房、跨年活動討論、AI與社群App熱度，以及音樂作品與生活風格話題。",
+ "line": "這幾天台灣消費者的注意力集中於強檔電影票房、跨年活動熱潮、特斯拉車市話題以及數位影音與AI應用的討論。",
  "topics": [
   {
-   "name": "復仇者聯盟：末日崛起",
-   "q": "復仇者聯盟 末日崛起",
-   "cat": "影視",
-   "do": [
-    {
-     "src": "電影票房",
-     "name": "復仇者聯盟：末日崛起",
-     "how": "本週票房第 1（29800 萬）"
-    },
-    {
-     "src": "Google 熱搜",
-     "name": "復仇者聯盟末日崛起",
-     "how": "搜尋 200+"
-    }
-   ],
-   "talk": [],
-   "y": 1.0,
-   "news7": 42,
-   "news_p7": 58,
-   "news_capped": true,
-   "social": {
-    "Threads": 264,
-    "Dcard": 3
-   },
-   "mentions": {},
-   "x": 1.0,
-   "talk_trend": "flat",
-   "days": 6,
-   "first": "2026-12-16",
-   "quad": "hit"
-  },
-  {
    "name": "張惠妹",
-   "q": "張惠妹 談日夜",
-   "cat": "音樂",
+   "q": "張惠妹 阿密特",
+   "cat": "人物",
    "do": [
     {
      "src": "KKBOX",
@@ -67,18 +35,45 @@
    ],
    "talk": [],
    "y": 1.0,
-   "news7": 12,
-   "news_p7": 0,
-   "news_capped": false,
+   "news7": 98,
+   "news_p7": 1,
+   "news_capped": true,
    "social": {
     "Threads": 192,
     "Dcard": 3
    },
    "mentions": {},
-   "x": 0.96,
+   "x": 1.0,
    "talk_trend": "up",
    "days": 4,
    "first": "2026-12-15",
+   "quad": "hit"
+  },
+  {
+   "name": "復仇者聯盟：末日崛起",
+   "q": "復仇者聯盟 末日崛起",
+   "cat": "影視",
+   "do": [
+    {
+     "src": "電影票房",
+     "name": "復仇者聯盟：末日崛起",
+     "how": "本週票房第 1（29800 萬）"
+    }
+   ],
+   "talk": [],
+   "y": 0.95,
+   "news7": 42,
+   "news_p7": 58,
+   "news_capped": true,
+   "social": {
+    "Threads": 264,
+    "Dcard": 3
+   },
+   "mentions": {},
+   "x": 1.0,
+   "talk_trend": "flat",
+   "days": 6,
+   "first": "2026-12-16",
    "quad": "hit"
   },
   {
@@ -94,8 +89,8 @@
    ],
    "talk": [],
    "y": 0.87,
-   "news7": 32,
-   "news_p7": 68,
+   "news7": 30,
+   "news_p7": 70,
    "news_capped": true,
    "social": {
     "Threads": 96,
@@ -123,6 +118,10 @@
     {
      "src": "新聞焦點",
      "title": "桃捷跨年運量22.7萬人次較去年成長近3成創新高| 地方"
+    },
+    {
+     "src": "新聞焦點",
+     "title": "台東跨年／韋禮安懷舊金曲串燒！觀看數飆破18萬...網狂讚：今晚最神的"
     }
    ],
    "y": 0.8,
@@ -134,7 +133,7 @@
     "Dcard": 6
    },
    "mentions": {
-    "新聞焦點": 1
+    "新聞焦點": 2
    },
    "x": 1.0,
    "talk_trend": "up",
@@ -143,8 +142,57 @@
    "quad": "hit"
   },
   {
+   "name": "飢餓遊戲：黎明收割",
+   "q": "飢餓遊戲 黎明收割",
+   "cat": "影視",
+   "do": [
+    {
+     "src": "電影票房",
+     "name": "飢餓遊戲：黎明收割",
+     "how": "本週票房第 4（492 萬）"
+    }
+   ],
+   "talk": [],
+   "y": 0.71,
+   "news7": 30,
+   "news_p7": 19,
+   "news_capped": false,
+   "social": {
+    "Threads": 29.4
+   },
+   "mentions": {},
+   "x": 0.97,
+   "talk_trend": "up",
+   "days": 6,
+   "first": "2026-12-04",
+   "quad": "hit"
+  },
+  {
+   "name": "黃博多",
+   "q": "黃博多 中職",
+   "cat": "人物",
+   "do": [
+    {
+     "src": "Google 熱搜",
+     "name": "前中信兄弟洋投黃博多與墨西哥球隊結束合作並重返中職的最新消息是什麼?",
+     "how": "搜尋 500+"
+    }
+   ],
+   "talk": [],
+   "y": 0.6,
+   "news7": 52,
+   "news_p7": 2,
+   "news_capped": false,
+   "mentions": {},
+   "x": 0.86,
+   "talk_trend": "up",
+   "days": 1,
+   "first": "2027-01-02",
+   "quad": "hit"
+  },
+  {
    "name": "ChatGPT",
-   "q": "ChatGPT",
+   "q": "ChatGPT App 營收",
    "cat": "App",
    "do": [
     {
@@ -155,53 +203,23 @@
    ],
    "talk": [],
    "y": 0.75,
-   "news7": 40,
-   "news_p7": 60,
-   "news_capped": true,
+   "news7": 3,
+   "news_p7": 4,
+   "news_capped": false,
    "social": {
     "Threads": 168,
     "Dcard": 30
    },
    "mentions": {},
-   "x": 1.0,
-   "talk_trend": "down",
+   "x": 0.7,
+   "talk_trend": "flat",
    "days": 7,
    "first": "2026-12-04",
    "quad": "hit"
   },
   {
-   "name": "UNIQLO",
-   "q": "UNIQLO 繭型褲",
-   "cat": "品牌商品",
-   "do": [
-    {
-     "src": "App 下載",
-     "name": "UNIQLO TW",
-     "how": "爬升 24 名到第 38"
-    }
-   ],
-   "talk": [
-    {
-     "src": "時尚媒體",
-     "title": "2027UNIQLO買什麼？年度銷售冠軍竟是590元短袖T恤！顯瘦繭型褲、Threads爆款外套，10大人氣單品推薦"
-    }
-   ],
-   "y": 0.69,
-   "news7": 17,
-   "news_p7": 1,
-   "news_capped": false,
-   "mentions": {
-    "時尚媒體": 1
-   },
-   "x": 0.73,
-   "talk_trend": "up",
-   "days": 5,
-   "first": "2026-12-04",
-   "quad": "hit"
-  },
-  {
    "name": "Muse from Meta",
-   "q": "Muse from Meta",
+   "q": "Muse Meta 代幣",
    "cat": "App",
    "do": [
     {
@@ -210,125 +228,57 @@
      "how": "第 1 名"
     }
    ],
-   "talk": [],
+   "talk": [
+    {
+     "src": "Mobile01",
+     "title": "【2027元旦最新】Muse 兌換邀請代碼 共享集氣，雙方各自獲得 10 億代幣～"
+    }
+   ],
    "y": 0.75,
-   "news7": 11,
-   "news_p7": 12,
+   "news7": 12,
+   "news_p7": 18,
    "news_capped": false,
    "social": {
     "Threads": 0
    },
-   "mentions": {},
-   "x": 0.54,
-   "talk_trend": "flat",
+   "mentions": {
+    "Mobile01": 1
+   },
+   "x": 0.66,
+   "talk_trend": "down",
    "days": 7,
    "first": "2026-12-11",
    "quad": "hit"
   },
   {
-   "name": "黃博多",
-   "q": "黃博多",
-   "cat": "人物",
+   "name": "哥吉拉-0.0",
+   "q": "哥吉拉 0.0",
+   "cat": "影視",
    "do": [
     {
-     "src": "Google 熱搜",
-     "name": "黃博多",
-     "how": "搜尋 500+"
+     "src": "電影票房",
+     "name": "哥吉拉-0.0",
+     "how": "本週票房第 5（201 萬）"
     }
    ],
-   "talk": [
-    {
-     "src": "新聞焦點",
-     "title": "棒球》有望重返中職？ 前中信兄弟洋投黃博多傳與台灣球團簽約"
-    }
-   ],
-   "y": 0.6,
-   "news7": 8,
-   "news_p7": 2,
+   "talk": [],
+   "y": 0.63,
+   "news7": 5,
+   "news_p7": 10,
    "news_capped": false,
-   "mentions": {
-    "新聞焦點": 1
+   "social": {
+    "Threads": 22.5
    },
-   "x": 0.58,
-   "talk_trend": "up",
-   "days": 1,
-   "first": "2027-01-02",
+   "mentions": {},
+   "x": 0.59,
+   "talk_trend": "down",
+   "days": 6,
+   "first": "2026-12-04",
    "quad": "hit"
   },
   {
-   "name": "極行",
-   "q": "極行 app",
-   "cat": "App",
-   "do": [
-    {
-     "src": "App 下載",
-     "name": "極行",
-     "how": "新進榜第 21 名"
-    }
-   ],
-   "talk": [],
-   "y": 0.9,
-   "news7": 0,
-   "news_p7": 0,
-   "news_capped": false,
-   "social": {
-    "Threads": 0
-   },
-   "mentions": {},
-   "x": 0.0,
-   "talk_trend": "flat",
-   "days": 2,
-   "first": "2027-01-01",
-   "quad": "new"
-  },
-  {
-   "name": "徐佳瑩",
-   "q": "徐佳瑩 甲乙丙丁",
-   "cat": "音樂",
-   "do": [
-    {
-     "src": "Spotify",
-     "name": "Jess Lee - 甲乙丙丁 - 你我怎么两清",
-     "how": "第 2 名"
-    },
-    {
-     "src": "KKBOX",
-     "name": "李佳薇 (Jess Lee) - 甲乙丙丁Strangers - 你我怎麼兩清",
-     "how": "第 1 名"
-    }
-   ],
-   "talk": [],
-   "y": 0.87,
-   "news7": 0,
-   "news_p7": 0,
-   "news_capped": false,
-   "mentions": {},
-   "x": 0.0,
-   "talk_trend": "flat",
-   "days": 2,
-   "first": "2026-12-08",
-   "quad": "new"
-  },
-  {
-   "name": "田馥甄",
-   "q": "田馥甄",
-   "cat": "音樂",
-   "do": [],
-   "talk": [],
-   "y": 0.0,
-   "news7": 21,
-   "news_p7": 78,
-   "news_capped": true,
-   "mentions": {},
-   "x": 0.67,
-   "talk_trend": "down",
-   "days": 2,
-   "first": "2026-12-21",
-   "quad": "hype"
-  },
-  {
    "name": "特斯拉",
-   "q": "特斯拉 model y",
+   "q": "特斯拉 model Y 銷量",
    "cat": "品牌商品",
    "do": [],
    "talk": [
@@ -338,97 +288,44 @@
     },
     {
      "src": "Mobile01",
-     "title": "沒充電，停著沒開電動車它就自燃"
+     "title": "民宅起火，現場兩輛特斯拉"
     },
     {
-     "src": "Mobile01",
-     "title": "民宅起火，現場兩輛特斯拉"
+     "src": "新聞焦點",
+     "title": "特斯拉第三代Optimus震撼亮相！不只踢足球過人還能自己修正錯誤| 全球財經| 全球"
+    },
+    {
+     "src": "新聞焦點",
+     "title": "特斯拉公開Optimus 3 影片，踢球搬沙發稱全程自主、尚無外部驗證- 股市爆料同學會"
     }
    ],
    "y": 0.0,
-   "news7": 50,
-   "news_p7": 33,
+   "news7": 11,
+   "news_p7": 3,
    "news_capped": false,
    "social": {
     "Threads": 216
    },
    "mentions": {
     "PTT": 1,
-    "Mobile01": 2
+    "Mobile01": 1,
+    "新聞焦點": 2
    },
-   "x": 1.0,
+   "x": 0.94,
    "talk_trend": "up",
    "days": 3,
    "first": "2026-12-31",
    "quad": "talk"
   },
   {
-   "name": "黃仁勳",
-   "q": "黃仁勳",
-   "cat": "人物",
-   "do": [],
-   "talk": [
-    {
-     "src": "新聞焦點",
-     "title": "川普跨年盛會！金寶董座許介立現身海湖莊園 貝森特、馬斯克也在場"
-    }
-   ],
-   "y": 0.0,
-   "news7": 80,
-   "news_p7": 20,
-   "news_capped": true,
-   "mentions": {
-    "新聞焦點": 1
-   },
-   "x": 1.0,
-   "talk_trend": "up",
-   "days": 3,
-   "first": "2026-12-05",
-   "quad": "talk"
-  },
-  {
-   "name": "新光三越",
-   "q": "新光三越",
-   "cat": "品牌商品",
-   "do": [],
-   "talk": [],
-   "y": 0.0,
-   "news7": 67,
-   "news_p7": 33,
-   "news_capped": true,
-   "mentions": {},
-   "x": 0.92,
-   "talk_trend": "up",
-   "days": 2,
-   "first": "2026-12-25",
-   "quad": "talk"
-  },
-  {
-   "name": "黃立行",
-   "q": "黃立行",
-   "cat": "人物",
-   "do": [],
-   "talk": [],
-   "y": 0.0,
-   "news7": 39,
-   "news_p7": 0,
-   "news_capped": false,
-   "mentions": {},
-   "x": 0.8,
-   "talk_trend": "up",
-   "days": 2,
-   "first": "2026-12-29",
-   "quad": "talk"
-  },
-  {
    "name": "星巴克買一送一",
-   "q": "星巴克買一送一",
+   "q": "星巴克 買一送一",
    "cat": "飲食",
    "do": [],
    "talk": [],
    "y": 0.0,
    "news7": 37,
-   "news_p7": 30,
+   "news_p7": 41,
    "news_capped": false,
    "mentions": {},
    "x": 0.79,
@@ -438,83 +335,28 @@
    "quad": "talk"
   },
   {
-   "name": "蔡依林",
-   "q": "蔡依林",
-   "cat": "人物",
-   "do": [],
-   "talk": [],
-   "y": 0.0,
-   "news7": 24,
-   "news_p7": 24,
-   "news_capped": false,
-   "mentions": {},
-   "x": 0.7,
-   "talk_trend": "flat",
-   "days": 2,
-   "first": "2026-12-14",
-   "quad": "talk"
-  },
-  {
-   "name": "GU Taiwan",
-   "q": "GU Taiwan",
+   "name": "UNIQLO",
+   "q": "UNIQLO 銷售冠軍",
    "cat": "品牌商品",
-   "do": [
+   "do": [],
+   "talk": [
     {
-     "src": "App 下載",
-     "name": "GU Taiwan",
-     "how": "在榜上第 25 名（沒有在爬）"
+     "src": "時尚媒體",
+     "title": "2027UNIQLO買什麼？年度銷售冠軍竟是590元短袖T恤！顯瘦繭型褲、Threads爆款外套，10大人氣單品推薦"
     }
    ],
-   "talk": [],
-   "y": 0.5,
-   "static": true,
-   "news7": 5,
-   "news_p7": 1,
-   "news_capped": false,
-   "mentions": {},
-   "x": 0.39,
-   "talk_trend": "up",
-   "days": 6,
-   "first": "2026-12-21",
-   "quad": "low"
-  },
-  {
-   "name": "超慢跑",
-   "q": "超慢跑",
-   "cat": "生活習慣",
-   "do": [],
-   "talk": [],
    "y": 0.0,
-   "news7": 6,
-   "news_p7": 9,
-   "news_capped": false,
-   "mentions": {},
-   "x": 0.42,
-   "talk_trend": "down",
-   "days": 3,
-   "first": "2026-12-13",
-   "quad": "low"
-  },
-  {
-   "name": "電子閱讀器",
-   "q": "電子閱讀器",
-   "cat": "品牌商品",
-   "do": [],
-   "talk": [],
-   "y": 0.0,
-   "news7": 5,
-   "news_p7": 6,
-   "news_capped": false,
-   "mentions": {},
-   "x": 0.39,
-   "talk_trend": "flat",
-   "days": 4,
-   "first": "2026-12-23",
+   "mentions": {
+    "時尚媒體": 1
+   },
+   "x": 0.4,
+   "days": 5,
+   "first": "2026-12-04",
    "quad": "low"
   },
   {
    "name": "微步行",
-   "q": "微步行",
+   "q": "微步行 運動",
    "cat": "生活習慣",
    "do": [],
    "talk": [],
@@ -530,17 +372,17 @@
    "quad": "low"
   },
   {
-   "name": "法式美甲",
-   "q": "法式美甲",
+   "name": "超慢跑",
+   "q": "超慢跑 效果",
    "cat": "生活習慣",
    "do": [],
    "talk": [],
    "y": 0.0,
-   "news7": 4,
+   "news7": 3,
    "news_p7": 6,
    "news_capped": false,
    "mentions": {},
-   "x": 0.35,
+   "x": 0.3,
    "talk_trend": "down",
    "days": 3,
    "first": "2026-12-13",
@@ -548,7 +390,7 @@
   },
   {
    "name": "全台捐血贈品",
-   "q": "全台捐血贈品",
+   "q": "2026 捐血贈品",
    "cat": "生活習慣",
    "do": [],
    "talk": [
@@ -558,13 +400,13 @@
     }
    ],
    "y": 0.0,
-   "news7": 0,
+   "news7": 1,
    "news_p7": 0,
    "news_capped": false,
    "mentions": {
     "PTT": 1
    },
-   "x": 0.1,
+   "x": 0.25,
    "talk_trend": "flat",
    "days": 6,
    "first": "2026-12-14",
@@ -572,7 +414,7 @@
   },
   {
    "name": "微分碎蓋",
-   "q": "微分碎蓋",
+   "q": "微分碎蓋 頭髮",
    "cat": "生活習慣",
    "do": [],
    "talk": [],
@@ -590,11 +432,11 @@
  ],
  "quads": {
   "quiet": 0,
-  "hit": 8,
-  "new": 2,
-  "hype": 1,
-  "talk": 6,
-  "low": 7
+  "hit": 9,
+  "new": 0,
+  "hype": 0,
+  "talk": 2,
+  "low": 5
  },
  "src_do": [
   "App 下載",
@@ -619,6 +461,8 @@
  "social_at": "2027-01-01",
  "hist_days": 30,
  "model": "gemini-3.5-flash-lite",
- "errs": [],
- "updatedAt": "2027-01-01T16:39:23Z"
+ "errs": [
+  "UNIQLO 新聞: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22UNIQLO%22+%22%E9%8A%B7%E5%94%AE%E5%86%A0%E8%BB%8D%22+when%3A14d&hl=zh-TW&gl"
+ ],
+ "updatedAt": "2027-01-01T22:41:56Z"
 }
