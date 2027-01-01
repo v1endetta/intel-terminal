@@ -75,17 +75,24 @@
  ],
  "intl": [
   {
+   "source": "Guardian",
+   "title": "Explosions reported in Iranian cities after Trump meets with security aides",
+   "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+   "at": "2027-01-01T22:58:36Z",
+   "sec": "World news"
+  },
+  {
+   "source": "Guardian",
+   "title": "Trump reportedly meets with aides to discuss options for new strikes on Iran",
+   "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+   "at": "2027-01-01T22:48:52Z",
+   "sec": "World news"
+  },
+  {
    "source": "BBC",
    "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
    "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
    "at": "2027-01-01T22:20:53Z"
-  },
-  {
-   "source": "Guardian",
-   "title": "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes",
-   "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
-   "at": "2027-01-01T21:56:51Z",
-   "sec": "World news"
   },
   {
    "source": "BBC",
@@ -144,12 +151,6 @@
    "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
    "at": "2027-01-01T15:49:49Z",
    "sec": "World news"
-  },
-  {
-   "source": "BBC",
-   "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
-   "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
-   "at": "2027-01-01T15:21:46Z"
   }
  ],
  "groups": [
@@ -649,7 +650,7 @@
     12,
     17,
     19,
-    29,
+    28,
     47,
     4
    ],
@@ -777,6 +778,21 @@
     "hot": true
    },
    {
+    "term": "Claude",
+    "n": 3,
+    "src": 3,
+    "sources": [
+     "3D Printing",
+     "Anthropic",
+     "HN"
+    ],
+    "sample": {
+     "title": "Anthropic Launches Claude 3D Builds to Turn Text Prompts int",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeHFtMDN0aW1GbUVPbHJ6TWR1b1p2NlRnMHppWng2TWpEQndqNk9YRnNURVU4dmQ0c3N2T0VyTjlnT21uQVJIUkI0M29mVVhOd05QM2VhbndycmcwNmNORGRRQkxMeXNSaFgybzVNVkxLMjJ2b0tmOUJMbmhxZC1DNTZpSkx5VTFUaGhTWXpJY214NmEtbTBsYnVtczlfMnZxMHB1RklqaXhmcU5jY2ktMlY4TFNjdFhVZ1JEbFpPY3dNZGs?oc=5"
+    },
+    "hot": true
+   },
+   {
     "term": "Grok",
     "n": 3,
     "src": 3,
@@ -875,25 +891,11 @@
      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBWLXpVN0IyZ3E1c3dpTEV3Rjg0YnB1QW81cUpHMjF5NERZdG9HN09fdUlIemhqUlZBN0o2bXNsMTREaUpVb3EzWmJrOFppVVJh0gFWQVVfeXFMUGtMYWdtLUtOa3FzUTRTSm53ekVmR2o4c3duN2VaX0c1Z3hDNmRianJVc1BCa3VGN3pKeWtTRElVZDlabG9KLVRlWWRaWU9KUGx6X3BfN0E?oc=5"
     },
     "hot": false
-   },
-   {
-    "term": "Claude",
-    "n": 2,
-    "src": 2,
-    "sources": [
-     "3D Printing",
-     "Anthropic"
-    ],
-    "sample": {
-     "title": "Anthropic Launches Claude 3D Builds to Turn Text Prompts int",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeHFtMDN0aW1GbUVPbHJ6TWR1b1p2NlRnMHppWng2TWpEQndqNk9YRnNURVU4dmQ0c3N2T0VyTjlnT21uQVJIUkI0M29mVVhOd05QM2VhbndycmcwNmNORGRRQkxMeXNSaFgybzVNVkxLMjJ2b0tmOUJMbmhxZC1DNTZpSkx5VTFUaGhTWXpJY214NmEtbTBsYnVtczlfMnZxMHB1RklqaXhmcU5jY2ktMlY4TFNjdFhVZ1JEbFpPY3dNZGs?oc=5"
-    },
-    "hot": false
    }
   ]
  },
  "errs": [
   "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
  ],
- "updatedAt": "2027-01-01T22:41:56Z"
+ "updatedAt": "2027-01-01T23:01:36Z"
 }
