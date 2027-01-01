@@ -75,6 +75,12 @@
  ],
  "intl": [
   {
+   "source": "BBC",
+   "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+   "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+   "at": "2027-01-01T11:03:29Z"
+  },
+  {
    "source": "Guardian",
    "title": "Venezuela one year on: hopes of a swift return to democracy after Maduro’s downfall remain",
    "url": "https://www.theguardian.com/world/2027/jan/01/venezuela-one-year-on-democracy-nicolas-maduro",
@@ -147,12 +153,6 @@
    "url": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
    "at": "2027-01-01T05:00:10Z",
    "sec": "Business"
-  },
-  {
-   "source": "BBC",
-   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-   "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-   "at": "2027-01-01T04:10:27Z"
   }
  ],
  "groups": [
@@ -276,10 +276,10 @@
      "kw": "ChatGPT OR Claude OR Gemini 新功能 OR 新模型"
     },
     {
-     "source": "三立新聞",
-     "title": "3大動能成長可期！中華資安、安碁資訊獲「買進」評級",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB3Vks0TzN5MlgyTHRjNVBQRUhneHJ0SkFYN1R3RWdQX2M4d3A2YmJTaXVWVEFRei1KY0g4WWhnaUpJVlFPUlFxNk1lOA?oc=5",
-     "at": "2027-01-01T06:04:30Z",
+     "source": "Business Ins",
+     "title": "Snap資深副總裁表示工程師現在正與AI代理人召開每日站立會議",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE12aDBKZk5ZQ282N0lJdnRZNnFsV1lQbzdUeHVkbFo5SXJ4OTVYeklTOXZnZ0hadklic2xoMHdTZG11TnVDTi1wODVTRk9pUmZObVRPellFWQ?oc=5",
+     "at": "2027-01-01T10:16:01Z",
      "kw": "AI agent OR AI 代理人 OR 智慧代理"
     },
     {
@@ -295,9 +295,9 @@
     2,
     11,
     23,
-    9,
+    10,
     15,
-    14
+    15
    ],
    "days7": [
     "2026-12-26",
@@ -397,9 +397,9 @@
     0,
     8,
     16,
-    34,
+    33,
     41,
-    32
+    34
    ],
    "days7": [
     "2026-12-26",
@@ -538,10 +538,10 @@
      "kw": "資安 新創 OR 資安 募資 OR 資安 併購"
     },
     {
-     "source": "WLWT",
-     "title": "TriHealth's computer systems breached in cyberattack",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOG5zSV9Pa0FfNmE3aDNKS0paSzRfUk45Ul9ZZlMtLTFxM2VlNG5XVVZ6UnFYZ3phNThvR1Y3NWJLdVhCN3FkZmJ3aGdTNVk5X3ZFS0pIRWt3azNGQnk4MVlBVXJBLWVaNWd4MHYxTjMwLTVZcnVKNWp1M2Z0bkZDLTZfZ3A1dVk?oc=5",
-     "at": "2027-01-01T04:48:00Z",
+     "source": "The Hacker N",
+     "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1adWo4SEp5bnBhYUlXcllBTTF6blF0WWZZdFhIV1N6cjIyWE03cW9sUENTdDNkeXVlM2VmYUJLQW5PSk5KR1oxWjV4R2xEYWYyZE5TS1R5UnBnU19MUGc3NC0xbzFCR0hmbF8wbTNLNU1QV1E2eGFZQlhzanFBX0E?oc=5",
+     "at": "2027-01-01T07:02:00Z",
      "kw": "en:cybersecurity breach OR ransomware OR \"zero-day\""
     }
    ],
@@ -551,8 +551,8 @@
     10,
     17,
     29,
-    37,
-    118
+    36,
+    120
    ],
    "days7": [
     "2026-12-26",
@@ -652,7 +652,7 @@
     3,
     13,
     14,
-    22,
+    24,
     36,
     30
    ],
@@ -869,6 +869,20 @@
     "hot": true
    },
    {
+    "term": "ChatGPT",
+    "n": 3,
+    "src": 2,
+    "sources": [
+     "HN",
+     "OpenAI 論壇"
+    ],
+    "sample": {
+     "title": "ChatGPT Plus Is Becoming Unusable — Users Are Being Penalize",
+     "url": "https://community.openai.com/t/chatgpt-plus-is-becoming-unusable-users-are-being-penalized-for-the-ai-s-own-mistakes/1452480"
+    },
+    "hot": false
+   },
+   {
     "term": "River",
     "n": 3,
     "src": 2,
@@ -882,24 +896,11 @@
      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOVGZ1NjlJNnB0amxJZ2ZPbnNKMXZwaDU1cEVVRjMxTHFrT0NuSXY3cmdTenNsN1VPWm9sTnJLNkJlUFhQbk1uUndUd0h5VWRyMkVlOEJ4VUlKemNwbWlOa1hDYV9xMzI2eXdiTGJVVTBFZS1Vb0xqWnc2MktIcGNXLWVXck9uZV9yVmo0a25EN3dsakIwVy1haDZyakNwVklfbFFrSEg3RW40WV9Pd2V5RlFBQ1Fad1NrS0lGX05OU0t3UF9mOWRYWmhxUkxsMVFRM3lmdXFfeW5TVjNQcGlfc21rZ09CbVNKTmJmR3JTTlhuZEZkaTZxa1hnc1ZaTFk2TTYzbE5odU83OW1UU1g3bnlidWlXTExuSmxiTUxCRUZxTFhSZ09ValV0TXEzczFHOTNoeEExYXEwblpSb0E?oc=5"
     },
     "hot": false
-   },
-   {
-    "term": "開源模型",
-    "n": 3,
-    "src": 2,
-    "sources": [
-     "PChome Onlin",
-     "SUN MEDIA",
-     "獨家報導"
-    ],
-    "sample": {
-     "title": "River AI釋出2.66兆參數開源模型 4人團隊花60天打造 - 商傳媒",
-     "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOVGZ1NjlJNnB0amxJZ2ZPbnNKMXZwaDU1cEVVRjMxTHFrT0NuSXY3cmdTenNsN1VPWm9sTnJLNkJlUFhQbk1uUndUd0h5VWRyMkVlOEJ4VUlKemNwbWlOa1hDYV9xMzI2eXdiTGJVVTBFZS1Vb0xqWnc2MktIcGNXLWVXck9uZV9yVmo0a25EN3dsakIwVy1haDZyakNwVklfbFFrSEg3RW40WV9Pd2V5RlFBQ1Fad1NrS0lGX05OU0t3UF9mOWRYWmhxUkxsMVFRM3lmdXFfeW5TVjNQcGlfc21rZ09CbVNKTmJmR3JTTlhuZEZkaTZxa1hnc1ZaTFk2TTYzbE5odU83OW1UU1g3bnlidWlXTExuSmxiTUxCRUZxTFhSZ09ValV0TXEzczFHOTNoeEExYXEwblpSb0E?oc=5"
-    },
-    "hot": false
    }
   ]
  },
- "errs": [],
- "updatedAt": "2027-01-01T11:01:49Z"
+ "errs": [
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
+ ],
+ "updatedAt": "2027-01-01T11:25:31Z"
 }
