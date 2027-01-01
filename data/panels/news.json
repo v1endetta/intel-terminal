@@ -2,6 +2,12 @@
  "tw": [
   {
    "source": "中央社",
+   "title": "總統府元旦升旗典禮　賴總統與韓國瑜握手致意",
+   "url": "https://www.cna.com.tw/news/aipl/202701010020.aspx",
+   "at": "2026-12-31T23:23:56Z"
+  },
+  {
+   "source": "中央社",
    "title": "白宮：對加拿大汽車及零組件關稅將提高至35%",
    "url": "https://www.cna.com.tw/news/aopl/202701010019.aspx",
    "at": "2026-12-31T22:38:51Z"
@@ -41,12 +47,6 @@
    "title": "台北101跨年煙火迎2027　五大章節點亮夜空",
    "url": "https://www.cna.com.tw/news/ahel/202701010002.aspx",
    "at": "2026-12-31T16:09:08Z"
-  },
-  {
-   "source": "中央社",
-   "title": "美國股市2026年最後交易日　三大指數開盤走低",
-   "url": "https://www.cna.com.tw/news/afe/202612310316.aspx",
-   "at": "2026-12-31T14:52:56Z"
   },
   {
    "source": "公視",
@@ -599,7 +599,7 @@
     3,
     11,
     8,
-    10,
+    9,
     10,
     0
    ],
@@ -647,11 +647,11 @@
    ],
    "daily7": [
     2,
-    4,
+    3,
     23,
     16,
-    27,
-    41,
+    26,
+    42,
     7
    ],
    "days7": [
@@ -748,7 +748,7 @@
   "hot": [
    {
     "term": "Anthropic",
-    "n": 6,
+    "n": 5,
     "src": 5,
     "sources": [
      "Anthropic",
@@ -797,36 +797,6 @@
     "hot": true
    },
    {
-    "term": "OpenAI",
-    "n": 3,
-    "src": 3,
-    "sources": [
-     "Anthropic",
-     "Business Ins",
-     "HN"
-    ],
-    "sample": {
-     "title": "OpenAI 程式設計主管戲仿 Anthropic 道歉文宣揚 ChatGPT 與 Codex",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9NWUxZUnE4YU5LYXduWjVpUkxmS2lZVUljVi1kOTZuMjJYYW9QY2hFYk4wSU12SDQwU3lHT3ZZd2lVeXBmRXFQcTVHaWh1VnoyeVl5OXJkNA?oc=5"
-    },
-    "hot": true
-   },
-   {
-    "term": "交易",
-    "n": 3,
-    "src": 3,
-    "sources": [
-     "FinanceFeeds",
-     "iThome",
-     "中央社"
-    ],
-    "sample": {
-     "title": "美國股市2026年最後交易日　三大指數開盤走低",
-     "url": "https://www.cna.com.tw/news/afe/202612310316.aspx"
-    },
-    "hot": true
-   },
-   {
     "term": "Trump",
     "n": 4,
     "src": 2,
@@ -841,6 +811,20 @@
     "hot": false
    },
    {
+    "term": "Claude",
+    "n": 3,
+    "src": 2,
+    "sources": [
+     "Anthropic",
+     "HN"
+    ],
+    "sample": {
+     "title": "Updating Claude’s constitution We’ve updated Claude’s consti",
+     "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+    },
+    "hot": false
+   },
+   {
     "term": "軟體",
     "n": 3,
     "src": 2,
@@ -851,20 +835,6 @@
     "sample": {
      "title": "美國資安局示警八項企業軟體漏洞遭駭客利用 勒令聯邦機構限期修補",
      "url": "https://news.google.com/rss/articles/CBMixANBVV95cUxOVWdZS3BDX04wRmtpVXZhdWFjVWp6a21HVjRiNjM2aVJ5ZVR3aFRScTZyS1h3dkZLeS1ER2lvVW1BR1NpNzNiNi1kd09NM3FkRUM1TjRjUzJzUXRzcWVPR0U1bVFreGNmcGJhUlExbmY2VFFtaHR0ajlVdldlZVJ4ZE1QclU2cVctNmwwaUZxekd3QVIxRk1xaE56dDFPSFdVbVpQbDlRMEx2elZGcnIwdVFfaVEyT1BkSXFiYWFubkFIREJ3NnpzYVJBWURBbTNPV3N3WU0zUDR0bi1VdTBBMWo3QlBxNE5idElIZTE0TGV5Y2dKOHI0UTE1eDhXTlUtQ3VTdi1MUHlaZF9NUndMdlZVcGozSjNod2hEZTJLMmZSR2dBWEUtSFlLd1NmMzU1cnE1Rjc3ZGlIbTREMGRtcE04UE5scFlYTk5QZlFORTBBSmplSGVYazZXdEsweDk5SjFJeHZRenVvV3B5Vm13Snp2cVhnUGRCTjNmbFNLZUdCbXFoR3VfSjB6b1REaWZjX3ZUakkwMHJwTmRCME1SQUNyRUZReXNIMzdhTVhwaGFOM1E3ODlLel81RXJnR2x3ZHM5Mg?oc=5"
-    },
-    "hot": false
-   },
-   {
-    "term": "工程",
-    "n": 3,
-    "src": 2,
-    "sources": [
-     "PTT",
-     "觀傳媒"
-    ],
-    "sample": {
-     "title": "完善台中北屯第14期重劃區周邊路網 梅川東路五段道路開闢工程動工",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE95TG9KOGlLYlpESnRPenZBeHpaUXBHdmN1TkJRSEZMYXVvMVItVVJHYzYwZ0pxcFZjTFZmVVJtM1YxbEYyUXhKLWNzYVJ4UmhmNDd1TDYtcw?oc=5"
     },
     "hot": false
    },
@@ -895,9 +865,39 @@
      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDWHMxNVdOSDliUC1ha2tHWVhpcjNCVG9NXy1CemdmNTM1aWp5bHhmQjE5ak0ySEFocERkSHdwbEtZemJUWmU3ZXBPbkowTm8?oc=5"
     },
     "hot": false
+   },
+   {
+    "term": "Havana",
+    "n": 2,
+    "src": 2,
+    "sources": [
+     "BBC",
+     "Guardian"
+    ],
+    "sample": {
+     "title": "'The toughest year for Cubans' - BBC reports from Havana",
+     "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss"
+    },
+    "hot": false
+   },
+   {
+    "term": "OpenAI",
+    "n": 2,
+    "src": 2,
+    "sources": [
+     "Anthropic",
+     "Business Ins"
+    ],
+    "sample": {
+     "title": "OpenAI 程式設計主管戲仿 Anthropic 道歉文宣揚 ChatGPT 與 Codex",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9NWUxZUnE4YU5LYXduWjVpUkxmS2lZVUljVi1kOTZuMjJYYW9QY2hFYk4wSU12SDQwU3lHT3ZZd2lVeXBmRXFQcTVHaWh1VnoyeVl5OXJkNA?oc=5"
+    },
+    "hot": false
    }
   ]
  },
- "errs": [],
- "updatedAt": "2026-12-31T23:58:37Z"
+ "errs": [
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
+ ],
+ "updatedAt": "2027-01-01T00:17:23Z"
 }
