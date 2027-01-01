@@ -747,13 +747,12 @@
   "hot": [
    {
     "term": "Anthropic",
-    "n": 6,
-    "src": 5,
+    "n": 5,
+    "src": 4,
     "sources": [
      "Anthropic",
      "Business Ins",
      "HN",
-     "Yahoo Financ",
      "鉅亨網"
     ],
     "sample": {
@@ -897,6 +896,8 @@
    }
   ]
  },
- "errs": [],
- "updatedAt": "2027-01-01T03:36:15Z"
+ "errs": [
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
+ ],
+ "updatedAt": "2027-01-01T03:52:55Z"
 }
