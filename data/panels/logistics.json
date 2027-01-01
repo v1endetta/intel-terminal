@@ -1,5 +1,120 @@
 {
- "fbx": [],
+ "drewry": {
+  "lanes": [
+   {
+    "from": "Shanghai",
+    "to": "Genoa",
+    "chg": 7.0,
+    "v": 7120.0,
+    "name": "上海→熱那亞"
+   },
+   {
+    "from": "Shanghai",
+    "to": "New York",
+    "chg": 6.0,
+    "v": 8132.0,
+    "name": "上海→紐約"
+   },
+   {
+    "from": "Shanghai",
+    "to": "Los Angeles",
+    "chg": 7.0,
+    "v": 6735.0,
+    "name": "上海→洛杉磯"
+   }
+  ],
+  "wci": {
+   "name": "Drewry WCI",
+   "value": 4924.0,
+   "unit": "USD/40ft",
+   "date": "31 Dec 2026",
+   "chg_pct": 7.0,
+   "chg_label": "週%",
+   "spark": [
+    4468.0,
+    4434.0,
+    4351.0,
+    4485.0,
+    4585.0,
+    4429.0,
+    4389.0,
+    4305.0,
+    4176.0,
+    4032.0,
+    4308.0,
+    4358.0,
+    4609.0,
+    4924.0
+   ]
+  }
+ },
+ "fbx": [
+  {
+   "code": "FBX",
+   "name": "全球綜合",
+   "chg": 5.34
+  },
+  {
+   "code": "FBX01",
+   "name": "中國→美西",
+   "chg": 8.55
+  },
+  {
+   "code": "FBX02",
+   "name": "美西→中國",
+   "chg": 3.69
+  },
+  {
+   "code": "FBX03",
+   "name": "中國→美東",
+   "chg": 5.74
+  },
+  {
+   "code": "FBX04",
+   "name": "美東→中國",
+   "chg": 0.24
+  },
+  {
+   "code": "FBX11",
+   "name": "中國→北歐",
+   "chg": 5.92
+  },
+  {
+   "code": "FBX12",
+   "name": "北歐→中國",
+   "chg": -26.47
+  },
+  {
+   "code": "FBX13",
+   "name": "中國→地中海",
+   "chg": 1.84
+  },
+  {
+   "code": "FBX14",
+   "name": "地中海→中國",
+   "chg": -18.4
+  },
+  {
+   "code": "FBX21",
+   "name": "美東→北歐",
+   "chg": 9.53
+  },
+  {
+   "code": "FBX22",
+   "name": "北歐→美東",
+   "chg": 17.76
+  },
+  {
+   "code": "FBX24",
+   "name": "北歐→南美東",
+   "chg": -4.3
+  },
+  {
+   "code": "FBX26",
+   "name": "北歐→南美西",
+   "chg": 1.3
+  }
+ ],
  "storms": [],
  "ports": [
   {
@@ -265,6 +380,14 @@
  "news": [
   {
    "source": "Supply Chain Dive",
+   "title": "US to install 15% tariff on refined copper starting Jan. 1",
+   "url": "https://www.supplychaindive.com/news/us-to-install-15-tariff-on-refined-copper-starting-jan-1/886822/",
+   "at": "2027-01-01T08:43:00+08:00",
+   "hot": true,
+   "zh": "美國將自1月1日起對精煉銅加徵15%關稅"
+  },
+  {
+   "source": "Supply Chain Dive",
    "title": "Trump hikes tariffs on cars, auto parts from Canada",
    "url": "https://www.supplychaindive.com/news/trump-hikes-tariffs-on-cars-auto-parts-from-canada/886823/",
    "at": "2027-01-01T07:24:49+08:00",
@@ -446,21 +569,10 @@
    "at": "2026-12-24T18:00:06+08:00",
    "hot": false,
    "zh": "年度簡顧：2026年的好壞與難題"
-  },
-  {
-   "source": "The Loadstar",
-   "title": "How to keep freight moving in an outage: lessons from Expeditors",
-   "url": "https://theloadstar.com/how-to-keep-freight-moving-in-an-outage-lessons-from-expeditors/",
-   "at": "2026-12-24T17:30:18+08:00",
-   "hot": false,
-   "zh": "系統大當機如何保持貨運暢通：來自 Expeditors 的經驗教訓"
   }
  ],
  "threat": [],
- "errs": [
-  "Drewry: HTTPError: 429 Client Error:  for url: https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry",
-  "FBX：頁面格式變了，沒抓到數字"
- ],
+ "errs": [],
  "src": "Drewry World Container Index（分航線）、Freightos FBX（只顯示變動，不顯示報價）、GDACS 全球熱帶氣旋（歐盟 JRC）、FreightWaves／Supply Chain Dive／The Loadstar",
- "updatedAt": "2027-01-01T00:38:58Z"
+ "updatedAt": "2027-01-01T01:39:07Z"
 }
