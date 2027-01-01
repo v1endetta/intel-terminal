@@ -75,6 +75,19 @@
  ],
  "intl": [
   {
+   "source": "BBC",
+   "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+   "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+   "at": "2027-01-01T16:22:45Z"
+  },
+  {
+   "source": "Guardian",
+   "title": "Hong Kong trade unionist Lee Cheuk-yan must be released | Letter",
+   "url": "https://www.theguardian.com/world/2027/jan/01/hong-kong-trade-unionist-lee-cheuk-yan-must-be-released",
+   "at": "2027-01-01T16:07:34Z",
+   "sec": "World news"
+  },
+  {
    "source": "Guardian",
    "title": "Israeli strikes in Gaza kill at least 18 Palestinians",
    "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
@@ -87,12 +100,6 @@
    "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
    "at": "2027-01-01T15:49:49Z",
    "sec": "World news"
-  },
-  {
-   "source": "BBC",
-   "title": "Israeli attacks kill 14 Palestinians in Gaza, medics and witnesses say",
-   "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-   "at": "2027-01-01T15:39:51Z"
   },
   {
    "source": "BBC",
@@ -147,12 +154,6 @@
    "url": "https://www.theguardian.com/world/2027/jan/01/its-history-repeating-donald-trump-is-not-the-first-us-president-to-want-to-control-cuba",
    "at": "2027-01-01T12:00:20Z",
    "sec": "World news"
-  },
-  {
-   "source": "BBC",
-   "title": "In pictures: World rings in new year with spectacular celebrations",
-   "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-   "at": "2027-01-01T11:47:07Z"
   }
  ],
  "groups": [
@@ -652,9 +653,9 @@
     13,
     10,
     17,
-    28,
-    38,
-    0
+    29,
+    36,
+    1
    ],
    "days7": [
     "2026-12-27",
@@ -669,12 +670,11 @@
  ],
  "signals": {
   "gdelt": {
-   "vol": 2.311,
+   "vol": 2.322,
    "vol_ratio": 1.05,
-   "tone": 0.78,
-   "tone_at": "2027-01-01T14:47:43Z",
+   "tone": 0.71,
+   "tone_at": "2027-01-01T16:24:19Z",
    "spark": [
-    0.673,
     2.192,
     2.192,
     3.163,
@@ -687,9 +687,10 @@
     2.399,
     2.221,
     2.255,
-    2.311
+    2.311,
+    2.322
    ],
-   "at": "2027-01-01T15:26:31Z"
+   "at": "2027-01-01T16:24:19Z"
   },
   "wiki": {
    "zh": [
@@ -796,6 +797,21 @@
     "hot": true
    },
    {
+    "term": "Grok",
+    "n": 4,
+    "src": 3,
+    "sources": [
+     "HN",
+     "The Decoder",
+     "xAI"
+    ],
+    "sample": {
+     "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with Open",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZTJGM3FXOG1YTWVKTGl2LXE3NnplbTdRMnFMTnFpMXA1blJyN0ZRV19KLUFoaWprcWd4cjhrZmpTb00xal9QT25Xemloa1k5X2Z1V2JZaEZVN0E1MldYTjRFd1RLSXFiRkxET0ItelZSV0pfUksyVXZFV0tKeloyX1pMT2FkSjFVRC1ha1JVc1MtX1p2TzZGbVEwZWlUN3VfTlNV?oc=5"
+    },
+    "hot": true
+   },
+   {
     "term": "何欣純",
     "n": 4,
     "src": 3,
@@ -844,21 +860,6 @@
     "hot": true
    },
    {
-    "term": "Grok",
-    "n": 3,
-    "src": 3,
-    "sources": [
-     "HN",
-     "The Decoder",
-     "xAI"
-    ],
-    "sample": {
-     "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with Open",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZTJGM3FXOG1YTWVKTGl2LXE3NnplbTdRMnFMTnFpMXA1blJyN0ZRV19KLUFoaWprcWd4cjhrZmpTb00xal9QT25Xemloa1k5X2Z1V2JZaEZVN0E1MldYTjRFd1RLSXFiRkxET0ItelZSV0pfUksyVXZFV0tKeloyX1pMT2FkSjFVRC1ha1JVc1MtX1p2TzZGbVEwZWlUN3VfTlNV?oc=5"
-    },
-    "hot": true
-   },
-   {
     "term": "資安",
     "n": 3,
     "src": 3,
@@ -874,7 +875,7 @@
     "hot": true
    },
    {
-    "term": "欣純元旦",
+    "term": "旦參拜祈",
     "n": 3,
     "src": 2,
     "sources": [
@@ -904,8 +905,6 @@
    }
   ]
  },
- "errs": [
-  "gdelt: ReadTimeout: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=25)"
- ],
- "updatedAt": "2027-01-01T16:07:10Z"
+ "errs": [],
+ "updatedAt": "2027-01-01T16:24:19Z"
 }
