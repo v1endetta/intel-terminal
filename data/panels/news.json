@@ -634,10 +634,10 @@
      "kw": "紀念幣 OR 錢幣 拍賣"
     },
     {
-     "source": "TVBS新聞",
-     "title": "HTC「VIVEE麻吉快閃店」插旗誠品南西 隱藏款「黑嚕嚕貓」超萌",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBOYmp3YWJoMlUwem10WE94MEpYTmptSHR2dzFGdW0xaDljM3NUaVBreUxfcW5TdlFwWVRvUV83RU1QQkVVOGZ3b1d4N1Fxdw?oc=5",
-     "at": "2027-01-01T07:07:00Z",
+     "source": "迷誠品",
+     "title": "天天悠遊付 指定日最高享１５%回饋",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GMnM1bTNEZm5IeWRsaDBSUkduRnBzaHRwdHA2SEFjUFBRdTVVTW9leHlIVklRRUhYQTRXc1Rta3duX09oVFlNZExneFNORm1WeXVCanh1NVBJQmc?oc=5",
+     "at": "2027-01-01T16:29:06Z",
      "kw": "獨立書店 OR 誠品"
     },
     {
@@ -652,10 +652,10 @@
     3,
     14,
     11,
-    18,
+    20,
     31,
-    37,
-    1
+    48,
+    2
    ],
    "days7": [
     "2026-12-27",
@@ -767,7 +767,7 @@
    },
    {
     "term": "Claude",
-    "n": 5,
+    "n": 4,
     "src": 3,
     "sources": [
      "3D Printing",
@@ -859,21 +859,6 @@
     "hot": true
    },
    {
-    "term": "攻擊",
-    "n": 3,
-    "src": 3,
-    "sources": [
-     "Yahoo股市",
-     "iThome",
-     "中央社"
-    ],
-    "sample": {
-     "title": "法國2026年底網攻驟增　專家：AI降低攻擊難度與成本",
-     "url": "https://www.cna.com.tw/news/ait/202701010212.aspx"
-    },
-    "hot": true
-   },
-   {
     "term": "資安",
     "n": 3,
     "src": 3,
@@ -901,9 +886,26 @@
      "url": "https://community.openai.com/t/please-keep-the-original-standard-voices-in-chatgpt/1452535"
     },
     "hot": false
+   },
+   {
+    "term": "純元旦參",
+    "n": 3,
+    "src": 2,
+    "sources": [
+     "Yahoo股市",
+     "udn",
+     "元丰傳媒"
+    ],
+    "sample": {
+     "title": "台中百年媽祖廟社口萬興宮重修落成！何欣純元旦參拜祈福",
+     "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxQcGZLOXY1OTA5V0RweTN2cWp2QXFxR0xzaWxzNGd0Q093eGR4TGVsMi0tUlNSQVVvcnR5ZXo1V1hBTHdKbkFYVGY4WFpfbzVIOTEtZHRnYThDWS1Vb0UyOF9qQlBXRy0wQXh5akpiNWN5SHBRRkpJWnJDUmUtZGJSUUtIUU1tMmozUEpkUUI5cHpYUUF5dWJ4Q1hWNnBEaUI1dmpSa0poTVNSSXcwOVF0QkpqSEZreHVrNUJFZk5hWlh0TU9yeFZVVmNXZl83NmxGRW96SVA5LUk2dDJNbTc5NWxIQmVMUWJCUHpMcTh1TmJEX1l6cmtFX3dmd2l0N0pFZGFEYTBNenB5Sm5ZQzdEU3pYTWh4b3k1NzhQNXVmc3Y1UUFSbnptX0t0NkxLVktERk5hQ25JZlBRaTlDSXVNenlUWTBhQ2g2NnhWX2hyWDJLWlI4RjZqWDhBVTAxX3IxMEphcjkyY1ZWVmxIVUxZZHFlbFoxOEw1R3lyQWRpVlM3enBwUzdoNA?oc=5"
+    },
+    "hot": false
    }
   ]
  },
- "errs": [],
- "updatedAt": "2027-01-01T17:17:25Z"
+ "errs": [
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
+ ],
+ "updatedAt": "2027-01-01T17:36:39Z"
 }
