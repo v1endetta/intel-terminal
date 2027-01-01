@@ -1,6 +1,20 @@
 {
  "alerts": [
   {
+   "id": "WRA_ReservoirWarn_20270101121840_0001",
+   "cat": "水庫放流",
+   "lvl": 2,
+   "area": [
+    "新竹市",
+    "新竹縣"
+   ],
+   "text": "水利署訊寶山第二水庫:(放水至石井溪):自由溢流,影響範圍:新竹縣，寶山鄉、峨眉鄉；新竹市，東區、北區、香山區",
+   "src": "水利署",
+   "at": "2027-01-01T04:18:40Z",
+   "exp": "2027-01-01T15:19:00+08:00",
+   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/WRA/2027/ReservoirDis/WRA_ReservoirWarn_20270101121840_0001.cap"
+  },
+  {
    "id": "THB-Bobe_635_24232_43626_20270101105820",
    "cat": "道路封閉",
    "lvl": 2,
@@ -66,20 +80,6 @@
    "at": "2027-01-01T02:42:30Z",
    "exp": "2027-01-02T11:01:00+08:00",
    "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/THB/2027/roadClose/THB-Bobe_637_24231_43625_20270101104230.cap"
-  },
-  {
-   "id": "WRA_ReservoirWarn_20270101100840_0000",
-   "cat": "水庫放流",
-   "lvl": 2,
-   "area": [
-    "新竹市",
-    "新竹縣"
-   ],
-   "text": "水利署訊寶山第二水庫:(放水至石井溪):自由溢流,影響範圍:新竹縣，寶山鄉、峨眉鄉；新竹市，東區、北區、香山區",
-   "src": "水利署",
-   "at": "2027-01-01T02:08:40Z",
-   "exp": "2027-01-01T13:09:00+08:00",
-   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/WRA/2027/ReservoirDis/WRA_ReservoirWarn_20270101100840_0000.cap"
   },
   {
    "id": "CWA-Weather_cold-surge_202701010637001",
@@ -231,8 +231,8 @@
  "stopwork": {
   "items": [],
   "none": true,
-  "updated": "2027/01/01 12:16:15"
+  "updated": "2027/01/01 12:37:16"
  },
  "errs": [],
- "updatedAt": "2027-01-01T04:19:17Z"
+ "updatedAt": "2027-01-01T04:33:12Z"
 }
