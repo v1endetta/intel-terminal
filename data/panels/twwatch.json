@@ -1,6 +1,6 @@
 {
- "level": "yellow",
- "n_abn": 1,
+ "level": "green",
+ "n_abn": 0,
  "n_sig": 6,
  "n_major": 0,
  "signals": [
@@ -48,13 +48,17 @@
   {
    "id": "ccg",
    "name": "中國海警點名台灣",
-   "value": 1,
+   "value": 0,
    "base": 0,
-   "abn": true,
+   "abn": false,
    "note": "48 小時內新公告 · 清單裡共 2 則提到台灣（金門常態巡查不算）",
    "items": [
     {
      "d": "12-30",
+     "t": "中国海警位中国台湾岛以东海域依法开展常态化执法巡查"
+    },
+    {
+     "d": "11-30",
      "t": "中国海警位中国台湾岛以东海域依法开展常态化执法巡查"
     }
    ],
@@ -87,8 +91,8 @@
      "t": "Will China blockade Taiwan by June 30, 2027?"
     },
     {
-     "d": "5.7%",
-     "t": "Will China invade Taiwan by June 30, 2027?（-2.8）"
+     "d": "6.2%",
+     "t": "Will China invade Taiwan by June 30, 2027?（-1.2）"
     }
    ],
    "src": "Polymarket"
@@ -145,9 +149,9 @@
   0,
   1,
   1,
-  1
+  0
  ],
  "rule": "日常訊號同時 3 項異常，或任一國調高對台旅遊警示，才發警報。門檻 2026/12/27 定案，不事後調整。",
  "src": "國防部、日本統合幕僚監部、中國海警局、日本海上保安廳、Polymarket、IODA；美、英、日、加外交部門",
- "updatedAt": "2027-01-01T08:01:59Z"
+ "updatedAt": "2027-01-01T09:08:59Z"
 }
