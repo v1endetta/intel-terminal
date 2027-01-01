@@ -78,7 +78,7 @@
    "source": "BBC",
    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
    "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-31T23:26:28Z"
+   "at": "2026-12-31T23:49:15Z"
   },
   {
    "source": "Guardian",
@@ -393,11 +393,11 @@
    "daily7": [
     6,
     0,
-    8,
-    19,
+    9,
+    21,
     35,
-    56,
-    12
+    59,
+    17
    ],
    "days7": [
     "2026-12-26",
@@ -445,7 +445,7 @@
     5,
     5,
     27,
-    37,
+    36,
     41,
     26,
     1
@@ -536,10 +536,10 @@
      "kw": "資安 新創 OR 資安 募資 OR 資安 併購"
     },
     {
-     "source": "Yahoo Financ",
-     "title": "Datadog stock hit after a reported breach, as hackers come for the cybersecurity watchdogs",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRklSTWNzdmhwWnRkUU9NMWxJb3hENF9mWmFob2VyVGhycVdHQXhPUmlKYk1jTWQ0TDRRU3NRYzA3bkgxZ0lDTXprYzJLTzl2bDZkdlMyUzRfMk9TdXY1SmdKdWdHd1J1c1ZBYWRZQjNWOC05WFQxcDY0TXIxQlJHbXByNzduN1pwRlplakdmd3VqdGxyOUVKUjFYVGdIQkIzaG9pOWxvOTBXdWRGOXlMRTVwR2Vnc3liOVJkVmhOLUNaOGZydEU2dkNYTkJTZ05fcFhFX3NUd0NuMzNBR0U0?oc=5",
-     "at": "2026-12-31T19:09:36Z",
+     "source": "FOX19 | Cinc",
+     "title": "TriHealth hit with cybersecurity breach, patient care and operations unaffected",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRkNLSmRYeU9FNl8tM2FjUXBfT2wzX09yRVBMM3pFdEp3NEMtWFBlZkExeHRUa3FaTHV0ei1uV1ZwRUVYN0pDNWV5VGdMRVh0aTBXYnlCSktkM3ZoUGVUZXRUNk5SZ092WkRncnlQbWZaSFJNb2d1WTBVeURIMW5IQTJiS0xldk1DVFJ1X0ZiRFNreW5XelFnLWF4bXkzRUQybUt1bThXYWxwcTZ0?oc=5",
+     "at": "2026-12-31T23:51:00Z",
      "kw": "en:cybersecurity breach OR ransomware OR \"zero-day\""
     }
    ],
@@ -549,8 +549,8 @@
     9,
     13,
     27,
-    87,
-    75
+    83,
+    80
    ],
    "days7": [
     "2026-12-26",
@@ -667,7 +667,7 @@
  ],
  "signals": {
   "gdelt": {
-   "vol": 2.492,
+   "vol": 2.51,
    "vol_ratio": 1.12,
    "tone": 0.7,
    "tone_at": "2026-12-31T22:43:12Z",
@@ -685,9 +685,9 @@
     2.399,
     2.221,
     2.255,
-    2.492
+    2.51
    ],
-   "at": "2026-12-31T23:00:16Z"
+   "at": "2026-12-31T23:58:37Z"
   },
   "wiki": {
    "zh": [
@@ -869,20 +869,6 @@
     "hot": false
    },
    {
-    "term": "Data Breach",
-    "n": 2,
-    "src": 2,
-    "sources": [
-     "Inc.com",
-     "The HIPAA Jo"
-    ],
-    "sample": {
-     "title": "Baylor Scott & White Health Data Breach May Affect Almost 8.",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xM1dsVF8yMGtYamh6T2JfZEtmdHRlOVdqTkdvaFVzZ2FJa2F0NTRJZVA2a292RVdQUHMyTHJGZkJmam9oMlFrUlFGelBJM1pLTEcyS3RaU1Baa0xuc2JxMHFfUFl2SEU3M3RINjQxUmppRDJXN2c?oc=5"
-    },
-    "hot": false
-   },
-   {
     "term": "ChatGPT",
     "n": 2,
     "src": 2,
@@ -895,11 +881,23 @@
      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9NWUxZUnE4YU5LYXduWjVpUkxmS2lZVUljVi1kOTZuMjJYYW9QY2hFYk4wSU12SDQwU3lHT3ZZd2lVeXBmRXFQcTVHaWh1VnoyeVl5OXJkNA?oc=5"
     },
     "hot": false
+   },
+   {
+    "term": "Datadog",
+    "n": 2,
+    "src": 2,
+    "sources": [
+     "Yahoo Financ",
+     "鉅亨網"
+    ],
+    "sample": {
+     "title": "資安業者也成駭客攻擊目標！Datadog傳遭入侵股價下挫",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDWHMxNVdOSDliUC1ha2tHWVhpcjNCVG9NXy1CemdmNTM1aWp5bHhmQjE5ak0ySEFocERkSHdwbEtZemJUWmU3ZXBPbkowTm8?oc=5"
+    },
+    "hot": false
    }
   ]
  },
- "errs": [
-  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
- ],
- "updatedAt": "2026-12-31T23:38:53Z"
+ "errs": [],
+ "updatedAt": "2026-12-31T23:58:37Z"
 }
