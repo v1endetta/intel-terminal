@@ -2,6 +2,12 @@
  "tw": [
   {
    "source": "中央社",
+   "title": "美股2026漲幅不如歐股　AI熱潮與地緣風險成市場焦點",
+   "url": "https://www.cna.com.tw/news/afe/202701010024.aspx",
+   "at": "2027-01-01T00:13:05Z"
+  },
+  {
+   "source": "中央社",
    "title": "總統府元旦升旗典禮　賴總統與韓國瑜握手致意",
    "url": "https://www.cna.com.tw/news/aipl/202701010020.aspx",
    "at": "2026-12-31T23:23:56Z"
@@ -41,12 +47,6 @@
    "title": "投入台南立委補選跨年夜起跑　王義川：努力守住席次",
    "url": "https://www.cna.com.tw/news/aipl/202701010004.aspx",
    "at": "2026-12-31T16:25:13Z"
-  },
-  {
-   "source": "中央社",
-   "title": "台北101跨年煙火迎2027　五大章節點亮夜空",
-   "url": "https://www.cna.com.tw/news/ahel/202701010002.aspx",
-   "at": "2026-12-31T16:09:08Z"
   },
   {
    "source": "公視",
@@ -394,10 +394,10 @@
     6,
     0,
     9,
-    21,
+    19,
     35,
-    59,
-    17
+    56,
+    18
    ],
    "days7": [
     "2026-12-26",
@@ -550,7 +550,7 @@
     14,
     27,
     84,
-    80
+    82
    ],
    "days7": [
     "2026-12-26",
@@ -597,11 +597,11 @@
    "daily7": [
     6,
     3,
-    11,
+    10,
     8,
     9,
-    10,
-    0
+    9,
+    1
    ],
    "days7": [
     "2026-12-26",
@@ -823,6 +823,34 @@
     "hot": false
    },
    {
+    "term": "美股",
+    "n": 3,
+    "src": 2,
+    "sources": [
+     "中央社",
+     "自由財經"
+    ],
+    "sample": {
+     "title": "美股2026漲幅不如歐股　AI熱潮與地緣風險成市場焦點",
+     "url": "https://www.cna.com.tw/news/afe/202701010024.aspx"
+    },
+    "hot": false
+   },
+   {
+    "term": "Baylor Scott",
+    "n": 2,
+    "src": 2,
+    "sources": [
+     "FOX 4 News D",
+     "The HIPAA Jo"
+    ],
+    "sample": {
+     "title": "Baylor Scott & White Health Data Breach May Affect Almost 8.",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xM1dsVF8yMGtYamh6T2JfZEtmdHRlOVdqTkdvaFVzZ2FJa2F0NTRJZVA2a292RVdQUHMyTHJGZkJmam9oMlFrUlFGelBJM1pLTEcyS3RaU1Baa0xuc2JxMHFfUFl2SEU3M3RINjQxUmppRDJXN2c?oc=5"
+    },
+    "hot": false
+   },
+   {
     "term": "ChatGPT",
     "n": 2,
     "src": 2,
@@ -863,39 +891,11 @@
      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9NWUxZUnE4YU5LYXduWjVpUkxmS2lZVUljVi1kOTZuMjJYYW9QY2hFYk4wSU12SDQwU3lHT3ZZd2lVeXBmRXFQcTVHaWh1VnoyeVl5OXJkNA?oc=5"
     },
     "hot": false
-   },
-   {
-    "term": "Google",
-    "n": 2,
-    "src": 2,
-    "sources": [
-     "Google AI 論壇",
-     "HN"
-    ],
-    "sample": {
-     "title": "Bug / Privacy Design Issue: Google AI Studio still opens, pr",
-     "url": "https://discuss.ai.google.dev/t/bug-privacy-design-issue-google-ai-studio-still-opens-processes-tools-55-day-abuse-monitoring-and-overwrites-drive-prompt-files-while-trashed-true/220147"
-    },
-    "hot": false
-   },
-   {
-    "term": "Gemini",
-    "n": 2,
-    "src": 2,
-    "sources": [
-     "Gemini changelog",
-     "Google AI 論壇"
-    ],
-    "sample": {
-     "title": "Low thinking budget in Gemini 4 models from AGY via Ultra pl",
-     "url": "https://discuss.ai.google.dev/t/low-thinking-budget-in-gemini-4-models-from-agy-via-ultra-plan/220135"
-    },
-    "hot": false
    }
   ]
  },
  "errs": [
   "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
  ],
- "updatedAt": "2027-01-01T00:38:58Z"
+ "updatedAt": "2027-01-01T01:02:54Z"
 }
