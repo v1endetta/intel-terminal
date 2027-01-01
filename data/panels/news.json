@@ -76,6 +76,12 @@
  "intl": [
   {
    "source": "BBC",
+   "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+   "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+   "at": "2027-01-01T17:37:50Z"
+  },
+  {
+   "source": "BBC",
    "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
    "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
    "at": "2027-01-01T16:22:45Z"
@@ -141,12 +147,6 @@
    "url": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles",
    "at": "2027-01-01T13:24:26Z",
    "sec": "World news"
-  },
-  {
-   "source": "BBC",
-   "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-   "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-   "at": "2027-01-01T13:10:09Z"
   },
   {
    "source": "Guardian",
@@ -297,7 +297,7 @@
     26,
     12,
     14,
-    17,
+    16,
     0
    ],
    "days7": [
@@ -448,8 +448,8 @@
     4,
     21,
     35,
-    33,
-    19,
+    34,
+    18,
     31,
     0
    ],
@@ -500,7 +500,7 @@
     2,
     4,
     8,
-    10,
+    11,
     6,
     0
    ],
@@ -670,10 +670,10 @@
  ],
  "signals": {
   "gdelt": {
-   "vol": 2.331,
-   "vol_ratio": 1.04,
-   "tone": 0.71,
-   "tone_at": "2027-01-01T16:24:19Z",
+   "vol": 2.311,
+   "vol_ratio": 1.03,
+   "tone": 0.58,
+   "tone_at": "2027-01-01T17:54:11Z",
    "spark": [
     2.192,
     2.192,
@@ -688,9 +688,9 @@
     2.221,
     2.255,
     2.311,
-    2.331
+    2.311
    ],
-   "at": "2027-01-01T17:17:25Z"
+   "at": "2027-01-01T17:54:11Z"
   },
   "wiki": {
    "zh": [
@@ -888,7 +888,7 @@
     "hot": false
    },
    {
-    "term": "純元旦參",
+    "term": "社口萬興",
     "n": 3,
     "src": 2,
     "sources": [
@@ -904,8 +904,6 @@
    }
   ]
  },
- "errs": [
-  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
- ],
- "updatedAt": "2027-01-01T17:36:39Z"
+ "errs": [],
+ "updatedAt": "2027-01-01T17:54:11Z"
 }
