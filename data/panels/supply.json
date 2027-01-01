@@ -335,7 +335,8 @@
    56.9,
    55.4,
    55.3
-  ]
+  ],
+  "stale": true
  },
  "retail": [
   {
@@ -499,6 +500,8 @@
    ]
   }
  ],
- "errs": [],
- "updatedAt": "2027-01-01T06:56:26Z"
+ "errs": [
+  "NMI: RuntimeError: ndc NMI parse (len=687, axis=False, pct=0)"
+ ],
+ "updatedAt": "2027-01-01T13:10:34Z"
 }
