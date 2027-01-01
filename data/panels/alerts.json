@@ -1,6 +1,28 @@
 {
  "alerts": [
   {
+   "id": "CWA-Weather_strong-wind_202701012233001",
+   "cat": "強風",
+   "lvl": 2,
+   "area": [
+    "桃園市",
+    "苗栗縣",
+    "臺中市",
+    "彰化縣",
+    "雲林縣",
+    "嘉義縣",
+    "臺南市",
+    "屏東縣",
+    "臺東縣",
+    "澎湖縣"
+   ],
+   "text": "東北風明顯偏強，1日晚上至2日晚上桃園市、苗栗縣、臺中市、彰化縣、雲林縣、嘉義縣、臺南市、屏東縣、臺東縣(含蘭嶼、綠島)、澎湖縣局部地區有平均風6級以上或陣風8級以上發生的機率(黃色燈號)，請注意。",
+   "src": "中央氣象署",
+   "at": "2027-01-01T14:33:33Z",
+   "exp": "2027-01-02T23:00:00+08:00",
+   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2027/Weather_warnings_WIND/fifows_strong-wind_202701012233.cap"
+  },
+  {
    "id": "WRA_ReservoirWarn_20270101221840_0000",
    "cat": "水庫放流",
    "lvl": 2,
@@ -267,12 +289,12 @@
    "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_WIND/fifows_strong-wind_202612311634.cap"
   }
  ],
- "n_total": 13,
+ "n_total": 14,
  "stopwork": {
   "items": [],
   "none": true,
-  "updated": "2027/01/01 22:19:16"
+  "updated": "2027/01/01 22:31:16"
  },
  "errs": [],
- "updatedAt": "2027-01-01T14:21:21Z"
+ "updatedAt": "2027-01-01T14:35:18Z"
 }
