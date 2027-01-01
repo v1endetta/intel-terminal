@@ -1,10 +1,42 @@
 {
  "label": "排行（做）× 討論（說）",
- "line": "跨年假期與新車銷售話題熱度高，民眾聚焦電影票房強片、音樂新作與實用生活風格資訊。",
+ "line": "這幾天台灣消費者聚焦於強檔電影票房、跨年活動討論、AI與社群App熱度，以及音樂作品與生活風格話題。",
  "topics": [
   {
+   "name": "復仇者聯盟：末日崛起",
+   "q": "復仇者聯盟 末日崛起",
+   "cat": "影視",
+   "do": [
+    {
+     "src": "電影票房",
+     "name": "復仇者聯盟：末日崛起",
+     "how": "本週票房第 1（29800 萬）"
+    },
+    {
+     "src": "Google 熱搜",
+     "name": "復仇者聯盟末日崛起",
+     "how": "搜尋 200+"
+    }
+   ],
+   "talk": [],
+   "y": 1.0,
+   "news7": 42,
+   "news_p7": 58,
+   "news_capped": true,
+   "social": {
+    "Threads": 264,
+    "Dcard": 3
+   },
+   "mentions": {},
+   "x": 1.0,
+   "talk_trend": "flat",
+   "days": 6,
+   "first": "2026-12-16",
+   "quad": "hit"
+  },
+  {
    "name": "張惠妹",
-   "q": "張惠妹 阿密特",
+   "q": "張惠妹 談日夜",
    "cat": "音樂",
    "do": [
     {
@@ -35,52 +67,18 @@
    ],
    "talk": [],
    "y": 1.0,
-   "news7": 98,
-   "news_p7": 2,
-   "news_capped": true,
+   "news7": 12,
+   "news_p7": 0,
+   "news_capped": false,
    "social": {
-    "Threads": 11.2,
+    "Threads": 192,
     "Dcard": 3
    },
    "mentions": {},
-   "x": 1.0,
+   "x": 0.96,
    "talk_trend": "up",
-   "days": 3,
+   "days": 4,
    "first": "2026-12-15",
-   "quad": "hit"
-  },
-  {
-   "name": "復仇者聯盟：末日崛起",
-   "q": "復仇者聯盟 末日崛起",
-   "cat": "影視",
-   "do": [
-    {
-     "src": "電影票房",
-     "name": "復仇者聯盟：末日崛起",
-     "how": "本週票房第 1（29800 萬）"
-    }
-   ],
-   "talk": [
-    {
-     "src": "PTT",
-     "title": "[新聞] 《復仇者5》催票房又出新招 本週五起 4DX"
-    }
-   ],
-   "y": 0.95,
-   "news7": 41,
-   "news_p7": 59,
-   "news_capped": true,
-   "social": {
-    "Threads": 192,
-    "Dcard": 7
-   },
-   "mentions": {
-    "PTT": 1
-   },
-   "x": 1.0,
-   "talk_trend": "flat",
-   "days": 5,
-   "first": "2026-12-16",
    "quad": "hit"
   },
   {
@@ -100,19 +98,19 @@
    "news_p7": 68,
    "news_capped": true,
    "social": {
-    "Threads": 44.7,
-    "Dcard": 1
+    "Threads": 96,
+    "Dcard": 0
    },
    "mentions": {},
    "x": 1.0,
    "talk_trend": "down",
-   "days": 4,
+   "days": 5,
    "first": "2026-12-29",
    "quad": "hit"
   },
   {
    "name": "台北跨年",
-   "q": "台北跨年 煙火 卡司",
+   "q": "台北跨年 煙火",
    "cat": "活動",
    "do": [
     {
@@ -123,29 +121,20 @@
    ],
    "talk": [
     {
-     "src": "Mobile01",
-     "title": "清大生騎車赴台東跨年 與計程車對撞亡"
-    },
-    {
      "src": "新聞焦點",
-     "title": "台東跨年2027卡司有誰？「花蓮、台東、外島」跨年地點、節目表：圭賢、溫流都來了"
-    },
-    {
-     "src": "時尚媒體",
-     "title": "2027台東跨年演唱會卡司有誰？圭賢＆蔡健雅登台熱唱，長達600秒跨年煙火，線上直播資訊一次看！"
+     "title": "桃捷跨年運量22.7萬人次較去年成長近3成創新高| 地方"
     }
    ],
    "y": 0.8,
-   "news7": 98,
-   "news_p7": 2,
+   "news7": 99,
+   "news_p7": 1,
    "news_capped": true,
    "social": {
-    "Threads": 72
+    "Threads": 96,
+    "Dcard": 6
    },
    "mentions": {
-    "Mobile01": 1,
-    "新聞焦點": 1,
-    "時尚媒體": 1
+    "新聞焦點": 1
    },
    "x": 1.0,
    "talk_trend": "up",
@@ -170,40 +159,44 @@
    "news_p7": 60,
    "news_capped": true,
    "social": {
-    "Threads": 264,
+    "Threads": 168,
     "Dcard": 30
    },
    "mentions": {},
    "x": 1.0,
    "talk_trend": "down",
    "days": 7,
-   "first": "2026-12-03",
+   "first": "2026-12-04",
    "quad": "hit"
   },
   {
-   "name": "飢餓遊戲：黎明收割",
-   "q": "飢餓遊戲 黎明收割",
-   "cat": "影視",
+   "name": "UNIQLO",
+   "q": "UNIQLO 繭型褲",
+   "cat": "品牌商品",
    "do": [
     {
-     "src": "電影票房",
-     "name": "飢餓遊戲：黎明收割",
-     "how": "本週票房第 4（492 萬）"
+     "src": "App 下載",
+     "name": "UNIQLO TW",
+     "how": "爬升 24 名到第 38"
     }
    ],
-   "talk": [],
-   "y": 0.71,
-   "news7": 32,
-   "news_p7": 18,
+   "talk": [
+    {
+     "src": "時尚媒體",
+     "title": "2027UNIQLO買什麼？年度銷售冠軍竟是590元短袖T恤！顯瘦繭型褲、Threads爆款外套，10大人氣單品推薦"
+    }
+   ],
+   "y": 0.69,
+   "news7": 17,
+   "news_p7": 1,
    "news_capped": false,
-   "social": {
-    "Threads": 0
+   "mentions": {
+    "時尚媒體": 1
    },
-   "mentions": {},
-   "x": 0.76,
+   "x": 0.73,
    "talk_trend": "up",
-   "days": 6,
-   "first": "2026-12-03",
+   "days": 5,
+   "first": "2026-12-04",
    "quad": "hit"
   },
   {
@@ -217,64 +210,60 @@
      "how": "第 1 名"
     }
    ],
-   "talk": [
-    {
-     "src": "Mobile01",
-     "title": "【2027元旦最新】Muse 兌換邀請代碼 共享集氣，雙方各自獲得 10 億代幣～"
-    }
-   ],
+   "talk": [],
    "y": 0.75,
-   "news7": 10,
+   "news7": 11,
    "news_p7": 12,
    "news_capped": false,
    "social": {
-    "Threads": 0,
-    "Dcard": 0
+    "Threads": 0
    },
-   "mentions": {
-    "Mobile01": 1
-   },
-   "x": 0.62,
+   "mentions": {},
+   "x": 0.54,
    "talk_trend": "flat",
    "days": 7,
    "first": "2026-12-11",
    "quad": "hit"
   },
   {
-   "name": "哥吉拉-0.0",
-   "q": "哥吉拉 0.0",
-   "cat": "影視",
+   "name": "黃博多",
+   "q": "黃博多",
+   "cat": "人物",
    "do": [
     {
-     "src": "電影票房",
-     "name": "哥吉拉-0.0",
-     "how": "本週票房第 5（201 萬）"
+     "src": "Google 熱搜",
+     "name": "黃博多",
+     "how": "搜尋 500+"
     }
    ],
-   "talk": [],
-   "y": 0.63,
+   "talk": [
+    {
+     "src": "新聞焦點",
+     "title": "棒球》有望重返中職？ 前中信兄弟洋投黃博多傳與台灣球團簽約"
+    }
+   ],
+   "y": 0.6,
    "news7": 8,
-   "news_p7": 9,
+   "news_p7": 2,
    "news_capped": false,
-   "social": {
-    "Threads": 26
+   "mentions": {
+    "新聞焦點": 1
    },
-   "mentions": {},
-   "x": 0.69,
-   "talk_trend": "flat",
-   "days": 6,
-   "first": "2026-12-04",
+   "x": 0.58,
+   "talk_trend": "up",
+   "days": 1,
+   "first": "2027-01-02",
    "quad": "hit"
   },
   {
    "name": "極行",
-   "q": "極行 App",
+   "q": "極行 app",
    "cat": "App",
    "do": [
     {
      "src": "App 下載",
      "name": "極行",
-     "how": "新進榜第 12 名"
+     "how": "新進榜第 21 名"
     }
    ],
    "talk": [],
@@ -282,16 +271,64 @@
    "news7": 0,
    "news_p7": 0,
    "news_capped": false,
+   "social": {
+    "Threads": 0
+   },
    "mentions": {},
    "x": 0.0,
    "talk_trend": "flat",
-   "days": 1,
+   "days": 2,
    "first": "2027-01-01",
    "quad": "new"
   },
   {
+   "name": "徐佳瑩",
+   "q": "徐佳瑩 甲乙丙丁",
+   "cat": "音樂",
+   "do": [
+    {
+     "src": "Spotify",
+     "name": "Jess Lee - 甲乙丙丁 - 你我怎么两清",
+     "how": "第 2 名"
+    },
+    {
+     "src": "KKBOX",
+     "name": "李佳薇 (Jess Lee) - 甲乙丙丁Strangers - 你我怎麼兩清",
+     "how": "第 1 名"
+    }
+   ],
+   "talk": [],
+   "y": 0.87,
+   "news7": 0,
+   "news_p7": 0,
+   "news_capped": false,
+   "mentions": {},
+   "x": 0.0,
+   "talk_trend": "flat",
+   "days": 2,
+   "first": "2026-12-08",
+   "quad": "new"
+  },
+  {
+   "name": "田馥甄",
+   "q": "田馥甄",
+   "cat": "音樂",
+   "do": [],
+   "talk": [],
+   "y": 0.0,
+   "news7": 21,
+   "news_p7": 78,
+   "news_capped": true,
+   "mentions": {},
+   "x": 0.67,
+   "talk_trend": "down",
+   "days": 2,
+   "first": "2026-12-21",
+   "quad": "hype"
+  },
+  {
    "name": "特斯拉",
-   "q": "特斯拉 Model Y",
+   "q": "特斯拉 model y",
    "cat": "品牌商品",
    "do": [],
    "talk": [
@@ -301,7 +338,7 @@
     },
     {
      "src": "Mobile01",
-     "title": "Tesla 公布 Optimus Gen 3 人形機器人最新展示：不僅 1 對 1 足球對抗超靈活 也能更精確的撿拾／分類物體"
+     "title": "沒充電，停著沒開電動車它就自燃"
     },
     {
      "src": "Mobile01",
@@ -310,10 +347,10 @@
    ],
    "y": 0.0,
    "news7": 50,
-   "news_p7": 32,
+   "news_p7": 33,
    "news_capped": false,
    "social": {
-    "Threads": 238.7
+    "Threads": 216
    },
    "mentions": {
     "PTT": 1,
@@ -321,73 +358,192 @@
    },
    "x": 1.0,
    "talk_trend": "up",
-   "days": 2,
+   "days": 3,
    "first": "2026-12-31",
    "quad": "talk"
   },
   {
-   "name": "微步行",
-   "q": "微步行 燃燒熱量",
-   "cat": "生活習慣",
+   "name": "黃仁勳",
+   "q": "黃仁勳",
+   "cat": "人物",
    "do": [],
    "talk": [
     {
-     "src": "時尚媒體",
-     "title": "久坐族救星！研究證實「微步行」燃燒熱量比久走更多，10秒就能更健康"
+     "src": "新聞焦點",
+     "title": "川普跨年盛會！金寶董座許介立現身海湖莊園 貝森特、馬斯克也在場"
     }
    ],
    "y": 0.0,
-   "news7": 8,
-   "news_p7": 1,
-   "news_capped": false,
+   "news7": 80,
+   "news_p7": 20,
+   "news_capped": true,
    "mentions": {
-    "時尚媒體": 1
+    "新聞焦點": 1
    },
-   "x": 0.58,
+   "x": 1.0,
    "talk_trend": "up",
-   "days": 1,
-   "first": "2027-01-01",
+   "days": 3,
+   "first": "2026-12-05",
    "quad": "talk"
   },
   {
-   "name": "UNIQLO",
-   "q": "UNIQLO 熱賣單品",
+   "name": "新光三越",
+   "q": "新光三越",
    "cat": "品牌商品",
    "do": [],
-   "talk": [
+   "talk": [],
+   "y": 0.0,
+   "news7": 67,
+   "news_p7": 33,
+   "news_capped": true,
+   "mentions": {},
+   "x": 0.92,
+   "talk_trend": "up",
+   "days": 2,
+   "first": "2026-12-25",
+   "quad": "talk"
+  },
+  {
+   "name": "黃立行",
+   "q": "黃立行",
+   "cat": "人物",
+   "do": [],
+   "talk": [],
+   "y": 0.0,
+   "news7": 39,
+   "news_p7": 0,
+   "news_capped": false,
+   "mentions": {},
+   "x": 0.8,
+   "talk_trend": "up",
+   "days": 2,
+   "first": "2026-12-29",
+   "quad": "talk"
+  },
+  {
+   "name": "星巴克買一送一",
+   "q": "星巴克買一送一",
+   "cat": "飲食",
+   "do": [],
+   "talk": [],
+   "y": 0.0,
+   "news7": 37,
+   "news_p7": 30,
+   "news_capped": false,
+   "mentions": {},
+   "x": 0.79,
+   "talk_trend": "flat",
+   "days": 3,
+   "first": "2026-12-18",
+   "quad": "talk"
+  },
+  {
+   "name": "蔡依林",
+   "q": "蔡依林",
+   "cat": "人物",
+   "do": [],
+   "talk": [],
+   "y": 0.0,
+   "news7": 24,
+   "news_p7": 24,
+   "news_capped": false,
+   "mentions": {},
+   "x": 0.7,
+   "talk_trend": "flat",
+   "days": 2,
+   "first": "2026-12-14",
+   "quad": "talk"
+  },
+  {
+   "name": "GU Taiwan",
+   "q": "GU Taiwan",
+   "cat": "品牌商品",
+   "do": [
     {
-     "src": "時尚媒體",
-     "title": "2027UNIQLO買什麼？年度銷售冠軍竟是590元短袖T恤！顯瘦繭型褲、Threads爆款外套，10大人氣單品推薦"
+     "src": "App 下載",
+     "name": "GU Taiwan",
+     "how": "在榜上第 25 名（沒有在爬）"
     }
    ],
-   "y": 0.0,
-   "news7": 4,
+   "talk": [],
+   "y": 0.5,
+   "static": true,
+   "news7": 5,
    "news_p7": 1,
    "news_capped": false,
-   "mentions": {
-    "時尚媒體": 1
-   },
-   "x": 0.45,
+   "mentions": {},
+   "x": 0.39,
    "talk_trend": "up",
-   "days": 5,
-   "first": "2026-12-04",
+   "days": 6,
+   "first": "2026-12-21",
+   "quad": "low"
+  },
+  {
+   "name": "超慢跑",
+   "q": "超慢跑",
+   "cat": "生活習慣",
+   "do": [],
+   "talk": [],
+   "y": 0.0,
+   "news7": 6,
+   "news_p7": 9,
+   "news_capped": false,
+   "mentions": {},
+   "x": 0.42,
+   "talk_trend": "down",
+   "days": 3,
+   "first": "2026-12-13",
    "quad": "low"
   },
   {
    "name": "電子閱讀器",
-   "q": "電子閱讀器 推薦",
+   "q": "電子閱讀器",
    "cat": "品牌商品",
    "do": [],
    "talk": [],
    "y": 0.0,
    "news7": 5,
-   "news_p7": 5,
+   "news_p7": 6,
    "news_capped": false,
    "mentions": {},
    "x": 0.39,
    "talk_trend": "flat",
-   "days": 3,
+   "days": 4,
    "first": "2026-12-23",
+   "quad": "low"
+  },
+  {
+   "name": "微步行",
+   "q": "微步行",
+   "cat": "生活習慣",
+   "do": [],
+   "talk": [],
+   "y": 0.0,
+   "news7": 5,
+   "news_p7": 4,
+   "news_capped": false,
+   "mentions": {},
+   "x": 0.39,
+   "talk_trend": "flat",
+   "days": 2,
+   "first": "2027-01-01",
+   "quad": "low"
+  },
+  {
+   "name": "法式美甲",
+   "q": "法式美甲",
+   "cat": "生活習慣",
+   "do": [],
+   "talk": [],
+   "y": 0.0,
+   "news7": 4,
+   "news_p7": 6,
+   "news_capped": false,
+   "mentions": {},
+   "x": 0.35,
+   "talk_trend": "down",
+   "days": 3,
+   "first": "2026-12-13",
    "quad": "low"
   },
   {
@@ -413,15 +569,32 @@
    "days": 6,
    "first": "2026-12-14",
    "quad": "low"
+  },
+  {
+   "name": "微分碎蓋",
+   "q": "微分碎蓋",
+   "cat": "生活習慣",
+   "do": [],
+   "talk": [],
+   "y": 0.0,
+   "news7": 0,
+   "news_p7": 1,
+   "news_capped": false,
+   "mentions": {},
+   "x": 0.0,
+   "talk_trend": "flat",
+   "days": 2,
+   "first": "2026-12-23",
+   "quad": "low"
   }
  ],
  "quads": {
   "quiet": 0,
   "hit": 8,
-  "new": 1,
-  "hype": 0,
-  "talk": 2,
-  "low": 3
+  "new": 2,
+  "hype": 1,
+  "talk": 6,
+  "low": 7
  },
  "src_do": [
   "App 下載",
@@ -443,9 +616,9 @@
   "時尚媒體",
   "社群（Threads・Dcard・IG）"
  ],
- "social_at": "2026-12-31",
+ "social_at": "2027-01-01",
  "hist_days": 30,
  "model": "gemini-3.5-flash-lite",
  "errs": [],
- "updatedAt": "2027-01-01T10:38:31Z"
+ "updatedAt": "2027-01-01T16:39:23Z"
 }

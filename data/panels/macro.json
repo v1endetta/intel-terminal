@@ -46,13 +46,6 @@
    "tone": "up"
   },
   {
-   "label": "景氣燈號",
-   "value": "紅燈",
-   "score": 39,
-   "period": "2026-11",
-   "auto": true
-  },
-  {
    "label": "重貼現率",
    "value": "2.000%",
    "period": "2026-11",
@@ -75,6 +68,13 @@
    "auto": true
   },
   {
+   "label": "景氣燈號",
+   "value": "紅燈",
+   "score": 39,
+   "period": "2026-11",
+   "auto": true
+  },
+  {
    "label": "信義房價指數（全台）",
    "value": "168.64",
    "period": "2026/Q3",
@@ -84,6 +84,8 @@
   }
  ],
  "note": "自動：景氣燈號（國發會）· 重貼現率、M1B、M2（央行）· 房價指數（信義）。CPI、核心 CPI、失業率：主計總處（台灣抓取站代抓，自動）。手動：PPI、GDP、CCI",
- "auto_errors": [],
- "updatedAt": "2027-01-01T10:38:31Z"
+ "auto_errors": [
+  "sinyi: ConnectTimeout: HTTPSConnectionPool(host='www.sinyinews.com.tw', port=443): Max retries exceeded with url: /quarterly (Caused by ConnectTimeoutError(<HTTPSConnection(host='www."
+ ],
+ "updatedAt": "2027-01-01T16:39:23Z"
 }
