@@ -75,6 +75,12 @@
  ],
  "intl": [
   {
+   "source": "BBC",
+   "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+   "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+   "at": "2027-01-01T20:09:27Z"
+  },
+  {
    "source": "Guardian",
    "title": "A tour of the Cuban military base attacked by Trump suggests US had little to fear",
    "url": "https://www.theguardian.com/world/2027/jan/01/tour-cuba-military-base-drones",
@@ -110,12 +116,6 @@
    "title": "Inside Havana shipyard targeted by US strikes",
    "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
    "at": "2027-01-01T17:12:38Z"
-  },
-  {
-   "source": "BBC",
-   "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-   "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-   "at": "2027-01-01T16:22:45Z"
   },
   {
    "source": "Guardian",
@@ -778,21 +778,6 @@
     "hot": true
    },
    {
-    "term": "Claude",
-    "n": 4,
-    "src": 3,
-    "sources": [
-     "3D Printing",
-     "Anthropic",
-     "HN"
-    ],
-    "sample": {
-     "title": "Anthropic Launches Claude 3D Builds to Turn Text Prompts int",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeHFtMDN0aW1GbUVPbHJ6TWR1b1p2NlRnMHppWng2TWpEQndqNk9YRnNURVU4dmQ0c3N2T0VyTjlnT21uQVJIUkI0M29mVVhOd05QM2VhbndycmcwNmNORGRRQkxMeXNSaFgybzVNVkxLMjJ2b0tmOUJMbmhxZC1DNTZpSkx5VTFUaGhTWXpJY214NmEtbTBsYnVtczlfMnZxMHB1RklqaXhmcU5jY2ktMlY4TFNjdFhVZ1JEbFpPY3dNZGs?oc=5"
-    },
-    "hot": true
-   },
-   {
     "term": "台海",
     "n": 4,
     "src": 3,
@@ -820,6 +805,21 @@
     "sample": {
      "title": "SpaceX 新模型 Grok 5 評測超越Gemini 鴻海、緯創、英業達等可望受惠 | 產業熱點 | 產業",
      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5yMW9GLXlMZ3dLR1E0NmpHamVQR29NYlExTDEyUGx3VU8tblZmcTdZNkN0RWlVYmNfMzRIRHRLYWthakpMUzAyT3ZJY0VFaUt6ZUpVdi1Falg0bEpWczNTSm5zSEFsZHBCYkhoWWw3WXdjcU53VC1B?oc=5"
+    },
+    "hot": true
+   },
+   {
+    "term": "Claude",
+    "n": 3,
+    "src": 3,
+    "sources": [
+     "3D Printing",
+     "Anthropic",
+     "HN"
+    ],
+    "sample": {
+     "title": "Anthropic Launches Claude 3D Builds to Turn Text Prompts int",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeHFtMDN0aW1GbUVPbHJ6TWR1b1p2NlRnMHppWng2TWpEQndqNk9YRnNURVU4dmQ0c3N2T0VyTjlnT21uQVJIUkI0M29mVVhOd05QM2VhbndycmcwNmNORGRRQkxMeXNSaFgybzVNVkxLMjJ2b0tmOUJMbmhxZC1DNTZpSkx5VTFUaGhTWXpJY214NmEtbTBsYnVtczlfMnZxMHB1RklqaXhmcU5jY2ktMlY4TFNjdFhVZ1JEbFpPY3dNZGs?oc=5"
     },
     "hot": true
    },
@@ -902,5 +902,5 @@
  "errs": [
   "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
  ],
- "updatedAt": "2027-01-01T20:00:34Z"
+ "updatedAt": "2027-01-01T20:15:35Z"
 }
