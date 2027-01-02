@@ -78,7 +78,7 @@
    "source": "Guardian",
    "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; US de",
    "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-   "at": "2027-01-02T05:02:28Z",
+   "at": "2027-01-02T05:15:45Z",
    "sec": "World news"
   },
   {
@@ -214,7 +214,7 @@
     {
      "source": "香港經濟日報HKET",
      "title": "FOOD｜Sensu．鳥木品牌升級 首推一人涮涮鍋及鳥木丼",
-     "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQMUF5OTctTWpIQ1pWUnJOUzc2QjgyODdJb3NYUFJKR2lFeHZFNXpCOWJlckMtN3ZQMWdXQTNNTElaLTFGV2poUHBsZS1xcUxVaXZObnBvc2t1T2lWclFvWDF1Z2lOZjA1V2dmRXlSVzlMaXJkZzJWdjNVYll1akF4dWJTcTduM19FN0RscThTWGhjeXotbnM1cDBzakRpTF9IVzNNY3p2a0Y0RUVadllOZnN1am8zNEVxS3VWSDJDNkctT3JBb1ZzaXpvcUM1eGc3NjFDN1pDd2J5SkxPQTFLM2pyZWJidXNWZTNYbzE2M2RWWGhCTG40c3VPM1gxVDlQa1EtUkJxS3lqbW1PMXcwOGY2VG9SS1dDdXdicnFnU0N3NE1OeGY4V3E2SGVteWNTUVAxdGJzekJMZE1fUGJiZGl6TzQ?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNR3diVUN3UHhUcDR0U2VCbXdJcmJoZlNEdlBvQ0d2Nmd4UjZZTVNXWHhQckZpLW5wMldLazJuWURXVGRwSEIyQ3ktak9yWUVfS21UbHpvSW1ENnNzS2lVeE1SWWxZSXI4RDdBeUs4N1BJZnVudWRDRzJtMGdpV1NTaGljVjRqTzdybno5UmdKTXI0bDZLS3c3c2ZucXhqRWdJX0VUVWFyUkh0ODhsbmFON1B6OW9tRkhnVjh2MkRYTG1oQ20wQndqX3JWYS1SZGtiWTB2N0JYQUUwTW1PdXdNRHZxemFHTC1FaTdvTTNEclVFOG0tWDRBNGxTR1ppMm9wUDFHSFN1cnVVU3lUZDRoc3lUYl9tdkFLa1JuV2YzSmNLWmFJMVdQLVdNZE80U0tGNnBnNERnNk5FZF9QTUQtQktVYWtaQW04bERVcVdHRWNhUQ?oc=5",
      "at": "2027-01-01T05:41:33Z",
      "kw": "\"品牌重塑\" OR \"品牌升級\""
     },
@@ -447,9 +447,9 @@
    "daily7": [
     2,
     22,
-    36,
+    35,
     34,
-    18,
+    19,
     27,
     3
    ],
@@ -855,6 +855,20 @@
     "hot": false
    },
    {
+    "term": "Anthropic",
+    "n": 2,
+    "src": 2,
+    "sources": [
+     "Anthropic",
+     "HN"
+    ],
+    "sample": {
+     "title": "Joint statement from Anthropic and OpenAI on recent advances",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+    },
+    "hot": false
+   },
+   {
     "term": "December",
     "n": 2,
     "src": 2,
@@ -881,23 +895,11 @@
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82YVZPMWNWV05wNkhhSFNmdnRia0YxTXlVdWwxRXdHTzh6bWNmc25pdTBwQXJFLU5temZiZFF3TmlHUmVvM082RkU3MjhKYWJ6VF9wSVQtanplQdIBX0FVX3lxTE5CR1pZa3ZYTUx3NWo0VDNCU3VBX2lwRXdJSk9tWFVJZER6VjBCSzljdW05V2ZhUFQtMzBQR3lkek8wWldkc3Z3elNGN3dVbi1WTnNfWFhQZnlsUFdOTXlV?oc=5"
     },
     "hot": false
-   },
-   {
-    "term": "River",
-    "n": 2,
-    "src": 2,
-    "sources": [
-     "HN",
-     "mashdigi.com"
-    ],
-    "sample": {
-     "title": "River-1-Base亮相！4人團隊60天打造2.66兆模型，成本750萬美元力壓DeepSeek",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pMF9yMlVyeUhBZlVJT3NHZ2Yxc0VoZHR4YXE5NEVLcU5PbHVPSFhaUjN5Ylc1TWNrcHpaN3FEWV9kNm9nT1pFLVFCYnFmQktiaUxIUkc0SEctdGZlWVNhM3BGaE96Z0VaeVE?oc=5"
-    },
-    "hot": false
    }
   ]
  },
- "errs": [],
- "updatedAt": "2027-01-02T04:58:57Z"
+ "errs": [
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
+ ],
+ "updatedAt": "2027-01-02T05:24:08Z"
 }
