@@ -75,17 +75,17 @@
  ],
  "intl": [
   {
-   "source": "Guardian",
-   "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; US de",
-   "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-   "at": "2027-01-02T07:27:53Z",
-   "sec": "World news"
-  },
-  {
    "source": "BBC",
    "title": "What we know about US and Israel's latest strikes on Iran",
    "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-   "at": "2027-01-02T07:20:17Z"
+   "at": "2027-01-02T07:48:16Z"
+  },
+  {
+   "source": "Guardian",
+   "title": "Trump says ‘50-50’ chance Iran’s supreme leader killed as US and Israel launch wave of att",
+   "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+   "at": "2027-01-02T07:41:02Z",
+   "sec": "World news"
   },
   {
    "source": "BBC",
@@ -293,8 +293,8 @@
    "daily7": [
     2,
     10,
-    26,
-    11,
+    23,
+    12,
     13,
     15,
     8
@@ -395,7 +395,7 @@
    "daily7": [
     0,
     6,
-    12,
+    11,
     30,
     42,
     21,
@@ -548,11 +548,11 @@
    "daily7": [
     1,
     11,
-    17,
-    27,
+    16,
+    29,
     42,
-    59,
-    55
+    56,
+    56
    ],
    "days7": [
     "2026-12-27",
@@ -597,7 +597,7 @@
     }
    ],
    "daily7": [
-    3,
+    2,
     12,
     7,
     7,
@@ -650,11 +650,11 @@
    "daily7": [
     2,
     6,
-    16,
-    19,
-    20,
+    18,
+    21,
+    21,
     43,
-    14
+    13
    ],
    "days7": [
     "2026-12-27",
@@ -821,14 +821,14 @@
      "Guardian"
     ],
     "sample": {
-     "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khame",
-     "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
+     "title": "What we know about US and Israel's latest strikes on Iran",
+     "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss"
     },
     "hot": false
    },
    {
     "term": "Israel",
-    "n": 3,
+    "n": 4,
     "src": 2,
     "sources": [
      "BBC",
@@ -842,15 +842,15 @@
    },
    {
     "term": "Trump",
-    "n": 3,
+    "n": 4,
     "src": 2,
     "sources": [
      "BBC",
      "Guardian"
     ],
     "sample": {
-     "title": "Trump’s fresh attempt to wipe out Iran’s leadership appears ",
-     "url": "https://www.theguardian.com/world/2027/jan/02/trumps-fresh-attempt-to-wipe-our-irans-leadership-appears-to-be-a-second-stab-at-the-same-goal"
+     "title": "Trump says ‘50-50’ chance Iran’s supreme leader killed as US",
+     "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
     },
     "hot": false
    },
@@ -898,6 +898,8 @@
    }
   ]
  },
- "errs": [],
- "updatedAt": "2027-01-02T07:33:05Z"
+ "errs": [
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
+ ],
+ "updatedAt": "2027-01-02T07:53:27Z"
 }
