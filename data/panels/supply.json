@@ -144,7 +144,8 @@
    63.4,
    62.5,
    58.6
-  ]
+  ],
+  "stale": true
  },
  "nmi": {
   "value": 55.3,
@@ -501,7 +502,8 @@
   }
  ],
  "errs": [
-  "NMI: RuntimeError: ndc NMI parse (len=55, axis=False, pct=0)"
+  "PMI: RuntimeError: ndc PMI parse (len=55, axis=False, pct=0)",
+  "NMI: RuntimeError: ndc NMI parse (len=466, axis=True, pct=0)"
  ],
- "updatedAt": "2027-01-02T13:50:40Z"
+ "updatedAt": "2027-01-02T20:04:22Z"
 }
