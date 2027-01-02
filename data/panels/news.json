@@ -78,7 +78,14 @@
    "source": "Guardian",
    "title": "Middle East crisis live: Trump says US conducted major strikes on Iran",
    "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-   "at": "2027-01-01T23:45:18Z",
+   "at": "2027-01-02T00:03:45Z",
+   "sec": "World news"
+  },
+  {
+   "source": "Guardian",
+   "title": "US and Israel launch airstrikes against Iran as Trump issues new threat",
+   "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+   "at": "2027-01-01T23:53:12Z",
    "sec": "World news"
   },
   {
@@ -86,13 +93,6 @@
    "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
    "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
    "at": "2027-01-01T23:42:46Z"
-  },
-  {
-   "source": "Guardian",
-   "title": "US and Israel launch airstrikes against Iran as Trump issues new threat",
-   "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
-   "at": "2027-01-01T23:28:45Z",
-   "sec": "World news"
   },
   {
    "source": "Guardian",
@@ -289,10 +289,10 @@
     }
    ],
    "daily7": [
-    2,
+    3,
     10,
-    27,
-    12,
+    28,
+    13,
     12,
     14,
     5
@@ -545,12 +545,12 @@
    ],
    "daily7": [
     1,
-    10,
+    11,
     15,
     29,
-    34,
-    87,
-    35
+    36,
+    83,
+    37
    ],
    "days7": [
     "2026-12-27",
@@ -598,7 +598,7 @@
     3,
     11,
     8,
-    7,
+    8,
     7,
     8,
     0
@@ -647,7 +647,7 @@
    ],
    "daily7": [
     2,
-    12,
+    13,
     17,
     20,
     28,
@@ -747,28 +747,27 @@
   },
   "hot": [
    {
-    "term": "OpenAI",
-    "n": 4,
-    "src": 4,
-    "sources": [
-     "Anthropic",
-     "OpenAI 論壇",
-     "The Decoder",
-     "鉅亨網"
-    ],
-    "sample": {
-     "title": "挑戰廣義相對論兩大經典猜想，OpenAI發布六篇AI生成的引力坍縮研究手稿",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FSWwyVmNmRXF3MUp4S1kySjY1QThCa3NHT0VRLTBNXzJnU3gyTVlzWE9zOXN6NS1fV2czWGV5OUxxLWE3a0dQMkpRTVptVFk?oc=5"
-    },
-    "hot": true
-   },
-   {
     "term": "Anthropic",
     "n": 3,
     "src": 3,
     "sources": [
      "3D Printing",
      "Anthropic",
+     "The Decoder"
+    ],
+    "sample": {
+     "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with Open",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZTJGM3FXOG1YTWVKTGl2LXE3NnplbTdRMnFMTnFpMXA1blJyN0ZRV19KLUFoaWprcWd4cjhrZmpTb00xal9QT25Xemloa1k5X2Z1V2JZaEZVN0E1MldYTjRFd1RLSXFiRkxET0ItelZSV0pfUksyVXZFV0tKeloyX1pMT2FkSjFVRC1ha1JVc1MtX1p2TzZGbVEwZWlUN3VfTlNV?oc=5"
+    },
+    "hot": true
+   },
+   {
+    "term": "OpenAI",
+    "n": 3,
+    "src": 3,
+    "sources": [
+     "Anthropic",
+     "OpenAI 論壇",
      "The Decoder"
     ],
     "sample": {
@@ -894,6 +893,8 @@
    }
   ]
  },
- "errs": [],
- "updatedAt": "2027-01-01T23:44:57Z"
+ "errs": [
+  "gdelt: HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Taiwan&mode=timelinevol&timespan=3d&format=json"
+ ],
+ "updatedAt": "2027-01-02T00:04:34Z"
 }
