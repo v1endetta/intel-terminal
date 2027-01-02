@@ -1,6 +1,6 @@
 {
  "label": "排行（做）× 討論（說）",
- "line": "這幾天台灣消費者的注意力高度集中在跨年演唱會話題、熱門強檔電影票房以及最新AI與社群應用程式的討論上。",
+ "line": "這幾天台灣消費者的注意力主要集中在強檔電影票房、串流影視熱播、知名歌手音樂作品以及車市與實體活動話題。",
  "topics": [
   {
    "name": "張惠妹",
@@ -33,32 +33,25 @@
      "how": "新進第 14 名"
     }
    ],
-   "talk": [
-    {
-     "src": "新聞焦點",
-     "title": "A-Lin台北跨年冷場喊到破音！「慘輸台東」網友揭關鍵：人均張惠妹"
-    }
-   ],
+   "talk": [],
    "y": 0.98,
-   "news7": 80,
-   "news_p7": 20,
+   "news7": 82,
+   "news_p7": 18,
    "news_capped": true,
    "social": {
-    "Threads": 192,
+    "Threads": 71.2,
     "Dcard": 3
    },
-   "mentions": {
-    "新聞焦點": 1
-   },
+   "mentions": {},
    "x": 1.0,
    "talk_trend": "up",
-   "days": 4,
+   "days": 5,
    "first": "2026-12-15",
    "quad": "hit"
   },
   {
    "name": "復仇者聯盟：末日崛起",
-   "q": "復仇者聯盟：末日崛起",
+   "q": "復仇者聯盟 末日崛起",
    "cat": "影視",
    "do": [
     {
@@ -67,26 +60,33 @@
      "how": "本週票房第 1（29800 萬）"
     }
    ],
-   "talk": [],
+   "talk": [
+    {
+     "src": "PTT",
+     "title": "[新聞] 《復聯5》高畫質4K整部電影片源外流 盜版"
+    }
+   ],
    "y": 0.95,
-   "news7": 36,
-   "news_p7": 64,
+   "news7": 37,
+   "news_p7": 63,
    "news_capped": true,
    "social": {
-    "Threads": 264,
+    "Threads": 240,
     "Dcard": 3
    },
-   "mentions": {},
+   "mentions": {
+    "PTT": 1
+   },
    "x": 1.0,
    "talk_trend": "down",
-   "days": 6,
+   "days": 7,
    "first": "2026-12-16",
    "quad": "hit"
   },
   {
    "name": "A-Lin",
-   "q": "A-Lin",
-   "cat": "人物",
+   "q": "A-Lin 幸福在歌唱",
+   "cat": "音樂",
    "do": [
     {
      "src": "KKBOX",
@@ -94,19 +94,16 @@
      "how": "升 16 名到第 4"
     }
    ],
-   "talk": [
-    {
-     "src": "新聞焦點",
-     "title": "A-Lin台北跨年冷場喊到破音！「慘輸台東」網友揭關鍵：人均張惠妹"
-    }
-   ],
+   "talk": [],
    "y": 0.9,
-   "news7": 90,
-   "news_p7": 10,
-   "news_capped": true,
-   "mentions": {
-    "新聞焦點": 1
+   "news7": 43,
+   "news_p7": 0,
+   "news_capped": false,
+   "social": {
+    "Threads": 13.2,
+    "Dcard": 9
    },
+   "mentions": {},
    "x": 1.0,
    "talk_trend": "up",
    "days": 3,
@@ -114,8 +111,58 @@
    "quad": "hit"
   },
   {
+   "name": "Netflix",
+   "q": "Netflix 影集",
+   "cat": "影視",
+   "do": [
+    {
+     "src": "Netflix 影集",
+     "name": "Purple Dahlia",
+     "how": "上榜第 1 週、第 3 名"
+    },
+    {
+     "src": "Netflix 影集",
+     "name": "Emily in Paris",
+     "how": "上榜第 1 週、第 4 名"
+    },
+    {
+     "src": "Netflix 影集",
+     "name": "Quiztopia",
+     "how": "上榜第 1 週、第 8 名"
+    },
+    {
+     "src": "Netflix 影集",
+     "name": "Blossom in Darkness",
+     "how": "上榜第 1 週、第 9 名"
+    },
+    {
+     "src": "Netflix 電影",
+     "name": "Kungfu (International Cut)",
+     "how": "上榜第 2 週、第 1 名"
+    }
+   ],
+   "talk": [
+    {
+     "src": "新聞焦點",
+     "title": "10部「真的超好看」Netflix韓劇！《夢響年代》餘韻深，第8、9部好看到「熬夜也要追」"
+    }
+   ],
+   "y": 1.0,
+   "news7": 37,
+   "news_p7": 26,
+   "news_capped": false,
+   "mentions": {
+    "新聞焦點": 1
+   },
+   "x": 0.89,
+   "talk_trend": "flat",
+   "days": 3,
+   "first": "2026-12-06",
+   "quad": "hit"
+  },
+  {
    "name": "沙丘：第三部",
-   "q": "沙丘：第三部",
+   "q": "沙丘 第三部",
    "cat": "影視",
    "do": [
     {
@@ -126,52 +173,18 @@
    ],
    "talk": [],
    "y": 0.87,
-   "news7": 36,
-   "news_p7": 64,
+   "news7": 33,
+   "news_p7": 67,
    "news_capped": true,
    "social": {
-    "Threads": 96,
+    "Threads": 80.4,
     "Dcard": 0
    },
    "mentions": {},
    "x": 1.0,
    "talk_trend": "down",
-   "days": 5,
-   "first": "2026-12-29",
-   "quad": "hit"
-  },
-  {
-   "name": "台北跨年",
-   "q": "台北跨年",
-   "cat": "活動",
-   "do": [
-    {
-     "src": "YouTube 熱門",
-     "name": "【是隔壁的啦！】台北101煙火又有人拍錯棟　旁人急了：阿北！是右邊那棟 #Shorts",
-     "how": "7 天內上架、發燒第 1"
-    }
-   ],
-   "talk": [
-    {
-     "src": "新聞焦點",
-     "title": "A-Lin台北跨年冷場喊到破音！「慘輸台東」網友揭關鍵：人均張惠妹"
-    }
-   ],
-   "y": 0.8,
-   "news7": 96,
-   "news_p7": 4,
-   "news_capped": true,
-   "social": {
-    "Threads": 96,
-    "Dcard": 6
-   },
-   "mentions": {
-    "新聞焦點": 1
-   },
-   "x": 1.0,
-   "talk_trend": "up",
    "days": 6,
-   "first": "2026-12-17",
+   "first": "2026-12-29",
    "quad": "hit"
   },
   {
@@ -187,23 +200,22 @@
    ],
    "talk": [],
    "y": 0.75,
-   "news7": 40,
-   "news_p7": 60,
+   "news7": 38,
+   "news_p7": 62,
    "news_capped": true,
    "social": {
-    "Threads": 168,
-    "Dcard": 30
+    "Threads": 312
    },
    "mentions": {},
    "x": 1.0,
    "talk_trend": "down",
    "days": 7,
-   "first": "2026-12-04",
+   "first": "2026-12-05",
    "quad": "hit"
   },
   {
    "name": "飢餓遊戲：黎明收割",
-   "q": "飢餓遊戲：黎明收割",
+   "q": "飢餓遊戲 黎明收割",
    "cat": "影視",
    "do": [
     {
@@ -214,55 +226,48 @@
    ],
    "talk": [],
    "y": 0.71,
-   "news7": 33,
-   "news_p7": 15,
+   "news7": 32,
+   "news_p7": 19,
    "news_capped": false,
    "social": {
-    "Threads": 29.4
+    "Threads": 36.9
    },
    "mentions": {},
-   "x": 0.99,
+   "x": 1.0,
    "talk_trend": "up",
    "days": 6,
-   "first": "2026-12-04",
+   "first": "2026-12-05",
    "quad": "hit"
   },
   {
-   "name": "Muse from Meta",
-   "q": "Muse from Meta",
-   "cat": "App",
+   "name": "全家",
+   "q": "全家 FamilyMart",
+   "cat": "品牌商品",
    "do": [
     {
      "src": "App 下載",
-     "name": "Muse from Meta",
-     "how": "第 1 名"
+     "name": "FamilyMart",
+     "how": "爬升 50 名到第 45"
     }
    ],
-   "talk": [
-    {
-     "src": "Mobile01",
-     "title": "[實測接龍] Muse 派工三件套乾貨 + 邀請碼 WJ52SQ / 43LLWP"
-    }
-   ],
-   "y": 0.75,
-   "news7": 10,
-   "news_p7": 9,
+   "talk": [],
+   "y": 0.95,
+   "news7": 5,
+   "news_p7": 5,
    "news_capped": false,
    "social": {
-    "Threads": 0
+    "Threads": 264
    },
-   "mentions": {
-    "Mobile01": 1
-   },
-   "x": 0.62,
+   "mentions": {},
+   "x": 0.75,
    "talk_trend": "flat",
-   "days": 7,
-   "first": "2026-12-11",
+   "days": 2,
+   "first": "2027-01-02",
    "quad": "hit"
   },
   {
    "name": "哥吉拉-0.0",
-   "q": "哥吉拉-0.0",
+   "q": "哥吉拉 0.0",
    "cat": "影視",
    "do": [
     {
@@ -273,77 +278,128 @@
    ],
    "talk": [],
    "y": 0.63,
-   "news7": 8,
-   "news_p7": 14,
+   "news7": 6,
+   "news_p7": 11,
    "news_capped": false,
    "social": {
-    "Threads": 22.5
+    "Threads": 41.5
    },
    "mentions": {},
-   "x": 0.68,
+   "x": 0.67,
    "talk_trend": "down",
    "days": 6,
-   "first": "2026-12-04",
+   "first": "2026-12-05",
    "quad": "hit"
   },
   {
-   "name": "全家",
-   "q": "FamilyMart",
-   "cat": "品牌商品",
-   "do": [
-    {
-     "src": "App 下載",
-     "name": "FamilyMart",
-     "how": "爬升 56 名到第 39"
-    }
-   ],
+   "name": "原神",
+   "q": "原神",
+   "cat": "遊戲",
+   "do": [],
    "talk": [],
-   "y": 1.0,
-   "news7": 5,
-   "news_p7": 7,
+   "y": 0.0,
+   "news7": 12,
+   "news_p7": 23,
    "news_capped": false,
    "mentions": {},
-   "x": 0.39,
-   "talk_trend": "flat",
-   "days": 1,
-   "first": "2027-01-02",
-   "quad": "new"
+   "x": 0.56,
+   "talk_trend": "down",
+   "days": 2,
+   "first": "2026-12-21",
+   "quad": "hype"
   },
   {
-   "name": "特斯拉",
-   "q": "特斯拉",
-   "cat": "品牌商品",
+   "name": "朴寶英",
+   "q": "朴寶英 孔明",
+   "cat": "人物",
    "do": [],
    "talk": [
     {
-     "src": "PTT",
-     "title": "[閒聊] 特斯拉model Y打破台灣單月銷售紀錄"
-    },
+     "src": "時尚媒體",
+     "title": "朴寶英、孔明爆熱戀！《Dispatch》揭2027首對情侶低調交往內幕"
+    }
+   ],
+   "y": 0.0,
+   "news7": 100,
+   "news_p7": 0,
+   "news_capped": true,
+   "mentions": {
+    "時尚媒體": 1
+   },
+   "x": 1.0,
+   "talk_trend": "up",
+   "days": 2,
+   "first": "2027-01-02",
+   "quad": "talk"
+  },
+  {
+   "name": "綾瀨遙",
+   "q": "綾瀨遙 結婚",
+   "cat": "人物",
+   "do": [],
+   "talk": [
+    {
+     "src": "時尚媒體",
+     "title": "綾瀨遙41歲宣布結婚：「我不喜歡勉強讓自己看起來很完美」，她把人生過成自己的速度"
+    }
+   ],
+   "y": 0.0,
+   "news7": 84,
+   "news_p7": 0,
+   "news_capped": false,
+   "mentions": {
+    "時尚媒體": 1
+   },
+   "x": 1.0,
+   "talk_trend": "up",
+   "days": 2,
+   "first": "2027-01-02",
+   "quad": "talk"
+  },
+  {
+   "name": "特斯拉",
+   "q": "特斯拉 FSD",
+   "cat": "品牌商品",
+   "do": [],
+   "talk": [
     {
      "src": "Mobile01",
      "title": "特斯拉FSD(現更名為TAD)在台灣考駕照了，各位覺得考得過嗎?"
     }
    ],
    "y": 0.0,
-   "news7": 97,
-   "news_p7": 3,
-   "news_capped": true,
-   "social": {
-    "Threads": 216
-   },
+   "news7": 39,
+   "news_p7": 43,
+   "news_capped": false,
    "mentions": {
-    "PTT": 1,
     "Mobile01": 1
    },
-   "x": 1.0,
-   "talk_trend": "up",
-   "days": 3,
+   "x": 0.9,
+   "talk_trend": "flat",
+   "days": 4,
    "first": "2026-12-31",
    "quad": "talk"
   },
   {
+   "name": "新光三越",
+   "q": "新光三越",
+   "cat": "品牌商品",
+   "do": [],
+   "talk": [],
+   "y": 0.0,
+   "news7": 62,
+   "news_p7": 38,
+   "news_capped": true,
+   "mentions": {},
+   "x": 0.9,
+   "talk_trend": "up",
+   "days": 1,
+   "first": "2026-12-25",
+   "quad": "talk"
+  },
+  {
    "name": "UNIQLO",
-   "q": "UNIQLO",
+   "q": "UNIQLO 發熱褲",
    "cat": "品牌商品",
    "do": [],
    "talk": [
@@ -353,86 +409,16 @@
     }
    ],
    "y": 0.0,
-   "news7": 65,
-   "news_p7": 35,
-   "news_capped": true,
-   "mentions": {
-    "時尚媒體": 1
-   },
-   "x": 1.0,
-   "talk_trend": "up",
-   "days": 5,
-   "first": "2026-12-04",
-   "quad": "talk"
-  },
-  {
-   "name": "綾瀨遙",
-   "q": "綾瀨遙",
-   "cat": "人物",
-   "do": [],
-   "talk": [
-    {
-     "src": "時尚媒體",
-     "title": "綾瀨遙結婚了！甜嫁小11歲SixTONES成員Jesse，因《左輪百合》結緣"
-    }
-   ],
-   "y": 0.0,
-   "news7": 97,
-   "news_p7": 0,
-   "news_capped": true,
-   "mentions": {
-    "時尚媒體": 1
-   },
-   "x": 1.0,
-   "talk_trend": "up",
-   "days": 1,
-   "first": "2027-01-02",
-   "quad": "talk"
-  },
-  {
-   "name": "朴寶英",
-   "q": "朴寶英孔明",
-   "cat": "人物",
-   "do": [],
-   "talk": [
-    {
-     "src": "新聞焦點",
-     "title": "高顏值犬系姐弟戀誕生！D社「元旦情侶」揭曉　爆朴寶英密會孔明共度平安夜"
-    },
-    {
-     "src": "時尚媒體",
-     "title": "朴寶英孔明戀愛了？D社爆2027首對情侶，差4歲姊弟戀被拍共度平安夜"
-    },
-    {
-     "src": "時尚媒體",
-     "title": "朴寶英、孔明爆熱戀！《Dispatch》揭2027首對情侶低調交往內幕"
-    }
-   ],
-   "y": 0.0,
-   "news7": 54,
-   "news_p7": 0,
+   "news7": 4,
+   "news_p7": 2,
    "news_capped": false,
    "mentions": {
-    "新聞焦點": 1,
-    "時尚媒體": 2
+    "時尚媒體": 1
    },
-   "x": 1.0,
+   "x": 0.45,
    "talk_trend": "up",
-   "days": 1,
-   "first": "2027-01-02",
-   "quad": "talk"
-  },
-  {
-   "name": "星巴克買一送一",
-   "q": "星巴克買一送一",
-   "cat": "飲食",
-   "do": [],
-   "talk": [],
-   "y": 0.0,
-   "mentions": {},
-   "x": 0.3,
-   "days": 3,
-   "first": "2026-12-18",
+   "days": 5,
+   "first": "2026-12-05",
    "quad": "low"
   },
   {
@@ -463,8 +449,8 @@
  "quads": {
   "quiet": 0,
   "hit": 9,
-  "new": 1,
-  "hype": 0,
+  "new": 0,
+  "hype": 1,
   "talk": 4,
   "low": 2
  },
@@ -480,19 +466,17 @@
   "電影票房"
  ],
  "src_talk": [
-  "Dcard 穿搭",
   "Dcard 網購",
+  "Dcard 美妝",
   "Mobile01",
   "PTT",
   "新聞焦點",
   "時尚媒體",
   "社群（Threads・Dcard・IG）"
  ],
- "social_at": "2027-01-01",
+ "social_at": "2027-01-02",
  "hist_days": 30,
  "model": "gemini-3.5-flash-lite",
- "errs": [
-  "星巴克買一送一 新聞: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%E6%98%9F%E5%B7%B4%E5%85%8B%E8%B2%B7%E4%B8%80%E9%80%81%E4%B8%80%22+when%3A1"
- ],
- "updatedAt": "2027-01-02T12:11:53Z"
+ "errs": [],
+ "updatedAt": "2027-01-02T18:17:05Z"
 }
