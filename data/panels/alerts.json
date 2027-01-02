@@ -1,7 +1,43 @@
 {
  "alerts": [
   {
-   "id": "WRA_ReservoirWarn_20270102141840_0000",
+   "id": "CWA-Weather_cold-surge_202701021635001",
+   "cat": "低溫",
+   "lvl": 2,
+   "area": [
+    "基隆市",
+    "苗栗縣",
+    "高雄市",
+    "宜蘭縣",
+    "金門縣"
+   ],
+   "text": "今(2)日至明(3)日上午強烈大陸冷氣團影響，中部以北、東北部及東部天氣寒冷，新竹以北及宜蘭局部地區有持續10度左右或以下氣溫(橙色燈號)發生的機率;基隆、苗栗至高雄及金門有10度以下氣溫(黃色燈號)發生的機率，請注意防範。",
+   "src": "中央氣象署",
+   "at": "2027-01-02T08:35:32Z",
+   "exp": "2027-01-03T13:00:00+08:00",
+   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2027/coldSurge/fifows_cold-surge_202701021635.cap"
+  },
+  {
+   "id": "CWA-Weather_strong-wind_202701021632001",
+   "cat": "強風",
+   "lvl": 2,
+   "area": [
+    "臺中市",
+    "彰化縣",
+    "雲林縣",
+    "嘉義縣",
+    "臺南市",
+    "屏東縣",
+    "澎湖縣"
+   ],
+   "text": "東北風偏強，2日下午至3日晚上蘭嶼、綠島、臺中市、彰化縣、雲林縣、嘉義縣、臺南市、屏東縣、澎湖縣局部地區有平均風6級以上或陣風8級以上發生的機率(黃色燈號)，請注意。",
+   "src": "中央氣象署",
+   "at": "2027-01-02T08:32:22Z",
+   "exp": "2027-01-03T23:00:00+08:00",
+   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2027/Weather_warnings_WIND/fifows_strong-wind_202701021632.cap"
+  },
+  {
+   "id": "WRA_ReservoirWarn_20270102161840_0000",
    "cat": "水庫放流",
    "lvl": 2,
    "area": [
@@ -10,9 +46,9 @@
    ],
    "text": "水利署訊寶山第二水庫:(放水至石井溪):自由溢流,影響範圍:新竹縣，寶山鄉、峨眉鄉；新竹市，東區、北區、香山區",
    "src": "水利署",
-   "at": "2027-01-02T06:18:40Z",
-   "exp": "2027-01-02T17:19:00+08:00",
-   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/WRA/2027/ReservoirDis/WRA_ReservoirWarn_20270102141840_0000.cap"
+   "at": "2027-01-02T08:18:40Z",
+   "exp": "2027-01-02T19:19:00+08:00",
+   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/WRA/2027/ReservoirDis/WRA_ReservoirWarn_20270102161840_0000.cap"
   },
   {
    "id": "THB-Bobe_635_24235_43633_20270102132727",
@@ -233,12 +269,12 @@
    "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2027/coldSurge/fifows_cold-surge_202701011042.cap"
   }
  ],
- "n_total": 13,
+ "n_total": 15,
  "stopwork": {
   "items": [],
   "none": true,
-  "updated": "2027/01/02 16:10:17"
+  "updated": "2027/01/02 16:34:16"
  },
  "errs": [],
- "updatedAt": "2027-01-02T08:10:56Z"
+ "updatedAt": "2027-01-02T08:36:59Z"
 }
