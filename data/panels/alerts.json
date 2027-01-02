@@ -1,7 +1,27 @@
 {
  "alerts": [
   {
-   "id": "WRA_ReservoirWarn_20270102081840_0001",
+   "id": "CWA-Weather_strong-wind_202701021032001",
+   "cat": "強風",
+   "lvl": 2,
+   "area": [
+    "苗栗縣",
+    "臺中市",
+    "彰化縣",
+    "雲林縣",
+    "嘉義縣",
+    "臺南市",
+    "屏東縣",
+    "澎湖縣"
+   ],
+   "text": "東北風偏強，2日上午至3日晚上蘭嶼、綠島、苗栗縣、臺中市、彰化縣、雲林縣、嘉義縣、臺南市、屏東縣、澎湖縣局部地區有平均風6級以上或陣風8級以上發生的機率(黃色燈號)，請注意。",
+   "src": "中央氣象署",
+   "at": "2027-01-02T02:32:18Z",
+   "exp": "2027-01-03T23:00:00+08:00",
+   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2027/Weather_warnings_WIND/fifows_strong-wind_202701021032.cap"
+  },
+  {
+   "id": "WRA_ReservoirWarn_20270102101840_0000",
    "cat": "水庫放流",
    "lvl": 2,
    "area": [
@@ -10,9 +30,22 @@
    ],
    "text": "水利署訊寶山第二水庫:(放水至石井溪):自由溢流,影響範圍:新竹縣，寶山鄉、峨眉鄉；新竹市，東區、北區、香山區",
    "src": "水利署",
-   "at": "2027-01-02T00:18:40Z",
-   "exp": "2027-01-02T11:19:00+08:00",
-   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/WRA/2027/ReservoirDis/WRA_ReservoirWarn_20270102081840_0001.cap"
+   "at": "2027-01-02T02:18:40Z",
+   "exp": "2027-01-02T13:19:00+08:00",
+   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/WRA/2027/ReservoirDis/WRA_ReservoirWarn_20270102101840_0000.cap"
+  },
+  {
+   "id": "THB-Bobe_637_24234_43632_20270102101544",
+   "cat": "道路封閉",
+   "lvl": 2,
+   "area": [
+    "南投縣"
+   ],
+   "text": "南投縣 仁愛鄉 台14甲線 18K+0~32K+781。受損狀況/管制原因: 台14甲線18K翠峰至32.7K松雪樓路段，於今(2)日17時實施道路預警性封閉：翌日視道路狀況再決定開放通行。",
+   "src": "交通部公路局",
+   "at": "2027-01-02T02:15:44Z",
+   "exp": "2027-01-03T11:00:00+08:00",
+   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/THB/2027/roadClose/THB-Bobe_637_24234_43632_20270102101544.cap"
   },
   {
    "id": "CWA-Weather_cold-surge_202701020629001",
@@ -181,27 +214,14 @@
    "at": "2027-01-01T02:42:55Z",
    "exp": "2027-01-02T19:00:00+08:00",
    "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2027/coldSurge/fifows_cold-surge_202701011042.cap"
-  },
-  {
-   "id": "THB-Bobe_637_24231_43625_20270101104230",
-   "cat": "道路封閉",
-   "lvl": 2,
-   "area": [
-    "南投縣"
-   ],
-   "text": "南投縣 仁愛鄉 台14甲線 18K+0~32K+781。受損狀況/管制原因: 台14甲線18K翠峰至32.7K松雪樓路段，於今(1)日17時實施道路預警性封閉：翌日視道路狀況再決定開放通行。",
-   "src": "交通部公路局",
-   "at": "2027-01-01T02:42:30Z",
-   "exp": "2027-01-02T11:01:00+08:00",
-   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/THB/2027/roadClose/THB-Bobe_637_24231_43625_20270101104230.cap"
   }
  ],
- "n_total": 11,
+ "n_total": 12,
  "stopwork": {
   "items": [],
   "none": true,
-  "updated": "2027/01/02 10:14:16"
+  "updated": "2027/01/02 10:29:16"
  },
  "errs": [],
- "updatedAt": "2027-01-02T02:10:32Z"
+ "updatedAt": "2027-01-02T02:30:12Z"
 }
