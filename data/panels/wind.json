@@ -1,10 +1,10 @@
 {
  "label": "排行（做）× 討論（說）",
- "line": "跨年與元旦假期帶動娛樂影視熱潮，強檔電影與音樂話題持續霸榜，同時民眾也關注車市銷售及生活風格新品。",
+ "line": "這幾天台灣消費者的注意力高度集中在跨年演唱會話題、熱門強檔電影票房以及最新AI與社群應用程式的討論上。",
  "topics": [
   {
    "name": "張惠妹",
-   "q": "張惠妹 阿密特",
+   "q": "張惠妹",
    "cat": "人物",
    "do": [
     {
@@ -33,16 +33,23 @@
      "how": "新進第 14 名"
     }
    ],
-   "talk": [],
+   "talk": [
+    {
+     "src": "新聞焦點",
+     "title": "A-Lin台北跨年冷場喊到破音！「慘輸台東」網友揭關鍵：人均張惠妹"
+    }
+   ],
    "y": 0.98,
-   "news7": 99,
-   "news_p7": 1,
+   "news7": 80,
+   "news_p7": 20,
    "news_capped": true,
    "social": {
     "Threads": 192,
     "Dcard": 3
    },
-   "mentions": {},
+   "mentions": {
+    "新聞焦點": 1
+   },
    "x": 1.0,
    "talk_trend": "up",
    "days": 4,
@@ -51,7 +58,7 @@
   },
   {
    "name": "復仇者聯盟：末日崛起",
-   "q": "復仇者聯盟 末日崛起",
+   "q": "復仇者聯盟：末日崛起",
    "cat": "影視",
    "do": [
     {
@@ -62,8 +69,8 @@
    ],
    "talk": [],
    "y": 0.95,
-   "news7": 40,
-   "news_p7": 60,
+   "news7": 36,
+   "news_p7": 64,
    "news_capped": true,
    "social": {
     "Threads": 264,
@@ -77,8 +84,38 @@
    "quad": "hit"
   },
   {
+   "name": "A-Lin",
+   "q": "A-Lin",
+   "cat": "人物",
+   "do": [
+    {
+     "src": "KKBOX",
+     "name": "A-Lin - 幸福在歌唱 - 電影《陽光女子合唱團》幸福版主題曲",
+     "how": "升 16 名到第 4"
+    }
+   ],
+   "talk": [
+    {
+     "src": "新聞焦點",
+     "title": "A-Lin台北跨年冷場喊到破音！「慘輸台東」網友揭關鍵：人均張惠妹"
+    }
+   ],
+   "y": 0.9,
+   "news7": 90,
+   "news_p7": 10,
+   "news_capped": true,
+   "mentions": {
+    "新聞焦點": 1
+   },
+   "x": 1.0,
+   "talk_trend": "up",
+   "days": 3,
+   "first": "2026-12-09",
+   "quad": "hit"
+  },
+  {
    "name": "沙丘：第三部",
-   "q": "沙丘 第三部",
+   "q": "沙丘：第三部",
    "cat": "影視",
    "do": [
     {
@@ -89,8 +126,8 @@
    ],
    "talk": [],
    "y": 0.87,
-   "news7": 31,
-   "news_p7": 69,
+   "news7": 36,
+   "news_p7": 64,
    "news_capped": true,
    "social": {
     "Threads": 96,
@@ -104,8 +141,42 @@
    "quad": "hit"
   },
   {
+   "name": "台北跨年",
+   "q": "台北跨年",
+   "cat": "活動",
+   "do": [
+    {
+     "src": "YouTube 熱門",
+     "name": "【是隔壁的啦！】台北101煙火又有人拍錯棟　旁人急了：阿北！是右邊那棟 #Shorts",
+     "how": "7 天內上架、發燒第 1"
+    }
+   ],
+   "talk": [
+    {
+     "src": "新聞焦點",
+     "title": "A-Lin台北跨年冷場喊到破音！「慘輸台東」網友揭關鍵：人均張惠妹"
+    }
+   ],
+   "y": 0.8,
+   "news7": 96,
+   "news_p7": 4,
+   "news_capped": true,
+   "social": {
+    "Threads": 96,
+    "Dcard": 6
+   },
+   "mentions": {
+    "新聞焦點": 1
+   },
+   "x": 1.0,
+   "talk_trend": "up",
+   "days": 6,
+   "first": "2026-12-17",
+   "quad": "hit"
+  },
+  {
    "name": "ChatGPT",
-   "q": "ChatGPT 應用",
+   "q": "ChatGPT",
    "cat": "App",
    "do": [
     {
@@ -116,9 +187,9 @@
    ],
    "talk": [],
    "y": 0.75,
-   "news7": 15,
-   "news_p7": 28,
-   "news_capped": false,
+   "news7": 40,
+   "news_p7": 60,
+   "news_capped": true,
    "social": {
     "Threads": 168,
     "Dcard": 30
@@ -131,31 +202,8 @@
    "quad": "hit"
   },
   {
-   "name": "A-Lin",
-   "q": "A-Lin 幸福在歌唱",
-   "cat": "人物",
-   "do": [
-    {
-     "src": "KKBOX",
-     "name": "A-Lin - 幸福在歌唱 - 電影《陽光女子合唱團》幸福版主題曲",
-     "how": "升 16 名到第 4"
-    }
-   ],
-   "talk": [],
-   "y": 0.9,
-   "news7": 44,
-   "news_p7": 0,
-   "news_capped": false,
-   "mentions": {},
-   "x": 0.83,
-   "talk_trend": "up",
-   "days": 3,
-   "first": "2026-12-09",
-   "quad": "hit"
-  },
-  {
    "name": "飢餓遊戲：黎明收割",
-   "q": "飢餓遊戲 黎明收割",
+   "q": "飢餓遊戲：黎明收割",
    "cat": "影視",
    "do": [
     {
@@ -166,52 +214,17 @@
    ],
    "talk": [],
    "y": 0.71,
-   "news7": 28,
-   "news_p7": 20,
+   "news7": 33,
+   "news_p7": 15,
    "news_capped": false,
    "social": {
     "Threads": 29.4
    },
    "mentions": {},
-   "x": 0.95,
-   "talk_trend": "flat",
+   "x": 0.99,
+   "talk_trend": "up",
    "days": 6,
    "first": "2026-12-04",
-   "quad": "hit"
-  },
-  {
-   "name": "綾瀨遙",
-   "q": "綾瀨遙 結婚",
-   "cat": "人物",
-   "do": [
-    {
-     "src": "Google 熱搜",
-     "name": "綾瀨遙",
-     "how": "搜尋 5000+"
-    }
-   ],
-   "talk": [
-    {
-     "src": "新聞焦點",
-     "title": "綾瀨遙宣布結婚！嫁小11歲男團成員"
-    },
-    {
-     "src": "時尚媒體",
-     "title": "綾瀨遙結婚了！甜嫁小11歲SixTONES成員Jesse，因《左輪百合》結緣"
-    }
-   ],
-   "y": 0.6,
-   "news7": 47,
-   "news_p7": 0,
-   "news_capped": false,
-   "mentions": {
-    "新聞焦點": 1,
-    "時尚媒體": 1
-   },
-   "x": 1.0,
-   "talk_trend": "up",
-   "days": 1,
-   "first": "2027-01-02",
    "quad": "hit"
   },
   {
@@ -232,8 +245,8 @@
     }
    ],
    "y": 0.75,
-   "news7": 11,
-   "news_p7": 8,
+   "news7": 10,
+   "news_p7": 9,
    "news_capped": false,
    "social": {
     "Threads": 0
@@ -241,7 +254,7 @@
    "mentions": {
     "Mobile01": 1
    },
-   "x": 0.64,
+   "x": 0.62,
    "talk_trend": "flat",
    "days": 7,
    "first": "2026-12-11",
@@ -249,7 +262,7 @@
   },
   {
    "name": "哥吉拉-0.0",
-   "q": "哥吉拉 0.0",
+   "q": "哥吉拉-0.0",
    "cat": "影視",
    "do": [
     {
@@ -260,22 +273,45 @@
    ],
    "talk": [],
    "y": 0.63,
-   "news7": 6,
-   "news_p7": 9,
+   "news7": 8,
+   "news_p7": 14,
    "news_capped": false,
    "social": {
     "Threads": 22.5
    },
    "mentions": {},
-   "x": 0.63,
+   "x": 0.68,
    "talk_trend": "down",
    "days": 6,
    "first": "2026-12-04",
    "quad": "hit"
   },
   {
+   "name": "全家",
+   "q": "FamilyMart",
+   "cat": "品牌商品",
+   "do": [
+    {
+     "src": "App 下載",
+     "name": "FamilyMart",
+     "how": "爬升 56 名到第 39"
+    }
+   ],
+   "talk": [],
+   "y": 1.0,
+   "news7": 5,
+   "news_p7": 7,
+   "news_capped": false,
+   "mentions": {},
+   "x": 0.39,
+   "talk_trend": "flat",
+   "days": 1,
+   "first": "2027-01-02",
+   "quad": "new"
+  },
+  {
    "name": "特斯拉",
-   "q": "特斯拉 Model Y",
+   "q": "特斯拉",
    "cat": "品牌商品",
    "do": [],
    "talk": [
@@ -286,22 +322,18 @@
     {
      "src": "Mobile01",
      "title": "特斯拉FSD(現更名為TAD)在台灣考駕照了，各位覺得考得過嗎?"
-    },
-    {
-     "src": "Mobile01",
-     "title": "- 四輪飛行革命 - Tesla Roadster 2"
     }
    ],
    "y": 0.0,
-   "news7": 54,
-   "news_p7": 29,
-   "news_capped": false,
+   "news7": 97,
+   "news_p7": 3,
+   "news_capped": true,
    "social": {
     "Threads": 216
    },
    "mentions": {
     "PTT": 1,
-    "Mobile01": 2
+    "Mobile01": 1
    },
    "x": 1.0,
    "talk_trend": "up",
@@ -310,49 +342,8 @@
    "quad": "talk"
   },
   {
-   "name": "黃博多",
-   "q": "黃博多 中職",
-   "cat": "人物",
-   "do": [],
-   "talk": [
-    {
-     "src": "新聞焦點",
-     "title": "棒球》有望重返中職？ 前中信兄弟洋投黃博多傳與台灣球團簽約"
-    }
-   ],
-   "y": 0.0,
-   "news7": 48,
-   "news_p7": 8,
-   "news_capped": false,
-   "mentions": {
-    "新聞焦點": 1
-   },
-   "x": 0.95,
-   "talk_trend": "up",
-   "days": 1,
-   "first": "2027-01-02",
-   "quad": "talk"
-  },
-  {
-   "name": "超慢跑",
-   "q": "超慢跑",
-   "cat": "生活習慣",
-   "do": [],
-   "talk": [],
-   "y": 0.0,
-   "news7": 8,
-   "news_p7": 9,
-   "news_capped": false,
-   "mentions": {},
-   "x": 0.48,
-   "talk_trend": "flat",
-   "days": 3,
-   "first": "2026-12-13",
-   "quad": "low"
-  },
-  {
    "name": "UNIQLO",
-   "q": "UNIQLO 發熱褲",
+   "q": "UNIQLO",
    "cat": "品牌商品",
    "do": [],
    "talk": [
@@ -362,56 +353,92 @@
     }
    ],
    "y": 0.0,
-   "news7": 4,
-   "news_p7": 2,
-   "news_capped": false,
+   "news7": 65,
+   "news_p7": 35,
+   "news_capped": true,
    "mentions": {
     "時尚媒體": 1
    },
-   "x": 0.45,
+   "x": 1.0,
    "talk_trend": "up",
    "days": 5,
    "first": "2026-12-04",
-   "quad": "low"
+   "quad": "talk"
   },
   {
-   "name": "微步行",
-   "q": "微步行",
-   "cat": "生活習慣",
+   "name": "綾瀨遙",
+   "q": "綾瀨遙",
+   "cat": "人物",
    "do": [],
-   "talk": [],
+   "talk": [
+    {
+     "src": "時尚媒體",
+     "title": "綾瀨遙結婚了！甜嫁小11歲SixTONES成員Jesse，因《左輪百合》結緣"
+    }
+   ],
    "y": 0.0,
-   "news7": 6,
-   "news_p7": 3,
-   "news_capped": false,
-   "mentions": {},
-   "x": 0.42,
+   "news7": 97,
+   "news_p7": 0,
+   "news_capped": true,
+   "mentions": {
+    "時尚媒體": 1
+   },
+   "x": 1.0,
    "talk_trend": "up",
-   "days": 2,
-   "first": "2027-01-01",
-   "quad": "low"
+   "days": 1,
+   "first": "2027-01-02",
+   "quad": "talk"
   },
   {
-   "name": "電子閱讀器",
-   "q": "電子閱讀器",
-   "cat": "品牌商品",
+   "name": "朴寶英",
+   "q": "朴寶英孔明",
+   "cat": "人物",
+   "do": [],
+   "talk": [
+    {
+     "src": "新聞焦點",
+     "title": "高顏值犬系姐弟戀誕生！D社「元旦情侶」揭曉　爆朴寶英密會孔明共度平安夜"
+    },
+    {
+     "src": "時尚媒體",
+     "title": "朴寶英孔明戀愛了？D社爆2027首對情侶，差4歲姊弟戀被拍共度平安夜"
+    },
+    {
+     "src": "時尚媒體",
+     "title": "朴寶英、孔明爆熱戀！《Dispatch》揭2027首對情侶低調交往內幕"
+    }
+   ],
+   "y": 0.0,
+   "news7": 54,
+   "news_p7": 0,
+   "news_capped": false,
+   "mentions": {
+    "新聞焦點": 1,
+    "時尚媒體": 2
+   },
+   "x": 1.0,
+   "talk_trend": "up",
+   "days": 1,
+   "first": "2027-01-02",
+   "quad": "talk"
+  },
+  {
+   "name": "星巴克買一送一",
+   "q": "星巴克買一送一",
+   "cat": "飲食",
    "do": [],
    "talk": [],
    "y": 0.0,
-   "news7": 5,
-   "news_p7": 5,
-   "news_capped": false,
    "mentions": {},
-   "x": 0.39,
-   "talk_trend": "flat",
-   "days": 4,
-   "first": "2026-12-23",
+   "x": 0.3,
+   "days": 3,
+   "first": "2026-12-18",
    "quad": "low"
   },
   {
    "name": "全台捐血贈品",
-   "q": "捐血贈品",
-   "cat": "生活習慣",
+   "q": "全台捐血贈品",
+   "cat": "活動",
    "do": [],
    "talk": [
     {
@@ -436,10 +463,10 @@
  "quads": {
   "quiet": 0,
   "hit": 9,
-  "new": 0,
+  "new": 1,
   "hype": 0,
-  "talk": 2,
-  "low": 5
+  "talk": 4,
+  "low": 2
  },
  "src_do": [
   "App 下載",
@@ -464,6 +491,8 @@
  "social_at": "2027-01-01",
  "hist_days": 30,
  "model": "gemini-3.5-flash-lite",
- "errs": [],
- "updatedAt": "2027-01-02T06:00:36Z"
+ "errs": [
+  "星巴克買一送一 新聞: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%E6%98%9F%E5%B7%B4%E5%85%8B%E8%B2%B7%E4%B8%80%E9%80%81%E4%B8%80%22+when%3A1"
+ ],
+ "updatedAt": "2027-01-02T12:11:53Z"
 }
